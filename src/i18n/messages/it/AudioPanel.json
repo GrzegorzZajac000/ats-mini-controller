@@ -1,0 +1,21 @@
+{
+  "heading": "Audio",
+  "connectSound": "Connetti audio",
+  "inputLabel": "Ingresso (dalla radio)",
+  "inputFallback": "Ingresso",
+  "deviceCurrent": "Ingresso attuale",
+  "outputLabel": "Uscita (ascolto su)",
+  "outputDefault": "Predefinita di sistema",
+  "outputFallback": "Uscita",
+  "outputUnsupported": "Questo browser non supporta la scelta dell'uscita.",
+  "record": "Registra",
+  "recordTitle": "Registra l'audio della radio su file",
+  "recordFormat": "Formato registrazione",
+  "stopRecording": "Ferma",
+  "stopRecordingTitle": "Ferma la registrazione e salva il file",
+  "recordingMeta": "{time} · ~{size}",
+  "sizeKB": "{value} KB",
+  "sizeMB": "{value} MB",
+  "disconnect": "Disconnetti audio",
+  "close": "Chiudi"
+}

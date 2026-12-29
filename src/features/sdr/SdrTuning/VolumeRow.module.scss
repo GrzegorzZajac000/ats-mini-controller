@@ -1,0 +1,37 @@
+@use 'type' as *;
+
+// The phone's volume row: the mute and the slider share a
+// line, "Receiver settings" takes the next one, full width. The frame puts
+// all three on one line, but the slider's −/+ buttons (its single-pointer
+// alternative to dragging, WCAG 2.5.7) and the longest labels ("Ustawienia
+// odbiornika", "Empfängereinstellungen") leave no room for that at 390 px.
+.row {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.volume {
+  align-items: center;
+  display: flex;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.slider {
+  flex: 1 1 auto;
+}
+
+// A long label wraps inside the button instead of widening the page.
+.settings {
+  white-space: normal;
+  width: 100%;
+}
+
+// Why "Receiver settings" is unavailable (no streaming stick), under it.
+.reason {
+  @include type('body-small');
+
+  color: var(--color-fg-muted);
+}

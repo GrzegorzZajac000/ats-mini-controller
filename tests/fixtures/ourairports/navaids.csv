@@ -1,0 +1,11 @@
+"id","filename","ident","name","type","frequency_khz","latitude_deg","longitude_deg","elevation_ft","iso_country","dme_frequency_khz","dme_channel","dme_latitude_deg","dme_longitude_deg","dme_elevation_ft","slaved_variation_deg","magnetic_variation_deg","usageType","power","associated_airport"
+95371,"Zaborowek_VOR-DME_PL","WAR","Zaborowek","VOR-DME",114900,52.25910186767578,20.657100677490234,295,"PL",114900,"096X",,,,3.007,4.139,"BOTH","HIGH","EPWA"
+95372,"Okecie_VOR_PL","OKE","Okęcie","VOR",113450,52.17,20.96,300,"PL",,,,,,,4.1,"TERMINAL","HIGH","EPWA"
+95373,"Balice_VORTAC_PL","BAL","Balice","VORTAC",112800,50.08,19.78,800,"PL",112800,"075X",,,,,4.5,"BOTH","HIGH","EPKK"
+95374,"Warszawa_NDB_PL","WA","Warszawa ""Ochota""","NDB",373,52.2,20.9,300,"PL",,,,,,,4.1,"LO","MEDIUM","EPWA"
+95375,"Modlin_NDB-DME_PL","MOD","Modlin","NDB-DME",420,52.45,20.65,300,"PL",,,,,,,4.1,"TERMINAL","LOW","EPMO"
+95376,"Some_DME_PL","DMX","Some DME","DME",114900,52.3,20.8,300,"PL",,,,,,,4.1,"TERMINAL","LOW",
+95377,"Some_TACAN_PL","TCX","Some TACAN","TACAN",,52.3,20.7,300,"PL",,"099X",,,,,4.1,"BOTH","HIGH",
+95378,"Far_NDB_PL","FAR","Far Away","NDB",500,54.0,23.5,300,"PL",,,,,,,4.1,"LO","LOW",
+95379,"Bad_VOR_PL","BDV","Bad Frequency VOR","VOR",125000,52.0,20.0,300,"PL",,,,,,,4.1,"LO","LOW",
+95380,"Heathrow_VOR_GB","LON","London","VOR-DME",113600,51.48,-0.46,80,"GB",113600,"083X",,,,,0.1,"BOTH","HIGH","EGLL"

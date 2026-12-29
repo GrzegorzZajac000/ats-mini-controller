@@ -1,0 +1,166 @@
+{
+  "section": "Spettro",
+  "title": "Spettro",
+  "viewInfo": "{span} di {capture} · RBW {rbw}",
+  "viewInfoShort": "{span} · RBW {rbw}",
+  "toolbar": {
+    "label": "Strumenti dello spettro",
+    "zoomOut": "Riduci (−)",
+    "zoomIn": "Ingrandisci (+)",
+    "centre": "Centra sul VFO (C)",
+    "peakHold": "Mantieni picchi",
+    "markers": "Indicatori",
+    "freeze": "Congela",
+    "autoRange": "Scala automatica",
+    "savePng": "Salva come PNG",
+    "fullscreen": "Schermo intero (F)",
+    "exitFullscreen": "Esci dallo schermo intero (F)",
+    "more": "Altri strumenti dello spettro",
+    "on": "{tool}, attivo",
+    "off": "{tool}, non attivo",
+    "display": "Impostazioni di visualizzazione",
+    "displayMore": "Impostazioni di visualizzazione…"
+  },
+  "dbRange": {
+    "top": "Cima dello spettro",
+    "bottom": "Fondo dello spettro",
+    "topValue": "{db} dBFS",
+    "bottomValue": "{db} dBFS"
+  },
+  "zoomWindow": {
+    "label": "Finestra visibile dello spettro"
+  },
+  "split": {
+    "label": "Divisore spettro e cascata",
+    "splitValue": "{pct}% di spettro"
+  },
+  "tooltip": {
+    "value": "{freq} MHz, {db} dBFS",
+    "freq": "{freq} MHz",
+    "db": "{db} dBFS"
+  },
+  "waterfall": {
+    "hoverFreq": "{freq} MHz",
+    "hoverTime": "{time} UTC · {s} s fa",
+    "hoverFileTime": "{time} UTC · {place} nel file",
+    "hoverFilePlace": "{place} nel file"
+  },
+  "markers": {
+    "vfo": "VFO {id} a {freq} MHz",
+    "armed": "Fai clic sullo spettro per piazzare il marcatore · Esc annulla",
+    "delete": "Elimina marcatore",
+    "value": "M{n} · {freq} · {db} dBFS",
+    "deleteNamed": "Elimina marcatore M{n}: {freq} MHz, {db} dBFS",
+    "deltaFreq": "Δ M1→M2 {freq}",
+    "deltaDb": "M1 {a} · M2 {b} · Δ {d} dB",
+    "deleteNamedNoLevel": "Elimina marcatore M{n}: {freq} MHz"
+  },
+  "altNote": "Grafico dello spettro. Sintonizzati con il campo della frequenza VFO o scegli un segnale dall'elenco «Segnali in vista».",
+  "axis": {
+    "freqUnit": "MHz",
+    "timeUnit": "s",
+    "freqHint": "Rotella: zoom · trascina: sposta",
+    "dbHint": "Doppio clic: scala automatica una volta"
+  },
+  "power": {
+    "armed": "Fai clic sullo spettro per piazzare la sonda di potenza · Esc annulla",
+    "value": "{db} dBFS",
+    "delete": "Elimina sonda di potenza: {freq} MHz, {db} dBFS",
+    "deleteNoLevel": "Elimina sonda di potenza: {freq} MHz"
+  },
+  "signals": {
+    "empty": "Nessun segnale sopra il rumore in vista.",
+    "tune": "Sintonizza su {freq}",
+    "level": "{db} dBFS",
+    "intro": "Ogni segnale mostrato dallo spettro, come testo. Enter sintonizza, B salva un segnalibro.",
+    "caption": "Segnali in vista",
+    "col": {
+      "freq": "Frequenza",
+      "level": "Livello",
+      "width": "Larghezza",
+      "bookmark": "Segnalibro",
+      "band": "Banda"
+    },
+    "width": "{w} kHz",
+    "onVfo": "VFO {id}",
+    "none": "—",
+    "pause": "Sospendi aggiornamenti",
+    "pausedFocus": "Gli aggiornamenti sono sospesi mentre sei nell'elenco.",
+    "saved": "Segnalibro salvato: {name}",
+    "paused": "Aggiornamenti sospesi.",
+    "saveFailed": "Impossibile salvare il segnalibro.",
+    "vfoSuffix": "(VFO {id})",
+    "sweeping": "Lo spettro è in pausa durante la scansione; questo elenco mostra l'ultimo fotogramma."
+  },
+  "display": {
+    "label": "Display dello spettro",
+    "keys": "Le frecce sinistra e destra sintonizzano di un passo, su e giù cambiano la banda, Maiusc con sinistra o destra sposta la vista, Maiusc+F10 o il tasto del menu contestuale apre le azioni."
+  },
+  "touchKeys": "Tocco: un tocco sintonizza, trascinare sposta la vista, avvicinare o allontanare due dita cambia lo zoom, due dita in su o in giù spostano l'intervallo dB, una pressione prolungata apre le azioni.",
+  "announce": {
+    "freq": "{freq} MHz",
+    "bw": "Banda {bw}",
+    "view": "Vista {lo}–{hi} MHz"
+  },
+  "passband": {
+    "rec": "REC",
+    "muted": "silenziato"
+  },
+  "scan": {
+    "sweeping": "Scansione {from}–{to} MHz",
+    "holding": "Fermo su · {freq}",
+    "described": "Scansione {from}–{to} MHz.",
+    "describedHolding": "Scansione {from}–{to} MHz, ferma su {freq} MHz."
+  },
+  "view": {
+    "scanning": "scansione {from}–{to} · passo {step}",
+    "scanningSpan": "scansione {from}–{to}"
+  },
+  "actions": {
+    "title": "{freq} MHz",
+    "tune": "Sintonizza qui",
+    "addVfo": "Aggiungi un VFO qui",
+    "addVfoMax": "Al massimo sei VFO",
+    "bookmark": "Salva segnalibro {freq}",
+    "bookmarked": "Segnalibro salvato: {name}",
+    "marker": "Aggiungi un indicatore qui",
+    "decode": "Decodifica qui"
+  },
+  "fullscreen": {
+    "unit": "MHz",
+    "squelch": "Squelch",
+    "open": "aperto",
+    "closed": "chiuso",
+    "squelchOff": "disattivato",
+    "noStream": "Nessuno stream",
+    "outside": "Non catturato"
+  },
+  "flag": {
+    "name": "VFO {id}, {mode}, {bw}, squelch {state}",
+    "open": "aperto",
+    "closed": "chiuso",
+    "off": "disattivato"
+  },
+  "edge": {
+    "show": "Mostra VFO {id} a {freq}",
+    "zoomIn": "Ingrandisci per cambiare la larghezza con il mouse"
+  },
+  "sql": {
+    "line": "SQL {v}",
+    "snr": "SNR {v}",
+    "failed": "Impossibile cambiare la soglia dello squelch."
+  },
+  "mark": {
+    "burst": "Trasmissione",
+    "hit": "Rilevamento scanner",
+    "squelch": "VFO {id} aperto",
+    "tip": "{kind} · {freq} · {time} UTC · {dur}",
+    "dur": "{s} s",
+    "noDur": "—",
+    "tipPlace": "{kind} · {freq} · {place} nel file · {dur}"
+  },
+  "levelRange": "Intervallo di livello…",
+  "levelRangeTitle": "Intervallo di livello",
+  "levelRangeHint": "Trascina una maniglia o usa i tasti freccia. Due dita in su o in giù sullo spettro spostano anche l’intervallo.",
+  "displayTitle": "Impostazioni di visualizzazione"
+}

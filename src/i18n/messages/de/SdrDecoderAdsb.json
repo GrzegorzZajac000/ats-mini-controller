@@ -1,0 +1,47 @@
+{
+  "settings": {
+    "fixOneBit": "Ein-Bit-Fehler korrigieren",
+    "modeAC": "Mode-A/C-Antworten"
+  },
+  "columns": {
+    "icao": "ICAO-Adresse",
+    "call": "Rufzeichen",
+    "country": "Flagge",
+    "squawk": "Squawk",
+    "altFt": "Höhe (ft)",
+    "gsKn": "Geschwindigkeit über Grund (kn)",
+    "trackDeg": "Kurs",
+    "vrFpm": "Steig-/Sinkrate (ft/min)",
+    "selAltFt": "Gewählte Höhe (ft)",
+    "ias": "IAS (kn)",
+    "mach": "Mach",
+    "km": "Entfernung",
+    "airport": "Flughafen in der Nähe",
+    "msgs": "Meldungen",
+    "lastMs": "Zuletzt gehört (UTC)"
+  },
+  "alerts": {
+    "sq7500": "Squawk 7500: widerrechtlicher Eingriff",
+    "sq7600": "Squawk 7600: Funkausfall",
+    "sq7700": "Squawk 7700: Notfall",
+    "ss1": "Notfallalarm in der Positionsmeldung",
+    "em1": "Allgemeiner Notfall",
+    "em2": "Rettungs- / Ambulanzflug",
+    "em3": "Mindesttreibstoff",
+    "em4": "Keine Funkverbindung",
+    "em5": "Widerrechtlicher Eingriff",
+    "em6": "Abgestürztes Luftfahrzeug"
+  },
+  "modeAc": {
+    "code": "Squawk {code}",
+    "ifModeC": "{altitude} ft als Mode C",
+    "matched": "Gleicher Code wie Luftfahrzeug {icao}",
+    "spi": "Ident (SPI)",
+    "count": "{count, plural, one {# Antwort} other {# Antworten}}",
+    "special": {
+      "2000": "2000: keine ATC-Anweisung",
+      "0000": "0000: Allzweckcode"
+    },
+    "note": "Radarantworten, die zwischen den ADS-B-Meldungen zu hören sind. Sie enthalten weder Adresse noch Position und stehen deshalb nur in der Liste, nie auf der Karte. Ein Code kann eine Kennung oder eine Höhe sein; die gezeigte Höhe ist die Bedeutung des Codes als Mode C. Funktioniert am besten mit 2,4 MS/s."
+  }
+}

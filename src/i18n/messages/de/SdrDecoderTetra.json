@@ -1,0 +1,39 @@
+{
+  "hfNote": "Liest die Signalisierung einer TETRA-Zelle — wer wen anruft, und die Steuernachrichten — niemals die Sprache. Verschlüsselte Gespräche werden nur gekennzeichnet. Hört auf einem 25-kHz-Träger.",
+  "columns": {
+    "mcc": "MCC",
+    "mnc": "MNC",
+    "la": "Aufenthaltsbereich",
+    "downlink": "Downlink",
+    "uplink": "Uplink",
+    "encClass": "Verschlüsselung",
+    "lastAtMs": "Zuletzt gehört (UTC)",
+    "count": "Nachrichten"
+  },
+  "encClasses": {
+    "none": "Keine",
+    "available": "Verfügbar",
+    "unknown": "Unbekannt"
+  },
+  "kinds": {
+    "aach": "Schlitzbelegung",
+    "sync": "Zellsynchronisation",
+    "sysinfo": "Zellinformation",
+    "call": "Gespräch",
+    "control": "Steuernachricht",
+    "neighbour": "Nachbarzelle"
+  },
+  "rows": {
+    "callFromTo": "Gespräch {id} von {src} an {dst}",
+    "callSetup": "Gespräch {id} von {src}",
+    "callTo": "Gespräch {id} an {dst}",
+    "callNoIds": "Gespräch {id}, Kennungen noch nicht empfangen",
+    "callEnded": "Gespräch {id} beendet",
+    "callEnd": "Gespräch {id} beendet ({cause, select, user {auf Wunsch des Teilnehmers} encryption {Gegenstelle verlangt Verschlüsselung} other {Ursache {code}}})",
+    "cell": "Netz {mcc} {mnc}, Aufenthaltsbereich {la}, Träger {carrier}",
+    "neighbour": "Nachbarträger {carrier}",
+    "neighbourArea": "Nachbarträger {carrier}, Bereich {la}",
+    "locationAccepted": "Standortaktualisierung angenommen",
+    "locationAcceptedArea": "Standortaktualisierung angenommen, Bereich {la}"
+  }
+}

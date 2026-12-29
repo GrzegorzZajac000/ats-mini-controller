@@ -1,0 +1,141 @@
+@use 'type' as *;
+@use 'breakpoints' as *;
+
+.browser {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.controls {
+  align-items: flex-end;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+.search {
+  flex: 2 1 280px;
+  min-width: 0;
+}
+
+.select {
+  flex: 1 1 180px;
+  min-width: 0;
+
+  @include mobile {
+    flex-basis: 120px;
+  }
+}
+
+.soon {
+  align-self: flex-start;
+}
+
+.summary {
+  align-items: baseline;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-4);
+  justify-content: space-between;
+}
+
+.count {
+  @include type('label-strong');
+}
+
+.clock,
+.note {
+  @include type('body-small');
+
+  color: var(--color-fg-muted);
+}
+
+.utc {
+  color: var(--color-fg-default);
+  font-variant-numeric: tabular-nums;
+}
+
+// Holds a screenful while the schedule loads, so the text below stays put.
+.frame {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-height: 520px;
+}
+
+.list {
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-lg);
+  list-style: none;
+  margin: 0;
+  overflow: hidden;
+  padding: 0;
+}
+
+.row {
+  align-items: center;
+  column-gap: var(--space-4);
+  display: grid;
+  grid-template-columns: 96px minmax(0, 1fr) minmax(0, auto) auto;
+  padding: var(--space-3) var(--space-4);
+
+  & + & {
+    border-top: 1px solid var(--color-border-default);
+  }
+
+  // Two lines: what and Tune, then until when.
+  @include mobile {
+    column-gap: var(--space-3);
+    grid-template-columns: 76px minmax(0, 1fr) auto;
+
+    > :last-child {
+      grid-column: 3;
+      grid-row: 1 / span 2;
+    }
+  }
+}
+
+.freq {
+  @include type('label-strong');
+
+  font-variant-numeric: tabular-nums;
+
+  @include mobile {
+    align-self: start;
+  }
+}
+
+.unit,
+.meta,
+.end,
+.local {
+  @include type('body-small');
+
+  color: var(--color-fg-muted);
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.station {
+  @include type('label-strong');
+
+  overflow-wrap: anywhere;
+}
+
+.end {
+  text-align: end;
+
+  @include mobile {
+    grid-column: 2;
+    text-align: start;
+  }
+}
+
+.more {
+  align-self: center;
+}

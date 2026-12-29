@@ -1,0 +1,25 @@
+{
+  "hfNote": "Wymaga toru KF odbiornika i VFO w CW. Radiolatarnie nadają po kolei na każdej częstotliwości co 3 minuty, więc słuchaj co najmniej tyle. Status radiolatarni nie jest sprawdzony.",
+  "columns": {
+    "slot": "Szczelina (UTC)",
+    "call": "Radiolatarnia",
+    "freq": "Częstotliwość",
+    "steps": "Słyszane stopnie mocy",
+    "snr": "Sygnał (dB)",
+    "state": "Wynik",
+    "confirmed": "Znak odczytany",
+    "offset": "Przesunięcie zegara (s)"
+  },
+  "state": {
+    "heard": "Słychać",
+    "notHeard": "Nie słychać",
+    "offSchedule": "Poza harmonogramem"
+  },
+  "steps": "{list} W",
+  "clockOffset": "Przesunięcie zegara {seconds} s",
+  "power": "Stopnie mocy: 100 W, 10 W, 1 W, 0,1 W",
+  "confirmedValues": {
+    "yes": "Tak",
+    "no": "Nie"
+  }
+}

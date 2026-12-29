@@ -1,0 +1,61 @@
+{
+  "button": "Preset",
+  "custom": "Custom",
+  "builtIn": "Built-in",
+  "saved": "Saved",
+  "triggerShort": "Preset · {name}",
+  "save": "Save current settings as a preset…",
+  "manage": "Manage presets…",
+  "rename": "Rename",
+  "delete": "Delete",
+  "applied": "{name} applied to VFO {id}",
+  "failed": "{name} could not be applied to VFO {id}.",
+  "full": "Fifty presets is the most. Delete one first.",
+  "names": {
+    "fm": "Broadcast FM",
+    "air": "Airband",
+    "voice": "2 m / 70 cm voice",
+    "pmr": "PMR446",
+    "ssb": "SSB voice",
+    "cw": "CW narrow"
+  },
+  "parts": {
+    "demod": "Demodulator (mode, width, squelch, AGC…)",
+    "audio": "Audio",
+    "display": "Display"
+  },
+  "summary": {
+    "step": "{step} step",
+    "squelchAuto": "squelch Auto",
+    "squelchOff": "squelch off",
+    "squelchDbfs": "squelch {v} dBFS",
+    "squelchSnr": "squelch +{v} dB SNR",
+    "stereo": "stereo",
+    "pitch": "pitch {pitch}",
+    "audio": "audio",
+    "display": "display"
+  },
+  "dialog": {
+    "saveTitle": "Save a preset",
+    "name": "Name",
+    "parts": "What it holds",
+    "manageTitle": "Presets",
+    "from": "Taken from VFO {id}. A preset never holds a frequency or the capture (sample rate, gain).",
+    "nameRequired": "Give the preset a name.",
+    "partRequired": "Choose at least one part to keep.",
+    "saveFailed": "The preset could not be saved.",
+    "cancel": "Cancel",
+    "saveButton": "Save",
+    "close": "Close",
+    "savedToast": "Preset {name} saved",
+    "deleted": "{name} deleted",
+    "renameNamed": "Rename {name}",
+    "deleteNamed": "Delete {name}",
+    "renameField": "New name for {name}",
+    "renameSave": "Save the name",
+    "renameCancel": "Keep the old name",
+    "noneSaved": "No saved presets yet. Use “Save current settings as a preset…” in the Preset menu.",
+    "stored": "Stored in this browser. {count} of {max} saved.",
+    "duplicate": "A preset with this name exists."
+  }
+}

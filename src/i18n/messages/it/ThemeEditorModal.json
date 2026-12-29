@@ -1,0 +1,9 @@
+{
+  "title": "Editor dei temi",
+  "close": "Chiudi",
+  "previewWaitingTitle": "In attesa della versione del firmware della radio (serve un frame di stato) prima di poter scrivere un tema",
+  "themeStringPlaceholder": "Incolla qui la stringa del tema (es. x0000xFFFFxD69A...)",
+  "requestingTheme": "Richiesta del tema al dispositivo. Controlla il terminale per la risposta.",
+  "loadedColors": "{count, plural, one {Caricato # colore dalla stringa del tema} other {Caricati # colori dalla stringa del tema}}",
+  "invalidThemeString": "Errore: formato della stringa del tema non valido"
+}

@@ -1,0 +1,122 @@
+{
+  "heading": "Steuerung",
+  "shareConfig": "Konfiguration teilen",
+  "shareConfigTitle": "Link zum Teilen dieser Konfiguration kopieren",
+  "navigation": {
+    "heading": "Navigation",
+    "left": "Links",
+    "leftTitle": "Pfeil nach links",
+    "ok": "OK",
+    "okTitle": "Enter",
+    "right": "Rechts",
+    "rightTitle": "Pfeil nach rechts"
+  },
+  "volume": {
+    "heading": "Lautstärke",
+    "headingWithValue": "Lautstärke - {volume} / {max}",
+    "mute": "Stummschalten",
+    "unmute": "Stummschaltung aufheben",
+    "downTitle": "Pfeil nach unten",
+    "upTitle": "Pfeil nach oben",
+    "sliderTitle": "Lautstärke"
+  },
+  "band": {
+    "heading": "Band",
+    "previousTitle": "Taste N",
+    "nextTitle": "Taste B",
+    "none": "--"
+  },
+  "mode": {
+    "heading": "Modus",
+    "previousTitle": "Taste V",
+    "nextTitle": "Taste M"
+  },
+  "step": {
+    "heading": "Schritt",
+    "previousTitle": "Taste A",
+    "nextTitle": "Taste S"
+  },
+  "bandwidth": {
+    "heading": "Bandbreite",
+    "headingWithValue": "Bandbreite - {value}",
+    "previousTitle": "Vorherige Bandbreite (Taste Q)",
+    "previous": "Zurück",
+    "nextTitle": "Nächste Bandbreite (Taste W)",
+    "next": "Weiter"
+  },
+  "agc": {
+    "heading": "AGC / Att",
+    "headingWithValue": "AGC / Att - {value}",
+    "headingTitle": "Automatische Verstärkungsregelung / Abschwächer",
+    "downTitle": "Taste F",
+    "down": "Runter",
+    "upTitle": "Taste G",
+    "up": "Hoch"
+  },
+  "backlight": {
+    "heading": "Beleuchtung",
+    "downTitle": "Taste K",
+    "down": "Runter",
+    "upTitle": "Taste L",
+    "up": "Hoch"
+  },
+  "calibration": {
+    "heading": "Kalibrierung",
+    "headingWithValue": "Kalibrierung - {value}",
+    "downTitle": "Taste U",
+    "down": "Runter",
+    "upTitle": "Taste I",
+    "up": "Hoch"
+  },
+  "sleep": {
+    "heading": "Ruhemodus",
+    "onTitle": "Ruhemodus ein (Taste O)",
+    "on": "Ein",
+    "offTitle": "Ruhemodus aus (Taste P)",
+    "off": "Aus"
+  },
+  "tools": {
+    "heading": "Werkzeuge",
+    "screenshotTitle": "Taste C",
+    "screenshot": "Screenshot"
+  },
+  "theme": {
+    "heading": "Theme",
+    "editorTitle": "Theme-Editor öffnen",
+    "editor": "Editor"
+  },
+  "extraControls": {
+    "heading": "Zusätzliche Funktionen",
+    "seekUp": "Suchlauf aufwärts",
+    "seekDown": "Suchlauf abwärts",
+    "etm": "ETM-Scan",
+    "bfo": "BFO-Einstellung",
+    "autoMuteUp": "Automatische Stummschaltung höher",
+    "autoMuteDown": "Automatische Stummschaltung niedriger",
+    "batteryToggle": "Batterieanzeige",
+    "showMemorySlots": "Speicherplätze anzeigen",
+    "showStationList": "Stationsliste anzeigen",
+    "outputToggle": "Datenausgabe umschalten",
+    "terminalResult": "{controls}: Der Empfänger antwortet mit Rohtext im Terminal-Bereich weiter unten, der zunächst zugeklappt ist — klappe ihn auf, um die Antwort zu lesen. Die Stationsliste wird genau so gezeigt, wie sie ankommt; nichts wandelt sie um. Den Speicherauszug kann die App zeilenweise lesen, doch diese Firmware hat keinen Speicher-Bereich, deshalb bleibt auch diese Antwort Text."
+  },
+  "paced": {
+    "note": "Diese Firmware nimmt etwa einen Befehl alle {seconds} s an.",
+    "countdown": "Nächster Befehl in {seconds} s…",
+    "waiting": "Befehl in der Warteschlange. Der nächste kann in etwa {seconds} s gesendet werden.",
+    "ready": "Bereit für den nächsten Befehl.",
+    "queueFull": "Zwei Befehle warten bereits — warte, bis sie gesendet wurden, bevor du einen weiteren sendest.",
+    "burstRefused": "Diese Änderung braucht {count} Befehle, und diese Firmware nimmt etwa einen alle {seconds} s an — zu langsam. Nutze die Bedienelemente des Empfängers."
+  },
+  "unverified": {
+    "note": "Einige Bedienelemente sind ausgeblendet: Für diesen Firmware-Build ist nicht bestätigt, dass er sie annimmt.",
+    "docsLink": "{firmware}-Dokumentation"
+  },
+  "outputState": {
+    "on": "Datenausgabe: ein",
+    "off": "Datenausgabe: aus",
+    "unknown": "Datenausgabe: unbekannt"
+  },
+  "omittedSections": {
+    "memory": "Kein Speicher-Bereich bei dieser Firmware. Die App kann den Speicherauszug des Empfängers lesen und decodieren, hat aber keinen erprobten Weg, einen Speicherplatz zu beschreiben — und dieser Bereich ist genau die Bearbeitungsoberfläche. Deshalb entfällt er, statt nur lesend gezeigt zu werden. Die Speicher des Empfängers selbst funktionieren weiterhin über seine Tasten."
+  }
+}

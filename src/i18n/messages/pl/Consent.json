@@ -1,0 +1,96 @@
+{
+  "settingsLink": "Ustawienia cookie",
+  "banner": {
+    "title": "Pliki cookie i twoja prywatność",
+    "body": "Niezbędne pliki cookie i pamięć przeglądarki utrzymują aplikację w działaniu: język, motyw i twój dziennik nasłuchu. Za twoją zgodą użyjemy też cookie analitycznych, żeby ulepszać aplikację. Aplikacja działa tak samo bez względu na twój wybór. Zmienisz go w każdej chwili w Ustawieniach cookie w stopce.",
+    "settings": "Ustawienia cookie",
+    "privacy": "Polityka prywatności",
+    "rejectAll": "Odrzuć wszystkie",
+    "acceptAll": "Akceptuj wszystkie"
+  },
+  "update": {
+    "title": "Nowy dostawca potrzebuje twojej zgody",
+    "body": "Od twojego wyboru {date} do analityki, którą masz włączoną, doszedł nowy dostawca. Pozostaje wyłączony, chyba że na niego też zezwolisz. Pozostałe twoje wybory się nie zmieniają.",
+    "cookie": "Cookie {name}: {purpose}, przechowywane: {retention}",
+    "dontAllow": "Nie zezwalaj",
+    "allow": "Zezwól"
+  },
+  "dialog": {
+    "title": "Ustawienia plików cookie",
+    "intro": "Wybierz, których plików cookie może używać ATS Mini Controller. Niezbędne są zawsze włączone, bo bez nich aplikacja nie działa. Analityczne pozostają wyłączone, dopóki ich nie włączysz.",
+    "controller": "Administrator: WebUncle Grzegorz Zając, Katowice · contact@atsminiradio.com. Twoje prawa, w tym skarga do Prezesa UODO, i pełna lista zapisywanych danych: <link>Polityka prywatności</link>",
+    "necessary": {
+      "title": "Niezbędne",
+      "subtitle": "Uruchamiają aplikację i chronią ją",
+      "alwaysOn": "Zawsze włączone",
+      "description": "Język, motyw i układ paneli, twój dziennik i ulubione stacje, pliki do pracy offline oraz ochrona Cloudflare przed nadużyciami. Nie śledzą cię, więc nie wymagają zgody.",
+      "table": "Niezbędna pamięć",
+      "items": {
+        "locale": {
+          "name": "NEXT_LOCALE",
+          "kind": "Plik cookie",
+          "purpose": "Zapamiętuje wersję językową serwisu",
+          "kept": "Do zamknięcia przeglądarki"
+        },
+        "settings": {
+          "name": "ats-mini-…, ats-spectrum-labels, ats-mini-cookie-consent, ats-mini-consent-queue, ats-mini-device-family, ats-mini-sdr-paired, ats-mini-sdr-settings",
+          "kind": "Pamięć lokalna",
+          "purpose": "Twoje ustawienia: sposób połączenia, widok, jasny lub ciemny wygląd, ostatnio strojone częstotliwości, skróty klawiszowe, zamknięte podpowiedzi, panel radia, alerty ulubionych stacji, udostępnianie nasłuchów, rozpoznany firmware i zapisana lokalizacja. Także twój wybór dotyczący plików cookie i zmiany czekające na zapisanie, a w trybie RTL-SDR wybrana rodzina odbiorników, używane wcześniej odbiorniki RTL-SDR (identyfikatory USB, numer seryjny, typ tunera) wraz z ich ustawieniami, pamięciami strojenia, zakładkami, ustawieniami nagrywania i skanera oraz danymi satelitów. Te dane nie są wysyłane do Administratora, poza przypadkami opisanymi w polityce prywatności",
+          "kept": "Do czasu, aż je usuniesz; zmiany czekające na zapisanie znikają po zapisaniu"
+        },
+        "database": {
+          "name": "ats-mini, ats-mini-logbook, ats-mini-favorites",
+          "kind": "IndexedDB",
+          "purpose": "Kopia rozkładu stacji EiBi do pracy bez sieci, twój dziennik z notatkami i ulubione stacje",
+          "kept": "Do czasu, aż je usuniesz; rozkład do odświeżenia"
+        },
+        "cache": {
+          "name": "ats-mini-precache-…, ats-mini-runtime-…",
+          "kind": "Pamięć podręczna service workera",
+          "purpose": "Kopie plików i odwiedzonych stron dla szybszego ładowania i pracy bez sieci",
+          "kept": "Do aktualizacji serwisu albo do czasu, aż je usuniesz"
+        },
+        "cloudflare": {
+          "name": "cf_clearance, __cfruid",
+          "kind": "Cookie · Cloudflare",
+          "purpose": "Bezpieczeństwo: weryfikacja przeglądarki i ograniczanie liczby żądań. Nie służą śledzeniu",
+          "kept": "Ustawia je Cloudflare, tylko gdy ich potrzebuje"
+        }
+      }
+    },
+    "analytics": {
+      "title": "Analityczne",
+      "subtitle": "Pomagają ulepszać aplikację",
+      "description": "Liczymy wizyty i sprawdzamy, z których funkcji korzystasz i gdzie pojawiają się błędy, żeby wiedzieć, co naprawić najpierw. Dane przetwarza dla nas Google, a szczegóły błędów trafiają na 3 dni do logów Cloudflare. Nie tworzymy profilu reklamowego.",
+      "table": "Cookie analityczne"
+    },
+    "on": "Włączone",
+    "off": "Wyłączone",
+    "showDetails": "Pokaż szczegóły",
+    "hideDetails": "Ukryj szczegóły",
+    "showDetailsFor": "Pokaż szczegóły: {name}",
+    "hideDetailsFor": "Ukryj szczegóły: {name}",
+    "columnName": "Nazwa",
+    "columnPurpose": "Cel",
+    "columnKept": "Okres",
+    "cookieKind": "Cookie · {company}",
+    "retention": "Zapamiętamy twój wybór w tej przeglądarce: zgodę do czasu, aż ją zmienisz albo wyczyścisz dane przeglądarki, odmowę na 6 miesięcy, potem zapytamy ponownie. Gdy na coś się zgodzisz, zapiszemy też ten wybór, bez adresu IP, jako dowód zgody. Wycofanie zgody nie wpływa na zgodność z prawem przetwarzania sprzed jej wycofania.",
+    "savedOnAnalyticsOn": "Zapisano {date} · Analityczne włączone",
+    "savedOnAnalyticsOff": "Zapisano {date} · Analityczne wyłączone",
+    "consentId": "Identyfikator zgody",
+    "copyId": "Kopiuj identyfikator zgody",
+    "copied": "Skopiowano identyfikator zgody",
+    "idHint": "Podaj go, gdy pytasz nas o swoje dane.",
+    "rejectAll": "Odrzuć wszystkie",
+    "acceptAll": "Akceptuj wszystkie",
+    "save": "Zapisz mój wybór"
+  },
+  "toast": {
+    "saved": "Twój wybór został zapisany. Zmienisz go w każdej chwili w Ustawieniach cookie w stopce."
+  },
+  "gaVisitorPurpose": "Odróżnia powracających odwiedzających",
+  "gaVisitorRetention": "13 miesięcy",
+  "gaSessionPurpose": "Zapamiętuje stan wizyty",
+  "gaSessionRetention": "13 miesięcy",
+  "transferUS": "Przekazywanie poza EOG: do Stanów Zjednoczonych (Google LLC)."
+}

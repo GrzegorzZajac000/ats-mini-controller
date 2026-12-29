@@ -1,0 +1,65 @@
+@use 'breakpoints' as *;
+@use 'type' as *;
+
+.page {
+  background: var(--color-bg-canvas);
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+}
+
+// Phones: 16/20 sides. The join and message screens centre their
+// own 440 px column; the listener view gets the page width, at most 1200.
+.main,
+.mainWide {
+  flex: 1 1 auto;
+  margin: 0 auto;
+  padding: var(--space-4) var(--space-4) var(--space-8);
+  width: 100%;
+
+  @include tablet-up {
+    padding: var(--space-8) var(--space-6) var(--space-12);
+  }
+}
+
+.main {
+  max-width: 560px;
+}
+
+.mainWide {
+  max-width: 640px;
+
+  @include desktop {
+    max-width: 1200px;
+    padding: var(--space-8) var(--space-8) var(--space-12);
+  }
+}
+
+// Under the content, where the privacy links of the screens above also sit:
+// small, muted, the link in accent and underlined.
+.footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-4);
+  justify-content: center;
+  padding: 0 var(--space-4) var(--space-6);
+  text-align: center;
+}
+
+.cookieLink {
+  @include type('body-small');
+
+  background: none;
+  border: 0;
+  border-radius: var(--radius-sm);
+  color: var(--color-fg-accent);
+  cursor: pointer;
+  padding: 4px 2px;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+
+  &:hover {
+    text-decoration-thickness: 2px;
+  }
+}

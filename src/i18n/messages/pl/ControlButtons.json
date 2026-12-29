@@ -1,0 +1,122 @@
+{
+  "heading": "Sterowanie",
+  "shareConfig": "Udostępnij konfigurację",
+  "shareConfigTitle": "Skopiuj link do udostępnienia tej konfiguracji",
+  "navigation": {
+    "heading": "Nawigacja",
+    "left": "Lewo",
+    "leftTitle": "Strzałka w lewo",
+    "ok": "OK",
+    "okTitle": "Enter",
+    "right": "Prawo",
+    "rightTitle": "Strzałka w prawo"
+  },
+  "volume": {
+    "heading": "Głośność",
+    "headingWithValue": "Głośność - {volume} / {max}",
+    "mute": "Wycisz",
+    "unmute": "Wyłącz wyciszenie",
+    "downTitle": "Strzałka w dół",
+    "upTitle": "Strzałka w górę",
+    "sliderTitle": "Głośność"
+  },
+  "band": {
+    "heading": "Pasmo",
+    "previousTitle": "Klawisz N",
+    "nextTitle": "Klawisz B",
+    "none": "--"
+  },
+  "mode": {
+    "heading": "Tryb",
+    "previousTitle": "Klawisz V",
+    "nextTitle": "Klawisz M"
+  },
+  "step": {
+    "heading": "Krok",
+    "previousTitle": "Klawisz A",
+    "nextTitle": "Klawisz S"
+  },
+  "bandwidth": {
+    "heading": "Szerokość pasma",
+    "headingWithValue": "Szerokość pasma - {value}",
+    "previousTitle": "Poprzednia szerokość pasma (klawisz Q)",
+    "previous": "Poprz.",
+    "nextTitle": "Następna szerokość pasma (klawisz W)",
+    "next": "Nast."
+  },
+  "agc": {
+    "heading": "AGC / Att",
+    "headingWithValue": "AGC / Att - {value}",
+    "headingTitle": "Automatyczna regulacja wzmocnienia / Tłumik",
+    "downTitle": "Klawisz F",
+    "down": "W dół",
+    "upTitle": "Klawisz G",
+    "up": "W górę"
+  },
+  "backlight": {
+    "heading": "Podświetlenie",
+    "downTitle": "Klawisz K",
+    "down": "W dół",
+    "upTitle": "Klawisz L",
+    "up": "W górę"
+  },
+  "calibration": {
+    "heading": "Kalibracja",
+    "headingWithValue": "Kalibracja - {value}",
+    "downTitle": "Klawisz U",
+    "down": "W dół",
+    "upTitle": "Klawisz I",
+    "up": "W górę"
+  },
+  "sleep": {
+    "heading": "Uśpienie",
+    "onTitle": "Włącz uśpienie (klawisz O)",
+    "on": "Wł.",
+    "offTitle": "Wyłącz uśpienie (klawisz P)",
+    "off": "Wył."
+  },
+  "tools": {
+    "heading": "Narzędzia",
+    "screenshotTitle": "Klawisz C",
+    "screenshot": "Zrzut ekranu"
+  },
+  "theme": {
+    "heading": "Motyw",
+    "editorTitle": "Otwórz edytor motywu",
+    "editor": "Edytor"
+  },
+  "extraControls": {
+    "heading": "Dodatkowe funkcje",
+    "seekUp": "Szukaj w górę",
+    "seekDown": "Szukaj w dół",
+    "etm": "Skanowanie ETM",
+    "bfo": "Regulacja BFO",
+    "autoMuteUp": "Auto-wyciszenie w górę",
+    "autoMuteDown": "Auto-wyciszenie w dół",
+    "batteryToggle": "Wskaźnik baterii",
+    "showMemorySlots": "Pokaż komórki pamięci",
+    "showStationList": "Pokaż listę stacji",
+    "outputToggle": "Przełącz wysyłanie danych",
+    "terminalResult": "{controls}: radio odpowiada surowym tekstem w panelu Terminal poniżej, który jest domyślnie zwinięty — rozwiń go, aby przeczytać odpowiedź. Lista stacji jest pokazywana dokładnie w takiej postaci, w jakiej przyszła; nic jej nie dekoduje. Zrzut pamięci aplikacja potrafi odczytać wiersz po wierszu, ale ten firmware nie ma panelu pamięci, więc ta odpowiedź też zostaje tekstem."
+  },
+  "paced": {
+    "note": "To firmware przyjmuje mniej więcej jedno polecenie na {seconds} s.",
+    "countdown": "Następne polecenie za {seconds} s…",
+    "waiting": "Polecenie w kolejce. Następne będzie można wysłać za około {seconds} s.",
+    "ready": "Można wysłać kolejne polecenie.",
+    "queueFull": "Dwa polecenia już czekają — poczekaj, aż zostaną wysłane, zanim wyślesz kolejne.",
+    "burstRefused": "Ta zmiana wymaga {count} poleceń, a to firmware przyjmuje około jednego na {seconds} s — to zbyt wolno. Użyj przycisków samego radia."
+  },
+  "unverified": {
+    "note": "Część elementów sterowania jest ukryta: nie potwierdzono, że ta wersja firmware je przyjmuje.",
+    "docsLink": "Dokumentacja: {firmware}"
+  },
+  "outputState": {
+    "on": "Wysyłanie danych: wł.",
+    "off": "Wysyłanie danych: wył.",
+    "unknown": "Wysyłanie danych: nieznane"
+  },
+  "omittedSections": {
+    "memory": "Brak panelu pamięci w tym firmware. Aplikacja potrafi odczytać i zdekodować zrzut pamięci radia, ale nie ma sprawdzonego sposobu zapisania komórki, a ten panel jest właśnie powierzchnią edycji — dlatego zostaje pominięty, zamiast być pokazany tylko do odczytu. Pamięci samego radia nadal działają z jego przycisków."
+  }
+}

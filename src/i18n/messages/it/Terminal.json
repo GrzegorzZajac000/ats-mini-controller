@@ -1,0 +1,8 @@
+{
+  "toggle": "Terminale {state, select, open {▲} other {▼}}",
+  "emptyState": "Ancora nessun log. Connettiti al dispositivo per iniziare.",
+  "clear": "Pulisci",
+  "clearTitle": "Pulisci il terminale",
+  "export": "Esporta",
+  "exportTitle": "Esporta il log in un file di testo"
+}

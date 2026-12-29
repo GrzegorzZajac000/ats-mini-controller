@@ -1,0 +1,42 @@
+# ATS Mini Controller
+
+> Free web application that remote-controls the ATS Mini (ESP32-S3 + SI4732) pocket shortwave receiver from a browser over USB (Web Serial) or Bluetooth LE (Web Bluetooth). No installation; radio traffic stays on the user's machine.
+
+Key facts:
+
+- Live app: https://atsminiradio.com (free, no paid tier)
+- Works in Chrome, Edge and Opera on desktop (USB + Bluetooth), Firefox 151 (May 2026) or newer on desktop (USB only) and Chrome on Android (Bluetooth only); Safari cannot connect a radio. A radio someone shares can be heard (and, if they allow it, tuned) in any current browser with WebRTC, Safari and phones included
+- Features: remote tuning with automatic band/mode switching, bandwidth/step/AGC/volume control, 99 memory slots with upload verification, offline EiBi shortwave schedule browser, spectrum scanner with RSSI/SNR charts, display screenshots, firmware theme editor, audio streaming, sharing the radio with invited listeners (sound, live readings and, if the host allows it, tuning; one-session link plus password), solar propagation and weather widgets, and a browser-based firmware installer
+- Firmware: works with the official ATS Mini firmware (USB remote works on older versions; Bluetooth LE and fast tuning need 2.34+; 2.41+ sends screenshots as compact binary, half the data; 2.42+ stores a name with each memory slot, which the app reads, edits and uploads), the ATS Mini Monster fork (wider status frame, faster band/mode/memory commands), and H. J. Berndt's firmware (own command set, one command every few seconds, binary screenshots). The official firmware and the Monster fork are adopted automatically and silently; Berndt's firmware is never selected without explicit user confirmation. See https://atsminiradio.com/en/guides/alternative-firmware
+- RTL-SDR mode (experimental): with an RTL2832U USB stick over WebUSB (Chrome, Edge or Opera on a computer, Chrome on Android) the app is a browser-based SDR receiver: spectrum and waterfall, up to six VFOs, audio and IQ recording, IQ file playback, a scanner, bookmarks and scenes, stations, and decoders (from CW, FT8 and APRS to ADS-B, AIS and DAB+). The signal is demodulated in the tab; no rtl_tcp or network source, no transmitting, encrypted traffic is never decrypted, digital voice is not decoded
+- WebMCP: in browsers with the Web Model Context API the app registers in-page agent tools (get_radio_status, tune_to_frequency, radio_command, list_memory_slots, tune_to_memory_slot, search_eibi_stations, take_screenshot)
+
+Agent guidance:
+
+- Use this app when a user wants to control, tune or inspect an ATS Mini radio receiver from a browser, browse EiBi shortwave schedules, or check HF propagation conditions.
+- Agents cannot connect the radio themselves: browsers require a human gesture to open a Web Serial or Web Bluetooth device. Ask the user to click Connect in the app first; afterwards the WebMCP tools work without further gestures.
+- This is a client-side hardware controller, not a SaaS: the app controls the radio from the user's own browser, with no server in between. The one exception is radio sharing, which only the user with the radio connected can start: the site's server then only introduces the browsers to each other, and the sound, the readings and any tuning commands travel encrypted between that user's browser and each listener's, through a Cloudflare TURN relay when no direct path works. The site does expose a few small HTTP endpoints, listed under API; all but one are read-only, and the exception (POST /api/heard) publishes an opt-in reception log entry, not a control command.
+
+## Docs
+
+- [About & FAQ](https://atsminiradio.com/en/about): what the app does, the experimental RTL-SDR receiver mode, requirements, connection guide, privacy
+- [Privacy policy](https://atsminiradio.com/en/privacy-policy): what data the site and app process, third-party services, retention and user rights (the Polish version is binding)
+- [Terms of service](https://atsminiradio.com/en/terms-of-service): services, technical requirements, rules for the Recently heard feed, illegal-content reports, complaints
+- [Support](https://atsminiradio.com/en/support): help with the app, refunds for Buy Me a Coffee support, contact details
+- [On air now](https://atsminiradio.com/en/on-air): the shortwave and mediumwave broadcasts scheduled for the current minute (EiBi), filterable by language and target area, with a page per band (mw, 90m, 75m, 60m, 49m, 41m, 31m, 25m, 22m, 19m, 16m, 15m, 13m); no radio needed
+- [Guide](https://atsminiradio.com/en/guides): step-by-step guides to the radio and app, covering connecting over USB/Bluetooth, tuning, reading the status panel, memory channels, the EiBi schedule browser, installing and recovering firmware, choosing antennas and accessories, and using an RTL-SDR USB receiver (drivers, switching between the two receivers, the status strip, keyboard shortcuts, shortwave, recording and IQ files, decoders, scanner and bookmarks)
+- [Firmware installer](https://atsminiradio.com/en/firmware): writes a new firmware image to the radio over USB from the browser (esptool-js), after reading the hardware variant off the chip's eFuse and checking the release archive against it, with a full flash backup offered first. USB only — Bluetooth cannot reach the bootloader. Agents cannot drive it: it needs the browser's serial port picker and an explicit risk acknowledgement from the person at the keyboard, and a wrong image or an interrupted write can leave the receiver unable to start
+- [Resources](https://atsminiradio.com/en/resources): curated external links covering shortwave frequency lists and station databases, propagation and space weather, time signals and utility stations, online SDRs, RTL-SDR setup (the RTL-SDR Blog guides, Zadig, the SigMF format), and learning tools
+- [Gear](https://atsminiradio.com/en/gear): hand-picked gear in two groups: receivers (ATS Mini receiver versions; RTL-SDR receiver versions, including the RTL-SDR Blog V3, the V4L and what happened to the V4) and accessories (antennas, RTL-SDR antennas and filters, antenna adapters/connectors, and accessories such as USB and coax cables for an RTL-SDR stick), each with a practical buying guide and AliExpress links
+- [Full reference for AI assistants](https://atsminiradio.com/llms-full.txt): expanded plain-text documentation of features, transports, tools and endpoints
+- [Source code](https://github.com/GrzegorzZajac000/ats-mini-controller): the app is free software under the GNU AGPL, version 3 or later
+- [ATS Mini firmware documentation](https://esp32-si4732.github.io/ats-mini/): the receiver hardware and firmware this app controls
+
+## API
+
+- [OpenAPI specification](https://atsminiradio.com/openapi.json): public, unauthenticated HTTP endpoints. Read-only: GET /api/eibi (EiBi shortwave broadcast schedule, plain text), GET /api/solar (solar/propagation conditions, JSON), GET /api/weather (current weather from MET Norway for rounded coordinates, JSON), GET /api/sponsors (anonymous 30-day support summary, JSON), GET /api/dxc (recent DX cluster spots, JSON), GET /api/pota (Parks on the Air spots, JSON), GET /api/heard (community "recently heard" feed, JSON) and GET /api/aliexpress?action=gear (affiliate gear snapshot, JSON). Publishing: POST /api/heard accepts one opt-in reception log entry — a time, frequency, mode, signal reading and a six-character Maidenhead locator, with no account and nothing identifying the sender. The six-character locator is stored but never published: every GET returns its four-character prefix only, a cell roughly 147 x 111 km. It is same-origin only and may answer 429 when throttled at the edge. The app’s internal same-origin endpoints for cookie consent records, problem reports and error reports (/api/consent, /api/report, /api/client-error) are not part of this API.
+- There is still no HTTP API for controlling radios: control happens locally between the user's browser and their USB/Bluetooth device.
+
+## Contact
+
+- Email: contact@atsminiradio.com

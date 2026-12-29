@@ -1,0 +1,9 @@
+{
+  "columns": {
+    "time": "Finestra (UTC)",
+    "score": "Punteggio",
+    "dt": "Δt (s)",
+    "audioHz": "Audio",
+    "message": "Messaggio"
+  }
+}

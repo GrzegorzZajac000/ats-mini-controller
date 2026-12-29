@@ -1,0 +1,55 @@
+{
+  "group": {
+    "output": "Output",
+    "tone": "Tone",
+    "playback": "Playback"
+  },
+  "vol": {
+    "label": "Volume",
+    "value": "{v} of 100"
+  },
+  "out": {
+    "label": "Output",
+    "default": "System default",
+    "unsupported": "This browser cannot choose the output.",
+    "numbered": "Output {n}",
+    "tip": "Where the receiver's sound plays: the system default or a device this browser may use."
+  },
+  "filter": {
+    "label": "Filter",
+    "voice": "Voice · 200–3400 Hz",
+    "narrow": "Narrow · 300–2700 Hz",
+    "broadcast": "Broadcast · 50–15000 Hz",
+    "notch50": "Notch 50 Hz",
+    "notch60": "Notch 60 Hz",
+    "none": "None",
+    "tip": "Shapes the sound of every VFO: Voice keeps 200–3400 Hz, Narrow 300–2700 Hz, Broadcast 50–15000 Hz; the notches remove 50 or 60 Hz hum."
+  },
+  "bass": {
+    "label": "Bass",
+    "tip": "Lifts or cuts the low tones of every VFO's sound, in dB."
+  },
+  "treble": {
+    "label": "Treble",
+    "tip": "Lifts or cuts the high tones of every VFO's sound, in dB."
+  },
+  "db": "dB",
+  "bg": {
+    "label": "Keep playing in the background",
+    "note": "Keeps the sound playing with the phone's screen off.",
+    "unsupported": "This browser cannot keep playing in the background."
+  },
+  "awake": {
+    "label": "Keep the screen awake",
+    "note": "Keeps the screen from turning off while the sound plays.",
+    "unsupported": "This browser cannot keep the screen awake."
+  },
+  "perVfo": {
+    "label": "Per VFO",
+    "mute": "Mute VFO {id}",
+    "solo": "Solo VFO {id}"
+  },
+  "prefs": {
+    "title": "Preferences"
+  }
+}

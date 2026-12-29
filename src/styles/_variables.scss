@@ -1,0 +1,170 @@
+// Colour variables for the panel bodies in src/components/ (Propagation,
+// Audio, Logbook, Terminal, the firmware installer, banners), which the
+// redesign hosts inside its own cards. Each is the semantic token with the
+// same intent, so they follow the theme. New code uses the tokens directly
+// (tests/unit/redesignStyles.test.js). Never feed these to Sass colour
+// functions (rgba(), mix() …): they are var() strings, not colours.
+$boxBg: var(--color-bg-surface);
+$mainBg: var(--color-bg-subtle);
+$border: var(--color-border-default);
+// Form-field boundary — ≥3:1 against $boxBg/$mainBg/$popup-bg (WCAG 1.4.11);
+// $border stays for decorative separators.
+$border-input: var(--color-border-strong);
+// Dark label for $primary-filled controls — white on #3cbe6c is 2.39:1,
+// this pair is 7.11:1 (WCAG 1.4.3).
+$text-on-primary: var(--color-fg-on-accent);
+$primary: var(--color-bg-accent);
+$primary-dark: var(--color-bg-accent-hover);
+$danger: var(--color-bg-danger);
+$text: var(--color-fg-default);
+$text-muted: var(--color-fg-muted);
+// Accent text. Not --color-fg-lcd: that green is for the black LCD
+// readout only and is unreadable on light surfaces.
+$text-green: var(--color-fg-accent);
+$button-bg: var(--color-bg-subtle);
+$button-bg-active: var(--color-bg-subtle-hover);
+$checkbox-bg: var(--color-bg-sunken);
+$checkbox-border: var(--color-fg-accent);
+$checkbox-check: var(--color-bg-sunken);
+$popup-bg: var(--color-bg-raised);
+$popup-shadow: var(--color-effect-shadow);
+$popup-overlay: var(--color-bg-scrim);
+$help-bg: var(--color-bg-raised);
+$help-border: var(--color-border-default);
+$help-key-bg: var(--color-bg-sunken);
+$help-key-border: var(--color-border-default);
+$spinner-border: var(--color-border-default);
+$spinner-top: var(--color-fg-accent);
+
+// Sizing
+// One height for every SiteHeader control (clock, language select, nav links,
+// hamburger) so the bar reads as a single row of equal pills.
+$header-control-height: 36px;
+
+// Mixins
+
+@mixin box-panel {
+  background-color: $boxBg;
+  border-radius: 6px;
+  padding: 12px;
+
+  @media all and (max-width: 600px) {
+    padding: 10px;
+  }
+
+  @media all and (max-width: 400px) {
+    padding: 8px;
+  }
+}
+
+@mixin overlay {
+  align-items: center;
+  background-color: $popup-overlay;
+  display: flex;
+  height: 100vh;
+  justify-content: center;
+  left: 0;
+  overflow-y: auto;
+  padding: 24px 0;
+  position: fixed;
+  top: 0;
+  width: 100vw;
+  z-index: 1000;
+
+  // Native <dialog> resets — modals apply this mixin to the <dialog> element
+  // itself, so the dimmed full-screen layer IS the dialog and the old markup
+  // shape stays. The UA gives dialogs a border, padding, auto margins and
+  // max-width/height limits; its ::backdrop would double the dimming.
+  border: 0;
+  color: $text;
+  margin: 0;
+  max-height: none;
+  max-width: none;
+
+  &::backdrop {
+    background: transparent;
+  }
+}
+
+@mixin modal($width: 550px) {
+  background-color: $popup-bg;
+  border-radius: 12px;
+  box-shadow: 0 10px 40px $popup-shadow;
+  // Auto margins (not the overlay's flex centering alone) keep the top edge
+  // reachable when the modal is taller than the viewport (400% zoom reflow).
+  margin: auto;
+  max-width: 90vw;
+  padding: 28px;
+  width: $width;
+}
+
+@mixin button-base {
+  align-items: center;
+  background-color: $button-bg;
+  border-radius: 6px;
+  color: $text;
+  display: flex;
+  gap: 6px;
+  padding: 8px;
+
+  svg {
+    height: auto;
+    width: 16px;
+  }
+
+  &:hover:not([disabled]) {
+    background-color: $button-bg-active;
+  }
+
+  // Same as the redesign's Button.
+  &[disabled] {
+    background-color: var(--color-bg-subtle) !important;
+    color: var(--color-fg-subtle);
+    cursor: not-allowed;
+  }
+}
+
+@mixin form-label {
+  color: $text;
+  display: flex;
+  flex-direction: column;
+  font-size: 13px;
+  font-weight: 600;
+  gap: 8px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+@mixin form-input {
+  background-color: $mainBg;
+  border: 2px solid $border-input;
+  border-radius: 6px;
+  color: $text;
+  font-size: 15px;
+  font-weight: 400;
+  letter-spacing: 0;
+  padding: 12px 40px 12px 12px;
+  text-transform: none;
+  width: 100%;
+
+  &:focus {
+    border-color: $primary;
+    outline: none;
+  }
+
+  &:focus-visible {
+    outline: 2px solid $primary;
+    outline-offset: 1px;
+  }
+}
+
+@mixin form-select {
+  @include form-input;
+
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='%23ffffff' viewBox='0 0 16 16'%3E%3Cpath d='M8 11L3 6h10l-5 5z'/%3E%3C/svg%3E");
+  background-position: right 12px center;
+  background-repeat: no-repeat;
+  background-size: 16px;
+  cursor: pointer;
+}

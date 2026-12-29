@@ -1,0 +1,972 @@
+{
+  "no profile": {
+    "sampleRate": 1800000,
+    "gainMode": "auto",
+    "gain": 19.7,
+    "stageGain": {
+      "lna": 11,
+      "mixer": 10,
+      "vga": 8
+    },
+    "hfMode": "auto",
+    "ppm": 0,
+    "tunerBandwidth": 0,
+    "tunerFilterCal": null,
+    "rtlAgc": false,
+    "offsetTuning": false,
+    "biasTConfirmed": false,
+    "converterOffsetMhz": 0
+  },
+  "an empty profile": {
+    "sampleRate": 1800000,
+    "gainMode": "auto",
+    "gain": 19.7,
+    "stageGain": {
+      "lna": 11,
+      "mixer": 10,
+      "vga": 8
+    },
+    "hfMode": "auto",
+    "ppm": 0,
+    "tunerBandwidth": 0,
+    "tunerFilterCal": null,
+    "rtlAgc": false,
+    "offsetTuning": false,
+    "biasTConfirmed": false,
+    "converterOffsetMhz": 0
+  },
+  "a full valid profile": {
+    "sampleRate": 1024000,
+    "gainMode": "manual",
+    "gain": 20.7,
+    "stageGain": {
+      "lna": 3,
+      "mixer": 4,
+      "vga": 5
+    },
+    "hfMode": "directQ",
+    "ppm": -12,
+    "tunerBandwidth": 1500000,
+    "tunerFilterCal": {
+      "v": 1,
+      "algo": 1,
+      "tuner": "R820T",
+      "measuredAt": "2026-10-14T12:00:00.000Z",
+      "calCode": 6,
+      "fingerprint": {
+        "eepromHash": null
+      },
+      "sampleRate": 2400000,
+      "loHz": 360000000,
+      "gains": {
+        "lna": 13,
+        "mixer": 12,
+        "vga": 8
+      },
+      "floorDb": -28,
+      "openDefault": {
+        "lowHz": 560000,
+        "highHz": 6600000,
+        "lowOpen": false,
+        "highOpen": false
+      },
+      "openDefaultNoExt": {
+        "lowHz": 580000,
+        "highHz": 6550000,
+        "lowOpen": false,
+        "highOpen": false
+      },
+      "configs": [
+        {
+          "filtBw": 1,
+          "filtCode": 4,
+          "hpf": 5,
+          "lowHz": 3000000,
+          "highHz": 4100000,
+          "low1Hz": 3200000,
+          "high1Hz": 3900000,
+          "lowOpen": false,
+          "highOpen": false,
+          "plateauDb": 0,
+          "rangeDb": 24
+        },
+        {
+          "filtBw": 3,
+          "filtCode": 6,
+          "hpf": 11,
+          "lowHz": 600000,
+          "highHz": 6600000,
+          "low1Hz": 900000,
+          "high1Hz": 6300000,
+          "lowOpen": false,
+          "highOpen": false,
+          "plateauDb": 0,
+          "rangeDb": 25
+        }
+      ],
+      "warnings": [
+        "lo-limit"
+      ]
+    },
+    "rtlAgc": true,
+    "offsetTuning": true,
+    "biasTConfirmed": true,
+    "converterOffsetMhz": 0
+  },
+  "a rate within 1 Hz of a listed one": {
+    "sampleRate": 1800000,
+    "gainMode": "auto",
+    "gain": 19.7,
+    "stageGain": {
+      "lna": 11,
+      "mixer": 10,
+      "vga": 8
+    },
+    "hfMode": "auto",
+    "ppm": 0,
+    "tunerBandwidth": 0,
+    "tunerFilterCal": null,
+    "rtlAgc": false,
+    "offsetTuning": false,
+    "biasTConfirmed": false,
+    "converterOffsetMhz": 0
+  },
+  "a rate the stick does not offer": {
+    "sampleRate": 1800000,
+    "gainMode": "auto",
+    "gain": 19.7,
+    "stageGain": {
+      "lna": 11,
+      "mixer": 10,
+      "vga": 8
+    },
+    "hfMode": "auto",
+    "ppm": 0,
+    "tunerBandwidth": 0,
+    "tunerFilterCal": null,
+    "rtlAgc": false,
+    "offsetTuning": false,
+    "biasTConfirmed": false,
+    "converterOffsetMhz": 0
+  },
+  "a rate as a string": {
+    "sampleRate": 1800000,
+    "gainMode": "auto",
+    "gain": 19.7,
+    "stageGain": {
+      "lna": 11,
+      "mixer": 10,
+      "vga": 8
+    },
+    "hfMode": "auto",
+    "ppm": 0,
+    "tunerBandwidth": 0,
+    "tunerFilterCal": null,
+    "rtlAgc": false,
+    "offsetTuning": false,
+    "biasTConfirmed": false,
+    "converterOffsetMhz": 0
+  },
+  "a null rate": {
+    "sampleRate": 1800000,
+    "gainMode": "auto",
+    "gain": 19.7,
+    "stageGain": {
+      "lna": 11,
+      "mixer": 10,
+      "vga": 8
+    },
+    "hfMode": "auto",
+    "ppm": 0,
+    "tunerBandwidth": 0,
+    "tunerFilterCal": null,
+    "rtlAgc": false,
+    "offsetTuning": false,
+    "biasTConfirmed": false,
+    "converterOffsetMhz": 0
+  },
+  "a marked rate within 1 Hz of a listed one": {
+    "sampleRate": 2400000,
+    "gainMode": "auto",
+    "gain": 19.7,
+    "stageGain": {
+      "lna": 11,
+      "mixer": 10,
+      "vga": 8
+    },
+    "hfMode": "auto",
+    "ppm": 0,
+    "tunerBandwidth": 0,
+    "tunerFilterCal": null,
+    "rtlAgc": false,
+    "offsetTuning": false,
+    "biasTConfirmed": false,
+    "converterOffsetMhz": 0
+  },
+  "a marked rate as a string": {
+    "sampleRate": 2400000,
+    "gainMode": "auto",
+    "gain": 19.7,
+    "stageGain": {
+      "lna": 11,
+      "mixer": 10,
+      "vga": 8
+    },
+    "hfMode": "auto",
+    "ppm": 0,
+    "tunerBandwidth": 0,
+    "tunerFilterCal": null,
+    "rtlAgc": false,
+    "offsetTuning": false,
+    "biasTConfirmed": false,
+    "converterOffsetMhz": 0
+  },
+  "an unmarked rate other than the old default": {
+    "sampleRate": 2048000,
+    "gainMode": "auto",
+    "gain": 19.7,
+    "stageGain": {
+      "lna": 11,
+      "mixer": 10,
+      "vga": 8
+    },
+    "hfMode": "auto",
+    "ppm": 0,
+    "tunerBandwidth": 0,
+    "tunerFilterCal": null,
+    "rtlAgc": false,
+    "offsetTuning": false,
+    "biasTConfirmed": false,
+    "converterOffsetMhz": 0
+  },
+  "an unknown gain mode": {
+    "sampleRate": 1800000,
+    "gainMode": "auto",
+    "gain": "loud",
+    "stageGain": {
+      "lna": 11,
+      "mixer": 10,
+      "vga": 8
+    },
+    "hfMode": "auto",
+    "ppm": 0,
+    "tunerBandwidth": 0,
+    "tunerFilterCal": null,
+    "rtlAgc": false,
+    "offsetTuning": false,
+    "biasTConfirmed": false,
+    "converterOffsetMhz": 0
+  },
+  "a null gain mode": {
+    "sampleRate": 1800000,
+    "gainMode": "auto",
+    "gain": 19.7,
+    "stageGain": {
+      "lna": 11,
+      "mixer": 10,
+      "vga": 8
+    },
+    "hfMode": "auto",
+    "ppm": 0,
+    "tunerBandwidth": 0,
+    "tunerFilterCal": null,
+    "rtlAgc": false,
+    "offsetTuning": false,
+    "biasTConfirmed": false,
+    "converterOffsetMhz": 0
+  },
+  "stages at the bounds": {
+    "sampleRate": 1800000,
+    "gainMode": "auto",
+    "gain": 19.7,
+    "stageGain": {
+      "lna": 15,
+      "mixer": 0,
+      "vga": 15
+    },
+    "hfMode": "auto",
+    "ppm": 0,
+    "tunerBandwidth": 0,
+    "tunerFilterCal": null,
+    "rtlAgc": false,
+    "offsetTuning": false,
+    "biasTConfirmed": false,
+    "converterOffsetMhz": 0
+  },
+  "stages at the other bounds": {
+    "sampleRate": 1800000,
+    "gainMode": "auto",
+    "gain": 19.7,
+    "stageGain": {
+      "lna": 0,
+      "mixer": 15,
+      "vga": 0
+    },
+    "hfMode": "auto",
+    "ppm": 0,
+    "tunerBandwidth": 0,
+    "tunerFilterCal": null,
+    "rtlAgc": false,
+    "offsetTuning": false,
+    "biasTConfirmed": false,
+    "converterOffsetMhz": 0
+  },
+  "a stage out of range": {
+    "sampleRate": 1800000,
+    "gainMode": "auto",
+    "gain": 19.7,
+    "stageGain": {
+      "lna": 11,
+      "mixer": 10,
+      "vga": 8
+    },
+    "hfMode": "auto",
+    "ppm": 0,
+    "tunerBandwidth": 0,
+    "tunerFilterCal": null,
+    "rtlAgc": false,
+    "offsetTuning": false,
+    "biasTConfirmed": false,
+    "converterOffsetMhz": 0
+  },
+  "a negative stage": {
+    "sampleRate": 1800000,
+    "gainMode": "auto",
+    "gain": 19.7,
+    "stageGain": {
+      "lna": 11,
+      "mixer": 10,
+      "vga": 8
+    },
+    "hfMode": "auto",
+    "ppm": 0,
+    "tunerBandwidth": 0,
+    "tunerFilterCal": null,
+    "rtlAgc": false,
+    "offsetTuning": false,
+    "biasTConfirmed": false,
+    "converterOffsetMhz": 0
+  },
+  "a fractional stage": {
+    "sampleRate": 1800000,
+    "gainMode": "auto",
+    "gain": 19.7,
+    "stageGain": {
+      "lna": 11,
+      "mixer": 10,
+      "vga": 8
+    },
+    "hfMode": "auto",
+    "ppm": 0,
+    "tunerBandwidth": 0,
+    "tunerFilterCal": null,
+    "rtlAgc": false,
+    "offsetTuning": false,
+    "biasTConfirmed": false,
+    "converterOffsetMhz": 0
+  },
+  "a stage as a string": {
+    "sampleRate": 1800000,
+    "gainMode": "auto",
+    "gain": 19.7,
+    "stageGain": {
+      "lna": 11,
+      "mixer": 10,
+      "vga": 8
+    },
+    "hfMode": "auto",
+    "ppm": 0,
+    "tunerBandwidth": 0,
+    "tunerFilterCal": null,
+    "rtlAgc": false,
+    "offsetTuning": false,
+    "biasTConfirmed": false,
+    "converterOffsetMhz": 0
+  },
+  "a missing stage": {
+    "sampleRate": 1800000,
+    "gainMode": "auto",
+    "gain": 19.7,
+    "stageGain": {
+      "lna": 11,
+      "mixer": 10,
+      "vga": 8
+    },
+    "hfMode": "auto",
+    "ppm": 0,
+    "tunerBandwidth": 0,
+    "tunerFilterCal": null,
+    "rtlAgc": false,
+    "offsetTuning": false,
+    "biasTConfirmed": false,
+    "converterOffsetMhz": 0
+  },
+  "an extra stage key": {
+    "sampleRate": 1800000,
+    "gainMode": "auto",
+    "gain": 19.7,
+    "stageGain": {
+      "lna": 1,
+      "mixer": 2,
+      "vga": 3
+    },
+    "hfMode": "auto",
+    "ppm": 0,
+    "tunerBandwidth": 0,
+    "tunerFilterCal": null,
+    "rtlAgc": false,
+    "offsetTuning": false,
+    "biasTConfirmed": false,
+    "converterOffsetMhz": 0
+  },
+  "null stages": {
+    "sampleRate": 1800000,
+    "gainMode": "auto",
+    "gain": 19.7,
+    "stageGain": {
+      "lna": 11,
+      "mixer": 10,
+      "vga": 8
+    },
+    "hfMode": "auto",
+    "ppm": 0,
+    "tunerBandwidth": 0,
+    "tunerFilterCal": null,
+    "rtlAgc": false,
+    "offsetTuning": false,
+    "biasTConfirmed": false,
+    "converterOffsetMhz": 0
+  },
+  "stages as an array": {
+    "sampleRate": 1800000,
+    "gainMode": "auto",
+    "gain": 19.7,
+    "stageGain": {
+      "lna": 11,
+      "mixer": 10,
+      "vga": 8
+    },
+    "hfMode": "auto",
+    "ppm": 0,
+    "tunerBandwidth": 0,
+    "tunerFilterCal": null,
+    "rtlAgc": false,
+    "offsetTuning": false,
+    "biasTConfirmed": false,
+    "converterOffsetMhz": 0
+  },
+  "legacy directSampling i": {
+    "sampleRate": 1800000,
+    "gainMode": "auto",
+    "gain": 19.7,
+    "stageGain": {
+      "lna": 11,
+      "mixer": 10,
+      "vga": 8
+    },
+    "hfMode": "directI",
+    "ppm": 0,
+    "tunerBandwidth": 0,
+    "tunerFilterCal": null,
+    "rtlAgc": false,
+    "offsetTuning": false,
+    "biasTConfirmed": false,
+    "converterOffsetMhz": 0
+  },
+  "legacy directSampling q": {
+    "sampleRate": 1800000,
+    "gainMode": "auto",
+    "gain": 19.7,
+    "stageGain": {
+      "lna": 11,
+      "mixer": 10,
+      "vga": 8
+    },
+    "hfMode": "directQ",
+    "ppm": 0,
+    "tunerBandwidth": 0,
+    "tunerFilterCal": null,
+    "rtlAgc": false,
+    "offsetTuning": false,
+    "biasTConfirmed": false,
+    "converterOffsetMhz": 0
+  },
+  "legacy directSampling off": {
+    "sampleRate": 1800000,
+    "gainMode": "auto",
+    "gain": 19.7,
+    "stageGain": {
+      "lna": 11,
+      "mixer": 10,
+      "vga": 8
+    },
+    "hfMode": "off",
+    "ppm": 0,
+    "tunerBandwidth": 0,
+    "tunerFilterCal": null,
+    "rtlAgc": false,
+    "offsetTuning": false,
+    "biasTConfirmed": false,
+    "converterOffsetMhz": 0
+  },
+  "legacy directSampling garbage": {
+    "sampleRate": 1800000,
+    "gainMode": "auto",
+    "gain": 19.7,
+    "stageGain": {
+      "lna": 11,
+      "mixer": 10,
+      "vga": 8
+    },
+    "hfMode": "auto",
+    "ppm": 0,
+    "tunerBandwidth": 0,
+    "tunerFilterCal": null,
+    "rtlAgc": false,
+    "offsetTuning": false,
+    "biasTConfirmed": false,
+    "converterOffsetMhz": 0
+  },
+  "an unknown HF mode over a legacy branch": {
+    "sampleRate": 1800000,
+    "gainMode": "auto",
+    "gain": 19.7,
+    "stageGain": {
+      "lna": 11,
+      "mixer": 10,
+      "vga": 8
+    },
+    "hfMode": "directQ",
+    "ppm": 0,
+    "tunerBandwidth": 0,
+    "tunerFilterCal": null,
+    "rtlAgc": false,
+    "offsetTuning": false,
+    "biasTConfirmed": false,
+    "converterOffsetMhz": 0
+  },
+  "an unknown HF mode over legacy off": {
+    "sampleRate": 1800000,
+    "gainMode": "auto",
+    "gain": 19.7,
+    "stageGain": {
+      "lna": 11,
+      "mixer": 10,
+      "vga": 8
+    },
+    "hfMode": "off",
+    "ppm": 0,
+    "tunerBandwidth": 0,
+    "tunerFilterCal": null,
+    "rtlAgc": false,
+    "offsetTuning": false,
+    "biasTConfirmed": false,
+    "converterOffsetMhz": 0
+  },
+  "an unknown HF mode over a garbage branch": {
+    "sampleRate": 1800000,
+    "gainMode": "auto",
+    "gain": 19.7,
+    "stageGain": {
+      "lna": 11,
+      "mixer": 10,
+      "vga": 8
+    },
+    "hfMode": "auto",
+    "ppm": 0,
+    "tunerBandwidth": 0,
+    "tunerFilterCal": null,
+    "rtlAgc": false,
+    "offsetTuning": false,
+    "biasTConfirmed": false,
+    "converterOffsetMhz": 0
+  },
+  "an unknown HF mode and no branch": {
+    "sampleRate": 1800000,
+    "gainMode": "auto",
+    "gain": 19.7,
+    "stageGain": {
+      "lna": 11,
+      "mixer": 10,
+      "vga": 8
+    },
+    "hfMode": "auto",
+    "ppm": 0,
+    "tunerBandwidth": 0,
+    "tunerFilterCal": null,
+    "rtlAgc": false,
+    "offsetTuning": false,
+    "biasTConfirmed": false,
+    "converterOffsetMhz": 0
+  },
+  "a null HF mode": {
+    "sampleRate": 1800000,
+    "gainMode": "auto",
+    "gain": 19.7,
+    "stageGain": {
+      "lna": 11,
+      "mixer": 10,
+      "vga": 8
+    },
+    "hfMode": "directI",
+    "ppm": 0,
+    "tunerBandwidth": 0,
+    "tunerFilterCal": null,
+    "rtlAgc": false,
+    "offsetTuning": false,
+    "biasTConfirmed": false,
+    "converterOffsetMhz": 0
+  },
+  "a valid HF mode beats the legacy field": {
+    "sampleRate": 1800000,
+    "gainMode": "auto",
+    "gain": 19.7,
+    "stageGain": {
+      "lna": 11,
+      "mixer": 10,
+      "vga": 8
+    },
+    "hfMode": "off",
+    "ppm": 0,
+    "tunerBandwidth": 0,
+    "tunerFilterCal": null,
+    "rtlAgc": false,
+    "offsetTuning": false,
+    "biasTConfirmed": false,
+    "converterOffsetMhz": 0
+  },
+  "a tuner bandwidth not offered": {
+    "sampleRate": 1800000,
+    "gainMode": "auto",
+    "gain": 19.7,
+    "stageGain": {
+      "lna": 11,
+      "mixer": 10,
+      "vga": 8
+    },
+    "hfMode": "auto",
+    "ppm": 0,
+    "tunerBandwidth": 0,
+    "tunerFilterCal": null,
+    "rtlAgc": false,
+    "offsetTuning": false,
+    "biasTConfirmed": false,
+    "converterOffsetMhz": 0
+  },
+  "a tuner bandwidth as a string": {
+    "sampleRate": 1800000,
+    "gainMode": "auto",
+    "gain": 19.7,
+    "stageGain": {
+      "lna": 11,
+      "mixer": 10,
+      "vga": 8
+    },
+    "hfMode": "auto",
+    "ppm": 0,
+    "tunerBandwidth": 0,
+    "tunerFilterCal": null,
+    "rtlAgc": false,
+    "offsetTuning": false,
+    "biasTConfirmed": false,
+    "converterOffsetMhz": 0
+  },
+  "a damaged filter table": {
+    "sampleRate": 1800000,
+    "gainMode": "auto",
+    "gain": 19.7,
+    "stageGain": {
+      "lna": 11,
+      "mixer": 10,
+      "vga": 8
+    },
+    "hfMode": "auto",
+    "ppm": 0,
+    "tunerBandwidth": 0,
+    "tunerFilterCal": null,
+    "rtlAgc": false,
+    "offsetTuning": false,
+    "biasTConfirmed": false,
+    "converterOffsetMhz": 0
+  },
+  "a filter table of a newer schema": {
+    "sampleRate": 1800000,
+    "gainMode": "auto",
+    "gain": 19.7,
+    "stageGain": {
+      "lna": 11,
+      "mixer": 10,
+      "vga": 8
+    },
+    "hfMode": "auto",
+    "ppm": 0,
+    "tunerBandwidth": 0,
+    "tunerFilterCal": {
+      "v": 9,
+      "algo": 1,
+      "whatever": [
+        1,
+        2
+      ]
+    },
+    "rtlAgc": false,
+    "offsetTuning": false,
+    "biasTConfirmed": false,
+    "converterOffsetMhz": 0
+  },
+  "a filter table of a newer method": {
+    "sampleRate": 1800000,
+    "gainMode": "auto",
+    "gain": 19.7,
+    "stageGain": {
+      "lna": 11,
+      "mixer": 10,
+      "vga": 8
+    },
+    "hfMode": "auto",
+    "ppm": 0,
+    "tunerBandwidth": 0,
+    "tunerFilterCal": {
+      "v": 1,
+      "algo": 4
+    },
+    "rtlAgc": false,
+    "offsetTuning": false,
+    "biasTConfirmed": false,
+    "converterOffsetMhz": 0
+  },
+  "a filter table as an array": {
+    "sampleRate": 1800000,
+    "gainMode": "auto",
+    "gain": 19.7,
+    "stageGain": {
+      "lna": 11,
+      "mixer": 10,
+      "vga": 8
+    },
+    "hfMode": "auto",
+    "ppm": 0,
+    "tunerBandwidth": 0,
+    "tunerFilterCal": null,
+    "rtlAgc": false,
+    "offsetTuning": false,
+    "biasTConfirmed": false,
+    "converterOffsetMhz": 0
+  },
+  "a filter table as a string": {
+    "sampleRate": 1800000,
+    "gainMode": "auto",
+    "gain": 19.7,
+    "stageGain": {
+      "lna": 11,
+      "mixer": 10,
+      "vga": 8
+    },
+    "hfMode": "auto",
+    "ppm": 0,
+    "tunerBandwidth": 0,
+    "tunerFilterCal": null,
+    "rtlAgc": false,
+    "offsetTuning": false,
+    "biasTConfirmed": false,
+    "converterOffsetMhz": 0
+  },
+  "flags of the wrong type": {
+    "sampleRate": 1800000,
+    "gainMode": "auto",
+    "gain": 19.7,
+    "stageGain": {
+      "lna": 11,
+      "mixer": 10,
+      "vga": 8
+    },
+    "hfMode": "auto",
+    "ppm": "abc",
+    "tunerBandwidth": 0,
+    "tunerFilterCal": null,
+    "rtlAgc": "on",
+    "offsetTuning": false,
+    "biasTConfirmed": false,
+    "converterOffsetMhz": 0
+  },
+  "null flags": {
+    "sampleRate": 1800000,
+    "gainMode": "auto",
+    "gain": null,
+    "stageGain": {
+      "lna": 11,
+      "mixer": 10,
+      "vga": 8
+    },
+    "hfMode": "auto",
+    "ppm": null,
+    "tunerBandwidth": 0,
+    "tunerFilterCal": null,
+    "rtlAgc": null,
+    "offsetTuning": false,
+    "biasTConfirmed": false,
+    "converterOffsetMhz": 0
+  },
+  "a profile that is a string": {
+    "sampleRate": 1800000,
+    "gainMode": "auto",
+    "gain": 19.7,
+    "stageGain": {
+      "lna": 11,
+      "mixer": 10,
+      "vga": 8
+    },
+    "hfMode": "auto",
+    "ppm": 0,
+    "tunerBandwidth": 0,
+    "tunerFilterCal": null,
+    "rtlAgc": false,
+    "offsetTuning": false,
+    "biasTConfirmed": false,
+    "converterOffsetMhz": 0
+  },
+  "a profile that is a number": {
+    "sampleRate": 1800000,
+    "gainMode": "auto",
+    "gain": 19.7,
+    "stageGain": {
+      "lna": 11,
+      "mixer": 10,
+      "vga": 8
+    },
+    "hfMode": "auto",
+    "ppm": 0,
+    "tunerBandwidth": 0,
+    "tunerFilterCal": null,
+    "rtlAgc": false,
+    "offsetTuning": false,
+    "biasTConfirmed": false,
+    "converterOffsetMhz": 0
+  },
+  "a profile that is null": {
+    "sampleRate": 1800000,
+    "gainMode": "auto",
+    "gain": 19.7,
+    "stageGain": {
+      "lna": 11,
+      "mixer": 10,
+      "vga": 8
+    },
+    "hfMode": "auto",
+    "ppm": 0,
+    "tunerBandwidth": 0,
+    "tunerFilterCal": null,
+    "rtlAgc": false,
+    "offsetTuning": false,
+    "biasTConfirmed": false,
+    "converterOffsetMhz": 0
+  },
+  "unrelated fields only": {
+    "sampleRate": 1800000,
+    "gainMode": "auto",
+    "gain": 19.7,
+    "stageGain": {
+      "lna": 11,
+      "mixer": 10,
+      "vga": 8
+    },
+    "hfMode": "auto",
+    "ppm": 0,
+    "tunerBandwidth": 0,
+    "tunerFilterCal": null,
+    "rtlAgc": false,
+    "offsetTuning": false,
+    "biasTConfirmed": false,
+    "converterOffsetMhz": 5
+  },
+  "HF mode auto": {
+    "sampleRate": 1800000,
+    "gainMode": "auto",
+    "gain": 19.7,
+    "stageGain": {
+      "lna": 11,
+      "mixer": 10,
+      "vga": 8
+    },
+    "hfMode": "auto",
+    "ppm": 0,
+    "tunerBandwidth": 0,
+    "tunerFilterCal": null,
+    "rtlAgc": false,
+    "offsetTuning": false,
+    "biasTConfirmed": false,
+    "converterOffsetMhz": 0
+  },
+  "HF mode directI": {
+    "sampleRate": 1800000,
+    "gainMode": "auto",
+    "gain": 19.7,
+    "stageGain": {
+      "lna": 11,
+      "mixer": 10,
+      "vga": 8
+    },
+    "hfMode": "directI",
+    "ppm": 0,
+    "tunerBandwidth": 0,
+    "tunerFilterCal": null,
+    "rtlAgc": false,
+    "offsetTuning": false,
+    "biasTConfirmed": false,
+    "converterOffsetMhz": 0
+  },
+  "HF mode directQ": {
+    "sampleRate": 1800000,
+    "gainMode": "auto",
+    "gain": 19.7,
+    "stageGain": {
+      "lna": 11,
+      "mixer": 10,
+      "vga": 8
+    },
+    "hfMode": "directQ",
+    "ppm": 0,
+    "tunerBandwidth": 0,
+    "tunerFilterCal": null,
+    "rtlAgc": false,
+    "offsetTuning": false,
+    "biasTConfirmed": false,
+    "converterOffsetMhz": 0
+  },
+  "HF mode converter": {
+    "sampleRate": 1800000,
+    "gainMode": "auto",
+    "gain": 19.7,
+    "stageGain": {
+      "lna": 11,
+      "mixer": 10,
+      "vga": 8
+    },
+    "hfMode": "converter",
+    "ppm": 0,
+    "tunerBandwidth": 0,
+    "tunerFilterCal": null,
+    "rtlAgc": false,
+    "offsetTuning": false,
+    "biasTConfirmed": false,
+    "converterOffsetMhz": 0
+  },
+  "HF mode off": {
+    "sampleRate": 1800000,
+    "gainMode": "auto",
+    "gain": 19.7,
+    "stageGain": {
+      "lna": 11,
+      "mixer": 10,
+      "vga": 8
+    },
+    "hfMode": "off",
+    "ppm": 0,
+    "tunerBandwidth": 0,
+    "tunerFilterCal": null,
+    "rtlAgc": false,
+    "offsetTuning": false,
+    "biasTConfirmed": false,
+    "converterOffsetMhz": 0
+  }
+}

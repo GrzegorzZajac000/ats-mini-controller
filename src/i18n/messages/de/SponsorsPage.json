@@ -1,0 +1,27 @@
+{
+  "title": "Unterstützer",
+  "description": "Unterstütze ATS Mini Controller mit einem Kaffee über Buy Me a Coffee und sieh eine anonyme Übersicht der Unterstützung aus den letzten 30 Tagen.",
+  "backLink": "← Zurück zum Controller",
+  "heading": "ATS Mini Controller unterstützen",
+  "intro": "ATS Mini Controller ist kostenlos, ohne Konto und ohne kostenpflichtige Funktionen. Wenn die App dir mehr Freude an deinem Radio bringt, kannst du mir einen Kaffee spendieren. Das hilft mir, die App weiterzuentwickeln und zu pflegen.",
+  "cta": "Kaffee spendieren",
+  "ctaNote": "Öffnet buymeacoffee.com. Die Zahlung wickeln Buy Me a Coffee und Stripe ab.",
+  "factsHeading": "Gut zu wissen",
+  "facts": {
+    "voluntary": "Ein Kaffee ist ein freiwilliges Trinkgeld für die kostenlose App und bringt keine Vorteile. Die App funktioniert für alle gleich.",
+    "anonymous": "Diese Seite zeigt nur den Tag und den Betrag jeder Zahlung. Namen, E-Mail-Adressen und Nachrichten werden nie veröffentlicht.",
+    "refunds": "Anders überlegt? Innerhalb von 14 Tagen wird die Zahlung ohne Angabe von Gründen erstattet. Wie das geht, steht auf der <support>Hilfeseite</support>.",
+    "statement": "Auf dem Kontoauszug erscheint die Zahlung in der Regel als {descriptor}.",
+    "policies": "Einzelheiten stehen in den <terms>Nutzungsbedingungen</terms> und in der <privacy>Datenschutzerklärung</privacy>."
+  },
+  "counter": {
+    "heading": "Letzte {days} Tage",
+    "totalLabel": "gesammelt",
+    "count": "{count, plural, one {# Zahlung} other {# Zahlungen}}",
+    "listHeading": "Letzte Unterstützungen",
+    "empty": "In den letzten {days} Tagen gab es noch keine Unterstützung. Deine könnte die erste sein.",
+    "loading": "Übersicht wird geladen…",
+    "error": "Die Übersicht ist gerade nicht verfügbar. Bitte versuche es später erneut.",
+    "footnote": "Beträge vor Gebühren. Erstattete Zahlungen werden nicht gezählt."
+  }
+}

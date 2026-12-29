@@ -1,0 +1,131 @@
+{
+  "group": {
+    "demod": "Demodulator · {mode}",
+    "squelch": "Squelch",
+    "agc": "AGC i szumy",
+    "fm": "FM",
+    "wfm": "Radio FM",
+    "cw": "CW",
+    "raw": "RAW"
+  },
+  "shape": {
+    "label": "Kształt filtra",
+    "soft": "Łagodny",
+    "normal": "Normalny",
+    "sharp": "Ostry",
+    "tip": "Jak strome są zbocza filtra kanału. Ostry lepiej odcina silnego sąsiada i zużywa więcej CPU; łagodny mniej."
+  },
+  "passband": {
+    "label": "Przesunięcie pasma",
+    "unit": "Hz",
+    "tip": "Przesuwa filtr w górę lub w dół bez ruszania VFO, żeby odsunąć się od sygnału obok tego, którego słuchasz."
+  },
+  "snap": {
+    "label": "Przyciągaj do kroku",
+    "note": "Kliknięcia w widmo lądują na siatce kanałów."
+  },
+  "tuning": {
+    "label": "Widok przy strojeniu",
+    "free": "Widok stoi, VFO się przesuwa",
+    "sticky": "Widok przesuwa się na krawędzi",
+    "centre": "Widok podąża za VFO",
+    "tip": "Co robi widok, gdy VFO zbliża się do krawędzi przechwytywanego pasma: stoi, przesuwa się na krawędzi albo podąża za VFO."
+  },
+  "sql": {
+    "tail": "Ogon",
+    "openOn": "Otwieranie na",
+    "openLevel": "Poziom",
+    "openSnr": "SNR",
+    "ctcss": "Ton CTCSS",
+    "openOnTip": "Poziom otwiera przy poziomie sygnału w dBFS; SNR przy zapasie nad własnym szumem kanału. Próg ustawiasz polem Squelch na pasku VFO.",
+    "tailTip": "Jak długo squelch zostaje otwarty po zaniku sygnału, żeby końcówki słów nie były ucinane.",
+    "ctcssTip": "Otwiera squelch tylko wtedy, gdy obecny jest ten podakustyczny ton, więc na wspólnym kanale słyszysz jedną grupę."
+  },
+  "off": "Wył.",
+  "ms": "{v} ms",
+  "s": "{v} s",
+  "agc": {
+    "label": "AGC",
+    "off": "Wył.",
+    "slow": "Wolne",
+    "medium": "Średnie",
+    "fast": "Szybkie",
+    "custom": "Własne",
+    "tip": "Utrzymuje równą głośność, gdy sygnał zanika i narasta. Szybkie nadąża za nagłymi zmianami, Wolne pasuje do mowy i muzyki, Własne używa twoich czasów."
+  },
+  "custom": {
+    "title": "Własne AGC",
+    "threshold": "Próg",
+    "decay": "Opadanie",
+    "hang": "Podtrzymanie",
+    "thresholdTip": "Poniżej tego poziomu AGC nie zmienia wzmocnienia, więc nie podbija szumu tła. Powyżej działa normalnie.",
+    "decayTip": "Jak szybko wzmocnienie znów rośnie po zaniku silnego sygnału.",
+    "hangTip": "Jak długo wzmocnienie pozostaje bez zmian po silnym sygnale, zanim zacznie rosnąć."
+  },
+  "nr": {
+    "label": "Redukcja szumów",
+    "note": "Obniża stały szum tła. Siłę wybierzesz, gdy go włączysz.",
+    "profile": "Siła redukcji",
+    "light": "Lekka",
+    "normal": "Normalna",
+    "strong": "Mocna"
+  },
+  "nb": {
+    "label": "Tłumik impulsów",
+    "note": "Wycina zakłócenia impulsowe przed filtrem."
+  },
+  "notch": {
+    "label": "Automatyczny notch",
+    "note": "Usuwa stałe nośne w paśmie przepustowym."
+  },
+  "manual": {
+    "label": "Ręczne notche",
+    "add": "Dodaj",
+    "delete": "Usuń notch",
+    "capped": "Co najwyżej osiem notchów",
+    "tip": "Stałe notche na wybranych przez ciebie częstotliwościach dźwięku: wytną gwizd, którego nie wyłapie Automatyczny notch.",
+    "open": "Ręczne notche…",
+    "count": "{n, plural, =0 {Brak} one {# notch} few {# notche} many {# notchów} other {# notcha}}"
+  },
+  "deemp": {
+    "label": "Deemfaza",
+    "off": "Wył.",
+    "hint": "50 µs w Europie, 75 µs w Amerykach i Korei Południowej.",
+    "hintNfm": "Mowa w NFM: 50 µs albo wył."
+  },
+  "dev": {
+    "label": "Dewiacja FM",
+    "tip": "Dewiacja, której oczekuje detektor FM: 5 kHz dla kanałów 25 kHz, 2,5 kHz dla wąskich kanałów 12,5 kHz."
+  },
+  "hp": {
+    "label": "Górnoprzepustowy (ukrywa ton CTCSS)",
+    "tip": "Wycina dźwięk poniżej 300 Hz, gdzie leżą tony CTCSS, żeby nie było słychać ich buczenia."
+  },
+  "stereo": {
+    "label": "Stereo",
+    "note": "Gra stereo, gdy pilot 19 kHz jest zablokowany.",
+    "locked": "Pilot 19 kHz zablokowany."
+  },
+  "rds": {
+    "label": "Region RDS",
+    "off": "Wył.",
+    "europe": "Europa (RDS)",
+    "americas": "Ameryki (RBDS)",
+    "tip": "Odczytuje RDS jak w Europie albo RBDS jak w Amerykach: inaczej nazywają typy programów. Wył. kończy odczyt."
+  },
+  "cw": {
+    "label": "Ton CW",
+    "unit": "Hz",
+    "tip": "Ton, który słyszysz dla sygnału CW pośrodku pasma przepustowego."
+  },
+  "raw": {
+    "label": "Wyjście RAW",
+    "iq": "I/Q",
+    "i": "I",
+    "q": "Q",
+    "magnitude": "Moduł",
+    "phase": "Faza",
+    "tip": "Co gra RAW: I i Q jako stereo (I z lewej, Q z prawej), jedną z nich, moduł albo fazę."
+  },
+  "hidden": "{n, plural, one {W trybie {mode} ukryto # opcję innych trybów.} few {W trybie {mode} ukryto # opcje innych trybów.} many {W trybie {mode} ukryto # opcji innych trybów.} other {W trybie {mode} ukryto # opcji innych trybów.}}"
+}

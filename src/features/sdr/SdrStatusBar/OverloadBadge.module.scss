@@ -1,0 +1,102 @@
+@use 'type' as *;
+@use 'mixins' as *;
+@use 'breakpoints' as *;
+@use 'popover' as *;
+
+// App code (not a port). The strip's overload badge: a pill in the
+// warning tone (the word and the icon say it; the colour only adds), and its
+// press-opened panel, the connection chip's popover shape.
+
+.root {
+  flex: none;
+  position: relative;
+
+  @include mobile {
+    position: static;
+  }
+}
+
+// 24 px tall on a fine pointer, 44 on touch (a ::before reaches the strip's
+// height without widening the pill).
+.badge {
+  @include type('label-small-strong');
+
+  align-items: center;
+  background: transparent;
+  border: 1px solid var(--color-fg-warning);
+  border-radius: var(--radius-full);
+  color: var(--color-fg-warning);
+  cursor: pointer;
+  display: inline-flex;
+  gap: var(--space-1);
+  min-height: 24px;
+  padding: 0 var(--space-2);
+  position: relative;
+  white-space: nowrap;
+
+  &::before {
+    content: '';
+    inset: -2px 0;
+    position: absolute;
+  }
+
+  @include touch {
+    &::before {
+      inset: -10px 0;
+    }
+  }
+
+  @media (hover: hover) {
+    &:hover {
+      background: var(--color-bg-subtle);
+    }
+  }
+
+  &[aria-expanded='true'] {
+    background: var(--color-bg-subtle);
+  }
+}
+
+.icon {
+  flex: none;
+  height: 14px;
+  width: 14px;
+}
+
+// "· lower the gain" only where the strip has room: from 1600 px (at 1440,
+// beside the meters, the Polish "· zmniejsz wzmocnienie" pushed the clock
+// 13 px out of the window and squeezed the stream state; measured
+// 2026-10-24); elsewhere the panel says it.
+.hint {
+  @media (max-width: 1599.98px) {
+    display: none;
+  }
+}
+
+.panel {
+  @include popover-panel;
+  @include type('label-default');
+
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  inset-inline-start: 0;
+  max-inline-size: min(320px, calc(100vw - 2 * var(--space-4)));
+  min-inline-size: 240px;
+  padding: var(--space-4);
+  white-space: normal;
+
+  // Phones: the panel hangs from the strip itself, 16 px in from both
+  // edges (the badge's own box moves with REC and the frequency, and a
+  // panel anchored to it ran off the window: x −146 at 320 px with REC,
+  // Polish). `.root` is static there, so the strip (sticky) holds it.
+  @include mobile {
+    inset-inline: var(--space-4);
+    max-inline-size: none;
+    min-inline-size: 0;
+  }
+}
+
+.text {
+  margin: 0;
+}

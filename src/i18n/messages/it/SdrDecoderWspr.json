@@ -1,0 +1,12 @@
+{
+  "columns": {
+    "time": "Finestra (UTC)",
+    "snr": "SNR (dB)",
+    "dt": "Δt (s)",
+    "freq": "Frequenza",
+    "drift": "Deriva (Hz)",
+    "call": "Nominativo",
+    "grid": "Locatore",
+    "dBm": "Potenza (dBm)"
+  }
+}

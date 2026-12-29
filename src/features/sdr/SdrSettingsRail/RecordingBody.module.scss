@@ -1,0 +1,166 @@
+@use 'type' as *;
+
+// The Recording body on the rail's grid (RailRow.module.scss): groups 24 px
+// apart, rows 16 px apart inside a group. Nothing here keeps a word on one
+// line.
+
+.body {
+  display: flex;
+  flex-direction: column;
+  // 20 px between groups (was 24).
+  gap: var(--space-5);
+  min-width: 0;
+}
+
+.note {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+  margin: 0;
+}
+
+// The nested schedule disclosure (as drawn: icon + title + summary left,
+// chevron right).
+.schedule {
+  width: 100%;
+}
+
+.schedLabel {
+  align-items: center;
+  display: flex;
+  flex: 1 1 auto;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-2);
+  min-width: 0;
+}
+
+.schedIcon {
+  flex: none;
+  height: 16px;
+  width: 16px;
+}
+
+.schedTitle {
+  flex: none;
+}
+
+// The summary wraps under a narrow column rather than being cut.
+.schedSummary {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.schedPanel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.schedList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.schedRow {
+  align-items: center;
+  display: flex;
+  gap: var(--space-2);
+}
+
+.schedText {
+  @include type('label-default');
+
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.schedVfo {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+}
+
+.schedForm {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.formButtons {
+  display: flex;
+  gap: var(--space-2);
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.action {
+  width: 100%;
+}
+
+// The live card: danger-subtle fill, a
+// danger hairline, 10/12 px in; the title line in danger with the size in
+// muted on its right, the pause note and the file names under it. The names
+// wrap rather than cut: the user reads which file is being written.
+.live {
+  background: var(--color-bg-danger-subtle);
+  border: 1px solid var(--color-fg-danger);
+  border-radius: var(--radius-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  padding: 10px var(--space-3);
+}
+
+.liveLine {
+  align-items: center;
+  display: flex;
+  gap: var(--space-2);
+  margin: 0;
+}
+
+.liveDot {
+  background: var(--color-fg-danger);
+  border-radius: var(--radius-full);
+  flex: none;
+  height: 8px;
+  width: 8px;
+}
+
+.liveTitle {
+  @include type('label-strong');
+
+  color: var(--color-fg-danger);
+  flex: 1 1 auto;
+  font-variant-numeric: tabular-nums;
+  min-width: 0;
+}
+
+.liveBytes {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+  flex: none;
+  font-variant-numeric: tabular-nums;
+}
+
+.liveNote {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+  margin: 0;
+  overflow-wrap: anywhere;
+}

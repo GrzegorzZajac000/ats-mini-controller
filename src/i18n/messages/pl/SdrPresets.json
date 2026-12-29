@@ -1,0 +1,61 @@
+{
+  "button": "Zestaw",
+  "custom": "Własny",
+  "builtIn": "Wbudowane",
+  "saved": "Zapisane",
+  "triggerShort": "Zestaw · {name}",
+  "save": "Zapisz obecne ustawienia jako zestaw…",
+  "manage": "Zarządzaj zestawami…",
+  "rename": "Zmień nazwę",
+  "delete": "Usuń",
+  "applied": "Zestaw {name} zastosowany do VFO {id}",
+  "failed": "Nie udało się zastosować zestawu {name} do VFO {id}.",
+  "full": "Pięćdziesiąt zestawów to najwięcej. Najpierw usuń jeden.",
+  "names": {
+    "fm": "Radio FM",
+    "air": "Lotnictwo",
+    "voice": "Głos 2 m / 70 cm",
+    "pmr": "PMR446",
+    "ssb": "Głos SSB",
+    "cw": "CW wąskie"
+  },
+  "parts": {
+    "demod": "Demodulator (tryb, szerokość, squelch, AGC…)",
+    "audio": "Dźwięk",
+    "display": "Wyświetlanie"
+  },
+  "summary": {
+    "step": "krok {step}",
+    "squelchAuto": "squelch auto",
+    "squelchOff": "squelch wyłączony",
+    "squelchDbfs": "squelch {v} dBFS",
+    "squelchSnr": "squelch +{v} dB SNR",
+    "stereo": "stereo",
+    "pitch": "ton {pitch}",
+    "audio": "dźwięk",
+    "display": "wyświetlanie"
+  },
+  "dialog": {
+    "saveTitle": "Zapisz zestaw",
+    "name": "Nazwa",
+    "parts": "Co zawiera",
+    "manageTitle": "Zestawy ustawień",
+    "from": "Pobrane z VFO {id}. Zestaw nigdy nie zawiera częstotliwości ani ustawień odbioru (częstotliwości próbkowania, wzmocnienia).",
+    "nameRequired": "Nadaj zestawowi nazwę.",
+    "partRequired": "Wybierz co najmniej jedną część.",
+    "saveFailed": "Nie udało się zapisać zestawu.",
+    "cancel": "Anuluj",
+    "saveButton": "Zapisz",
+    "close": "Zamknij",
+    "savedToast": "Zestaw {name} zapisany",
+    "deleted": "Usunięto {name}",
+    "renameNamed": "Zmień nazwę: {name}",
+    "deleteNamed": "Usuń: {name}",
+    "renameField": "Nowa nazwa dla {name}",
+    "renameSave": "Zapisz nazwę",
+    "renameCancel": "Zostaw starą nazwę",
+    "noneSaved": "Nie masz jeszcze zapisanych zestawów. Użyj „Zapisz obecne ustawienia jako zestaw…” w menu Zestaw.",
+    "stored": "Zapisane w tej przeglądarce. {count} z {max}.",
+    "duplicate": "Zestaw o tej nazwie już istnieje."
+  }
+}

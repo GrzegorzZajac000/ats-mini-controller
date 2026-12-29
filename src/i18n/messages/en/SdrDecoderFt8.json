@@ -1,0 +1,9 @@
+{
+  "columns": {
+    "time": "Slot (UTC)",
+    "score": "Score",
+    "dt": "Δt (s)",
+    "audioHz": "Audio",
+    "message": "Message"
+  }
+}

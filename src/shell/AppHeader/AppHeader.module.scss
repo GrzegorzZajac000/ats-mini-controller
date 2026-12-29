@@ -1,0 +1,206 @@
+@use 'type' as *;
+@use 'breakpoints' as *;
+@use 'mixins' as *;
+
+.header {
+  background: var(--color-bg-surface);
+  border-bottom: 1px solid var(--color-border-default);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+// 64 px, 24 px sides, 12 px gap (tablet 20/16, mobile 56 px 16/8).
+.bar {
+  align-items: center;
+  display: flex;
+  gap: var(--space-3);
+  height: 64px;
+  margin: 0 auto;
+  max-width: 1600px;
+  padding: 0 var(--space-6);
+  transition: height var(--dur-base) var(--ease-standard);
+
+  // The controller with a radio connected: a slightly lower header, so the
+  // controls fit a laptop screen (ControllerView sets <html data-condensed>).
+  @include tablet-up {
+    :global(html[data-condensed]) & {
+      height: 56px;
+    }
+  }
+
+  @include tablet {
+    padding: 0 var(--space-4) 0 var(--space-5);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+  }
+
+  @include mobile {
+    gap: var(--space-2);
+    height: 56px;
+    padding: 0 var(--space-2) 0 var(--space-4);
+  }
+}
+
+.brand {
+  align-items: center;
+  border-radius: var(--radius-sm);
+  display: inline-flex;
+  flex: none;
+  gap: 10px;
+}
+
+.logo {
+  @include mobile {
+    height: 28px;
+    width: 28px;
+  }
+}
+
+.wordmark {
+  @include type('heading-h4');
+
+  white-space: nowrap;
+
+  @include mobile {
+    display: none;
+  }
+
+  // 1280–1359: the logo alone, or the header's right end is cut off. So on
+  // narrow tablets: with a radio connected the device switch carries its
+  // firmware, and 640–759 has no room for the wordmark as well.
+  @media (min-width: 1280px) and (max-width: 1359.98px),
+    (min-width: $bp-tablet) and (max-width: 759.98px) {
+    display: none;
+  }
+}
+
+.divider {
+  background: var(--color-border-default);
+  flex: none;
+  height: 24px;
+  width: 1px;
+
+  @include below-desktop {
+    display: none;
+  }
+}
+
+.nav {
+  @include below-desktop {
+    display: none;
+  }
+}
+
+.navList {
+  align-items: center;
+  display: flex;
+  gap: 2px;
+  list-style: none;
+}
+
+.spacer {
+  flex: 1 1 auto;
+}
+
+// Nested under .bar: (0,2,0) beats a primitive's own `display`, whichever
+// stylesheet the bundler happens to put last.
+.bar {
+  .desktopOnly {
+    @include below-desktop {
+      display: none;
+    }
+  }
+
+  .tabletOnly {
+    @include mobile {
+      display: none;
+    }
+
+    @include desktop {
+      display: none;
+    }
+  }
+
+  .notDesktop {
+    @include desktop {
+      display: none;
+    }
+  }
+
+  .notMobile {
+    @include mobile {
+      display: none;
+    }
+  }
+
+  .mobileOnly {
+    @include tablet-up {
+      display: none;
+    }
+  }
+
+  // Desktop: search, language and help read as one group, 4 px apart
+  // instead of the bar's 12.
+  .tight {
+    @include desktop {
+      margin-inline-start: calc(var(--space-1) - var(--space-3));
+    }
+  }
+}
+
+// The radio is shared and the Sharing chip is in this bar (content pages;
+// the controller carries it in its status bar). The chip is up to ~190 px
+// (Polish), so the header condenses to keep every item whole:
+//   every width  the chip is its dot + guest count (the name is unchanged:
+//                even at 1600 and up, where the bar stops growing, a Polish
+//                or German label overflows by ~60 px)
+//   below 1440  the wordmark goes (the logo stays); on tablets below 840
+//   below 700   the device switch drops its firmware label
+.bar:has([data-sharing-chip]) {
+  @media (min-width: $bp-tablet) {
+    [data-chip-label] {
+      @include visually-hidden;
+    }
+
+    [data-chip-count] {
+      display: inline;
+    }
+  }
+
+  @media (min-width: $bp-tablet) and (max-width: 839.98px),
+    (min-width: $bp-desktop) and (max-width: 1439.98px) {
+    .wordmark {
+      display: none;
+    }
+  }
+
+  @media (min-width: $bp-tablet) and (max-width: 699.98px) {
+    [data-device-firmware] {
+      display: none;
+    }
+  }
+}
+
+// Off screen until focused, then over the header's start (WCAG 2.4.1).
+.skip {
+  @include type('label-strong');
+
+  background: var(--color-bg-raised);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+  box-shadow: var(--elevation-3);
+  color: var(--color-fg-default);
+  left: var(--space-4);
+  padding: var(--space-2) var(--space-4);
+  position: absolute;
+  top: var(--space-2);
+  transform: translateY(calc(-100% - var(--space-4)));
+  z-index: 100;
+
+  &:focus {
+    transform: none;
+  }
+}

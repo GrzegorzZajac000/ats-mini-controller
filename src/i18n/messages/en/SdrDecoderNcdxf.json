@@ -1,0 +1,25 @@
+{
+  "hfNote": "Needs the receiver's HF path and a CW VFO. The beacons take turns on each frequency every 3 minutes, so listen for at least that long. Beacon status is not verified.",
+  "columns": {
+    "slot": "Slot (UTC)",
+    "call": "Beacon",
+    "freq": "Frequency",
+    "steps": "Power steps heard",
+    "snr": "Signal (dB)",
+    "state": "Result",
+    "confirmed": "Call sign read",
+    "offset": "Clock offset (s)"
+  },
+  "state": {
+    "heard": "Heard",
+    "notHeard": "Not heard",
+    "offSchedule": "Off schedule"
+  },
+  "steps": "{list} W",
+  "clockOffset": "Clock offset {seconds} s",
+  "power": "Power steps: 100 W, 10 W, 1 W, 0.1 W",
+  "confirmedValues": {
+    "yes": "Yes",
+    "no": "No"
+  }
+}

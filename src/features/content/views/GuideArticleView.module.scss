@@ -1,0 +1,49 @@
+@use 'type' as *;
+@use 'breakpoints' as *;
+
+// A 680 px article and a 232 px aside, 48 px apart.
+.layout {
+  align-items: flex-start;
+  display: grid;
+  gap: var(--space-12);
+  grid-template-columns: minmax(0, 680px) 232px;
+
+  @include below-wide-page {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.article {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  min-width: 0;
+}
+
+.divider {
+  border: 0;
+  border-top: 1px solid var(--color-border-default);
+  margin: 0;
+
+  @include below-wide-page {
+    display: none;
+  }
+}
+
+.aside {
+  align-self: stretch;
+
+  @include below-wide-page {
+    display: none;
+  }
+}
+
+.faq {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.faqHeading {
+  @include type('heading-h3');
+}

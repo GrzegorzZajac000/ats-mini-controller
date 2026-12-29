@@ -1,0 +1,8 @@
+{
+  "settings": {
+    "baud": "Speed (baud)",
+    "shiftHz": "Shift (Hz)",
+    "centreHz": "Centre tone (Hz)",
+    "reverse": "Reverse mark and space"
+  }
+}

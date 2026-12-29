@@ -1,0 +1,588 @@
+@use 'type' as *;
+@use 'mixins' as *;
+@use 'breakpoints' as *;
+
+// The SDR dock. Its twin is the ATS dock's
+// src/features/controller/RadioDock/RadioDock.module.scss: the same frame
+// (a 400 px panel or a 56 px rail at the start edge, under the 64 px site
+// header, sticky; the phone's 64 px bar above the BottomBar), copied, not
+// imported: that stylesheet rides the ATS dock's lazy chunk, and sharing it
+// would make one CSS chunk serve two lazy entries. Change both together.
+$header: 64px;
+
+// The wrapper that marks everything the dock draws ([data-sdr-dock]); no
+// box of its own, so the aside stays a flex item of the shell's frame.
+.frame {
+  display: contents;
+}
+
+// The room the dock takes while its messages load (SdrDockEntry): empty,
+// unseen, the size of the shape it will be.
+.placeholder {
+  flex: none;
+}
+
+.placeholder-docked {
+  height: calc(100dvh - #{$header});
+  width: $radio-dock-width;
+}
+
+.placeholder-rail {
+  height: calc(100dvh - #{$header});
+  width: 56px;
+}
+
+.placeholder-bar {
+  bottom: calc(68px + env(safe-area-inset-bottom));
+  height: 64px;
+  left: 0;
+  position: fixed;
+  right: 0;
+}
+
+.dock {
+  align-self: flex-start;
+  display: flex;
+  flex: none;
+  height: calc(100dvh - #{$header});
+  position: sticky;
+  top: $header;
+  z-index: 40;
+
+  // A skip-link target, not a control.
+  &:focus {
+    outline: none;
+  }
+}
+
+// ── The panel ──
+.panel {
+  background: var(--color-bg-surface);
+  border-right: 1px solid var(--color-border-default);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: $radio-dock-width;
+  transition:
+    transform var(--dur-base) var(--ease-standard),
+    opacity var(--dur-base) var(--ease-standard);
+
+  @starting-style {
+    opacity: 0;
+    transform: translateX(-24px);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    transition: opacity var(--dur-base) var(--ease-standard);
+
+    @starting-style {
+      transform: none;
+    }
+  }
+
+  &[hidden] {
+    display: none;
+  }
+}
+
+// Tablet: the panel covers the page (and the rail) instead of pushing it.
+.overlay {
+  bottom: 0;
+  box-shadow: var(--elevation-3);
+  // From the header to the window's bottom edge: the panel's height: 100%
+  // (of the window, for a fixed box) beat top + bottom and ran 64 px past
+  // the window, so the focused footer link sat off screen
+  // (twin: RadioDock.module.scss).
+  height: auto;
+  left: 0;
+  max-width: calc(100vw - var(--space-8));
+  position: fixed;
+  top: $header;
+  transition-timing-function: var(--ease-emphasized);
+  z-index: 45;
+
+  @starting-style {
+    transform: translateX(-100%);
+  }
+}
+
+.header {
+  align-items: center;
+  border-bottom: 1px solid var(--color-border-default);
+  display: flex;
+  flex: none;
+  gap: var(--space-2);
+  height: 56px;
+  padding: 0 var(--space-2) 0 var(--space-4);
+}
+
+.headerIcon {
+  color: var(--color-fg-accent);
+  flex: none;
+  height: var(--size-icon);
+  width: var(--size-icon);
+}
+
+.headerIconLost {
+  color: var(--color-fg-muted);
+}
+
+.title {
+  @include type('heading-h4');
+
+  flex: none;
+
+  &:focus {
+    outline: none;
+  }
+
+  &:focus-visible {
+    @include focus-ring;
+  }
+}
+
+.chip {
+  min-width: 0;
+}
+
+.headerToggle {
+  flex: none;
+  margin-left: auto;
+}
+
+.body {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: var(--space-4);
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: var(--space-4) var(--space-4) var(--space-6);
+}
+
+.footer {
+  align-items: center;
+  border-top: 1px solid var(--color-border-default);
+  display: flex;
+  flex: none;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-4);
+}
+
+// In the sheet the Dialog draws the rule and the padding.
+.footerTouch {
+  border-top: 0;
+  flex: 1 1 auto;
+  padding: 0;
+}
+
+.footerButton {
+  flex: 1 1 auto;
+}
+
+// ── Lost ──
+.lost {
+  background: var(--color-bg-danger-subtle);
+  border: 1px solid var(--color-fg-danger);
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: var(--space-4);
+}
+
+.lostText {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.lostTitle {
+  @include type('label-strong');
+
+  align-items: center;
+  display: flex;
+  gap: 10px;
+}
+
+.lostIcon {
+  color: var(--color-fg-danger);
+  flex: none;
+  height: var(--size-icon);
+  width: var(--size-icon);
+}
+
+.lostBody {
+  @include type('body-small');
+}
+
+.lostActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.lostNote {
+  @include type('body-small');
+
+  &:empty {
+    display: none;
+  }
+}
+
+// ── The rail (folded on desktop, resting on tablets) ──
+.rail {
+  align-items: center;
+  background: var(--color-bg-surface);
+  border-right: 1px solid var(--color-border-default);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  height: 100%;
+  padding: var(--space-2) var(--space-1) var(--space-3);
+  width: 56px;
+}
+
+// 48 px on a touch screen (2.5.8, the dock's touch rule): the 56 px rail's
+// 4 px sides leave exactly that.
+.railToggle,
+.railButton {
+  @include touch {
+    min-height: 48px;
+    min-width: 48px;
+  }
+}
+
+.railRule {
+  background: var(--color-border-default);
+  flex: none;
+  height: 1px;
+  width: 32px;
+}
+
+.railNow {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  max-width: 100%;
+  padding: 4px 0;
+  text-align: center;
+}
+
+.railLost {
+  color: var(--color-fg-muted);
+}
+
+// "1090.000" must fit 48 px: the mono face a step under mono-small.
+.railFreq {
+  @include type('mono-small');
+
+  font-size: 11px;
+  letter-spacing: -0.02em;
+  overflow-wrap: anywhere;
+}
+
+.railUnit {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+}
+
+.railMode {
+  margin-top: 2px;
+}
+
+.railRec {
+  @include type('label-small-strong');
+
+  color: var(--color-fg-danger);
+
+  &::before {
+    background: currentColor;
+    border-radius: var(--radius-full);
+    content: '';
+    display: inline-block;
+    height: 6px;
+    margin-inline-end: 3px;
+    vertical-align: middle;
+    width: 6px;
+  }
+}
+
+.railLostIcon {
+  color: var(--color-fg-danger);
+  height: 16px;
+  width: 16px;
+}
+
+.railLink {
+  @include state-transition;
+
+  align-items: center;
+  border-radius: var(--radius-md);
+  color: var(--color-fg-default);
+  display: inline-flex;
+  flex: none;
+  height: var(--size-control);
+  justify-content: center;
+  margin-top: auto;
+  width: var(--size-control);
+
+  &:hover {
+    background: var(--color-bg-subtle-hover);
+  }
+
+  &:focus-visible {
+    @include focus-ring;
+  }
+
+  @include touch {
+    height: 48px;
+    width: 48px;
+  }
+}
+
+.railLinkIcon {
+  height: var(--size-icon);
+  width: var(--size-icon);
+}
+
+.dot {
+  background: var(--color-fg-accent);
+  border-radius: var(--radius-full);
+  flex: none;
+  height: 8px;
+  width: 8px;
+}
+
+// A ring, not only red: the shape says "lost" too (WCAG 1.4.1).
+.dotLost {
+  background: transparent;
+  border: 2px solid var(--color-fg-danger);
+}
+
+// ── Phones: the mini bar above the BottomBar, and the sheet ──
+.bar {
+  align-items: center;
+  background: var(--color-bg-raised);
+  border-top: 1px solid var(--color-border-default);
+  bottom: calc(68px + env(safe-area-inset-bottom));
+  box-shadow: var(--elevation-2);
+  display: flex;
+  gap: var(--space-1);
+  height: 64px;
+  left: 0;
+  padding: 0 var(--space-1) 0 0;
+  position: fixed;
+  right: 0;
+  z-index: 49;
+
+  &:focus {
+    outline: none;
+  }
+}
+
+.barLost {
+  // WCAG 1.4.10: the loss sentence (time, "recording saved") is
+  // never cut: the bar grows upwards from 64 px, and DockBar publishes its
+  // height as --radio-dock-bar-height for the page's reservations. Too
+  // narrow for the sentence beside the buttons, they wrap to a row below.
+  flex-wrap: wrap;
+  height: auto;
+  min-block-size: 64px;
+  padding: var(--space-2) var(--space-1) var(--space-2) var(--space-4);
+
+  .barStatus {
+    flex: 1 1 12rem;
+  }
+
+  .barButton {
+    margin-inline-start: auto;
+  }
+
+  .barMeta {
+    overflow: visible;
+    overflow-wrap: break-word;
+    white-space: normal;
+  }
+}
+
+.barOpen {
+  align-items: center;
+  align-self: stretch;
+  background: transparent;
+  border-radius: 0;
+  display: flex;
+  flex: 1 1 auto;
+  gap: var(--space-3);
+  min-width: 0;
+  padding: 0 var(--space-2) 0 var(--space-4);
+  text-align: start;
+
+  &:focus-visible {
+    @include focus-ring(-2px);
+  }
+}
+
+.barStatus {
+  align-items: center;
+  display: flex;
+  flex: 1 1 auto;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+.barText {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.barAlert {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.barFrequency {
+  align-items: baseline;
+  display: flex;
+  gap: 4px;
+}
+
+.barValue {
+  @include type('display-frequency-m');
+
+  font-variant-numeric: tabular-nums;
+}
+
+.barUnit,
+.barMeta {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+}
+
+.barMeta {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.barTitle {
+  @include type('label-strong');
+}
+
+.barChevron {
+  color: var(--color-fg-muted);
+  flex: none;
+  height: var(--size-icon);
+  width: var(--size-icon);
+}
+
+.barRule {
+  background: var(--color-border-default);
+  flex: none;
+  height: 32px;
+  width: 1px;
+}
+
+.barButton {
+  flex: none;
+}
+
+.sheetBody {
+  gap: var(--space-4);
+  padding: var(--space-2) var(--space-4) var(--space-4);
+}
+
+// ── The ADC overload: the panel's warning block, the rail's
+// and the bar's mark. The word and the icon say it; the warning colour only
+// adds (1.4.1). The block's link is 24 px tall, 48 on touch (2.5.8).
+.overload {
+  border: 1px solid var(--color-fg-warning);
+  border-radius: var(--radius-md);
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-3);
+}
+
+.overloadTitle {
+  @include type('label-strong');
+
+  align-items: center;
+  color: var(--color-fg-warning);
+  display: flex;
+  gap: var(--space-2);
+  margin: 0;
+}
+
+.overloadIcon {
+  flex: none;
+  height: 16px;
+  width: 16px;
+}
+
+.overloadText {
+  @include type('body-small');
+
+  margin: 0;
+}
+
+.overloadLink {
+  @include type('label-default');
+
+  align-items: center;
+  align-self: flex-start;
+  color: var(--color-fg-accent);
+  display: inline-flex;
+  gap: var(--space-1);
+  min-height: 24px;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+
+  &:focus-visible {
+    @include focus-ring;
+  }
+
+  @include touch {
+    min-height: 48px;
+  }
+}
+
+.overloadLinkIcon {
+  flex: none;
+  height: 16px;
+  width: 16px;
+}
+
+.overloadMark {
+  color: var(--color-fg-warning);
+  flex: none;
+  height: 16px;
+  width: 16px;
+}
+
+// A file session's Play/Pause and the file's name, cut visually
+// (the full name is its title and, in the strip, the chip's name).
+.playback {
+  align-items: center;
+  display: flex;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+.playbackName {
+  @include type('label-default');
+
+  color: var(--color-fg-muted);
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

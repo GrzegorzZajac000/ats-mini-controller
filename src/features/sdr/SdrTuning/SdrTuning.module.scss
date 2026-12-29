@@ -1,0 +1,236 @@
+@use 'mixins' as *;
+@use 'type' as *;
+
+@mixin card {
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--elevation-1);
+  display: flex;
+  flex-direction: column;
+}
+
+// The Tuning section (desktop and phone designs): the
+// VFO tab row as pills ABOVE the card, then the active VFO's card.
+.tuning {
+  display: flex;
+  flex-direction: column;
+  // The pills' own 8 px bottom margin is the space above the card (the
+  // height budget: the squelch field and Preset gave the card's mode row a
+  // second line).
+  gap: 0;
+  min-width: 0;
+}
+
+.panel {
+  @include card;
+
+  padding: var(--space-2) var(--space-4);
+}
+
+// The phone's VFO section: no card round it, the
+// field takes the column's width (the room ten digits, "MHz" and the (i)
+// need at 320 px).
+.tuningSplit {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.panelSplit {
+  min-width: 0;
+}
+
+// The tab row: the pills, then Add and Remove, then the hint, in ONE
+// line of text flow, so the buttons sit right after the last pill whenever
+// they fit there and take the next line only when they do not (a flex row
+// would put a wrapped tablist's whole box before them). The tablist is an
+// inline box for that (it keeps its role and its keys); the hint is the
+// last inline item, on the buttons' line while there is room. The row is
+// the query container the buttons' words read.
+.tabRow,
+.tabRowSplit {
+  container: sdr-vfo-row / inline-size;
+  line-height: 0;
+  min-width: 0;
+}
+
+// Doubled class: wins over the primitive's `.list` (a flex scroller with an
+// underline) whichever module loads first. Never scrolls: the pills wrap.
+.vfoTabs.vfoTabs {
+  border: 0;
+  display: inline;
+  overflow: visible;
+}
+
+// A pill: never wider than the row, only its mode or
+// bookmark slot gives way (an ellipsis); the id, the frequency and the
+// badge stay whole. The selected one: accent border and tint plus the
+// primitive's strong weight (never colour alone). 32 px with a mouse; a
+// touch screen keeps the primitive's 44.
+.vfoTabs > [role='tab'] {
+  background: var(--color-bg-subtle);
+  border: 1px solid transparent;
+  border-radius: var(--radius-full);
+  box-shadow: none;
+  line-height: normal;
+  margin: 0 var(--space-2) var(--space-2) 0;
+  max-width: 100%;
+  min-height: var(--size-control-sm);
+  min-width: 0;
+  padding: 0 var(--space-3);
+  vertical-align: middle;
+
+  @media (pointer: coarse) {
+    min-height: 44px;
+  }
+}
+
+// 4 px between the last pill and Add (8 between pills): with the buttons'
+// box it keeps one VFO's tab row one line at 360 px.
+.vfoTabs > [role='tab']:last-child { margin-inline-end: var(--space-1); }
+
+.vfoTabs > [role='tab'][aria-selected='true'] {
+  background: var(--color-bg-accent-subtle);
+  border-color: var(--color-fg-accent);
+  box-shadow: none;
+}
+
+// Add and Remove: one inline box, so they wrap together and always sit
+// side by side right after the tabs. Ghost, small.
+.vfoButtons {
+  align-items: center;
+  display: inline-flex;
+  // No gap and no end margin: the last box on the line needs neither, and
+  // the 8 + 4 px they took wrapped Add and Remove under a single VFO's tab
+  // at 375 and 360 px (a 48 px taller VFO section).
+  gap: 0;
+  line-height: normal;
+  margin: 0 0 var(--space-2) 0;
+  max-width: 100%;
+  position: relative;
+  vertical-align: middle;
+}
+
+.vfoButton {
+  flex: none;
+}
+
+// Their words while the row has room; below it, the icon alone (the words
+// stay the accessible name, visually hidden: 2.5.3 holds, the name is what
+// shows when anything does). The width is the Polish and German pair's
+// ("VFO hinzufügen", "VFO A entfernen") with a tab beside them.
+@container sdr-vfo-row (max-width: 559px) {
+  .vfoButtonWords {
+    @include visually-hidden;
+  }
+}
+
+// The hint: the row's last inline item, on the buttons' line while it
+// fits, else a line of its own.
+.hint,
+.hintSplit {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+  display: inline-block;
+  margin: 0 0 var(--space-2);
+  max-width: 100%;
+  vertical-align: middle;
+}
+
+.tabLabel {
+  align-items: center;
+  display: flex;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.dot {
+  border-radius: var(--radius-full);
+  flex: none;
+  height: 8px;
+  width: 8px;
+}
+
+.tabId {
+  @include type('label-strong');
+}
+
+.tabFreq {
+  @include type('label-default');
+
+  flex: none;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.tabMode {
+  @include type('label-default');
+
+  color: var(--color-fg-muted);
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+// The state word is never cut.
+.tabBadge {
+  flex: none;
+}
+
+// The word, with the room of the words a gesture can switch it to: they
+// sit in the same grid cell as generated content, hidden (not in the text,
+// not read), so the badge is as wide as the widest of them.
+.badgeSlot {
+  display: inline-grid;
+
+  &::before,
+  &::after {
+    grid-area: 1 / 1;
+    height: 0;
+    overflow: hidden;
+    visibility: hidden;
+  }
+
+  &::before {
+    content: attr(data-reserve-a);
+  }
+
+  &::after {
+    content: attr(data-reserve-b);
+  }
+}
+
+// A narrow tab row (1280 px desktop, phones): the pills drop their mode or
+// bookmark slot (the tab's name keeps it; the active VFO's mode is the
+// Mode select), so two pills share a line where one did (six VFOs
+// in Polish stacked six lines and pushed the Output bar off the window).
+@container sdr-vfo-row (max-width: 640px) {
+  .tabMode {
+    display: none;
+  }
+
+  // The desktop card's row (1280 px; not the phone's, whose badges keep
+  // their room: a pinch there must not move the page): 8 px sides and no
+  // room kept for the words a pan switches the badge to, so three pills
+  // share a line. A pan that sends a VFO out of view may then
+  // move a pill to the next line; the spectrum's short-window floor
+  // (SdrCenterColumn) keeps the Output bar in the window either way.
+  .tabRow .vfoTabs > [role='tab'] {
+    padding: 0 var(--space-2);
+  }
+
+  .tabRow .badgeSlot::before,
+  .tabRow .badgeSlot::after {
+    content: none;
+  }
+}
+
+// The phone's empty pill that keeps a state word's room (SdrTuning.js):
+// laid out, never seen, never read.
+.badgeRoom {
+  visibility: hidden;
+}

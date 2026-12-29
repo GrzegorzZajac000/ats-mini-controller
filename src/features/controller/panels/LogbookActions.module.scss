@@ -1,0 +1,12 @@
+// Log reception fills the row, Export and More
+// hug their content.
+.row {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap; // 320 px: Export and More go to a second line
+  gap: var(--space-2);
+}
+
+.log {
+  flex: 1 1 auto;
+}

@@ -1,0 +1,206 @@
+{
+  "meta": {
+    "title": "Remote radio",
+    "ogTitle": "Listen to a shared ATS Mini radio",
+    "description": "Someone shared their ATS Mini radio with you. Open their link and enter the password they gave you to listen."
+  },
+  "bar": {
+    "title": "Remote radio",
+    "shared": "Shared ATS Mini radio",
+    "device": "{label} · firmware {firmware}",
+    "skip": "Skip to content"
+  },
+  "chip": {
+    "notConnected": "Not connected",
+    "connecting": "Connecting…",
+    "waiting": "Waiting for the host",
+    "reconnecting": "Reconnecting…",
+    "connected": "Connected",
+    "direct": "Direct",
+    "relay": "Relay",
+    "withDelay": "{path} · {delay} ms"
+  },
+  "join": {
+    "title": "Listen to a shared radio",
+    "intro": "Someone shared their ATS Mini with you. Enter the password they gave you.",
+    "password": "Password",
+    "placeholder": "Password from the host",
+    "show": "Show password",
+    "connect": "Connect",
+    "fine": "Works in any modern browser, phones included. Sound starts once you connect.",
+    "privacy": "Connecting shows the host your IP address, as any direct connection does, and Cloudflare processes it to connect the browsers and, when needed, to relay the connection. <link>Privacy policy</link>",
+    "empty": "Enter the password from the host.",
+    "tooShort": "The password from the host has at least 16 characters.",
+    "notShared": "This cannot be a shared password. Check what you typed.",
+    "wrong": "Wrong password. Check it and try again.",
+    "wrongWait": "Wrong password. You can try again in {seconds} s.",
+    "tryAgainIn": "Try again in {seconds} s",
+    "canRetry": "You can try again now.",
+    "busyWait": "The radio is busy letting someone else in — trying again…"
+  },
+  "steps": {
+    "label": "Connecting",
+    "server": "Reaching the server",
+    "password": "Checking the password",
+    "radio": "Connecting to the radio",
+    "done": "done",
+    "busy": "in progress",
+    "todo": "not started yet",
+    "retry": "Trying again (attempt {attempt} of {max})",
+    "cancel": "Cancel"
+  },
+  "screen": {
+    "tryAgain": "Try again",
+    "joinAgain": "Join again",
+    "waitingStep": "Waiting for the host",
+    "timeLeft": "{time} left",
+    "invalid": {
+      "title": "Invalid link",
+      "text": "The link is incomplete. Copy the whole link, including the part after “#”."
+    },
+    "waitingHost": {
+      "title": "The host is away for a moment",
+      "text": "We keep trying until the timer runs out."
+    },
+    "ended": {
+      "title": "This session has ended",
+      "text": "The host stopped sharing, or the link is no longer valid. Ask them for a new link."
+    },
+    "full": {
+      "title": "No free place",
+      "text": "This radio already has 10 listeners. Try again in a while."
+    },
+    "version": {
+      "title": "Different app versions",
+      "text": "The host’s page is older or newer than yours. Ask them to reload it, then try again."
+    },
+    "failed": {
+      "title": "Couldn’t connect",
+      "text": "Your network may be blocking the connection. Try another one — for example mobile data instead of Wi-Fi."
+    },
+    "busy": {
+      "title": "The radio is busy",
+      "text": "The radio is busy letting other listeners in. Try again in a moment."
+    },
+    "server": {
+      "title": "Can’t reach the sharing server",
+      "text": "The sharing server can’t be reached right now. Try again in a moment."
+    },
+    "stopped": {
+      "title": "The host stopped sharing",
+      "text": "The radio is no longer shared. To listen again, ask for a new link."
+    },
+    "kicked": {
+      "title": "The host disconnected you",
+      "text": "You can join again with the same password. To keep someone out, the host shares a new link and password."
+    }
+  },
+  "listen": {
+    "heading": "Listening to {label}",
+    "title": "Listen",
+    "play": "Play",
+    "pause": "Pause",
+    "volume": "Volume",
+    "volumeValue": "{percent}%",
+    "volumeNote": "Volume on this device only. The radio itself stays at 75%.",
+    "hardwareVolume": "Use this device’s volume buttons. The radio itself stays at 75%.",
+    "keepScreenOn": "Keep screen on",
+    "keepScreenOnHint": "Stops this device from locking while you listen.",
+    "tapTitle": "Tap to start the sound",
+    "tapText": "Your browser needs one tap before it plays audio.",
+    "listenOnly": "The host allows listening only.",
+    "radioLost": "The radio is disconnected from the host’s computer. Sound and readings may stop until it is back.",
+    "audioLost": "No sound from the host’s audio input. The host has been told.",
+    "reconnecting": "Connection lost — reconnecting (attempt {attempt} of {max}). Sound comes back by itself.",
+    "reconnected": "Reconnected",
+    "disconnect": "Disconnect",
+    "privacy": "Audio and commands travel encrypted between this device and the host’s computer, through a relay server only when no direct path works. The service does not record or store the audio or the commands. <link>Privacy policy</link>",
+    "mediaArtist": "Remote radio"
+  },
+  "display": {
+    "label": "Radio display",
+    "band": "Band",
+    "mode": "Mode",
+    "bandwidth": "Bandwidth",
+    "step": "Step",
+    "agc": "AGC",
+    "agcTitle": "Automatic gain control",
+    "snr": "SNR",
+    "snrTitle": "Signal-to-noise ratio",
+    "signal": "Signal strength",
+    "rssiValue": "{value} dBµV",
+    "snrValue": "{value} dB",
+    "waiting": "Waiting for the radio…"
+  },
+  "control": {
+    "title": "Control",
+    "you": "You are controlling",
+    "other": "Guest {number} is controlling",
+    "otherUnknown": "Another guest is controlling",
+    "otherText": "Guest {number} is tuning right now. You can take over when they stop, or after 2 minutes without a change.",
+    "otherTextUnknown": "Another guest is tuning right now. You can take over when they stop, or after 2 minutes without a change.",
+    "frequency": "Frequency",
+    "unit": "Unit",
+    "tune": "Tune",
+    "mode": "Mode for Tune",
+    "fineTune": "Fine tune · one step ({step})",
+    "fineTuneLabel": "Fine tune",
+    "stepDown": "One step down",
+    "stepUp": "One step up",
+    "band": "Band",
+    "previousBand": "Previous band",
+    "nextBand": "Next band",
+    "modeStepper": "Mode",
+    "previousMode": "Previous mode",
+    "nextMode": "Next mode",
+    "step": "Step",
+    "previousStep": "Previous step",
+    "nextStep": "Next step",
+    "bandwidth": "Bandwidth",
+    "previousBandwidth": "Previous bandwidth",
+    "nextBandwidth": "Next bandwidth",
+    "agc": "AGC",
+    "agcDown": "AGC down",
+    "agcUp": "AGC up",
+    "invalidFrequency": "Enter a frequency, for example 9580 kHz or 9.58 MHz.",
+    "hint": "Press Enter to tune."
+  },
+  "memory": {
+    "title": "Memory",
+    "hint": "Tap a slot to tune",
+    "tuneTo": "Tune to slot {slot}, {name}, {frequency} {mode}, {band}",
+    "tuneToUnnamed": "Tune to slot {slot}, {frequency} {mode}, {band}",
+    "empty": "The radio reported no saved memory slots."
+  },
+  "announce": {
+    "tuned": "Tuned to {frequency}.",
+    "recalled": "Tuned to slot {slot}, {frequency}.",
+    "changed": "{label}: {value}.",
+    "notice": {
+      "controlOn": "The host let guests control the radio.",
+      "controlOff": "The host turned control off.",
+      "radioLost": "The radio is disconnected from the host’s computer.",
+      "radioBack": "The radio is back.",
+      "audioLost": "No sound from the host’s audio input.",
+      "audioBack": "Sound is back."
+    }
+  },
+  "refusal": {
+    "lease": "Guest {number} is controlling the radio right now.",
+    "leaseUnknown": "Another guest is controlling the radio right now.",
+    "control": "The host turned control off.",
+    "rate": "Too many changes at once. Wait a moment.",
+    "slot": "That memory slot is no longer on the radio.",
+    "radio": "The radio is disconnected from the host’s computer.",
+    "command": "The radio does not offer that control.",
+    "busy": "The radio is still tuning. Try again in a moment.",
+    "notReady": "The radio has not reported its state yet. Try again in a moment.",
+    "outOfRange": "That frequency is outside the radio’s bands.",
+    "partial": "The radio stopped short of that frequency.",
+    "unverifiable": "Sent, but the radio cannot confirm the frequency.",
+    "error": "The radio did not accept the change.",
+    "timeout": "No answer from the host. Try again.",
+    "disconnected": "Not connected to the host.",
+    "unknown": "The host refused the change."
+  }
+}

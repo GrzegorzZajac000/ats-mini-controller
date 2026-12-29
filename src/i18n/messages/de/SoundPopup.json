@@ -1,0 +1,11 @@
+{
+  "title": "Audio verbinden",
+  "instructions": "Verbinde den Kopfhörerausgang des ATS Mini über ein 3,5-mm-Klinkenkabel mit einem Audioeingang des Computers und wähle diesen Eingang danach aus.",
+  "desktopLabel": "Desktop-PC, separate Mikrofonbuchse:",
+  "desktopNote": "den Ausgang der Radio direkt in den Mikrofoneingang (meist rosa) stecken. Er erscheint als auswählbarer Eingang.",
+  "comboLabel": "Laptop oder Mac, einzelne Combo-Buchse:",
+  "comboNote": "diese 3,5-mm-Buchse ist reiner Ausgang, daher erscheint das Radio nicht als Eingang. Nutze einen USB-Audioadapter — eine günstige USB-Soundkarte (Mikrofonpegel, also Radiolautstärke niedrig halten) oder, ideal zum Aufnehmen, ein USB-Interface mit echtem Line-Eingang.",
+  "gearLink": "USB-Audioadapter zur Aufnahme →",
+  "continueInstructions": "Klicke dann auf <b>Weiter</b>.",
+  "soundCardLink": "Audio-Streaming-Guide →"
+}

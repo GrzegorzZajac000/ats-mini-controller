@@ -1,0 +1,30 @@
+@use 'type' as *;
+@use 'mixins' as *;
+
+// A slim strip under the radio display while a tune runs.
+.bar {
+  align-items: center;
+  background: var(--color-bg-accent-subtle);
+  border: 1px solid var(--color-fg-accent);
+  border-radius: var(--radius-lg);
+  display: flex;
+  gap: var(--space-3);
+  justify-content: space-between;
+  margin-top: var(--space-3);
+  padding: var(--space-2) var(--space-2) var(--space-2) var(--space-4);
+}
+
+// No tune: only the (empty) live region, kept in the DOM, taking no room.
+.idle {
+  .text {
+    @include visually-hidden;
+  }
+}
+
+.text {
+  @include type('body-small');
+
+  color: var(--color-fg-default);
+  margin: 0;
+  min-width: 0;
+}

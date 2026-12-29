@@ -1,0 +1,103 @@
+{
+  "group": {
+    "capture": "Nagranie",
+    "file": "Plik",
+    "when": "Kiedy"
+  },
+  "mode": {
+    "label": "Nagrywaj",
+    "audio": "Audio",
+    "iq": "IQ",
+    "both": "Oba",
+    "tip": "Audio zapisuje to, co słyszysz. IQ zapisuje surowe próbki do późniejszego odtworzenia lub dekodowania. Oba zapisuje audio i IQ naraz."
+  },
+  "audio": {
+    "label": "Format audio",
+    "wav16": "WAV 16-bit",
+    "wav32f": "WAV 32-bit float",
+    "tip": "Pliki 16-bitowe są mniejsze i odtworzysz je wszędzie; 32-bit float zachowuje pełną dynamikę do edycji."
+  },
+  "iq": {
+    "label": "Format IQ",
+    "wav-u8": "WAV · u8",
+    "wav-s16": "WAV · 16-bit",
+    "rf64": "RF64",
+    "sigmf": "SigMF",
+    "tip": "WAV · u8 zapisuje próbki tak, jak wysyła je odbiornik. RF64 i SigMF nie mają limitu 4 GiB; plik WAV kończy się na nim.",
+    "rate": "Około {mb} MB/s przy {rate}."
+  },
+  "name": {
+    "label": "Nazwa pliku",
+    "tip": "Nazywa każdy nowy plik. Częstotliwość, tryb i czas UTC wstawiają się, gdy nagrywanie rusza."
+  },
+  "folder": {
+    "label": "Zapisz w",
+    "choose": "Wybierz folder",
+    "downloads": "Bez folderu pliki trafiają do Pobranych.",
+    "saving": "Zapis do {name}.",
+    "unsupported": "Wybór folderu wymaga przeglądarki Chromium.",
+    "tip": "Wybierz folder raz, a każde nagranie trafi prosto do niego. Nagrywanie IQ wymaga folderu."
+  },
+  "gate": {
+    "label": "Tylko przy otwartym squelchu",
+    "note": "Pomija ciszę; jeden plik na transmisję."
+  },
+  "stop": {
+    "label": "Zatrzymaj po",
+    "never": "Nigdy",
+    "min": "{n} min",
+    "hour": "{n} godz.",
+    "tip": "Kończy każde nagranie samoczynnie po tym czasie."
+  },
+  "sched": {
+    "label": "Harmonogram",
+    "none": "Nic nie zaplanowano",
+    "next": "{n, plural, one {# zaplanowane} few {# zaplanowane} many {# zaplanowanych} other {# zaplanowanego}} · {time}",
+    "empty": "Brak zaplanowanych nagrań.",
+    "add": "Zaplanuj nagranie",
+    "when": "Start",
+    "duration": "Czas trwania",
+    "vfo": "Nagra VFO {id} · {freq} {mode}.",
+    "confirm": "Dodaj",
+    "cancel": "Anuluj",
+    "delete": "Usuń to zaplanowane nagranie"
+  },
+  "start": "Rozpocznij nagrywanie",
+  "stopRec": "Zatrzymaj nagrywanie",
+  "startError": {
+    "notRunning": "Najpierw podłącz odbiornik — nie ma czego nagrywać.",
+    "busy": "Nagrywanie już trwa.",
+    "iqNeedsFolder": "Nagrania IQ wymagają folderu — wybierz go powyżej.",
+    "folderDenied": "Folder odmówił zapisu — wybierz go ponownie.",
+    "writeError": "Nie udało się zapisać pliku.",
+    "rateChanged": "Częstotliwość próbkowania zmieniła się podczas uruchamiania nagrania — uruchom je ponownie.",
+    "scanning": "Najpierw zatrzymaj skanowanie: przestraja odbiornik, a plik IQ zapisuje jedną częstotliwość środkową.",
+    "speed": "Najpierw ustaw prędkość odtwarzania na 1×: nagrania zachowują prawdziwy czas."
+  },
+  "auto": {
+    "time": "Nagrywanie zatrzymane — osiągnięto limit czasu.",
+    "size": "Nagrywanie zatrzymane — limit pamięci 200 MB. Wybierz folder dla dłuższych nagrań.",
+    "interrupted": "Nagrywanie zatrzymane — test USB potrzebował odbiornika.",
+    "measuring": "Nagrywanie zatrzymane — pomiar filtra tunera potrzebował odbiornika.",
+    "writeError": "Nagrywanie zatrzymane — zapis nie powiódł się.",
+    "notRunning": "Zaplanowane nagranie przepadło — odbiornik nie pracował.",
+    "busy": "Zaplanowane nagranie przepadło — inne nagranie już trwało.",
+    "iqNeedsFolder": "Zaplanowane nagranie IQ przepadło — nie wybrano folderu.",
+    "folderDenied": "Zaplanowane nagranie przepadło — folder odmówił zapisu.",
+    "sizeLimit": "Nagrywanie zatrzymane — plik WAV osiągnął limit 4 GiB. Do dłuższych nagrań IQ wybierz RF64 lub SigMF.",
+    "rateChanged": "Nagrywanie zatrzymane — zmieniła się częstotliwość próbkowania. Zacznij nowe nagranie z nową częstotliwością.",
+    "tuneFailed": "Zaplanowane nagranie przepadło — odbiornik nie mógł dostroić się do jego częstotliwości.",
+    "fileEnded": "Nagrywanie zatrzymane — plik się skończył. Odtwórz go ponownie, żeby nagrać więcej."
+  },
+  "playError": {
+    "audio": "Nie można odtworzyć tego nagrania.",
+    "busy": "Trwa pomiar filtra tunera. Odtwórz plik, gdy się skończy."
+  },
+  "live": {
+    "title": "Nagrywanie · {time}",
+    "paused": "Wstrzymane, bo squelch jest zamknięty.",
+    "saving": "Zapisywanie…"
+  },
+  "stillSaving": "Nagranie wciąż się zapisuje…",
+  "openIq": "Otwórz plik IQ…"
+}

@@ -1,0 +1,54 @@
+{
+  "heading": "Sonda protokołu",
+  "intro": "Narzędzie diagnostyczne do przechwytywania protokołu alternatywnych i customowych firmware'ów. Podsłuchuje surowe bajty prosto z połączenia, przed dekoderem aplikacji, i wysyła ustalone komendy pojedynczo, żeby odpowiedzi były jednoznaczne. Widoczne tylko dlatego, że strona została otwarta z ?probe=1.",
+  "connectHint": "Podłącz urządzenie powyżej, żeby odblokować przyciski wysyłania.",
+  "commands": {
+    "heading": "Komendy sondy",
+    "description": "Wysyła dokładnie pokazane znaki, bez doklejania terminatora — to, jakiego ramkowania oczekuje firmware, jest właśnie tym, co ten przechwyt ma odkryć, a nie założyć.",
+    "sendLabel": "Wyślij „{command}”",
+    "lastSentOk": "Wysłano „{command}”.",
+    "lastSentError": "Nie udało się wysłać „{command}”: {error}"
+  },
+  "charDispatch": {
+    "note": "Niewysyłane do tego firmware'u: rozpoznaje on komendy po jednym znaku, więc każda litera dotarłaby jako osobna komenda — w oryginalnym firmwarze „user” to u, s, e, r, gdzie e jest kliknięciem enkodera, a r i s to działające sterowanie. Te komendy można wysłać tylko do firmware'u, którego konsola czyta całą linię: {commands}",
+    "refused": "Odrzucono „{command}”: ten firmware rozpoznaje komendy po jednym znaku, więc polecenie wieloznakowe dotarłoby do niego jako kilka osobnych komend i mogłoby przestroić albo przestawić radio."
+  },
+  "forbidden": {
+    "note": "Nigdy niewysyłane do tego firmware'u, bo nadpisują albo kasują to, co radio ma zapisane: {tokens}",
+    "refused": "Odrzucono „{command}”: pasuje do zablokowanego tokenu „{token}” dla tego firmware'u."
+  },
+  "pacing": {
+    "optOutLabel": "Wysyłaj z pominięciem bramki komend firmware'u",
+    "optOutWarning": "Zapisy wychodzą tak szybko, jak ten panel je wysyła. Na firmwarze przyjmującym jedną komendę na okno bramki większość z nich zostanie zignorowana bez żadnej odpowiedzi.",
+    "pacedNote": "Zapisy sondy są rozsuwane w czasie zgodnie z odstępem deklarowanym przez aktywny firmware."
+  },
+  "sweep": {
+    "heading": "Pomiar opóźnienia",
+    "description": "Dla każdego odstępu (od 1000 ms do 30 ms): wysyła „?” i przechwytuje odpowiedź bajt w bajt, wysyła „?” N razy co zadany odstęp, czeka chwilę, po czym wysyła „?” ponownie i też przechwytuje odpowiedź. Ta seria to najwyżej sto próśb o linię statusu, a nie sto kroków enkodera: tam, gdzie firmware mapuje „?”, odpowiada linią statusu albo listą opcji i niczego nie przestawia, a build Berndt SSTV, który nie ma gałęzi domyślnej, nie robi z tym nic. Nic tutaj nie parsuje odpowiedzi ani nie ocenia wyniku — ich dokładny kształt jest jedną z niewiadomych, które ten panel ma odkryć, więc odczytaj sam pomiary przed i po, żeby zobaczyć, czy radio nadążyło. „Zaobserwowane surowe linie” to pomocniczy licznik oparty na addLog, zliczający inne linie odebrane w międzyczasie (przydatny tylko przy firmwarze, który sam wysyła status); pomiary i „bajty pomiędzy” pochodzą z tego samego podsłuchu sprzed dekodera co surowy przechwyt, nie z addLog.",
+    "repeatsLabel": "Wysłań na odstęp (N)",
+    "start": "Uruchom pomiar",
+    "stop": "Zatrzymaj",
+    "statusRunning": "Testowany odstęp: {gapMs} ms…",
+    "statusDone": "Pomiar zakończony.",
+    "resultSummary": "Odstęp {gapMs} ms — wysłano {sent} z {n}, zaobserwowane surowe linie (addLog, pomocniczo): {rawLinesObserved}",
+    "resultSummaryAborted": "Odstęp {gapMs} ms — przerwano, wysłano {sent} z {n}, zaobserwowane surowe linie (addLog, pomocniczo): {rawLinesObserved}",
+    "beforeReading": "Pomiar przed (odpowiedź na „?”, podsłuchane bajty, dosłownie)",
+    "bytesInBetween": "Bajty odebrane pomiędzy (podsłuchane, dosłownie)",
+    "afterReading": "Pomiar po (odpowiedź na „?”, podsłuchane bajty, dosłownie)",
+    "noReply": "(nie przechwycono odpowiedzi)",
+    "noneObserved": "(nic nie zaobserwowano)",
+    "gateRefused": "{refused} zapis(ów) zostało odrzuconych przez bramkę komend firmware'u i nigdy nie dotarło do radia."
+  },
+  "rawView": {
+    "heading": "Surowy przechwyt (podsłuchane bajty)",
+    "description": "Każda porcja danych dokładnie tak, jak przyszła z transportu, podsłuchana przed WireDecoderem aplikacji, pokazana jako offset / hex / ASCII — niezależnie od składania linii, filtrowania hex i dekodowania w aplikacji. To jest podstawowy zapis tego, co faktycznie odebrano.",
+    "empty": "Nie odebrano jeszcze żadnych danych.",
+    "offsetColumn": "Offset",
+    "hexColumn": "Hex",
+    "asciiColumn": "ASCII",
+    "decoderViewHeading": "Widok dekodera (addLog, pomocniczo — tylko do porównania)",
+    "decoderViewDescription": "To, co własny WireDecoder aplikacji wystawił jako linie logu, pokazane wyłącznie po to, żebyś mógł porównać je z surowym przechwytem powyżej. Potrafi po cichu pominąć odpowiedzi zawierające tylko hex, skleić dane bez terminatora z tym, co przyjdzie dalej, i poprzedzić zwykłe linie napisem „Received: ” — to nie jest dosłowny zapis.",
+    "decoderViewEmpty": "Brak zdekodowanych linii."
+  },
+  "export": "Eksportuj przechwyt (.txt)"
+}

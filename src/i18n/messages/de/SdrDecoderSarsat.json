@@ -1,0 +1,51 @@
+{
+  "hfNote": "Das sind echte Notfallsender, und das Cospas-Sarsat-System empfängt jeden Alarm bereits. Wenn einer den Rettungsdiensten unbekannt scheint, melde das der nationalen Rettungsleitstelle oder dem örtlichen Notruf. Diese App meldet, sendet oder leitet nichts weiter.",
+  "columns": {
+    "hexId": "Sender-ID",
+    "type": "Art",
+    "country": "Land",
+    "protocol": "Protokoll",
+    "lat": "Breite",
+    "lon": "Länge",
+    "freq": "Frequenz",
+    "count": "Empfangen",
+    "last": "Zuletzt (UTC)",
+    "flags": "Modus"
+  },
+  "types": {
+    "epirb": "EPIRB (Schiff)",
+    "elt": "ELT (Luftfahrzeug)",
+    "plb": "PLB (Person)",
+    "other": "Andere oder unbekannt"
+  },
+  "flags": {
+    "none": "Normal",
+    "test": "Test",
+    "selfTest": "Selbsttest"
+  },
+  "protocols": {
+    "user-orbitography": "Orbitographie (Nutzerprotokoll)",
+    "user-aviation": "Luftfahrt (Nutzerprotokoll)",
+    "user-maritime": "See (Nutzerprotokoll)",
+    "user-serial": "Seriennummer (Nutzerprotokoll)",
+    "user-national": "National (Nutzerprotokoll)",
+    "user-reserved": "Reserviert (Nutzerprotokoll)",
+    "user-radio-callsign": "Funkrufzeichen (Nutzerprotokoll)",
+    "user-test": "Test (Nutzerprotokoll)",
+    "loc-spare": "Reserve (Ortungsprotokoll)",
+    "loc-epirb-mmsi": "EPIRB mit MMSI (Ortungsprotokoll)",
+    "loc-elt-24bit": "ELT mit 24-Bit-Adresse (Ortungsprotokoll)",
+    "loc-elt-serial": "ELT mit Seriennummer (Ortungsprotokoll)",
+    "loc-elt-operator": "ELT mit Betreibercode (Ortungsprotokoll)",
+    "loc-epirb-serial": "EPIRB mit Seriennummer (Ortungsprotokoll)",
+    "loc-plb-serial": "PLB mit Seriennummer (Ortungsprotokoll)",
+    "loc-national-elt": "Nationaler ELT (Ortungsprotokoll)",
+    "loc-elt-dt": "ELT zur Verfolgung im Notfall (Ortungsprotokoll)",
+    "loc-national-epirb": "Nationaler EPIRB (Ortungsprotokoll)",
+    "loc-national-plb": "Nationaler PLB (Ortungsprotokoll)",
+    "loc-ship-security": "Schiffssicherung (Ortungsprotokoll)",
+    "loc-rls": "Rückmeldedienst (Ortungsprotokoll)",
+    "loc-test": "Test (Ortungsprotokoll)",
+    "loc-national-test": "Nationaler Test (Ortungsprotokoll)"
+  }
+}

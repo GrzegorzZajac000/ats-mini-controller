@@ -1,0 +1,208 @@
+@use 'type' as *;
+@use 'mixins' as *;
+@use 'popover' as *;
+
+// The card: the overline "Preset" 4 px above its button, like the mode
+// row's selects (VfoBar's LabelledSelect).
+.field {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  gap: var(--space-1);
+  max-width: 100%;
+  min-width: 0;
+}
+
+// The phone: "Preset · Custom" takes what the action
+// buttons leave on their row.
+.fieldSplit {
+  flex: 1 1 0;
+  min-width: 0;
+
+  .root,
+  .trigger {
+    min-width: 0;
+    width: 100%;
+  }
+}
+
+.overline {
+  @include type('overline');
+
+  color: var(--color-fg-muted);
+}
+
+.root {
+  display: inline-flex;
+  max-width: 100%;
+  position: relative;
+}
+
+// Select-like: the value left, the chevron at the end, the label size
+// (values no longer outsize labels). A long saved name ends in an
+// ellipsis inside the button; the list shows it whole.
+.trigger {
+  justify-content: space-between;
+  max-width: 100%;
+  min-width: 0;
+
+  > span {
+    justify-content: space-between;
+    min-width: 0;
+    width: 100%;
+  }
+
+  svg:last-child {
+    @include state-transition((transform));
+  }
+}
+
+.open.trigger svg:last-child {
+  transform: rotate(180deg);
+}
+
+.value {
+  @include type('label-default');
+
+  min-width: 0;
+  overflow: hidden;
+  text-align: start;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.panel {
+  @include popover-panel;
+
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  inline-size: max-content;
+  max-block-size: min(70dvh, 520px);
+  max-inline-size: min(360px, calc(100vw - 2 * var(--space-4)));
+  min-inline-size: min(280px, calc(100vw - 2 * var(--space-4)));
+  overflow-y: auto;
+  padding: var(--space-2);
+}
+
+.start {
+  inset-inline-start: 0;
+}
+
+.end {
+  inset-inline-end: 0;
+}
+
+.heading {
+  @include type('overline');
+
+  color: var(--color-fg-muted);
+  display: block;
+  padding: var(--space-2) var(--space-3) var(--space-1);
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  list-style: none;
+}
+
+// "Save…" and "Manage…", under a rule.
+.actions {
+  border-block-start: 1px solid var(--color-border-default);
+  margin-block-start: var(--space-1);
+  padding-block-start: var(--space-1);
+}
+
+.item {
+  @include state-transition;
+
+  align-items: center;
+  background: transparent;
+  border-radius: var(--radius-md);
+  color: var(--color-fg-default);
+  display: flex;
+  gap: var(--space-3);
+  min-height: var(--size-control);
+  padding: 6px var(--space-3);
+  text-align: start;
+  width: 100%;
+
+  &:hover {
+    background: var(--color-bg-subtle);
+  }
+
+  &:focus-visible {
+    @include focus-ring;
+  }
+
+  @media (pointer: coarse) {
+    min-height: var(--size-target);
+  }
+}
+
+.item[aria-current='true'] {
+  background: var(--color-bg-subtle);
+}
+
+// Unavailable but focusable (aria-disabled + its reason): drawn quieter.
+.item.unavailable,
+.item.unavailable:hover {
+  background: transparent;
+  color: var(--color-fg-subtle);
+  cursor: not-allowed;
+
+  .icon {
+    color: var(--color-fg-subtle);
+  }
+}
+
+.check {
+  display: inline-flex;
+  flex: none;
+  height: var(--size-icon);
+  width: var(--size-icon);
+}
+
+.icon {
+  color: var(--color-fg-muted);
+  flex: none;
+  height: var(--size-icon);
+  width: var(--size-icon);
+}
+
+.check .icon {
+  color: var(--color-fg-accent);
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.label {
+  @include type('label-default');
+
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+// "Save current settings as a preset…" and "Manage presets…" wrap.
+.wrap {
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+
+.description {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+}
+
+// The reason an item is unavailable (the design: under the label).
+.reason {
+  color: var(--color-fg-warning);
+}

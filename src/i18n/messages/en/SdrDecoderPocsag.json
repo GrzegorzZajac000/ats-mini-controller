@@ -1,0 +1,28 @@
+{
+  "settings": {
+    "baud": "Speed (bit/s)",
+    "baudValues": {
+      "auto": "Automatic"
+    },
+    "invert": "Polarity",
+    "invertValues": {
+      "auto": "Automatic",
+      "normal": "Normal",
+      "inverted": "Inverted"
+    },
+    "content": "Message type",
+    "contentValues": {
+      "auto": "Automatic",
+      "numeric": "Numeric",
+      "alpha": "Text"
+    }
+  },
+  "kinds": {
+    "numeric": "Numeric",
+    "alpha": "Text",
+    "tone": "Tone only"
+  },
+  "ric": "RIC {ric}",
+  "func": "Function {func}",
+  "truncated": "Message cut off"
+}

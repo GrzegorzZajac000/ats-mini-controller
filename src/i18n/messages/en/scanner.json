@@ -1,0 +1,7 @@
+{
+  "scanStopped": "Scan stopped — the radio stopped sending status frames (asleep, or remote logging turned off). Wake it / press T, then scan again.",
+  "noStatusFrames": "Scan finished but no device status frames arrived — enable remote logging (press T) so the scanner can read signal strength.",
+  "scanComplete": "Scan complete · {count} strong",
+  "nothingToScan": "Nothing to scan",
+  "noStations": "No stations to scan — pick a source with entries first"
+}

@@ -1,0 +1,62 @@
+@use 'type' as *;
+@use 'mixins' as *;
+
+.tile {
+  @include state-transition;
+
+  align-items: center;
+  background: var(--color-bg-subtle);
+  border-radius: var(--radius-lg);
+  color: var(--color-fg-default);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  justify-content: center;
+  min-height: 88px;
+  padding: var(--space-3) var(--space-2);
+}
+
+// Disabled, or unavailable but focusable (aria-disabled + its reason): the
+// Button primitive's disabled ink on the same fill.
+.tile:disabled,
+.tile.unavailable {
+  color: var(--color-fg-subtle);
+  cursor: not-allowed;
+}
+
+@media (hover: hover) {
+  .tile:hover:not(:disabled):not(.unavailable) {
+    background: var(--color-bg-subtle-hover);
+  }
+}
+
+.pressed {
+  background: var(--color-bg-accent-subtle);
+  color: var(--color-fg-accent);
+
+  .label {
+    font-weight: 600;
+  }
+}
+
+.icon {
+  height: var(--size-icon-lg);
+  width: var(--size-icon-lg);
+}
+
+.label {
+  @include type('label-small');
+
+  text-align: center;
+}
+
+// fg-subtle on bg-subtle: 4.79:1 dark, 5.37:1 light.
+.reason {
+  @include type('label-small');
+
+  text-align: center;
+}
+
+.reasonText {
+  @include visually-hidden;
+}

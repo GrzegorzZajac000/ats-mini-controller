@@ -1,0 +1,64 @@
+@use 'mixins' as *;
+
+.button {
+  @include state-transition;
+
+  align-items: center;
+  border: 0;
+  border-radius: var(--radius-md);
+  color: var(--color-fg-muted);
+  cursor: pointer;
+  display: inline-flex;
+  flex: none;
+  justify-content: center;
+}
+
+.md {
+  height: var(--size-control);
+  width: var(--size-control);
+
+  @media (pointer: coarse) {
+    height: var(--size-target);
+    width: var(--size-target);
+  }
+}
+
+.sm {
+  height: var(--size-control-sm);
+  width: var(--size-control-sm);
+}
+
+.lg {
+  height: var(--size-target);
+  width: var(--size-target);
+}
+
+.icon {
+  height: var(--size-icon);
+  width: var(--size-icon);
+}
+
+.ghost {
+  background-color: transparent;
+}
+
+.secondary {
+  background-color: var(--color-bg-subtle);
+  color: var(--color-fg-default);
+}
+
+.selected {
+  background-color: var(--color-bg-accent-subtle);
+  color: var(--color-fg-accent);
+}
+
+@media (hover: hover) {
+  .ghost:hover:not(:disabled, [aria-disabled='true']) { background-color: var(--color-bg-subtle); color: var(--color-fg-default); }
+  .secondary:hover:not(:disabled, [aria-disabled='true']) { background-color: var(--color-bg-subtle-hover); }
+}
+
+.button:disabled,
+.button[aria-disabled='true'] {
+  color: var(--color-fg-subtle);
+  cursor: not-allowed;
+}

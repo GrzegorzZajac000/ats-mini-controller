@@ -1,0 +1,20 @@
+{
+  "title": "Invia una segnalazione",
+  "intro": "Non viene inviato nulla finché non premi “Invia segnalazione”. Qui sotto vedi esattamente cosa verrebbe inviato.",
+  "descriptionLabel": "Cosa è andato storto? (facoltativo)",
+  "descriptionHint": "Non inserire dati personali come nome, e-mail o indirizzo. Massimo {max} caratteri.",
+  "includeLog": "Includi il log della connessione",
+  "includeLogDescription": "Fino a {count} delle ultime righe del log, come le vedi nell’app. Il testo del ricevitore resta; i link di condivisione e le password vengono rimossi.",
+  "previewTitle": "Cosa verrà inviato",
+  "previewLabel": "Contenuto della segnalazione",
+  "contact": "La segnalazione non contiene dati di contatto, quindi non possiamo risponderti. Vuoi una risposta? Scrivi a <link>contact@atsminiradio.com</link>.",
+  "send": "Invia segnalazione",
+  "cancel": "Annulla",
+  "done": "Fatto",
+  "statusSending": "Invio della segnalazione…",
+  "statusSent": "Segnalazione inviata. Grazie.",
+  "statusFailed": "Impossibile inviare la segnalazione. Il tuo testo è ancora qui: riprova oppure scrivi a contact@atsminiradio.com.",
+  "action": "Invia una segnalazione",
+  "footerLink": "Segnala un problema",
+  "toolsDescription": "Invia una segnalazione con il log della connessione"
+}

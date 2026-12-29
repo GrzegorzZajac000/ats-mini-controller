@@ -1,0 +1,23 @@
+{
+  "heading": "Funkzubehör, das wir empfehlen",
+  "intro": "Handverlesene Kaufberatungen für den ATS Mini — die Dinge, mit denen das Radio mehr hört und länger hält.",
+  "items": {
+    "antennas": {
+      "title": "Antennen",
+      "blurb": "Teleskope, Drähte, Loops und Aktivantennen, die die Serienantenne übertreffen."
+    },
+    "adapters": {
+      "title": "Adapter und Steckverbinder",
+      "blurb": "Die SMA-Stecker-Regel, die RP-SMA-Falle und welcher Adapter wozu dient."
+    },
+    "accessories": {
+      "title": "Zubehör und Werkzeuge",
+      "blurb": "Ein Ständer, eine Antennenhalterung, das richtige Kabel und gute Ohrhörer."
+    },
+    "radio": {
+      "title": "Der Empfänger selbst",
+      "blurb": "V3, V3S oder V4 — welche ATS-Mini-Revision kaufen und worauf achten."
+    }
+  },
+  "browseAll": "Gesamtes Zubehör ansehen →"
+}

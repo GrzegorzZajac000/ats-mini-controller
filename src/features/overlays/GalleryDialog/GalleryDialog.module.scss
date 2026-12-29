@@ -1,0 +1,51 @@
+@use 'type' as *;
+@use 'breakpoints' as *;
+
+// Four 182 px tiles to a row at 800 px, 8 px apart.
+.grid {
+  display: grid;
+  gap: var(--space-2);
+  grid-template-columns: repeat(auto-fill, minmax(168px, 1fr));
+  list-style: none;
+}
+
+.tile {
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: var(--space-1);
+}
+
+.image {
+  aspect-ratio: 320 / 170;
+  background: var(--color-bg-lcd);
+  border-radius: 6px;
+  display: block;
+  height: auto;
+  image-rendering: pixelated;
+  width: 100%;
+}
+
+.meta {
+  align-items: center;
+  display: flex;
+  gap: 2px;
+  padding-left: 6px;
+}
+
+.time {
+  @include type('mono-small');
+
+  color: var(--color-fg-muted);
+  flex: 1 1 auto;
+}
+
+.kept {
+  @include type('body-small');
+
+  color: var(--color-fg-subtle);
+  flex: 1 1 240px;
+}

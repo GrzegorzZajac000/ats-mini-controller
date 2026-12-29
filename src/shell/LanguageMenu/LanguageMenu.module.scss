@@ -1,0 +1,60 @@
+@use 'type' as *;
+@use 'mixins' as *;
+@use 'popover' as *;
+
+.root {
+  position: relative;
+}
+
+.panel {
+  @include popover-panel;
+
+  min-width: 200px;
+  padding: var(--space-2);
+}
+
+.end { right: 0; }
+.start { left: 0; }
+
+.above {
+  bottom: calc(100% + var(--space-2));
+  top: auto;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  list-style: none;
+}
+
+.option {
+  @include type('label-default');
+  @include state-transition;
+
+  align-items: center;
+  border-radius: var(--radius-md);
+  color: var(--color-fg-default);
+  display: flex;
+  gap: var(--space-2);
+  min-height: var(--size-control);
+  padding: 0 var(--space-3);
+
+  &:hover {
+    background: var(--color-bg-subtle);
+  }
+}
+
+.current {
+  @include type('label-strong');
+
+  color: var(--color-fg-accent);
+}
+
+.name {
+  flex: 1 1 auto;
+}
+
+.check {
+  height: var(--size-icon);
+  width: var(--size-icon);
+}

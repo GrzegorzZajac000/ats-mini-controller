@@ -1,0 +1,62 @@
+@use 'type' as *;
+@use 'mixins' as *;
+
+// The header's search field: 240 × 36, sunken, border/strong, radius md.
+.field {
+  @include state-transition((border-color));
+
+  align-items: center;
+  background: var(--color-bg-sunken);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+  color: var(--color-fg-subtle);
+  display: inline-flex;
+  gap: var(--space-2);
+  height: 36px;
+  padding: 0 var(--space-2) 0 10px;
+  text-align: left;
+  width: 252px;
+
+  // Narrower desktops: the header's items must all fit (see AppHeader).
+  @media (max-width: 1599.98px) {
+    width: 200px;
+  }
+}
+
+@media (hover: hover) {
+  .field:hover {
+    border-color: var(--color-fg-muted);
+  }
+}
+
+.icon {
+  flex: none;
+  height: 16px;
+  width: 16px;
+}
+
+.placeholder {
+  @include type('body-small');
+
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+// Key cap per platform: ⌘K until the pre-paint script says otherwise (the
+// server cannot know), Ctrl K on <html data-platform="other">.
+.capOther {
+  display: none;
+}
+
+:global(html[data-platform='other']) {
+  .capApple {
+    display: none;
+  }
+
+  .capOther {
+    display: inline;
+  }
+}

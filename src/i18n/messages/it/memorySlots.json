@@ -1,0 +1,42 @@
+{
+  "refreshed": "Slot di memoria aggiornati dal dispositivo",
+  "saveStation": {
+    "defaultName": "Stazione",
+    "noFrequency": "La stazione non ha una frequenza valida.",
+    "outsideBand": "{name} è fuori da qualsiasi banda supportata.",
+    "allSlotsFull": "Tutti i {count} {count, plural, one {slot di memoria è occupato} other {slot di memoria sono occupati}}."
+  },
+  "validation": {
+    "invalidNumber": "La frequenza deve essere un numero valido maggiore di 0",
+    "mustBePositive": "La frequenza deve essere maggiore di 0 Hz",
+    "unknownBand": "Banda sconosciuta: {band}",
+    "outOfRange": "La frequenza {freq} MHz è fuori intervallo per {band}. Intervallo consentito: {min} - {max} MHz",
+    "modeIncompatible": "Il modo {mode} non è compatibile con la banda {band}. Modi consentiti: {modes}",
+    "nameTooLong": "Il nome è troppo lungo: al massimo {max} caratteri.",
+    "nameNotAscii": "Usa solo lettere senza accenti, cifre, spazi e punteggiatura semplice."
+  },
+  "verify": {
+    "mismatch": "Verifica: {verified}/{total} slot confermati. Slot {slots} non verificati.",
+    "allConfirmed": "Verifica: tutti i {count} slot confermati sul dispositivo."
+  },
+  "load": {
+    "invalidFormat": "Errore: formato JSON non valido - previsto un array",
+    "appended": "Caricati e aggiunti {count} slot di memoria",
+    "loaded": "Caricati {count} slot di memoria",
+    "fileError": "Errore nel caricamento del file: {message}",
+    "readError": "Errore nella lettura del file"
+  },
+  "upload": {
+    "notConnected": "Errore: non connesso al dispositivo",
+    "notConnectedReason": "Non connesso al dispositivo",
+    "nothingToUpload": "Nessuno slot di memoria da inviare",
+    "startingUpdateOnly": "Avvio invio ({updateCount} da aggiornare)...",
+    "startingClearOnly": "Avvio invio ({clearCount} da cancellare)...",
+    "startingBoth": "Avvio invio ({updateCount} da aggiornare, {clearCount} da cancellare)...",
+    "slotError": "Slot {slotIndex}: {message}",
+    "errorUploading": "Errore nell’invio dello slot {slotIndex}: {message}",
+    "progress": "Avanzamento: {current}/{total} comandi inviati...",
+    "complete": "{updatedCount, plural, one {Invio completato: # slot aggiornato} other {Invio completato: # slot aggiornati}}{clearedCount, plural, =0 {} one {, # slot cancellato} other {, # slot cancellati}}{ackedCount, plural, =0 {} other { (# ACK)}}{errorCount, plural, =0 {} one {, # errore} other {, # errori}}",
+    "fatalError": "Errore fatale: {message}"
+  }
+}

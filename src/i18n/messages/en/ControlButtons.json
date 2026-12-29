@@ -1,0 +1,122 @@
+{
+  "heading": "Controls",
+  "shareConfig": "Share this config",
+  "shareConfigTitle": "Copy a shareable link to this configuration",
+  "navigation": {
+    "heading": "Navigation",
+    "left": "Left",
+    "leftTitle": "Left Arrow",
+    "ok": "OK",
+    "okTitle": "Enter",
+    "right": "Right",
+    "rightTitle": "Right Arrow"
+  },
+  "volume": {
+    "heading": "Volume",
+    "headingWithValue": "Volume - {volume} / {max}",
+    "mute": "Mute",
+    "unmute": "Unmute",
+    "downTitle": "Arrow Down",
+    "upTitle": "Arrow Up",
+    "sliderTitle": "Volume"
+  },
+  "band": {
+    "heading": "Band",
+    "previousTitle": "N key",
+    "nextTitle": "B key",
+    "none": "--"
+  },
+  "mode": {
+    "heading": "Mode",
+    "previousTitle": "V key",
+    "nextTitle": "M key"
+  },
+  "step": {
+    "heading": "Step",
+    "previousTitle": "A key",
+    "nextTitle": "S key"
+  },
+  "bandwidth": {
+    "heading": "Bandwidth",
+    "headingWithValue": "Bandwidth - {value}",
+    "previousTitle": "Previous bandwidth (Q key)",
+    "previous": "Prev",
+    "nextTitle": "Next bandwidth (W key)",
+    "next": "Next"
+  },
+  "agc": {
+    "heading": "AGC / Att",
+    "headingWithValue": "AGC / Att - {value}",
+    "headingTitle": "Automatic gain control / Attenuator",
+    "downTitle": "F key",
+    "down": "Down",
+    "upTitle": "G key",
+    "up": "Up"
+  },
+  "backlight": {
+    "heading": "Backlight",
+    "downTitle": "K key",
+    "down": "Down",
+    "upTitle": "L key",
+    "up": "Up"
+  },
+  "calibration": {
+    "heading": "Calibration",
+    "headingWithValue": "Calibration - {value}",
+    "downTitle": "U key",
+    "down": "Down",
+    "upTitle": "I key",
+    "up": "Up"
+  },
+  "sleep": {
+    "heading": "Sleep",
+    "onTitle": "Sleep on (O key)",
+    "on": "On",
+    "offTitle": "Sleep off (P key)",
+    "off": "Off"
+  },
+  "tools": {
+    "heading": "Tools",
+    "screenshotTitle": "C key",
+    "screenshot": "Screenshot"
+  },
+  "theme": {
+    "heading": "Theme",
+    "editorTitle": "Open theme editor",
+    "editor": "Editor"
+  },
+  "extraControls": {
+    "heading": "Extra controls",
+    "seekUp": "Seek up",
+    "seekDown": "Seek down",
+    "etm": "ETM scan",
+    "bfo": "BFO adjust",
+    "autoMuteUp": "Auto-mute up",
+    "autoMuteDown": "Auto-mute down",
+    "batteryToggle": "Battery display",
+    "showMemorySlots": "Show memory slots",
+    "showStationList": "Show station list",
+    "outputToggle": "Toggle data output",
+    "terminalResult": "{controls}: the radio answers with raw text in the Terminal panel below, which starts closed — open it to read the reply. The station list is shown exactly as it arrives; nothing decodes it. The app does know how to read the rows of the memory dump, but this firmware has no memory panel, so that reply stays text as well."
+  },
+  "paced": {
+    "note": "This firmware accepts about one command every {seconds} s.",
+    "countdown": "Next command in {seconds} s…",
+    "waiting": "Command queued. The next one can go out in about {seconds} s.",
+    "ready": "Ready for the next command.",
+    "queueFull": "Two commands are already waiting — wait for them to go out before sending another.",
+    "burstRefused": "That change needs {count} commands and this firmware accepts about one every {seconds} s — too slow to run. Use the radio’s own controls instead."
+  },
+  "unverified": {
+    "note": "Some controls are hidden: this firmware build has not been verified to accept them.",
+    "docsLink": "{firmware} documentation"
+  },
+  "outputState": {
+    "on": "Output: on",
+    "off": "Output: off",
+    "unknown": "Output: unknown"
+  },
+  "omittedSections": {
+    "memory": "No memory panel on this firmware. The app can read and decode the radio's memory dump, but it has no proven way to write a slot, and this panel is the editing surface — so it is left out rather than shown read-only. The radio's own memories still work from its buttons."
+  }
+}

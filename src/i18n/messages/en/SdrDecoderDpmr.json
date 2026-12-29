@@ -1,0 +1,71 @@
+{
+  "hfNote": "Reads who calls whom and the control messages of a dPMR channel — never the voice or message content. Appended data and manufacturer content are never read. Listens to one 6.25 kHz channel.",
+  "columns": {
+    "kind": "Type",
+    "src": "From (ID)",
+    "dst": "To (ID)",
+    "group": "Call",
+    "lastAtMs": "Last heard (UTC)",
+    "count": "Messages"
+  },
+  "kinds": {
+    "call": "Call",
+    "control": "Control message",
+    "status": "Status",
+    "data": "Data",
+    "end": "End of transmission",
+    "beacon": "Beacon"
+  },
+  "callTypes": {
+    "group": "Group",
+    "individual": "Individual"
+  },
+  "yesNo": {
+    "yes": "Yes",
+    "no": "No"
+  },
+  "rows": {
+    "callGroup": "Group call {dst} from {src}",
+    "callIndividual": "Call to {dst} from {src}",
+    "stoppedContent": "Manufacturer content: not read past the header",
+    "counted": "{count, plural, one {# message is counted, not shown.} other {# messages are counted, not shown.}}",
+    "ended": "End of transmission ({seconds, number} s)",
+    "timedOut": "Call timed out (no frames for 1 s)",
+    "fromTo": "{src} → {dst}",
+    "mtUnknown": "Message type {mt}",
+    "modeUnknown": "Mode {mode}",
+    "ackNack": "ACK/NACK, type {type}, reason {reason}",
+    "dataHeader": "Data header",
+    "appendedData": "Appended data (content not read)",
+    "packetHeader": "Packet-data header",
+    "beacon": "Beacon",
+    "endStatus": "End (status {status})",
+    "endPlain": "End of transmission",
+    "mt": {
+      "0": "Communications start",
+      "1": "Connection request",
+      "2": "Disconnect request",
+      "3": "ACK/NACK",
+      "4": "Maintenance / system request",
+      "5": "System request ACK",
+      "6": "System delivery",
+      "7": "Status polling response",
+      "8": "Status polling request",
+      "9": "BS command",
+      "10": "BS access",
+      "11": "Broadcast",
+      "12": "Random access",
+      "14": "UDT header",
+      "15": "UDT appended data"
+    },
+    "mode": {
+      "0": "voice",
+      "1": "voice and slow data",
+      "2": "Type 1 data",
+      "3": "Type 2 data",
+      "4": "Type 3 packet data",
+      "5": "voice with attached data",
+      "6": "service"
+    }
+  }
+}

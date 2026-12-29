@@ -1,0 +1,3 @@
+{
+  "hfNote": "Serve un VFO in NFM su un canale da 25 kHz. I pacchetti a 1200 baud qui non vengono decodificati; per quelli c'è il decodificatore APRS."
+}

@@ -1,0 +1,150 @@
+{
+  "view": {
+    "label": "Widok skanera",
+    "scan": "Skanowanie",
+    "activity": "Aktywność"
+  },
+  "source": {
+    "label": "Skanuj",
+    "range": "Zakres",
+    "bookmarks": "Zakładki",
+    "list": "Lista"
+  },
+  "range": {
+    "from": "Od",
+    "to": "Do",
+    "unit": "MHz",
+    "invalid": "To nie jest częstotliwość: wpisz MHz, np. 144 albo 144,0125.",
+    "outOfRange": "Poza zakresem: odbiornik stroi do {max} MHz."
+  },
+  "step": "Krok",
+  "dwell": "Postój",
+  "dwellMs": "{ms} ms",
+  "resumeAfter": "Wznów po",
+  "resumeS": "{s} s ciszy",
+  "threshold": {
+    "label": "Próg",
+    "squelch": "Squelch · {db}",
+    "squelchOff": "Squelch (wyłączony na VFO {id})",
+    "squelchSnr": "Squelch (SNR na VFO {id}, używany Auto)",
+    "auto": "Auto · szum + 10 dB",
+    "manual": "Ręczny",
+    "level": "Poziom, dBFS",
+    "noteSquelchOff": "VFO {id} ma wyłączony squelch: skanowanie używa progu Auto.",
+    "noteSquelchSnr": "VFO {id} otwiera squelch według SNR: skanowanie używa progu Auto.",
+    "levelBad": "Poziom to liczba od −120 do 0 dBFS."
+  },
+  "onSignal": {
+    "label": "Przy sygnale",
+    "listen": "Zatrzymaj i słuchaj",
+    "stay": "Zatrzymaj, aż pominę",
+    "log": "Zapisz i skanuj dalej"
+  },
+  "bookmarks": {
+    "group": "Grupa",
+    "all": "Wszystkie grupy",
+    "gone": "{group} (brak zakładek)",
+    "goneHint": "W grupie „{group}” nie ma już zakładek: wybierz inną grupę albo „Wszystkie grupy”.",
+    "count": "{count, plural, one {# zakładka} few {# zakładki} many {# zakładek} other {# zakładki}} do skanowania",
+    "none": "Żadna zakładka tutaj nie jest oznaczona do skanowania: włącz „Uwzględniaj w skanowaniu zakładek” w jej edytorze."
+  },
+  "list": {
+    "label": "Częstotliwości",
+    "hint": "Jedna w wierszu: 145,5M, 7074k, 162,4/12,5k.",
+    "count": "{count, plural, one {# częstotliwość} few {# częstotliwości} many {# częstotliwości} other {# częstotliwości}}",
+    "bad": "Wiersz {line} nie jest częstotliwością.",
+    "untunable": "Wiersz {line}: {freq} MHz jest poza zakresem odbiornika (do {max} MHz).",
+    "badWidth": "Wiersz {line}: szerokość to od 50 Hz do 500 kHz.",
+    "tooMany": "{count, plural, one {# wiersz} few {# wiersze} many {# wierszy} other {# wiersza}} to więcej niż {max, number}."
+  },
+  "plan": {
+    "fits": "Kanały: {count} · w przechwytywanym paśmie",
+    "hops": "Kanały: {count} · okna: {windows}. Odbiornik się przestraja, inne VFO milkną, a widmo staje do trafienia.",
+    "tooMany": "{count, plural, one {# kanał} few {# kanały} many {# kanałów} other {# kanału}} to więcej niż {max, number}: zawęź zakres albo weź większy krok.",
+    "stepTooFine": "Krok jest za drobny przy tej częstotliwości próbkowania: użyj {rate}.",
+    "stepTooFineWider": "Krok jest za drobny przy tej częstotliwości próbkowania: weź szerszy krok.",
+    "invalid": "„Od” musi być poniżej „Do”.",
+    "locked": "Zatrzymaj skanowanie, by zmienić, co skanuje.",
+    "recentre": "Kanały: {count} · jedno okno: przy starcie przechwytywane pasmo się tam przesunie.",
+    "fileFits": "Kanały: {count} · skanowanie nie wychodzi poza pasmo nagrania ({from}–{to} MHz)",
+    "outsideRecording": "Trzymaj skanowanie w paśmie nagrania: {from}–{to} MHz."
+  },
+  "start": "Zacznij skanować",
+  "pause": "Wstrzymaj",
+  "resume": "Wznów",
+  "stop": "Zatrzymaj",
+  "needsStick": "Najpierw podłącz odbiornik",
+  "status": {
+    "sweep": "Przebieg {sweep} · kanały: {channels} · {secs, number} s na przebieg",
+    "watching": "Obserwuję kanały: {channels}",
+    "holding": "Słucham {freq} · {db} dBFS",
+    "resumesIn": "wznowienie za {s} s",
+    "paused": "Wstrzymane na {freq}",
+    "holdOnly": "„Pomiń” i „Wyklucz” działają, gdy skaner zatrzyma się na kanale."
+  },
+  "progress": "Postęp przebiegu",
+  "skip": "Pomiń",
+  "lockOut": "Wyklucz",
+  "announce": {
+    "start": "Skanuję {from}–{to} MHz, kanały: {count}.",
+    "hold": "Słucham {freq} MHz.",
+    "resume": "Skanuję dalej.",
+    "paused": "Skanowanie wstrzymane.",
+    "stopped": "Skanowanie zatrzymane."
+  },
+  "stopped": {
+    "tuned": "Skanowanie zatrzymane: przestroiłeś VFO {id}.",
+    "recentred": "Skanowanie zatrzymane: przechwytywane pasmo się przesunęło.",
+    "scene": "Skanowanie zatrzymane: scena przejęła odbiornik.",
+    "rate": "Skanowanie zatrzymane: zmieniła się częstotliwość próbkowania albo wejście odbiornika.",
+    "removed": "Skanowanie zatrzymane: usunięto VFO {id}.",
+    "schedule": "Skanowanie zatrzymane na rzecz zaplanowanego nagrania.",
+    "busy": "Skanowanie zatrzymane: odbiornik jest zajęty pomiarem albo testem.",
+    "playback": "Skanowanie zatrzymane: odtwarzany jest plik IQ.",
+    "disconnected": "Skanowanie zatrzymane: odbiornik został zamknięty.",
+    "tuneFailed": "Skanowanie zatrzymane: odbiornik odrzucił {freq} MHz.",
+    "profile": "Skanowanie zatrzymane: wczytano ustawienia innego odbiornika.",
+    "other": "Skanowanie zatrzymane."
+  },
+  "startError": {
+    "notRunning": "Najpierw podłącz odbiornik.",
+    "busy": "Odbiornik jest zajęty (pomiar, test, scena albo łączenie). Spróbuj za chwilę.",
+    "empty": "Nie ma czego skanować: zakres, grupa albo lista jest pusta.",
+    "invalid": "To skanowanie jest nieprawidłowe: sprawdź „Od”, „Do” i krok.",
+    "tooMany": "{count, plural, one {# kanał} few {# kanały} many {# kanałów} other {# kanału}} to więcej niż {max, number}: zawęź zakres albo weź większy krok.",
+    "recordingIq": "Trwa nagrywanie IQ, a to skanowanie przesunęłoby jego środek.",
+    "noSquelch": "VFO {id} ma wyłączony squelch: włącz go albo wybierz inny próg.",
+    "stepTooFine": "Krok jest za drobny przy tej częstotliwości próbkowania: użyj {rate}.",
+    "stepTooFineWider": "Krok jest za drobny przy tej częstotliwości próbkowania: weź szerszy krok.",
+    "untunable": "Odbiornik nie dostroi się do {freq} MHz przy obecnym wejściu: sprawdź ustawienie KF w sekcji Źródło albo zacznij zakres wyżej.",
+    "notAnswering": "Odbiornik przestał odpowiadać. Odłącz go i połącz ponownie.",
+    "other": "Skanowanie nie ruszyło.",
+    "outsideRecording": "To skanowanie wychodzi poza nagranie: trzymaj je w paśmie {from}–{to} MHz.",
+    "speed": "Najpierw ustaw prędkość odtwarzania na 1×: skanowanie potrzebuje prawdziwego czasu."
+  },
+  "hits": {
+    "title": "Trafienia",
+    "list": "Trafienia",
+    "keys": "↑ i ↓ przechodzą między trafieniami, Home i End do pierwszego i ostatniego; Enter zapisuje.",
+    "export": "Eksportuj trafienia do CSV",
+    "save": "Zapisz {freq} jako zakładkę",
+    "empty": "Na razie brak trafień."
+  },
+  "lockouts": {
+    "title": "{count, plural, one {Wykluczone · # częstotliwość} few {Wykluczone · # częstotliwości} many {Wykluczone · # częstotliwości} other {Wykluczone · # częstotliwości}}",
+    "unlock": "Przywróć {freq}",
+    "clear": "Przywróć wszystkie"
+  },
+  "activity": {
+    "label": "Najruchliwsze częstotliwości",
+    "intro": "Najruchliwsze częstotliwości od {time} UTC, według czasu ponad progiem skanera.",
+    "empty": "Zacznij skanowanie, by zbierać aktywność.",
+    "row": "{open} otwarte · {count, plural, one {# nadawanie} few {# nadawania} many {# nadawań} other {# nadawania}}",
+    "watched": "z {watched} obserwacji",
+    "live": "Na żywo",
+    "reset": "Wyzeruj statystyki",
+    "resetDone": "Statystyki wyzerowane."
+  },
+  "holdHint": "Żeby zostać na tej stacji, naciśnij „Wstrzymaj”. „Zatrzymaj” przywraca VFO {id} tam, skąd skanowanie ruszyło.",
+  "stopHint": "„Zatrzymaj” przywraca VFO {id} tam, skąd skanowanie ruszyło."
+}

@@ -1,0 +1,116 @@
+@use 'type' as *;
+@use 'mixins' as *;
+@use 'breakpoints' as *;
+
+// Mobile only.
+.spacer,
+.bar {
+  @include tablet-up {
+    display: none;
+  }
+}
+
+// Keeps the end of the page clear of the fixed bar (and of the radio dock's
+// mini bar above it, <html data-radio-dock="bar">).
+.spacer {
+  height: calc(68px + env(safe-area-inset-bottom));
+
+  :global(html[data-radio-dock='bar']) & {
+    height: calc(68px + var(--radio-dock-bar-height, 64px) + env(safe-area-inset-bottom));
+  }
+}
+
+// Surface, hairline top, 6 px padding, 4 px gap, safe-area below.
+.bar {
+  background: var(--color-bg-surface);
+  border-top: 1px solid var(--color-border-default);
+  bottom: 0;
+  left: 0;
+  padding: 6px 6px calc(6px + env(safe-area-inset-bottom));
+  position: fixed;
+  right: 0;
+  z-index: 50;
+}
+
+.items {
+  display: flex;
+  gap: var(--space-1);
+  list-style: none;
+}
+
+// Equal tiles while every label fits; a tile never narrower than its label,
+// so where one would not fit (at 320 px: DE "Abstimmen" 64 px, "Lesezeichen"
+// 70, EN "Bookmarks" 64, in 58 px tiles) it takes what it needs and the short
+// ones give way (WCAG 1.4.10, measured 2026-10-15). The labels of either set
+// add up to at most 270 px with the bar's gaps and padding, under 320.
+.item {
+  flex: 1 1 0;
+  min-width: min-content;
+}
+
+// BottomBarItem: 56 px, 8/4 padding, radius 12, icon over label.
+.link {
+  @include state-transition;
+
+  align-items: center;
+  background: transparent;
+  border-radius: 12px;
+  color: var(--color-fg-muted);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  height: 56px;
+  justify-content: center;
+  // No side padding: every pixel of the tile goes to its label (the longest
+  // ones are under .item).
+  padding: var(--space-2) 0;
+  width: 100%;
+
+  &:focus-visible {
+    @include focus-ring(-2px);
+  }
+}
+
+// No radio yet (see BottomBar.js). The idle items are already fg/muted, and
+// fg/subtle is barely darker (light theme #5C6661 vs #4B5550), so the colour
+// alone would not read as unavailable: half opacity, as the redesign's other
+// disabled controls (Cockpit, PiP). Disabled controls are exempt from the
+// contrast minimums (1.4.3, 1.4.11).
+.disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.icon {
+  height: var(--size-icon-lg);
+  width: var(--size-icon-lg);
+}
+
+.label {
+  @include type('label-small');
+
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+// Active: filled tile + SemiBold accent label. The
+// Motion page: opacity/scale .96 → 1, fast, standard; reduced motion swaps.
+.active {
+  background: var(--color-bg-accent-subtle);
+  color: var(--color-fg-accent);
+
+  .label {
+    @include type('label-small-strong');
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    animation: tile-in var(--dur-fast) var(--ease-standard);
+  }
+}
+
+@keyframes tile-in {
+  from { opacity: 0.6; transform: scale(0.96); }
+  to { opacity: 1; transform: none; }
+}

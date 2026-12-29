@@ -1,0 +1,12 @@
+{
+  "columns": {
+    "time": "Okno (UTC)",
+    "snr": "SNR (dB)",
+    "dt": "Δt (s)",
+    "freq": "Częstotliwość",
+    "drift": "Dryft (Hz)",
+    "call": "Znak wywoławczy",
+    "grid": "Lokator",
+    "dBm": "Moc (dBm)"
+  }
+}

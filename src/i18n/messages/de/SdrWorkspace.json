@@ -1,0 +1,103 @@
+{
+  "rail": {
+    "title": "Empfänger",
+    "toggle": "Einstellungen",
+    "overlayLabel": "Empfängereinstellungen",
+    "sheetTitle": "Empfänger­einstellungen",
+    "short": {
+      "source": "Quelle",
+      "radio": "Radio",
+      "audio": "Audio",
+      "display": "Anzeige",
+      "recording": "Rec"
+    }
+  },
+  "section": {
+    "source": "Quelle",
+    "radio": "Radio",
+    "audio": "Audio",
+    "display": "Anzeige",
+    "recording": "Aufnahme"
+  },
+  "tip": {
+    "about": "Info zu {label}"
+  },
+  "summary": {
+    "source": "{rate} · {gain}",
+    "gainAuto": "Auto-Verstärkung",
+    "gainDb": "{gain} dB",
+    "hf": {
+      "upconverter": "KW-Upconverter",
+      "direct": "KW-Direktsampling"
+    },
+    "radio": "{mode} · {bw}",
+    "radioSquelch": "{mode} · Rauschsperre {thr}",
+    "display": "FFT {n} · {map}",
+    "radioAgc": "{mode} · {agc}",
+    "agc": {
+      "off": "AGC aus",
+      "slow": "AGC langsam",
+      "medium": "AGC mittel",
+      "fast": "AGC schnell",
+      "custom": "eigene AGC"
+    },
+    "audio": "Lautstärke {v} % · {filter}",
+    "audioOut": "Lautstärke {v} % · {out}",
+    "filter": {
+      "voice": "Stimme",
+      "narrow": "Schmal",
+      "broadcast": "Rundfunk",
+      "notch50": "Notch 50 Hz",
+      "notch60": "Notch 60 Hz",
+      "none": "kein Filter"
+    },
+    "recIdle": "Aus · {format}",
+    "recOn": "REC {time} · {format}",
+    "recOnName": "An · {format}",
+    "recSaving": "Wird gespeichert… · {format}",
+    "snr": "{v} dB SNR"
+  },
+  "output": {
+    "label": "Ausgabe",
+    "signals": "Signale im Bild",
+    "rds": "RDS",
+    "history": "Signalverlauf",
+    "recordings": "Aufnahmen",
+    "show": "Ausgabe einblenden",
+    "hide": "Ausgabe ausblenden"
+  },
+  "panel": {
+    "label": "Lesezeichen, Sender und Scanner",
+    "toggle": "Seitenleiste",
+    "bookmarks": "Lesezeichen",
+    "stations": "Sender",
+    "scanner": "Scanner",
+    "search": "Lesezeichen suchen",
+    "importExport": "Importieren, exportieren",
+    "filter": "Lesezeichen filtern",
+    "filterAll": "Alle",
+    "filterInView": "Im Bild",
+    "filterScenes": "Szenen",
+    "footer": "In diesem Browser gespeichert. Zum Sichern exportieren.",
+    "short": {
+      "bookmarks": "Merkliste",
+      "stations": "Sender",
+      "scanner": "Scan"
+    }
+  },
+  "more": {
+    "title": "Radio-Werkzeuge",
+    "survey": "Bandübersicht",
+    "recordings": "Aufnahmen",
+    "stations": "Sender",
+    "logbook": "Logbuch"
+  },
+  "tone": {
+    "ctcss": "CTCSS {value}",
+    "dcs": "DCS {value}",
+    "use": "Als Rauschsperren-Ton verwenden",
+    "isSet": "Rauschsperren-Ton gesetzt",
+    "heard": "VFO {id}: {tone}",
+    "setSay": "Rauschsperren-Ton von VFO {id} auf {value} Hz gesetzt."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "hfNote": "Nie do nawigacji. Radial jest magnetyczny i mierzony od stacji; namiar jest rzeczywisty, ze stacji do twojego lokatora.",
+  "caption": "Nie do nawigacji. Radial: magnetyczny, tak jak nadaje stacja. Namiar: rzeczywisty, ze stacji do twojego lokatora.",
+  "columns": {
+    "ident": "Identyfikator",
+    "kind": "Rodzaj",
+    "radialDeg": "Radial (magnetyczny)",
+    "quality": "Jakość (%)",
+    "name": "Stacja",
+    "bearingTrueDeg": "Namiar do ciebie (rzeczywisty)",
+    "km": "Odległość"
+  },
+  "kinds": {
+    "vor": "VOR",
+    "localizer": "Localizer ILS"
+  },
+  "needLocator": "Ustaw lokator, aby zobaczyć nazwę stacji i odległość. Bez niego widać tylko identyfikator."
+}

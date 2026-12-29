@@ -1,0 +1,13 @@
+{
+  "errors": {
+    "indexedDbUnavailable": "IndexedDB unavailable",
+    "openFailed": "Failed to open IndexedDB",
+    "upgradeBlocked": "EiBi database upgrade blocked — close other tabs with this app open and reload.",
+    "transactionFailed": "Transaction failed",
+    "transactionAborted": "Transaction aborted",
+    "proxyError": "Proxy returned {status}",
+    "networkError": "Network error",
+    "noRecordsParsed": "No records parsed from EiBi data",
+    "refreshFailed": "Refresh failed"
+  }
+}

@@ -1,0 +1,175 @@
+@use 'type' as *;
+@use 'breakpoints' as *;
+
+// The digit strip (as drawn: large tabular numerals, the active digit
+// inverted). Digits are spans (one tab stop on the spinbutton itself).
+// The design's display size (44/52 mono) at every width, scaled down by the
+// VFO bar's inline size (the bar is the query container) so the ten digits,
+// the two dots and what shares their line fit on one line, down to a
+// 320 px phone. Twelve mono characters at -0.02em tracking are 6.96 em
+// (12ch − 0.24em); the bar says how much of its line is not digits
+// (--sdr-freq-reserve: "MHz" and its (i) beside the field on the phone,
+// the unit column beside it on the card). 390 px gives ~40 px, 320 px
+// ~29 px; 24 px is the floor. The box is exactly the twelve characters
+// wide whatever it shows, so neither a value nor a typed entry moves "MHz".
+.spin {
+  @include type('display-frequency-xl');
+
+  cursor: ns-resize;
+  font-size: clamp(24px, calc((100cqi - var(--sdr-freq-reserve, 5.5rem)) / 6.96), var(--sdr-freq-max, 44px));
+  font-variant-numeric: tabular-nums;
+  line-height: 1.18;
+  user-select: none;
+  white-space: nowrap;
+  width: calc(12ch - 0.24em);
+}
+
+.spin:focus-visible {
+  border-radius: var(--radius-sm);
+  outline: 2px solid var(--color-fg-accent);
+  outline-offset: 2px;
+}
+
+.group {
+  white-space: nowrap;
+}
+
+// The separators and the leading zeros share fg-subtle (pinned at least
+// 4.5:1 on every surface by tokens.test.js); the Hz group is muted (`145` default, `.` subtle, `000` muted).
+.dot {
+  color: var(--color-fg-subtle);
+}
+
+.hz {
+  color: var(--color-fg-muted);
+}
+
+.lead {
+  color: var(--color-fg-subtle);
+}
+
+// A vertical swipe on a digit changes it, so the browser keeps only
+// horizontal panning there: the page does not scroll under the finger.
+// Pinch zoom stays (WCAG 1.4.4: the frequency is the text people zoom into);
+// a second finger cancels the swipe anyway. Inline-block, because
+// touch-action does not apply to inline boxes.
+.digit {
+  border-radius: var(--radius-sm);
+  display: inline-block;
+  isolation: isolate;
+  position: relative;
+  text-align: center;
+  touch-action: pan-x pinch-zoom;
+}
+
+// The step's decade: a 2 px accent underline (3:1 against the card,
+// 1.4.11), 2 px under the digit's box, so it still shows when the step
+// digit is also the active one (whose inverted box is accent too); it moves
+// with the step.
+.step::after {
+  background: var(--color-fg-accent);
+  border-radius: var(--radius-full);
+  bottom: -4px;
+  content: '';
+  height: 2px;
+  inset-inline: 0;
+  pointer-events: none;
+  position: absolute;
+}
+
+// The click's halves (upper +1, lower −1), tinted under a hovering pointer.
+// Behind the digit's text (negative z-index inside the digit's own stacking
+// context), above its background.
+.half {
+  border-radius: inherit;
+  inset-inline: 0;
+  position: absolute;
+  z-index: -1;
+}
+
+.up {
+  height: 50%;
+  top: 0;
+}
+
+.down {
+  bottom: 0;
+  height: 50%;
+}
+
+@media (hover: hover) {
+  .half:hover {
+    background: var(--color-bg-subtle);
+  }
+
+  .active .half:hover {
+    background: var(--color-bg-accent-hover);
+  }
+}
+
+// A touch screen's target is 48 px tall: the field grows to 48 with
+// its digits centred, and each digit's press area (a transparent box, so
+// the look is the same) reaches the field's top and bottom, so the tap
+// halves and the swipe (both read the digit under the finger) work across
+// the whole 48 px. A mouse keeps the 32 px field.
+@include touch {
+  .spin {
+    align-items: center;
+    display: flex;
+    flex-wrap: nowrap;
+    min-height: var(--size-target);
+  }
+
+  .digit {
+    &::before {
+      content: '';
+      inset: calc((var(--size-target) - 100%) / -2) 0;
+      position: absolute;
+    }
+  }
+}
+
+.active {
+  background: var(--color-bg-accent);
+  color: var(--color-fg-on-accent);
+}
+
+// Type-ahead buffer (replaces the digit strip while typing): the raw text
+// plus a block caret, in the field's own fixed box. A buffer longer than the
+// box keeps its end (the caret) in view and clips its start, so typing never
+// widens the field. The live region announces every keystroke.
+.typing {
+  display: flex;
+  justify-content: flex-end;
+  min-height: 1em;
+  overflow: hidden;
+  width: 100%;
+}
+
+.typed {
+  flex: none;
+}
+
+.caret {
+  animation: sdr-caret-blink 1s steps(2, start) infinite;
+  align-self: center;
+  background: currentcolor;
+  display: inline-block;
+  flex: none;
+  height: 1em;
+  margin-left: 2px;
+  vertical-align: -0.1em;
+  width: 2px;
+}
+
+@keyframes sdr-caret-blink {
+  to {
+    visibility: hidden;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .caret {
+    animation: none;
+  }
+}

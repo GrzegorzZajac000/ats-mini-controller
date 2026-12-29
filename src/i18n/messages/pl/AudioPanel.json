@@ -1,0 +1,21 @@
+{
+  "heading": "Dźwięk",
+  "connectSound": "Podłącz dźwięk",
+  "inputLabel": "Wejście (z radia)",
+  "inputFallback": "Wejście",
+  "deviceCurrent": "Bieżące wejście",
+  "outputLabel": "Wyjście (odsłuch)",
+  "outputDefault": "Domyślne systemowe",
+  "outputFallback": "Wyjście",
+  "outputUnsupported": "Ta przeglądarka nie obsługuje wyboru wyjścia.",
+  "record": "Nagrywaj",
+  "recordTitle": "Nagraj dźwięk radia do pliku",
+  "recordFormat": "Format nagrania",
+  "stopRecording": "Zatrzymaj",
+  "stopRecordingTitle": "Zatrzymaj nagrywanie i zapisz plik",
+  "recordingMeta": "{time} · ~{size}",
+  "sizeKB": "{value} KB",
+  "sizeMB": "{value} MB",
+  "disconnect": "Odłącz dźwięk",
+  "close": "Zamknij"
+}

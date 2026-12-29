@@ -1,0 +1,150 @@
+{
+  "view": {
+    "label": "Vista dello scanner",
+    "scan": "Scansione",
+    "activity": "Attività"
+  },
+  "source": {
+    "label": "Scansiona",
+    "range": "Intervallo",
+    "bookmarks": "Segnalibri",
+    "list": "Elenco"
+  },
+  "range": {
+    "from": "Da",
+    "to": "A",
+    "unit": "MHz",
+    "invalid": "Non è una frequenza: scrivi i MHz, es. 144 o 144,0125.",
+    "outOfRange": "Fuori intervallo: il ricevitore sintonizza fino a {max} MHz."
+  },
+  "step": "Passo",
+  "dwell": "Sosta",
+  "dwellMs": "{ms} ms",
+  "resumeAfter": "Riprendi dopo",
+  "resumeS": "{s} s di silenzio",
+  "threshold": {
+    "label": "Soglia",
+    "squelch": "Squelch · {db}",
+    "squelchOff": "Squelch (spento sul VFO {id})",
+    "squelchSnr": "Squelch (SNR sul VFO {id}, si usa Auto)",
+    "auto": "Auto · rumore + 10 dB",
+    "manual": "Manuale",
+    "level": "Livello, dBFS",
+    "noteSquelchOff": "Il VFO {id} ha lo squelch spento: la scansione usa Auto.",
+    "noteSquelchSnr": "Il VFO {id} apre lo squelch sull'SNR: la scansione usa Auto.",
+    "levelBad": "Un livello è un numero da −120 a 0 dBFS."
+  },
+  "onSignal": {
+    "label": "Con segnale",
+    "listen": "Fermati e ascolta",
+    "stay": "Fermati finché salto",
+    "log": "Annota e continua"
+  },
+  "bookmarks": {
+    "group": "Gruppo",
+    "all": "Tutti i gruppi",
+    "gone": "{group} (nessun segnalibro)",
+    "goneHint": "Nel gruppo “{group}” non c'è più alcun segnalibro: scegli un altro gruppo o “Tutti i gruppi”.",
+    "count": "{count, plural, one {# segnalibro} other {# segnalibri}} da scansionare",
+    "none": "Nessun segnalibro qui è segnato per le scansioni: attiva “Includi nelle scansioni dei segnalibri” nel suo editor."
+  },
+  "list": {
+    "label": "Frequenze",
+    "hint": "Una per riga: 145,5M, 7074k, 162,4/12,5k.",
+    "count": "{count, plural, one {# frequenza} other {# frequenze}}",
+    "bad": "La riga {line} non è una frequenza.",
+    "untunable": "Riga {line}: {freq} MHz è fuori da ciò che il ricevitore sintonizza (fino a {max} MHz).",
+    "badWidth": "Riga {line}: una larghezza va da 50 Hz a 500 kHz.",
+    "tooMany": "{count, plural, one {# riga è} other {# righe sono}} più di {max, number}."
+  },
+  "plan": {
+    "fits": "{count, plural, one {# canale} other {# canali}} · dentro la cattura",
+    "hops": "{count} canali · {windows} finestre: il ricevitore si risintonizza, gli altri VFO tacciono e lo spettro si ferma fino a un aggancio.",
+    "tooMany": "{count, plural, one {# canale è} other {# canali sono}} più di {max, number}: restringi l'intervallo o usa un passo più ampio.",
+    "stepTooFine": "Il passo è troppo fine per questa frequenza di campionamento: usa {rate}.",
+    "stepTooFineWider": "Il passo è troppo fine per questa frequenza di campionamento: usa un passo più ampio.",
+    "invalid": "“Da” deve essere sotto “A”.",
+    "locked": "Ferma la scansione per cambiare cosa scansiona.",
+    "recentre": "{count, plural, one {# canale} other {# canali}} · una finestra: all'avvio la cattura si sposta lì.",
+    "fileFits": "{count, plural, one {# canale} other {# canali}} · la scansione resta nella banda della registrazione ({from}–{to} MHz)",
+    "outsideRecording": "Tieni la scansione nella banda della registrazione: {from}–{to} MHz."
+  },
+  "start": "Avvia la scansione",
+  "pause": "Pausa",
+  "resume": "Riprendi",
+  "stop": "Ferma",
+  "needsStick": "Collega prima il ricevitore",
+  "status": {
+    "sweep": "Passata {sweep} · {channels, plural, one {# canale} other {# canali}} · {secs, number} s per passata",
+    "watching": "Osservo {channels, plural, one {# canale} other {# canali}}",
+    "holding": "Fermo su {freq} · {db} dBFS",
+    "resumesIn": "riprende tra {s} s",
+    "paused": "In pausa su {freq}",
+    "holdOnly": "Salta ed Escludi funzionano mentre lo scanner è fermo su un canale."
+  },
+  "progress": "Avanzamento della passata",
+  "skip": "Salta",
+  "lockOut": "Escludi",
+  "announce": {
+    "start": "Scansione {from}–{to} MHz, {count, plural, one {# canale} other {# canali}}.",
+    "hold": "Fermo su {freq} MHz.",
+    "resume": "Scansione ripresa.",
+    "paused": "Scansione in pausa.",
+    "stopped": "Scansione fermata."
+  },
+  "stopped": {
+    "tuned": "Scansione fermata: hai sintonizzato il VFO {id}.",
+    "recentred": "Scansione fermata: la cattura si è spostata.",
+    "scene": "Scansione fermata: una scena ha preso il ricevitore.",
+    "rate": "Scansione fermata: è cambiata la frequenza di campionamento o l'ingresso del ricevitore.",
+    "removed": "Scansione fermata: il VFO {id} è stato rimosso.",
+    "schedule": "Scansione fermata per una registrazione programmata.",
+    "busy": "Scansione fermata: il ricevitore è occupato con una misura o un test.",
+    "playback": "Scansione fermata: è in riproduzione un file IQ.",
+    "disconnected": "Scansione fermata: il ricevitore è stato chiuso.",
+    "tuneFailed": "Scansione fermata: il ricevitore ha rifiutato {freq} MHz.",
+    "profile": "Scansione fermata: sono state caricate le impostazioni di un altro ricevitore.",
+    "other": "Scansione fermata."
+  },
+  "startError": {
+    "notRunning": "Collega prima il ricevitore.",
+    "busy": "Il ricevitore è occupato (una misura, un test, una scena o una connessione). Riprova tra poco.",
+    "empty": "Niente da scansionare: l'intervallo, il gruppo o l'elenco è vuoto.",
+    "invalid": "Questa scansione non è valida: controlla Da, A e il passo.",
+    "tooMany": "{count, plural, one {# canale è} other {# canali sono}} più di {max, number}: restringi l'intervallo o usa un passo più ampio.",
+    "recordingIq": "È in corso una registrazione IQ, e questa scansione ne sposterebbe il centro.",
+    "noSquelch": "Il VFO {id} ha lo squelch spento: attivalo o scegli un'altra soglia.",
+    "stepTooFine": "Il passo è troppo fine per questa frequenza di campionamento: usa {rate}.",
+    "stepTooFineWider": "Il passo è troppo fine per questa frequenza di campionamento: usa un passo più ampio.",
+    "untunable": "La chiavetta non può sintonizzare {freq} MHz con l'ingresso impostato: controlla l'impostazione HF in Sorgente o inizia l'intervallo più in alto.",
+    "notAnswering": "La chiavetta non risponde più. Scollegala e collegala di nuovo.",
+    "other": "La scansione non è partita.",
+    "outsideRecording": "Questa scansione esce dalla registrazione: restringila a {from}–{to} MHz.",
+    "speed": "Imposta prima la velocità di riproduzione a 1×: la scansione ha bisogno del tempo reale."
+  },
+  "hits": {
+    "title": "Agganci",
+    "list": "Agganci",
+    "keys": "↑ e ↓ passano da un aggancio all'altro, Home e Fine vanno al primo e all'ultimo; Invio salva.",
+    "export": "Esporta gli agganci in CSV",
+    "save": "Salva {freq} come segnalibro",
+    "empty": "Ancora nessun aggancio."
+  },
+  "lockouts": {
+    "title": "{count, plural, one {Esclusa · # frequenza} other {Escluse · # frequenze}}",
+    "unlock": "Riammetti {freq}",
+    "clear": "Riammetti tutte"
+  },
+  "activity": {
+    "label": "Frequenze più attive",
+    "intro": "Frequenze più attive dalle {time} UTC, per tempo sopra la soglia dello scanner.",
+    "empty": "Avvia una scansione per raccogliere l'attività.",
+    "row": "{open} aperto · {count, plural, one {# trasmissione} other {# trasmissioni}}",
+    "watched": "su {watched} osservati",
+    "live": "In onda",
+    "reset": "Azzera le statistiche",
+    "resetDone": "Statistiche azzerate."
+  },
+  "holdHint": "Per restare su questa stazione, premi Pausa. Ferma riporta il VFO {id} dove la scansione è partita.",
+  "stopHint": "Ferma riporta il VFO {id} dove la scansione è partita."
+}

@@ -1,0 +1,95 @@
+{
+  "title": "Ausbreitung & Wetter",
+  "close": "Schließen",
+  "loadingPropagation": "Lade Ausbreitungsdaten...",
+  "loadFailed": "Ausbreitungsdaten konnten nicht geladen werden",
+  "retry": "Erneut versuchen",
+  "refreshTitle": "Daten aktualisieren",
+  "updated": "Aktualisiert: {updated}",
+  "sources": {
+    "solarLabel": "Solar:",
+    "scalesLabel": "Skalen:",
+    "weatherLabel": "Wetter:",
+    "weatherChanges": ", gefühlte Temperatur berechnet"
+  },
+  "location": {
+    "title": "Standort",
+    "clear": "Löschen",
+    "detecting": "Wird ermittelt...",
+    "autoDetect": "Automatisch ermitteln",
+    "enterManually": "Manuell eingeben",
+    "latitudePlaceholder": "Breitengrad",
+    "latitudeTitle": "Breitengrad",
+    "longitudePlaceholder": "Längengrad",
+    "longitudeTitle": "Längengrad",
+    "set": "Übernehmen"
+  },
+  "solar": {
+    "title": "Solardaten",
+    "sfi": "SFI",
+    "sn": "SN",
+    "aIndex": "A-Index",
+    "kIndex": "K-Index",
+    "xray": "X-Ray",
+    "geomag": "Geomag",
+    "solarWind": "Sonnenwind",
+    "solarWindValue": "{speed} km/s",
+    "sigNoise": "Rauschpegel"
+  },
+  "weather": {
+    "title": "Lokales Wetter",
+    "loading": "Lade Wetter...",
+    "temperature": "Temperatur",
+    "temperatureValue": "{temp}°C",
+    "temperatureFeelsLikeValue": "{temp}°C (gefühlt {feels}°C)",
+    "humidity": "Luftfeuchtigkeit",
+    "humidityValue": "{value}%",
+    "pressure": "Luftdruck",
+    "pressureValue": "{value} hPa",
+    "cloudCover": "Bewölkung",
+    "cloudCoverValue": "{value}%",
+    "wind": "Wind",
+    "windValue": "{value} km/h"
+  },
+  "bandConditions": {
+    "title": "KW-Bandbedingungen",
+    "band": "Band",
+    "day": "Tag",
+    "night": "Nacht"
+  },
+  "vhfConditions": {
+    "title": "VHF-Bedingungen",
+    "locationLabels": {
+      "northernHemi": "Nordhalbkugel",
+      "europe": "Europa",
+      "northAmerica": "Nordamerika",
+      "europe6m": "Europa 6m",
+      "europe4m": "Europa 4m"
+    },
+    "locationTitles": {
+      "northernHemi": "Nordhalbkugel",
+      "europe": "Europa",
+      "northAmerica": "Nordamerika",
+      "europe6m": "Europa 6m",
+      "europe4m": "Europa 4m"
+    },
+    "nameLabels": {
+      "vhfAurora": "Aurora",
+      "eSkip": "E-Skip"
+    }
+  },
+  "noaaScales": {
+    "title": "NOAA-Weltraumwetter-Skalen",
+    "day": "Tag",
+    "rLabel": "R",
+    "sLabel": "S",
+    "gLabel": "G",
+    "rTitle": "Funkausfälle (aktuell)",
+    "sTitle": "Strahlungsstürme (aktuell)",
+    "gTitle": "Geomagnetische Stürme (aktuell)",
+    "rForecastTitle": "Wahrscheinlichkeit von Funkausfällen (R1 oder höher)",
+    "sForecastTitle": "Wahrscheinlichkeit von Strahlungsstürmen (S1 oder höher)",
+    "gForecastTitle": "Vorhergesagte geomagnetische Skala",
+    "rProbTitle": "Gering (R1–R2): {minor}% · Stark (R3+): {major}%"
+  }
+}

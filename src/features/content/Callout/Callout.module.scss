@@ -1,0 +1,50 @@
+@use 'type' as *;
+
+.callout {
+  @include type('body-default');
+
+  border: 1px solid;
+  border-radius: var(--radius-lg);
+  display: flex;
+  gap: var(--space-3);
+  padding: var(--space-4) var(--space-5);
+
+  a {
+    color: var(--color-fg-accent);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+}
+
+.accent {
+  background: var(--color-bg-accent-subtle);
+  border-color: var(--color-fg-accent);
+}
+
+.warning {
+  background: var(--color-bg-support-subtle);
+  border-color: var(--color-fg-warning);
+
+  .icon {
+    color: var(--color-fg-warning);
+  }
+}
+
+.icon {
+  color: var(--color-fg-accent);
+  flex: none;
+  height: 20px;
+  margin-top: 2px;
+  width: 20px;
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.title {
+  @include type('label-strong');
+}

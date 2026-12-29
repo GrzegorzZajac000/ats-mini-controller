@@ -1,0 +1,62 @@
+{
+  "notice": "Nicht zur Navigation",
+  "noticeText": "Nur zum Hören. Frequenzen ändern sich: Maßgeblich sind die amtlichen Veröffentlichungen.",
+  "attribution": "Daten: OurAirports (gemeinfrei), {date}",
+  "attributionNoDate": "Daten: OurAirports (gemeinfrei)",
+  "search": {
+    "label": "Flughafen, Code, Locator oder Breite, Länge",
+    "placeholder": "EPWA oder JO91",
+    "submit": "Suchen"
+  },
+  "hint": "Ein ICAO- oder IATA-Code, ein Locator (JO91), „Breite, Länge“ oder ein Flughafenname in der Nähe eines gefundenen Orts.",
+  "noMatch": "Nichts gefunden für „{query}“. Versuche einen ICAO-Code (EPWA), einen Locator (JO91) oder „52,2; 21,0“.",
+  "unknownCode": "In den Daten gibt es keinen Flughafen mit dem Code {code}.",
+  "useLocation": "Meinen Standort verwenden",
+  "useSaved": "Gespeicherten Standort verwenden ({grid})",
+  "locationNote": "Dein Standort bleibt in diesem Browser und wird weder gespeichert noch gesendet. Geladen wird nur die Flughafenliste eines groben Gebiets von 20° × 30°.",
+  "geo": {
+    "denied": "Der Zugriff auf den Standort wurde verweigert.",
+    "unavailable": "Dein Standort konnte nicht ermittelt werden.",
+    "unsupported": "Dieser Browser kann keinen Standort bereitstellen."
+  },
+  "loading": "Flughafendaten werden geladen…",
+  "loadFailed": "Die Flughafendaten wurden nicht geladen. Prüfe die Verbindung und versuche es noch einmal.",
+  "results": "{count, plural, =0 {Keine Flughäfen} one {# Flughafen} other {# Flughäfen}} in der Nähe von {place}",
+  "place": {
+    "location": "deinem Standort",
+    "saved": "deinem gespeicherten Standort"
+  },
+  "showLabels": "Im Spektrum zeigen",
+  "airports": "Flughäfen",
+  "airport": {
+    "distance": "{km} km · {deg}°",
+    "frequencies": "Frequenzen von {ident}"
+  },
+  "freq": {
+    "tune": "Auf {ident} {type} abstimmen, Kanal {channel}, {spacing}",
+    "spacing833": "8,33-kHz-Raster",
+    "spacing25": "25-kHz-Raster",
+    "spacingNone": "außerhalb des Kanalrasters",
+    "uhf": "UHF"
+  },
+  "navaids": {
+    "title": "Funkfeuer in der Nähe",
+    "none": "Keine Funkfeuer im Umkreis von 150 km.",
+    "tune": "Auf {ident} {type} abstimmen, {freq}"
+  },
+  "monitor": {
+    "label": "Mithören",
+    "scan": "Diese Frequenzen scannen",
+    "scanDescription": "{count, plural, one {# Frequenz} other {# Frequenzen}} in der Liste des Scanners",
+    "scanNone": "Keine dieser Frequenzen lässt sich mit diesem Empfänger einstellen",
+    "vfos": "Auf VFOs hören",
+    "vfosAll": "{count, plural, one {Fügt # AM-VFO hinzu} other {Fügt # AM-VFOs hinzu}}",
+    "vfosPartial": "{k} von {n} passen; der Rest wird nicht hinzugefügt",
+    "vfosRoom": "{fits} von {n} passen, Platz für {add}; der Rest wird nicht hinzugefügt",
+    "vfosNone": "Diese Frequenzen umfassen {span} MHz; der Erfassungsbereich ist {width} MHz breit",
+    "vfosFull": "Bereits {max} VFOs aktiv",
+    "scanning": "Scan läuft: {count, plural, one {# Frequenz} other {# Frequenzen}} von {ident}",
+    "added": "{count, plural, one {# VFO} other {# VFOs}} für {ident} hinzugefügt",
+    "undo": "Rückgängig"
+  }
+}

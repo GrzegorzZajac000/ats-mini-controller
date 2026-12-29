@@ -1,0 +1,37 @@
+{
+  "title": "Ricevitore",
+  "toggle": "Pannello del ricevitore",
+  "show": "Mostra il pannello del ricevitore",
+  "hide": "Nascondi il pannello del ricevitore",
+  "usb": "USB",
+  "disconnected": "Disconnesso",
+  "openReceiver": "Apri il ricevitore",
+  "mute": "Silenzia il ricevitore",
+  "rail": {
+    "now": "VFO {id}: {freq} MHz, {mode}",
+    "nowRecording": "VFO {id}: {freq} MHz, {mode}, in registrazione",
+    "lost": "Disconnesso. Ultimo: VFO {id}, {freq} MHz, {mode}",
+    "lostFile": "File illeggibile. Ultimo: VFO {id}, {freq} MHz, {mode}"
+  },
+  "bar": {
+    "open": "Apri il pannello del ricevitore: {freq} MHz, {mode}, VFO {id}"
+  },
+  "lost": {
+    "title": "Ricevitore disconnesso",
+    "body": "Ricevitore disconnesso alle {time} UTC.",
+    "bodyRecording": "Ricevitore disconnesso alle {time} UTC. La registrazione è stata salvata fino a quel momento.",
+    "reconnect": "Riconnetti",
+    "close": "Chiudi il pannello",
+    "notPlugged": "Ricollega il ricevitore, poi premi Riconnetti.",
+    "pluggedBack": "Il ricevitore è di nuovo collegato. Premi Riconnetti.",
+    "fileTitle": "La registrazione non si può più leggere",
+    "fileBody": "La lettura del file si è fermata alle {time} UTC.",
+    "fileBodyRecording": "La lettura del file si è fermata alle {time} UTC. La tua registrazione è stata salvata fino a quel momento."
+  },
+  "shortcutsNote": "Questi tasti funzionano nella pagina del ricevitore.",
+  "overload": {
+    "state": "ingresso in sovraccarico",
+    "settings": "Apri le impostazioni del ricevitore"
+  },
+  "file": "File"
+}

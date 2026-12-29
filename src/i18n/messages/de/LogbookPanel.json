@@ -1,0 +1,115 @@
+{
+  "title": "Logbuch",
+  "close": "Schließen",
+  "tabs": {
+    "mine": "Mein Logbuch",
+    "feed": "Zuletzt gehört"
+  },
+  "empty": "Noch keine Einträge. Drücke H oder die Schaltfläche „Empfang loggen“, während du auf einen Sender abgestimmt bist.",
+  "feedLink": "Zuletzt gehört öffnen",
+  "feedLinkAria": "Zuletzt gehört öffnen – Community-Feed, öffnet in einem neuen Tab",
+  "count": "{count, plural, =0 {keine Einträge} one {# Eintrag} other {# Einträge}}",
+  "export": {
+    "csv": "CSV exportieren",
+    "adif": "ADIF exportieren"
+  },
+  "clear": {
+    "action": "Logbuch leeren",
+    "confirm": "{count, plural, one {Den einen Eintrag löschen} other {Alle # Einträge löschen}}? Dies kann nicht rückgängig gemacht werden.",
+    "cancel": "Abbrechen"
+  },
+  "row": {
+    "delete": "Eintrag {freq} von {time} UTC löschen",
+    "noStation": "unbekannt",
+    "signalTitle": "RSSI {rssi} dBμV · SNR {snr} dB",
+    "tune": "Auf {freq} abstimmen — Eintrag von {time} UTC",
+    "tuneTitle": "Radio auf Frequenz und Modus dieses Eintrags abstimmen",
+    "tuneDisabledTitle": "Zum Abstimmen das Radio verbinden",
+    "editNote": "Notiz zum Eintrag {freq} von {time} UTC bearbeiten",
+    "addNote": "Notiz zum Eintrag {freq} von {time} UTC hinzufügen",
+    "editNoteTitle": "Notiz hinzufügen",
+    "publish": "Eintrag {freq} von {time} UTC im Community-Feed veröffentlichen",
+    "publishTitle": "Diesen Eintrag im Community-Feed veröffentlichen",
+    "shared": {
+      "label": "veröffentlicht",
+      "title": "Im Community-Feed veröffentlicht. Er kann dort weder bearbeitet noch zurückgezogen werden; Einträge verschwinden automatisch aus dem Feed."
+    },
+    "skip": {
+      "no-location": {
+        "label": "nicht geteilt",
+        "title": "Nicht veröffentlicht: Beim Speichern dieses Eintrags war kein Standort gesetzt, also gab es keinen Locator, mit dem dieser Empfang hätte verortet werden können."
+      },
+      "threshold": {
+        "label": "zu schwach",
+        "title": "Nicht veröffentlicht: RSSI und SNR lagen unter der Schwelle, die der Feed akzeptiert — dieselbe, die auch die Seek-Funktion des Geräts verwendet."
+      },
+      "out-of-window": {
+        "label": "zu alt",
+        "title": "Nicht veröffentlicht: Dieser Empfang liegt außerhalb des Zeitfensters, das der Feed akzeptiert — älter als die 30 Tage, für die Einträge aufbewahrt werden, oder in der Zukunft datiert."
+      },
+      "location-off": {
+        "label": "kein Standort",
+        "title": "Nicht veröffentlicht: Derzeit ist kein Standort gesetzt. Dieser Eintrag wäre veröffentlichbar — setze wieder einen Standort, dann kommt die Schaltfläche Veröffentlichen zurück."
+      },
+      "network": {
+        "label": "Senden fehlgeschlagen",
+        "title": "Nicht veröffentlicht: Der Feed war nicht erreichbar oder ausgelastet oder hat mit einem Serverfehler geantwortet. Der Eintrag ist lokal gespeichert und kann erneut gesendet werden."
+      },
+      "rate-limited": {
+        "label": "zu schnell",
+        "title": "Nicht veröffentlicht: Der Feed begrenzt, wie schnell Einträge eintreffen. Er war erreichbar und hat diesen Eintrag vorerst abgelehnt. Der Eintrag ist lokal gespeichert und kann gleich erneut gesendet werden."
+      },
+      "rejected": {
+        "label": "abgelehnt",
+        "title": "Nicht veröffentlicht: Der Feed hat diesen Eintrag abgelehnt. Ein erneutes Senden würde genauso scheitern."
+      },
+      "decoder": {
+        "label": "nicht geteilt",
+        "title": "Nicht veröffentlicht: Dieser Eintrag stammt von einem Decoder-Spot, und Decoder-Spots werden nie im Community-Feed geteilt."
+      }
+    },
+    "image": "Bild vom Eintrag {freq}, gespeichert um {time} UTC, erstellen",
+    "imageTitle": "Bild zum Teilen erstellen"
+  },
+  "sharing": {
+    "title": "Im Community-Feed teilen",
+    "toggle": "Neue Einträge im öffentlichen Feed veröffentlichen",
+    "needsLocation": "Setze zuerst deinen Standort. Der Feed verortet jeden Empfang über einen ungefähren Locator, ohne den ein Eintrag nicht veröffentlicht werden kann.",
+    "onWithoutLocation": "Das Teilen ist aktiv, aber es ist kein Standort gesetzt. Neue Einträge werden lokal gespeichert und bleiben unveröffentlicht, bis du einen setzt.",
+    "locator": "Gespeichert: {grid6} · Andere sehen: {grid4}. Der Feed zeigt und liefert ausschließlich das vierstellige Feld, das einen Breitengrad umfasst — etwa 110 km von Nord nach Süd. Dein sechsstelliger Locator wird gesendet und gespeichert, ist aber in keiner Seite und keiner API-Antwort enthalten.",
+    "coords": "{lat}°, {lon}°",
+    "clearLocation": "Standort löschen",
+    "detect": "Meinen Standort ermitteln",
+    "detecting": "Wird ermittelt…",
+    "enterManually": "Koordinaten eingeben",
+    "latitude": "Breitengrad",
+    "longitude": "Längengrad",
+    "setLocation": "Standort setzen",
+    "detailsSummary": "Was veröffentlicht wird",
+    "fieldsIntro": "Ein veröffentlichter Eintrag enthält genau diese Felder und sonst nichts:",
+    "fields": {
+      "utc": "die Empfangszeit in UTC",
+      "freqHz": "die Frequenz",
+      "mode": "den Modus (AM, LSB, USB oder FM)",
+      "rssi": "die Signalstärke (RSSI)",
+      "snr": "den Rauschabstand (SNR)",
+      "station": "den Sendernamen, sofern einer zugeordnet wurde",
+      "grid6": "Deinen sechsstelligen Locator, von dem der Feed nur die ersten vier Zeichen veröffentlicht"
+    },
+    "stationNote": "Der Sendername wird nur behalten, wenn der Server ihn anhand seiner eigenen Kopie des EiBi-Fahrplans für diese Frequenz bestätigen kann. Kann er das nicht, wird der Eintrag ohne Namen veröffentlicht — was auf jeden Eintrag zutrifft, solange diese Fahrplankopie noch nicht zum ersten Mal aufgebaut wurde.",
+    "permanent": "Ein veröffentlichter Eintrag kann weder bearbeitet noch zurückgezogen werden: Es gibt kein Konto, mit dem das möglich wäre. Einträge werden nach {days} Tagen automatisch gelöscht."
+  },
+  "note": {
+    "title": "Notiz zum Eintrag",
+    "label": "Notiz zu {freq} {mode}",
+    "help": "Notizen bleiben im lokalen Logbuch und seinen CSV/ADIF-Exporten — sie werden nie im Community-Feed veröffentlicht.",
+    "save": "Notiz speichern",
+    "cancel": "Abbrechen"
+  },
+  "publishResult": {
+    "success": "Im Community-Feed veröffentlicht."
+  },
+  "logButton": "Empfang loggen",
+  "logged": "{freq} {mode} protokolliert",
+  "duplicate": "Bereits innerhalb der letzten Minute protokolliert"
+}

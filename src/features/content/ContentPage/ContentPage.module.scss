@@ -1,0 +1,32 @@
+@use 'breakpoints' as *;
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  margin: 0 auto;
+  padding: var(--space-8) var(--space-6) var(--space-16);
+  width: 100%;
+
+  // A skip-link target, not a control: no ring when focus lands here.
+  &:focus {
+    outline: none;
+  }
+
+  @include mobile {
+    gap: var(--space-5);
+    padding: var(--space-4) var(--space-4) var(--space-10);
+  }
+}
+
+.wide {
+  max-width: calc(960px + 2 * var(--space-6));
+}
+
+.reading {
+  max-width: calc(680px + 2 * var(--space-6));
+}
+
+.full {
+  max-width: calc(1200px + 2 * var(--space-6));
+}

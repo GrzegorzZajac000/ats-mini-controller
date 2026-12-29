@@ -1,0 +1,102 @@
+@use 'type' as *;
+
+// The Radio body on the rail's grid (RailRow.module.scss): groups 24 px
+// apart, rows 16 px apart inside a group. Nothing here keeps a word on one
+// line: labels and values wrap.
+
+.body {
+  display: flex;
+  flex-direction: column;
+  // 24 px between groups, a rule and 16 px more above each later one.
+  gap: var(--space-6);
+  min-width: 0;
+}
+
+.unit {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+}
+
+// Custom AGC: a disclosure row (chevron + title), its three rows under it.
+.custom {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.customTrigger {
+  align-items: center;
+  background: transparent;
+  border: 0;
+  color: var(--color-fg-default);
+  cursor: pointer;
+  display: flex;
+  gap: var(--space-2);
+  min-height: 40px;
+  padding: 0;
+  text-align: start;
+  width: 100%;
+}
+
+.customTitle {
+  @include type('label-default');
+
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.chevron {
+  color: var(--color-fg-muted);
+  flex: none;
+  height: 16px;
+  transition: transform var(--dur-fast) var(--ease-standard);
+  width: 16px;
+
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+  }
+}
+
+.chevronOpen {
+  transform: rotate(180deg);
+}
+
+.customBody {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  padding-bottom: var(--space-1);
+}
+
+// The manual notches under their row: a field and its remove button each.
+.notches {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  list-style: none;
+  margin: calc(var(--space-2) * -1) 0 0;
+  min-width: 0;
+  padding: 0;
+}
+
+.notchRow {
+  align-items: center;
+  display: flex;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.notchField {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+// The manual notches' dialog: the Add row over the list.
+.notchDialog {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  min-width: 0;
+}

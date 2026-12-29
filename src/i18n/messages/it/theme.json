@@ -1,0 +1,8 @@
+{
+  "toggled": "Editor dei temi attivato/disattivato",
+  "requestingData": "Richiesta dei dati del tema",
+  "notWrittenFirmwareUnknown": "Tema non scritto: versione del firmware ancora sconosciuta (in attesa di un frame di stato).",
+  "settingTheme": "Impostazione del tema (cmd ''{cmd}'', firmware {firmware})",
+  "unknownAction": "Azione del tema sconosciuta: {action}",
+  "sendError": "Errore nell’invio del comando del tema: {error}"
+}

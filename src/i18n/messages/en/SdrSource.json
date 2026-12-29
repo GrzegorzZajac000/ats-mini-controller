@@ -1,0 +1,168 @@
+{
+  "mode": {
+    "label": "Connection",
+    "usb": "USB",
+    "file": "File"
+  },
+  "group": {
+    "device": "Device",
+    "capture": "Capture",
+    "tuner": "Tuner",
+    "signal": "IQ signal"
+  },
+  "device": {
+    "unknownTuner": "Unknown tuner",
+    "infoAction": "Device info and USB test",
+    "needsStick": "Connect the stick to read its details, test the USB link or measure its filter."
+  },
+  "sampleRate": {
+    "label": "Sample rate",
+    "note": "Stable on this stick. Above {max} it may drop samples.",
+    "testUsb": "Test USB",
+    "tip": "How wide a slice of spectrum the receiver captures at once. Higher rates show more, but cost more CPU and USB bandwidth."
+  },
+  "decimation": {
+    "label": "Decimation",
+    "off": "Off",
+    "tip": "Divides the sample rate inside the app: a narrower view with finer detail and less work for each VFO. Off keeps the whole capture."
+  },
+  "gain": {
+    "label": "Gain",
+    "auto": "Auto",
+    "manual": "Manual",
+    "tip": "Auto lets the tuner set its own amplification. Manual fixes it: raise it for weak signals, lower it when strong ones overload the receiver."
+  },
+  "advanced": {
+    "title": "Advanced gain",
+    "lna": "LNA",
+    "mixer": "Mixer",
+    "vga": "VGA",
+    "lnaTip": "The first amplifier, right after the antenna. It matters most for weak signals and for the noise you hear.",
+    "mixerTip": "The amplifier in the tuner's mixer stage, between the antenna amplifier and the last one.",
+    "vgaTip": "The last amplifier, after the mixer and before the RTL chip. Set the other two first.",
+    "open": "Gain stages…",
+    "stages": "Gain stages"
+  },
+  "rtlAgc": {
+    "label": "RTL digital AGC",
+    "hint": "Digital gain inside the RTL2832U. Leave off, except with direct sampling."
+  },
+  "correction": {
+    "label": "Correction",
+    "unit": "ppm",
+    "tcxoNote": "TCXO stick: usually within 1 ppm.",
+    "calibrate": "Calibrate",
+    "tip": "Corrects the receiver's crystal error in parts per million, so the frequencies you see are true. Calibrate measures it against a known signal."
+  },
+  "tunerBw": {
+    "label": "Tuner bandwidth",
+    "auto": "Auto",
+    "measure": "Measure tuner filter…",
+    "notMeasured": "Not measured yet.",
+    "needsMeasure": "Manual widths need a one-time measurement of this stick's tuner filter.",
+    "autoDefault": "Auto uses the tuner's default filter.",
+    "autoMeasured": "Auto: {width} passband at this sample rate.",
+    "manualMeasured": "Measured passband: {width} (−3 dB).",
+    "clamped": "Not available at this sample rate. Using the widest measured passband: {width}.",
+    "noFit": "Not available at this sample rate. Using the tuner's default filter.",
+    "loLimit": "Near the top of the tuning range the passband sits off-centre.",
+    "notAccepted": {
+      "tuner": "The stored measurement is for another tuner.",
+      "fingerprint": "The stored measurement is from another stick with the same serial number.",
+      "calibration": "The tuner's filter calibration changed since the measurement.",
+      "version": "The stored measurement comes from another app version.",
+      "invalid": "The stored measurement is damaged."
+    },
+    "measuringNote": "Measuring the tuner filter. These settings apply when it finishes.",
+    "optionEffective": "{nominal} (≈{effective})",
+    "optionMeasureFirst": "{width} · measure the tuner filter first",
+    "optionUnavailable": "{width} · not available on this stick",
+    "optionRateUnavailable": "{width} · not available at this sample rate",
+    "someUnavailable": "Widths this stick's filter can't give at this rate aren't offered."
+  },
+  "hf": {
+    "label": "HF (0–28.8 MHz)",
+    "autoV4": "Auto · V4 upconverter",
+    "auto": "Auto",
+    "directI": "Direct sampling I",
+    "directQ": "Direct sampling Q",
+    "converter": "External converter",
+    "off": "Off",
+    "hint": "Other sticks: direct sampling I or Q, or an external converter.",
+    "recentred": "The tuner cannot go that low with this HF setting, so the capture moved to {freq}.",
+    "autoSwitch": "{band, select, hf {Below 30 MHz: HF reception on} other {Above 30 MHz again: VHF settings back}}{mode, select, none {.} other {, {mode}.}}",
+    "error": "Could not switch the HF path.",
+    "unavailable": {
+      "notYet": "HF on the V4L is not supported yet."
+    }
+  },
+  "offset": {
+    "label": "Offset tuning"
+  },
+  "biasT": {
+    "label": "Bias-T",
+    "note": "4.5 V on the antenna input for an LNA or active antenna. Asks before switching on.",
+    "confirm": {
+      "title": "Turn on bias-T?",
+      "body": "This puts 4.5 V on the antenna socket to power an LNA or an active antenna.",
+      "warning": "If the antenna shorts DC (a loop, a folded dipole, a DC-grounded vertical), the stick can be damaged. Only switch it on with something that expects power.",
+      "dontAsk": "Don’t ask again for this stick",
+      "cancel": "Cancel",
+      "confirm": "Turn on bias-T"
+    },
+    "error": "Could not switch the bias-T.",
+    "hardwired": "This {product} has its bias-T wired on; it cannot be switched off.",
+    "hardwiredBadge": "Hardwired"
+  },
+  "converter": {
+    "label": "Converter offset",
+    "unit": "MHz",
+    "hint": "For external converters, e.g. −125 MHz for a Ham It Up."
+  },
+  "dc": "Remove DC spike",
+  "iq": "Correct IQ imbalance",
+  "swap": "Swap I and Q",
+  "notch": {
+    "label": "Notch filter (FM + DAB)",
+    "note": "Switched by the V4 itself: on outside 85–112 and 172–242 MHz.",
+    "state": "Read-only: switched by the V4."
+  },
+  "failed": {
+    "sampleRate": "Could not change the sample rate.",
+    "decimation": "Could not change the decimation.",
+    "gain": "Could not change the gain.",
+    "rtlAgc": "Could not switch the RTL digital AGC.",
+    "correction": "Could not change the PPM correction.",
+    "tunerBw": "Could not change the tuner bandwidth.",
+    "converter": "Could not apply the converter offset."
+  },
+  "dcTip": "Removes the spike at the centre of the spectrum that the receiver's own DC offset makes.",
+  "iqTip": "Balances the receiver's I and Q channels, so mirror images of strong signals get weaker.",
+  "swapTip": "Mirrors the spectrum. Use it only if signals appear on the wrong side of the centre.",
+  "file": {
+    "group": "Recording",
+    "format": "Format",
+    "rate": "Sample rate",
+    "length": "Length",
+    "start": "Start",
+    "size": "Size",
+    "startUnknown": "Not in the file",
+    "formatValue": "{container} · {datatype}",
+    "container": {
+      "wav": "WAV",
+      "rf64": "RF64",
+      "sigmf": "SigMF",
+      "raw": "Raw IQ"
+    },
+    "centre": {
+      "label": "Centre frequency",
+      "unit": "MHz",
+      "tipName": "Centre frequency",
+      "tip": "The frequency the recording was made around. Correct it and every VFO stays on the signal it is on.",
+      "approx": "Guessed from the file name: check it."
+    },
+    "notSaved": "Changes made while a file plays are not saved.",
+    "close": "Close the file",
+    "summary": "{rate} · file"
+  }
+}

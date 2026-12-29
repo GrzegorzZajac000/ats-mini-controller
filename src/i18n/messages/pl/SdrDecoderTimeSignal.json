@@ -1,0 +1,20 @@
+{
+  "hfNote": "Dostrój dokładnie do częstotliwości stacji. Pierwszy czas pojawi się po dwóch, trzech minutach, gdy dwie kolejne minuty będą zgodne.",
+  "settings": {
+    "station": "Stacja",
+    "stationValues": {
+      "auto": "Według częstotliwości",
+      "dcf77": "DCF77",
+      "msf": "MSF",
+      "wwvb": "WWVB",
+      "jjy": "JJY",
+      "wwv": "WWV i WWVH",
+      "eczas": "e-CzasPL"
+    }
+  },
+  "rows": {
+    "fix": "{station}: {utc} UTC, zegar odbiornika {clockMs} ms od stacji",
+    "leapSoon": "zapowiedziana sekunda przestępna",
+    "dstSoon": "zapowiedziana zmiana czasu"
+  }
+}

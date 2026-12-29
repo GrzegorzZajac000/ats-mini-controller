@@ -1,0 +1,23 @@
+@use 'type' as *;
+
+.badge {
+  @include type('label-small');
+
+  align-items: center;
+  border-radius: var(--radius-full);
+  display: inline-flex;
+  gap: var(--space-1);
+  padding: 2px var(--space-2);
+  white-space: nowrap;
+}
+
+.icon {
+  height: 12px;
+  width: 12px;
+}
+
+.neutral { background: var(--color-bg-subtle); color: var(--color-fg-muted); }
+.accent { background: var(--color-bg-accent-subtle); color: var(--color-fg-accent); }
+.support { background: var(--color-bg-support-subtle); color: var(--color-fg-support); }
+.danger { background: var(--color-bg-danger-subtle); color: var(--color-fg-danger); }
+.info { background: var(--color-bg-subtle); color: var(--color-fg-info); }

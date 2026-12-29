@@ -1,0 +1,29 @@
+@use 'breakpoints' as *;
+
+// The confirmation toast after a choice: bottom right
+// on desktop, full width above the BottomBar on phones, like the controller's
+// own toasts, which are not mounted on a bare route. Above the banner.
+.stack {
+  bottom: var(--space-6);
+  pointer-events: none;
+  position: fixed;
+  right: var(--space-6);
+  width: 380px;
+  z-index: 75;
+
+  @include mobile {
+    bottom: calc(84px + env(safe-area-inset-bottom));
+    left: var(--space-4);
+    right: var(--space-4);
+    width: auto;
+
+    :global(html[data-radio-dock='bar']) & {
+      bottom: calc(84px + var(--radio-dock-bar-height, 64px) + env(safe-area-inset-bottom));
+    }
+  }
+}
+
+.toast {
+  pointer-events: auto;
+  width: 100%;
+}

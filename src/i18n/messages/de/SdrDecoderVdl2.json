@@ -1,0 +1,21 @@
+{
+  "srcTypes": {
+    "aircraft": "Flugzeug",
+    "ground": "Bodenstation"
+  },
+  "broadcast": {
+    "allAircraft": "Alle Flugzeuge",
+    "allIcaoGround": "Alle ICAO-Bodenstationen",
+    "allGround": "Alle Bodenstationen",
+    "allStations": "Alle Stationen"
+  },
+  "ag": {
+    "air": "In der Luft",
+    "ground": "Am Boden"
+  },
+  "cr": {
+    "cmd": "Befehl",
+    "resp": "Antwort"
+  },
+  "infoBytes": "{count, plural, one {# Byte} other {# Bytes}}"
+}

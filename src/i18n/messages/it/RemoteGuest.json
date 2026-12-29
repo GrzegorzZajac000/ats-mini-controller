@@ -1,0 +1,206 @@
+{
+  "meta": {
+    "title": "Radio a distanza",
+    "ogTitle": "Ascolta una radio ATS Mini condivisa",
+    "description": "Qualcuno ha condiviso con te la sua radio ATS Mini. Apri il link e inserisci la password che ti ha dato per ascoltare."
+  },
+  "bar": {
+    "title": "Radio a distanza",
+    "shared": "Radio ATS Mini condivisa",
+    "device": "{label} · firmware {firmware}",
+    "skip": "Vai al contenuto"
+  },
+  "chip": {
+    "notConnected": "Non connesso",
+    "connecting": "Connessione…",
+    "waiting": "In attesa dell’host",
+    "reconnecting": "Riconnessione…",
+    "connected": "Connesso",
+    "direct": "Diretto",
+    "relay": "Tramite relay",
+    "withDelay": "{path} · {delay} ms"
+  },
+  "join": {
+    "title": "Ascolta una radio condivisa",
+    "intro": "Qualcuno ha condiviso con te il suo ATS Mini. Inserisci la password che ti ha dato.",
+    "password": "Password",
+    "placeholder": "Password dell’host",
+    "show": "Mostra password",
+    "connect": "Connetti",
+    "fine": "Funziona in qualsiasi browser moderno, anche sul telefono. L’audio parte dopo la connessione.",
+    "privacy": "Collegandoti, l’host vede il tuo indirizzo IP, come in ogni collegamento diretto, e Cloudflare lo tratta per collegare i browser e, se necessario, per far passare il collegamento da un server relay. <link>Informativa sulla privacy</link>",
+    "empty": "Inserisci la password dell’host.",
+    "tooShort": "La password dell’host ha almeno 16 caratteri.",
+    "notShared": "Questa non può essere una password di condivisione. Controlla cosa hai scritto.",
+    "wrong": "Password errata. Controllala e riprova.",
+    "wrongWait": "Password errata. Puoi riprovare tra {seconds} s.",
+    "tryAgainIn": "Riprova tra {seconds} s",
+    "canRetry": "Ora puoi riprovare.",
+    "busyWait": "La radio sta facendo entrare qualcun altro — riprovo…"
+  },
+  "steps": {
+    "label": "Connessione",
+    "server": "Raggiungo il server",
+    "password": "Verifico la password",
+    "radio": "Mi collego alla radio",
+    "done": "fatto",
+    "busy": "in corso",
+    "todo": "non ancora iniziato",
+    "retry": "Nuovo tentativo ({attempt} di {max})",
+    "cancel": "Annulla"
+  },
+  "screen": {
+    "tryAgain": "Riprova",
+    "joinAgain": "Rientra",
+    "waitingStep": "In attesa dell’host",
+    "timeLeft": "{time} rimanenti",
+    "invalid": {
+      "title": "Link non valido",
+      "text": "Il link è incompleto. Copia tutto il link, compresa la parte dopo “#”."
+    },
+    "waitingHost": {
+      "title": "L’host è assente per un momento",
+      "text": "Continuiamo a provare finché il timer non scade."
+    },
+    "ended": {
+      "title": "Questa sessione è terminata",
+      "text": "L’host ha smesso di condividere, oppure il link non è più valido. Chiedigli un nuovo link."
+    },
+    "full": {
+      "title": "Nessun posto libero",
+      "text": "Questa radio ha già 10 ascoltatori. Riprova più tardi."
+    },
+    "version": {
+      "title": "Versioni dell’app diverse",
+      "text": "La pagina dell’host è più vecchia o più nuova della tua. Chiedigli di ricaricarla, poi riprova."
+    },
+    "failed": {
+      "title": "Connessione non riuscita",
+      "text": "La tua rete potrebbe bloccare la connessione. Prova con un’altra, per esempio i dati mobili invece del Wi-Fi."
+    },
+    "busy": {
+      "title": "La radio è occupata",
+      "text": "La radio sta facendo entrare altri ascoltatori. Riprova tra un momento."
+    },
+    "server": {
+      "title": "Server di condivisione non raggiungibile",
+      "text": "Il server di condivisione al momento non è raggiungibile. Riprova tra poco."
+    },
+    "stopped": {
+      "title": "L’host ha smesso di condividere",
+      "text": "La radio non è più condivisa. Per ascoltare di nuovo, chiedi un nuovo link."
+    },
+    "kicked": {
+      "title": "L’host ti ha disconnesso",
+      "text": "Puoi rientrare con la stessa password. Per escludere qualcuno, l’host condivide un nuovo link con una nuova password."
+    }
+  },
+  "listen": {
+    "heading": "Stai ascoltando {label}",
+    "title": "Ascolto",
+    "play": "Riproduci",
+    "pause": "Pausa",
+    "volume": "Volume",
+    "volumeValue": "{percent}%",
+    "volumeNote": "Volume solo su questo dispositivo. La radio resta al 75%.",
+    "hardwareVolume": "Usa i tasti del volume di questo dispositivo. La radio resta al 75%.",
+    "keepScreenOn": "Tieni lo schermo acceso",
+    "keepScreenOnHint": "Il dispositivo non si blocca mentre ascolti.",
+    "tapTitle": "Tocca per avviare l’audio",
+    "tapText": "Il browser ha bisogno di un tocco prima di riprodurre l’audio.",
+    "listenOnly": "L’host consente solo l’ascolto.",
+    "radioLost": "La radio si è scollegata dal computer dell’host. Audio e letture potrebbero fermarsi finché non torna.",
+    "audioLost": "Nessun audio dall’ingresso dell’host. L’host è stato avvisato.",
+    "reconnecting": "Connessione persa — riconnessione (tentativo {attempt} di {max}). L’audio torna da solo.",
+    "reconnected": "Riconnesso",
+    "disconnect": "Disconnetti",
+    "privacy": "Audio e comandi viaggiano cifrati tra questo dispositivo e il computer dell’host, passando da un server relay solo quando il collegamento diretto non è possibile. Il servizio non registra e non conserva né l’audio né i comandi. <link>Informativa sulla privacy</link>",
+    "mediaArtist": "Radio a distanza"
+  },
+  "display": {
+    "label": "Display della radio",
+    "band": "Banda",
+    "mode": "Modulazione",
+    "bandwidth": "Larghezza di banda",
+    "step": "Passo",
+    "agc": "AGC",
+    "agcTitle": "Controllo automatico del guadagno",
+    "snr": "SNR",
+    "snrTitle": "Rapporto segnale/rumore",
+    "signal": "Intensità del segnale",
+    "rssiValue": "{value} dBµV",
+    "snrValue": "{value} dB",
+    "waiting": "In attesa della radio…"
+  },
+  "control": {
+    "title": "Controllo",
+    "you": "Stai controllando tu",
+    "other": "Sta controllando l’ospite {number}",
+    "otherUnknown": "Sta controllando un altro ospite",
+    "otherText": "L’ospite {number} sta sintonizzando. Puoi subentrare quando ha finito, o dopo 2 minuti senza modifiche.",
+    "otherTextUnknown": "Un altro ospite sta sintonizzando. Puoi subentrare quando ha finito, o dopo 2 minuti senza modifiche.",
+    "frequency": "Frequenza",
+    "unit": "Unità",
+    "tune": "Sintonizza",
+    "mode": "Modulazione per la sintonia",
+    "fineTune": "Sintonia fine · un passo ({step})",
+    "fineTuneLabel": "Sintonia fine",
+    "stepDown": "Un passo giù",
+    "stepUp": "Un passo su",
+    "band": "Banda",
+    "previousBand": "Banda precedente",
+    "nextBand": "Banda successiva",
+    "modeStepper": "Modulazione",
+    "previousMode": "Modulazione precedente",
+    "nextMode": "Modulazione successiva",
+    "step": "Passo",
+    "previousStep": "Passo precedente",
+    "nextStep": "Passo successivo",
+    "bandwidth": "Larghezza di banda",
+    "previousBandwidth": "Larghezza di banda precedente",
+    "nextBandwidth": "Larghezza di banda successiva",
+    "agc": "AGC",
+    "agcDown": "AGC giù",
+    "agcUp": "AGC su",
+    "invalidFrequency": "Inserisci una frequenza, per esempio 9580 kHz o 9,58 MHz.",
+    "hint": "Premi Invio per sintonizzare."
+  },
+  "memory": {
+    "title": "Memoria",
+    "hint": "Tocca uno slot per sintonizzare",
+    "tuneTo": "Sintonizza sullo slot {slot}, {name}, {frequency} {mode}, {band}",
+    "tuneToUnnamed": "Sintonizza sullo slot {slot}, {frequency} {mode}, {band}",
+    "empty": "La radio non ha segnalato slot salvati."
+  },
+  "announce": {
+    "tuned": "Sintonizzato su {frequency}.",
+    "recalled": "Sintonizzato sullo slot {slot}, {frequency}.",
+    "changed": "{label}: {value}.",
+    "notice": {
+      "controlOn": "L’host ha consentito agli ospiti di controllare la radio.",
+      "controlOff": "L’host ha disattivato il controllo.",
+      "radioLost": "La radio si è scollegata dal computer dell’host.",
+      "radioBack": "La radio è tornata.",
+      "audioLost": "Nessun audio dall’ingresso dell’host.",
+      "audioBack": "L’audio è tornato."
+    }
+  },
+  "refusal": {
+    "lease": "L’ospite {number} sta controllando la radio in questo momento.",
+    "leaseUnknown": "Un altro ospite sta controllando la radio in questo momento.",
+    "control": "L’host ha disattivato il controllo.",
+    "rate": "Troppe modifiche insieme. Attendi un momento.",
+    "slot": "Questo slot non è più nella radio.",
+    "radio": "La radio si è scollegata dal computer dell’host.",
+    "command": "La radio non offre questo comando.",
+    "busy": "La radio si sta ancora sintonizzando. Riprova tra un momento.",
+    "notReady": "La radio non ha ancora comunicato il suo stato. Riprova tra un momento.",
+    "outOfRange": "Questa frequenza è fuori dalle bande della radio.",
+    "partial": "La radio si è fermata prima di quella frequenza.",
+    "unverifiable": "Inviato, ma la radio non può confermare la frequenza.",
+    "error": "La radio non ha accettato la modifica.",
+    "timeout": "Nessuna risposta dall’host. Riprova.",
+    "disconnected": "Non connesso all’host.",
+    "unknown": "L’host ha rifiutato la modifica."
+  }
+}

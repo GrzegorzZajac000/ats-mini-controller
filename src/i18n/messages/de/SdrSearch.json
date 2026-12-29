@@ -1,0 +1,12 @@
+{
+  "tuneVfo": "VFO {id} auf {freq} abstimmen",
+  "tuneVfoMode": "VFO {id} auf {freq} abstimmen, {mode}",
+  "tuneVfoBw": "VFO {id} auf {freq} abstimmen, Bandbreite {bw}",
+  "tuneVfoModeBw": "VFO {id} auf {freq} abstimmen, {mode}, Bandbreite {bw}",
+  "scene": "Szene · {count, plural, one {# VFO} other {# VFOs}}",
+  "needsStick": "Verbinde den Empfänger, um aus der Suche abzustimmen.",
+  "needsStickLost": "Verbinde den Empfänger erneut, um aus der Suche abzustimmen.",
+  "settings": "Empfängereinstellungen",
+  "recordings": "Aufnahmen",
+  "preferences": "Allgemeine Einstellungen"
+}

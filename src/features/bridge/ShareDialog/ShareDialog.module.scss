@@ -1,0 +1,302 @@
+@use 'type' as *;
+@use 'mixins' as *;
+
+// 560 wide. Doubled class: beats the Dialog primitive's own size rule
+// whichever stylesheet the bundler puts last.
+.dialog.dialog {
+  width: 560px;
+}
+
+.muted {
+  @include type('body-small');
+
+  color: var(--color-fg-muted);
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.sectionLabel {
+  @include type('label-strong');
+}
+
+.labelRow {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-2);
+  justify-content: space-between;
+}
+
+.checklist {
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-lg);
+  list-style: none;
+  overflow: hidden;
+}
+
+.check {
+  align-items: flex-start;
+  display: flex;
+  gap: var(--space-3);
+  padding: 14px var(--space-3);
+
+  & + & {
+    border-top: 1px solid var(--color-border-default);
+  }
+}
+
+.checkText {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+.checkTitle {
+  @include type('label-strong');
+}
+
+.ok,
+.warn,
+.neutral {
+  flex: none;
+  height: var(--size-icon);
+  width: var(--size-icon);
+}
+
+.ok {
+  color: var(--color-fg-accent);
+}
+
+.warn {
+  color: var(--color-fg-warning);
+}
+
+.neutral {
+  color: var(--color-fg-muted);
+}
+
+.status {
+  @include type('body-small');
+
+  align-items: flex-start;
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-lg);
+  display: flex;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+
+  .icon {
+    color: var(--color-fg-accent);
+  }
+}
+
+.error {
+  @include type('body-small');
+
+  align-items: flex-start;
+  color: var(--color-fg-danger);
+  display: flex;
+  gap: var(--space-2);
+}
+
+.icon {
+  flex: none;
+  height: var(--size-icon);
+  width: var(--size-icon);
+}
+
+.generated {
+  align-items: center;
+  background: var(--color-bg-sunken);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+  display: flex;
+  gap: var(--space-1);
+  min-height: 52px;
+  padding: var(--space-1) var(--space-1) var(--space-1) 14px;
+}
+
+.plain {
+  @include type('display-frequency-m');
+
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.note {
+  @include type('body-small');
+
+  align-items: flex-start;
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-lg);
+  display: flex;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+
+  .icon {
+    color: var(--color-fg-info);
+  }
+}
+
+.blocked {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+  margin-right: auto;
+}
+
+.unavailable {
+  opacity: 0.6;
+}
+
+.spacer {
+  flex: 1 1 auto;
+}
+
+.steps {
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: var(--space-4);
+}
+
+.stepList {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  list-style: none;
+}
+
+.step {
+  @include type('label-strong');
+
+  align-items: center;
+  display: flex;
+  gap: var(--space-3);
+}
+
+.todo {
+  @include type('label-default');
+
+  color: var(--color-fg-muted);
+}
+
+.stepIcon {
+  flex: none;
+  height: var(--size-icon);
+  width: var(--size-icon);
+}
+
+.busy .stepIcon {
+  color: var(--color-fg-info);
+}
+
+.done .stepIcon {
+  color: var(--color-fg-accent);
+}
+
+.failed .stepIcon {
+  color: var(--color-fg-danger);
+}
+
+.stepLabel {
+  flex: 1 1 auto;
+}
+
+.stepMeta {
+  @include type('mono-small');
+
+  color: var(--color-fg-muted);
+}
+
+.progress {
+  display: grid;
+  gap: var(--space-2);
+  grid-template-columns: 1fr auto;
+}
+
+.progressLabel {
+  @include type('label-default');
+}
+
+.progressValue {
+  @include type('mono-small');
+
+  color: var(--color-fg-muted);
+}
+
+.progressTrack {
+  background: var(--color-bg-subtle);
+  border-radius: var(--radius-full);
+  grid-column: 1 / -1;
+  height: 6px;
+  overflow: hidden;
+}
+
+.progressFill {
+  background: var(--color-bg-accent);
+  display: block;
+  height: 100%;
+  width: var(--progress);
+}
+
+// The QR code goes under the link and password when the dialog is too
+// narrow for both side by side.
+.linkQr {
+  align-items: flex-start;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}
+
+.linkFields {
+  display: flex;
+  flex: 1 1 240px;
+  flex-direction: column;
+  gap: var(--space-4);
+  min-width: 0;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.qrColumn {
+  align-items: center;
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.stage {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+// The lock note is a quiet fact, not information to act on (muted icon).
+.note.noteQuiet .icon {
+  color: var(--color-fg-muted);
+}
+
+.qrCaption {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+}

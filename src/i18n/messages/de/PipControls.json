@@ -1,0 +1,22 @@
+{
+  "unverifiedControls": "Es werden keine Bedienelemente angezeigt: Für diesen Firmware-Build ist nicht bestätigt, dass er sie annimmt. Nutze die Tasten des Empfängers.",
+  "connected": "Radio verbunden",
+  "disconnected": "Radio getrennt",
+  "tune": "Frequenz",
+  "tuneDown": "Abwärts abstimmen",
+  "tuneUp": "Aufwärts abstimmen",
+  "band": "Band",
+  "bandDown": "Vorheriges Band",
+  "bandUp": "Nächstes Band",
+  "mode": "Modus",
+  "modePrev": "Vorheriger Modus",
+  "modeNext": "Nächster Modus",
+  "step": "Schritt",
+  "stepDown": "Vorheriger Schritt",
+  "stepUp": "Nächster Schritt",
+  "volumeGroup": "Lautstärke",
+  "volumeDown": "Leiser",
+  "volumeUp": "Lauter",
+  "mute": "Stummschalten",
+  "unmute": "Stummschaltung aufheben"
+}

@@ -1,0 +1,12 @@
+{
+  "savedToSlot": "Salvato \"{name}\" nello slot di memoria {slotNumber}. Usa Invia per scriverlo sul dispositivo.",
+  "freqKHz": "{freq} kHz",
+  "connected": "Radio connessa.",
+  "connectionLost": "Connessione radio persa.",
+  "pipWindowTitle": "Controlli ATS Mini",
+  "logged": "Registrato {freq} {mode} nel diario di ascolto.",
+  "loggedDuplicate": "Questa ricezione è già stata registrata nell'ultimo minuto.",
+  "loggedNoFrame": "Stato del dispositivo non disponibile. Assicurati che il logging seriale sia attivo (attiva/disattiva con il tasto T).",
+  "loggedCleared": "Il diario è stato appena svuotato — questa ricezione non è stata salvata.",
+  "loggedSaveFailed": "Impossibile salvare questa ricezione nel diario di ascolto."
+}

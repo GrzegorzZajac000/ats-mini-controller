@@ -1,0 +1,45 @@
+@use 'type' as *;
+
+// In the workspace: a line and the button where the connect card would be.
+.error {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  padding: var(--space-6) 0;
+}
+
+.text {
+  @include type('body-default');
+
+  color: var(--color-fg-default);
+  margin: 0;
+}
+
+.reload {
+  flex: none;
+}
+
+// In the status strip's frame: one row, the text clamped to two lines so
+// the 44 px phone strip still holds it (the alert reads the whole text).
+.compact {
+  flex: 1 1 auto;
+  flex-wrap: nowrap;
+  min-width: 0;
+  padding: 0;
+
+  // Never below the 40 px control height (sm alone is 32 on a mouse).
+  .reload {
+    min-height: var(--size-control);
+  }
+
+  .text {
+    @include type('label-small');
+
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    min-width: 0;
+    overflow: hidden;
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "hfNote": "Odczytuje sygnalizację komórki TETRA — kto z kim rozmawia, oraz komunikaty sterujące — nigdy samą mowę. Połączenia szyfrowane są tylko wskazywane. Nasłuchuje jednej nośnej 25 kHz.",
+  "columns": {
+    "mcc": "MCC",
+    "mnc": "MNC",
+    "la": "Obszar lokalizacji",
+    "downlink": "Łącze w dół",
+    "uplink": "Łącze w górę",
+    "encClass": "Szyfrowanie",
+    "lastAtMs": "Ostatnio słyszane (UTC)",
+    "count": "Komunikaty"
+  },
+  "encClasses": {
+    "none": "Brak",
+    "available": "Dostępne",
+    "unknown": "Nieznane"
+  },
+  "kinds": {
+    "aach": "Dostęp do szczeliny",
+    "sync": "Synchronizacja komórki",
+    "sysinfo": "Informacje o komórce",
+    "call": "Połączenie",
+    "control": "Komunikat sterujący",
+    "neighbour": "Komórka sąsiednia"
+  },
+  "rows": {
+    "callFromTo": "Połączenie {id} od {src} do {dst}",
+    "callSetup": "Połączenie {id} od {src}",
+    "callTo": "Połączenie {id} do {dst}",
+    "callNoIds": "Połączenie {id}, identyfikatory jeszcze nieodebrane",
+    "callEnded": "Połączenie {id} zakończone",
+    "callEnd": "Połączenie {id} zakończone ({cause, select, user {na żądanie użytkownika} encryption {wywoływany wymaga szyfrowania} other {przyczyna {code}}})",
+    "cell": "Sieć {mcc} {mnc}, obszar {la}, nośna {carrier}",
+    "neighbour": "Nośna sąsiednia {carrier}",
+    "neighbourArea": "Nośna sąsiednia {carrier}, obszar {la}",
+    "locationAccepted": "Aktualizacja lokalizacji przyjęta",
+    "locationAcceptedArea": "Aktualizacja lokalizacji przyjęta, obszar {la}"
+  }
+}

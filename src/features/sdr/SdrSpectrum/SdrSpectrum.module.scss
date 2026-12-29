@@ -1,0 +1,125 @@
+@use 'breakpoints' as *;
+
+.spectrum {
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--elevation-1);
+  display: flex;
+  flex-direction: column;
+  padding: var(--space-2) var(--space-3) var(--space-3);
+}
+
+// Whatever the card's height (the desktop frame's 320 px floor, a short
+// window), only the stack gives way: the toolbar, the full-screen header and
+// the rest keep their own height (at 1280: a wrapped toolbar held to its
+// 44 px min-height spilled over the band-plan strip).
+.spectrum > :not(.stack) {
+  flex: none;
+}
+
+// The phone's Radio view: the card runs edge to
+// edge, the canvases span the screen (≥ 90 % of a 390 px phone; the axes sit
+// inside them, SpectrumScreen). The page pads its column 16 px
+// (ControllerView's .page); the card takes them back, and its toolbar keeps
+// them as its own inset.
+.edge {
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  margin-inline: calc(-1 * var(--space-4));
+  padding: var(--space-2) 0 0;
+
+  // 12 px: at 360 px the toolbar's view info needs the room beside the
+  // five 48 px buttons (one row).
+  > :not(.stack) {
+    padding-inline: var(--space-3);
+  }
+}
+
+// "Level range…" on a phone: the two dB handles, upright, in a sheet.
+.levelRange {
+  display: flex;
+  height: 240px;
+  justify-content: center;
+  padding: var(--space-2) 0;
+}
+
+.stack {
+  display: flex;
+  flex-direction: column;
+  // Tablets (taller): 64 % of the window, 380 to 760 px.
+  height: clamp(380px, 64vh, 760px);
+  min-height: 0;
+
+  // The phone's Radio view (the design): 244 px
+  // for the spectrum and the waterfall, which the split shares out by its
+  // ratio; with the one-row toolbar the card is 308 px, so the mode row and
+  // the squelch row sit above the BottomBar at 390 × 844 and 375 × 812 with
+  // one VFO (375 measured 3 px short with 260).
+  @include mobile {
+    height: 244px;
+
+    // A taller phone has room under the squelch row: 390 × 844
+    // measured 45 px above the BottomBar, 412 × 915 114 px. 360 × 800 and
+    // 375 × 812 keep 244 (1 and 13 px to spare).
+    @media (min-height: 840px) {
+      height: 272px;
+    }
+
+    @media (min-height: 900px) {
+      height: 300px;
+    }
+  }
+}
+
+// The desktop frame marks the centre column (`data-sdr-fill`;
+// the card's section is a flex column of it that takes the slack): the card
+// fills its section and the stack takes what the toolbar leaves, so the
+// spectrum gets the window's slack. Without the mark the clamp above stays.
+:global([data-sdr-fill]) .spectrum {
+  flex: 1 1 auto;
+  // The section's height is the card's (SdrCenterColumn:
+  // the rest of the first screen, at least 560 px).
+  min-height: 0;
+  // Never painted outside itself: held under what its rows need, the
+  // waterfall used to spill over the Output bar and take its clicks. Tips
+  // and menus are placed inside the card or fixed to the window, so the
+  // clip cuts nothing of theirs.
+  overflow: clip;
+  // No slack under the stack on a desktop: 8 px, as above it.
+  padding-bottom: var(--space-2);
+}
+
+:global([data-sdr-fill]) .spectrum .stack {
+  flex: 1 1 auto;
+  height: auto;
+}
+
+// Full screen (the stack kept its clamp and 38 % of the screen
+// stayed empty): the card is the whole screen, the toolbar and the tuning
+// header take their rows, the stack the rest, shared by the split ratio.
+// The toast mirror sits inside it (absolute, bottom end). Set both on the
+// class SdrSpectrum adds while this card is the fullscreen element and on
+// :fullscreen itself, so the first frame after the switch is right.
+.fullscreen,
+.spectrum:fullscreen {
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  box-sizing: border-box;
+  height: 100dvh;
+  padding: var(--space-2) var(--space-4);
+  position: relative;
+  width: 100vw;
+}
+
+.fullscreen .stack,
+.spectrum:fullscreen .stack {
+  flex: 1 1 auto;
+  height: auto;
+}
+
+.spectrum:fullscreen::backdrop {
+  background: var(--color-bg-surface);
+}

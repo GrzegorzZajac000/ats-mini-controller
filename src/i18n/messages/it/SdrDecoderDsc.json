@@ -1,0 +1,56 @@
+{
+  "columns": {
+    "time": "Ora (UTC)",
+    "kind": "Chiamata",
+    "mmsi": "Da (MMSI)",
+    "country": "Bandiera",
+    "about": "Nave in pericolo o destinatario",
+    "nature": "Natura del pericolo",
+    "position": "Posizione",
+    "utc": "Ora della posizione (UTC)",
+    "next": "Poi su",
+    "working": "Frequenza di lavoro",
+    "channel": "Canale"
+  },
+  "kinds": {
+    "distressAlert": "Allarme di pericolo",
+    "distressAck": "Conferma di pericolo",
+    "selfCancel": "Allarme annullato",
+    "distressRelay": "Ritrasmissione di pericolo",
+    "relayAck": "Ritrasmissione confermata",
+    "urgency": "Chiamata di urgenza",
+    "safety": "Chiamata di sicurezza",
+    "test": "Chiamata di prova",
+    "routine": "Chiamata di routine"
+  },
+  "natures": {
+    "fire": "Incendio, esplosione",
+    "flooding": "Allagamento",
+    "collision": "Collisione",
+    "grounding": "Incaglio",
+    "listing": "Sbandamento, rischio di capovolgimento",
+    "sinking": "Affondamento",
+    "adrift": "In avaria e alla deriva",
+    "undesignated": "Pericolo non specificato",
+    "abandoning": "Abbandono nave",
+    "piracy": "Pirateria o rapina armata",
+    "mob": "Uomo in mare",
+    "epirb": "Emissione EPIRB"
+  },
+  "telecommands": {
+    "f3eAll": "Radiotelefonia",
+    "f3eDuplex": "Radiotelefonia duplex",
+    "polling": "Interrogazione",
+    "unable": "Impossibile eseguire",
+    "endOfCall": "Fine chiamata",
+    "data": "Dati",
+    "j3e": "Radiotelefonia (SSB)",
+    "distressAck": "Conferma di pericolo",
+    "distressRelay": "Ritrasmissione di pericolo",
+    "fec": "Telex (FEC)",
+    "arq": "Telex (ARQ)",
+    "test": "Prova",
+    "position": "Posizione",
+    "none": "Non indicato"
+  }
+}

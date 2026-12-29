@@ -1,0 +1,349 @@
+@use 'type' as *;
+
+// The frequency's size reads this box's width (FreqSpinbutton), less
+// what shares the digits' line. On the card: the unit column ("MHz" and a
+// 24 px (i)), the S-meter's 200 px floor and the two gaps, so the meter
+// stays beside the digits instead of taking a line of its own (at 1280 px
+// the card is ~546 px wide: 44 px digits pushed the meter down and the bar
+// to 314 px, past the height budget); the digits reach 44 px from a
+// ~600 px card. On the phone: the gap, "MHz" and its (i), 44 px wide on a
+// touch screen (the meter has its own line there).
+.bar {
+  // The compact meter's 140 px floor and the five 32 px actions
+  // (with their 4 px gaps) now share the digits' line.
+  --sdr-freq-reserve: calc(4.5rem + 360px);
+
+  container-type: inline-size;
+  display: flex;
+  flex-direction: column;
+  // 4 px, not 8: the squelch field and Preset give the mode row a
+  // second line at every desktop width, and the height budget (the
+  // collapsed Output bar in the window at 1280 × 800, the expanded one at
+  // 1440 × 900) has no room for the 8.
+  gap: var(--space-1);
+}
+
+.barSplit {
+  --sdr-freq-reserve: 5.25rem;
+}
+
+.tuningRow {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+// Takes the room the S-meter leaves (the meter grows first, below), so an
+// EiBi name under "MHz" ends in an ellipsis there instead of pushing the
+// meter onto a line of its own (EiBi's longest names did at 1280 px), and a
+// name coming or going on a tune moves nothing beside it.
+.unitBox {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+.unit {
+  @include type('label-default');
+}
+
+// "MHz" and its (i): together, right after the digits.
+.unitLine {
+  align-items: center;
+  display: flex;
+  flex: none;
+  gap: var(--space-1);
+}
+
+.bookmark {
+  @include type('label-small');
+
+  align-items: center;
+  color: var(--color-fg-muted);
+  display: flex;
+  gap: var(--space-1);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+// The EiBi station: the bookmark's place and look, without the icon (the
+// "· EiBi" in the text names the source). One line, cut with an ellipsis.
+// No width of its own in the row's sizing (width 0), then the whole box
+// (min-width 100%): the room decides how much of the name shows, never the
+// other way round.
+.eibi {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+  min-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  width: 0;
+}
+
+.bookmarkIcon {
+  flex: none;
+  height: 12px;
+  width: 12px;
+}
+
+// The bookmark's name, the part of its line that gives way: an ellipsis
+// needs a box of its own (text-overflow does nothing on a flex container's
+// bare text, which the line's last letters used to be cut from).
+.bookmarkName {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+// The card's box round the field: no box of its own (the field is the
+// tuning row's flex item, as before). It exists so the field has the same
+// place in the tree as on the phone, where it is the frequency line.
+.fieldBox {
+  display: contents;
+}
+
+// ── The phone's VFO section (layout 'split', the design) ──
+// The frequency with its unit, the bookmark or EiBi name, the RDS line,
+// then the S-meter (its squelch word inside) across the card. Each on a
+// line of its own, so nothing reflows when a name comes or goes on a tune.
+.tuningRowSplit {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.freqLine {
+  align-items: baseline;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+// The name line: as wide as the card, the name ends in an ellipsis there.
+// Without a name (or an EiBi match) it takes no line.
+.nameSlot {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+
+  &:empty {
+    display: none;
+  }
+}
+
+// Mode · Bandwidth · Step under the spectrum (one line at 390 px):
+// each select as wide as the option it shows (field-sizing; a native select
+// is otherwise as wide as its longest option, and "Schritt 500 Hz" alone put
+// Step on a line of its own in every locale), in the label size, so the
+// three share one line at 390 px in en, pl, de and it with every common
+// mode (measured). Narrower, a select that does not fit takes the next line
+// and the line's room. 48 px tall on a touch screen (the primitive's size).
+.modeRowSplit {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.modeRowSplit > .select {
+  flex: 1 1 auto;
+
+  // Tighter sides than the primitive's (8 px before the text, the chevron
+  // 4 px from the edge): the three share a 328 px line (a 360 px phone),
+  // so the squelch row under them stays above the
+  // BottomBar. The box stays 48 px tall on a touch screen.
+  select {
+    @include type('label-default');
+
+    field-sizing: content;
+    padding-inline: var(--space-2) calc(var(--space-1) + var(--size-icon) + var(--space-1));
+  }
+
+  svg {
+    right: var(--space-1);
+  }
+}
+
+// The VFO's actions on the phone: a row of their own (a named group).
+.actionsRow {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.meter {
+  // Wraps below the field (a line of its own) when the row has no room.
+  // Grows a thousand times faster than the unit box beside it, which gets
+  // 1/1001 of the room (under 0.1 px) until the meter reaches its 280 px:
+  // the meter's box is the same with or without a name under "MHz".
+  // Compact: a 140 px floor, at most 220 px.
+  flex: 1000 1 140px;
+  margin-left: auto;
+  max-width: 220px;
+  min-width: 0;
+}
+
+// A narrow card (1280 px: the bar is ~546 px): the 36 px digits, "MHz" and
+// the S-meter's 200 px floor fill the line, so "MHz" alone was left as the
+// name's box (58 px) and a short EiBi name was cut. Here the name takes a
+// row of its own under the digits and "MHz", spanning both, beside the
+// meter, which spans the two rows. The meter is two lines tall here (its
+// reading on a line of its own, SignalMeter's `.card` rule), so the name's
+// row fits in its height: a name coming or going on a tune moves nothing.
+@container (max-width: 639px) {
+  .tuningRow {
+    align-items: center;
+    column-gap: var(--space-3);
+    display: grid;
+    grid-template-areas:
+      'field unit actions'
+      'name name meter';
+    grid-template-columns: max-content max-content minmax(0, 1fr);
+    row-gap: 2px;
+  }
+
+  .fieldBox > * {
+    grid-area: field;
+  }
+
+  .unitBox {
+    display: contents;
+  }
+
+  .unitLine {
+    grid-area: unit;
+  }
+
+  // The bookmark or EiBi name: no width of its own in the columns' sizing
+  // (width 0), then the whole area (min-width 100%).
+  .unitBox > :not(.unitLine) {
+    align-self: start;
+    grid-area: name;
+    min-width: 100%;
+    width: 0;
+  }
+
+  .meter {
+    grid-area: meter;
+    justify-self: end;
+    margin-left: 0;
+    max-width: none;
+    width: 100%;
+  }
+
+  .actions {
+    grid-area: actions;
+    justify-self: end;
+  }
+}
+
+// Mode / Bandwidth / Step / Preset with their overlines, the squelch field
+// and the actions, bottoms aligned (the field and the buttons sit by the
+// selects, not by the labels above them).
+.modeRow {
+  align-items: flex-end;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-3);
+}
+
+.select {
+  flex: none;
+
+  // The card's selects: the value in the label size with no
+  // tracking, and the box as wide as its longest option (a native select's
+  // own width; nothing narrows it), so "12.5 kHz (custom)" is never cut.
+  select {
+    @include type('label-default');
+
+    letter-spacing: 0;
+    padding-inline: var(--space-2) calc(var(--space-2) + var(--size-icon) + var(--space-1));
+  }
+
+  svg {
+    right: var(--space-2);
+  }
+}
+
+// A select with its overline label 4 px above it (the rail's grid rule).
+.field {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.overline {
+  @include type('overline');
+
+  color: var(--color-fg-muted);
+}
+
+// Solo and its badge while on: the badge says "Solo" in words, so Mute and
+// Solo never read as two look-alike icons.
+.solo {
+  align-items: center;
+  display: inline-flex;
+  gap: var(--space-1);
+}
+
+.soloBadge {
+  flex: none;
+}
+
+// The card's actions: one row at the tuning row's end edge,
+// never wrapped among themselves.
+.actions {
+  align-items: center;
+  display: flex;
+  flex: none;
+  flex-wrap: nowrap;
+  gap: var(--space-1);
+  margin-left: auto;
+}
+
+.outside {
+  @include type('label-default');
+
+  align-items: center;
+  color: var(--color-fg-muted);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin: 0;
+}
+
+.rds {
+  @include type('label-default');
+
+  align-items: baseline;
+  display: flex;
+  gap: var(--space-3);
+  margin: 0;
+  min-width: 0;
+}
+
+.rdsName {
+  @include type('label-strong');
+
+  flex: none;
+  white-space: nowrap;
+}
+
+.rdsText {
+  color: var(--color-fg-muted);
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

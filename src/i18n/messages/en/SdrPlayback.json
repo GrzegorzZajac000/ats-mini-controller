@@ -1,0 +1,26 @@
+{
+  "label": "Playback",
+  "length": "Length {time}",
+  "play": "Play",
+  "pause": "Pause",
+  "position": "Position",
+  "valueOf": "{at} of {length}",
+  "loop": "Loop",
+  "speed": {
+    "label": "Speed {speed}",
+    "current": "Current speed",
+    "audioNote": "Audio plays at 1× only."
+  },
+  "reason": {
+    "seekRecording": "Seeking is off while recording.",
+    "speedRecording": "Stop the recording to change the speed.",
+    "speedScanning": "Stop the scan to change the speed."
+  },
+  "refused": {
+    "notFile": "No file is playing.",
+    "seekRecording": "Stop the recording to seek in the file.",
+    "speedRecording": "Stop the recording to change the speed.",
+    "speedScanning": "Stop the scan to change the speed.",
+    "other": "The file did not take that. Try again."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "title": "Condividi la ricezione",
+  "scheduled": "{station} (secondo il programma EiBi)",
+  "cardHeading": "Ricezione",
+  "screenAlt": "Schermo della radio",
+  "showStation": "Mostra la stazione",
+  "hint": "L’immagine nasce nel tuo browser. Guardala prima di inviarla: mostra ciò che c’è sullo schermo della radio.",
+  "hintCard": "L’immagine nasce nel tuo browser. Guardala prima di inviarla.",
+  "share": "Condividi…",
+  "copyImage": "Copia immagine",
+  "download": "Scarica PNG",
+  "copyLink": "Copia link",
+  "copied": "Immagine copiata.",
+  "downloaded": "Immagine scaricata.",
+  "linkCopied": "Link copiato. Apre l’app su questa frequenza.",
+  "linkFailed": "Impossibile copiare il link: {link}",
+  "failed": "Non ha funzionato. Prova «Scarica PNG».",
+  "drawFailed": "Impossibile creare l’immagine. Puoi comunque copiare il link."
+}

@@ -1,0 +1,21 @@
+{
+  "screenAlt": "ATS Mini Screen",
+  "progressKB": "{value} KB",
+  "connected": "Connected",
+  "notConnected": "Not connected",
+  "gallery": "Gallery ({count})",
+  "autoScreenshot": "Auto screenshot",
+  "view": {
+    "cockpit": "Cockpit",
+    "pip": "Mini window"
+  },
+  "binaryTransfer": {
+    "warning": "Screen captures on this firmware are slow — the whole image arrives as raw bytes.",
+    "progress": "{received} of {total} bytes",
+    "progressUnknownTotal": "{received} bytes received",
+    "cancel": "Cancel",
+    "cancelAriaLabel": "Cancel screenshot capture",
+    "cancelled": "Screenshot capture cancelled",
+    "autoUnavailable": "Auto screenshot is unavailable on this firmware — a single capture is slow."
+  }
+}

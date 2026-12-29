@@ -1,0 +1,121 @@
+@use 'type' as *;
+@use 'mixins' as *;
+@use 'breakpoints' as *;
+
+.srOnly {
+  @include visually-hidden;
+}
+
+.body {
+  gap: var(--space-3);
+}
+
+.controls {
+  container-type: inline-size;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+// The controls at 45 % while someone else controls. Opacity goes on
+// the aria-disabled controls themselves, never on the container: labels and
+// Stepper values keep full contrast (WCAG 1.4.3), as does the reason below.
+.locked :is(button, input) {
+  opacity: 0.45;
+}
+
+// Frequency, mode and Tune. In a narrow card they stack in DOM order. From
+// 440 px of card width (a container query on .controls, not the viewport:
+// the card sits in columns of different widths) the field and the mode
+// control share a row, bottoms aligned (the mode control carries a label above
+// it, the field's is hidden), and Tune stays full width below them. The
+// desktop control column is 560 px, i.e. a 518 px container, and one row for
+// all three does not hold German ("Einstellen", 138 px) beside the 208 px
+// mode control and a long value such as "27180.20" (measured 2026-10-06).
+.tuneBlock {
+  display: grid;
+  gap: var(--space-2);
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.field {
+  min-width: 0;
+}
+
+.tune {
+  justify-self: stretch;
+}
+
+@container (min-width: 440px) {
+  .tuneBlock {
+    align-items: end;
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  // Explicit rows: the DOM order is field, error, Mode, Tune, and auto-placement would push Mode
+  // under the error while it shows. Field and Mode share row 1, the error row 2, Tune row 3.
+  .tuneBlock > .field {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .tuneBlock > .group {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .tuneBlock > .error {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+
+  .tune {
+    grid-column: 1 / -1;
+    grid-row: 3;
+  }
+}
+
+.group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.hug {
+  align-self: flex-start;
+}
+
+.label {
+  @include type('label-small-strong');
+
+  color: var(--color-fg-muted);
+}
+
+// Two columns (Band | Step, Bandwidth | AGC …), on every width.
+.grid {
+  display: grid;
+  gap: var(--space-3);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.error {
+  @include type('body-small');
+
+  grid-column: 1 / -1;
+  color: var(--color-fg-danger);
+}
+
+// Permanent live regions: empty until a refusal is written into them.
+// Never display:none while empty, or the first refusal is not announced.
+.refusal {
+  @include type('body-small');
+
+  color: var(--color-fg-warning);
+}
+
+.reason {
+  @include type('body-small');
+
+  color: var(--color-fg-muted);
+}

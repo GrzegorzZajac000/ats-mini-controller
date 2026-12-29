@@ -1,0 +1,36 @@
+{
+  "title": "Sendersuchlauf",
+  "close": "Schließen",
+  "description": "Softwareseitiger Suchlauf, der das eingebaute Seek-Menü der Firmware nachbildet: Er durchläuft das aktuelle Band schrittweise und sucht den nächsten Sender, dessen RSSI und SNR beide den Schwellenwert erreichen.",
+  "waitingForStatus": "Warte auf Gerätestatus… Stelle sicher, dass das Gerät verbunden ist und serielle Status-Frames sendet.",
+  "ssbWarning": "Der Suchlauf ist in den SSB-Modi (LSB/USB) nicht verfügbar. Die Firmware nutzt in SSB BFO-Schritte. Wechsle zu AM oder FM, um den Suchlauf zu verwenden.",
+  "statusLabels": {
+    "band": "Band",
+    "mode": "Modus",
+    "frequency": "Frequenz",
+    "rssi": "RSSI",
+    "snr": "SNR",
+    "steps": "Schritte"
+  },
+  "buttons": {
+    "seekDown": "Suchlauf abwärts",
+    "seekDownTitle": "Rückwärts nach dem nächsten stärkeren Sender suchen",
+    "seekUp": "Suchlauf aufwärts",
+    "seekUpTitle": "Vorwärts nach dem nächsten stärkeren Sender suchen",
+    "stop": "Suchlauf stoppen"
+  },
+  "status": {
+    "seeking": "Suche {direction, select, next {vorwärts} other {rückwärts}}…",
+    "stopping": "Stoppe…",
+    "cancelled": "Suchlauf abgebrochen",
+    "found": "Sender: {freq} · RSSI {rssi} · SNR {snr} ({steps} Schritte)",
+    "noStationFound": "Suchlauf beendet, kein Sender gefunden",
+    "error": "Fehler: {message}"
+  },
+  "toast": {
+    "deviceStatusUnavailable": "Gerätestatus nicht verfügbar",
+    "ssbNotSupported": "Der Suchlauf wird in SSB-Modi nicht unterstützt (wie in der Firmware)",
+    "found": "Sender auf {freq} gefunden",
+    "error": "Suchlauf-Fehler: {message}"
+  }
+}

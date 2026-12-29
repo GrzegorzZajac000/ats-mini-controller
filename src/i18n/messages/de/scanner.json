@@ -1,0 +1,7 @@
+{
+  "scanStopped": "Scan gestoppt — das Radio sendet keine Status-Frames mehr (im Ruhemodus oder Remote-Logging ausgeschaltet). Wecke es / drücke T und scanne erneut.",
+  "noStatusFrames": "Scan beendet, aber es kamen keine Status-Frames vom Gerät an — aktiviere das Remote-Logging (Taste T), damit der Scanner die Signalstärke lesen kann.",
+  "scanComplete": "Scan abgeschlossen · {count} stark",
+  "nothingToScan": "Nichts zu scannen",
+  "noStations": "Keine Sender zum Scannen — wähle zuerst eine Quelle mit Einträgen"
+}

@@ -1,0 +1,202 @@
+@use 'type' as *;
+@use 'mixins' as *;
+@use 'breakpoints' as *;
+
+// Shared by the Stations panel and its three list bodies.
+// In the fixed-height desktop card the panel scrolls as a whole when the
+// open filters leave the list less than its minimum height.
+.panel {
+  container: stations / inline-size;
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: var(--space-3);
+  min-height: 0;
+  overflow-y: auto;
+  padding: var(--space-3) var(--space-4) 0;
+
+  @include mobile {
+    gap: var(--space-4);
+    overflow: visible;
+    padding: 0;
+  }
+}
+
+.header {
+  align-items: center;
+  display: flex;
+  gap: var(--space-2);
+  justify-content: space-between;
+}
+
+.title {
+  @include type('heading-h3');
+}
+
+.sources {
+  width: 100%;
+}
+
+.body {
+  display: flex;
+  flex: 1 0 auto;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.filters {
+  border-block: 1px solid var(--color-border-default);
+}
+
+.filterPanel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding-bottom: var(--space-3);
+}
+
+.range {
+  align-items: center;
+  border: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin: 0;
+  min-width: 0;
+  padding: 0;
+}
+
+.legend {
+  @include type('label-strong');
+
+  flex: 0 0 100%;
+  padding: 0;
+}
+
+.bandSelect {
+  width: 110px;
+}
+
+.khz {
+  width: 92px;
+}
+
+.sort {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.hint {
+  @include type('body-small');
+
+  color: var(--color-fg-muted);
+}
+
+.countRow {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.count {
+  @include type('body-small');
+
+  color: var(--color-fg-muted);
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.error {
+  @include type('body-small');
+
+  align-items: center;
+  color: var(--color-fg-danger);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.noMatch {
+  @include type('body-small');
+
+  color: var(--color-fg-muted);
+  padding: var(--space-6) 0;
+  text-align: center;
+}
+
+// The virtual list scrolls itself: it fills the sidebar card on tablet and
+// desktop, and most of the screen on a phone.
+.list {
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-lg);
+  flex: 1 0 240px;
+  min-height: 240px;
+
+  // Below desktop nothing bounds the card: the list is as tall as its rows
+  // (VirtualList's spacer) up to 60 % of the screen, so five stations do not
+  // sit in a screen-high empty box.
+  @include below-desktop {
+    flex: none;
+    max-height: 60dvh;
+    min-height: 0;
+  }
+
+  @include mobile {
+    background: var(--color-bg-surface);
+  }
+}
+
+.bandChips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  list-style: none;
+}
+
+.locate {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-4) 0;
+
+  p {
+    @include type('body-small');
+  }
+}
+
+.progress {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-4) 0;
+
+  progress {
+    accent-color: var(--color-bg-accent);
+    width: 100%;
+  }
+}
+
+.footer,
+.attribution {
+  @include type('body-small');
+
+  align-items: center;
+  border-top: 1px solid var(--color-border-default);
+  color: var(--color-fg-muted);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  justify-content: space-between;
+  padding: var(--space-2) 0 var(--space-3);
+}
+
+.dataLine {
+  min-width: 0;
+}
+
+.srOnly {
+  @include visually-hidden;
+}

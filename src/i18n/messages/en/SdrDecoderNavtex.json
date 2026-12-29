@@ -1,0 +1,36 @@
+{
+  "settings": {
+    "stations": "Stations",
+    "stationsValues": {
+      "all": "All stations"
+    },
+    "subjects": "Message types",
+    "subjectsValues": {
+      "all": "All types",
+      "warnings": "Warnings and search and rescue only"
+    }
+  },
+  "subjectNames": {
+    "A": "Navigational warning",
+    "B": "Meteorological warning",
+    "C": "Ice report",
+    "D": "Search and rescue, piracy, tsunami",
+    "E": "Weather forecast",
+    "F": "Pilot and VTS",
+    "G": "AIS service",
+    "H": "LORAN",
+    "J": "GNSS",
+    "K": "Other navigation systems",
+    "L": "Navigational warning (more)",
+    "V": "Special service",
+    "W": "Special service",
+    "X": "Special service",
+    "Y": "Special service",
+    "Z": "No messages on hand"
+  },
+  "header": "Station {station} · {subject} · no. {serial}",
+  "errors": "{count, plural, one {# character lost} other {# characters lost}}",
+  "incomplete": "Message incomplete",
+  "alwaysShown": "Warnings, search and rescue and messages numbered 00 are always shown.",
+  "hfNote": "518 and 490 kHz need the receiver's HF path (a Blog V4's upconverter or direct sampling) and an antenna for medium and long wave."
+}

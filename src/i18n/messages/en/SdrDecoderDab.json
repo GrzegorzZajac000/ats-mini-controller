@@ -1,0 +1,27 @@
+{
+  "columns": {
+    "label": "Service",
+    "serviceId": "SId",
+    "block": "Block",
+    "pty": "Programme type",
+    "language": "Language",
+    "bitrateKbps": "kbit/s",
+    "protection": "Protection",
+    "codec": "Codec",
+    "status": "Status",
+    "dls": "Text",
+    "atMs": "Seen"
+  },
+  "codec": {
+    "aac": "DAB+ (AAC)",
+    "mp2": "DAB (MP2)",
+    "data": "Data"
+  },
+  "status": {
+    "playable": "Can play",
+    "notPlayable": "Not playable here",
+    "encrypted": "Encrypted",
+    "data": "Data service"
+  },
+  "listen": "Listen"
+}

@@ -1,0 +1,54 @@
+{
+  "heading": "Protokoll-Sonde",
+  "intro": "Diagnosewerkzeug zum Aufzeichnen des Wire-Protokolls alternativer bzw. custom Firmware. Greift Rohbytes direkt an der Verbindung ab, noch vor dem Decoder der App, und sendet feste Sondenbefehle einzeln, damit Antworten eindeutig bleiben. Nur sichtbar, weil diese Seite mit ?probe=1 geladen wurde.",
+  "connectHint": "Verbinde oben ein Gerät, um die Sende-Schaltflächen freizuschalten.",
+  "commands": {
+    "heading": "Sondenbefehle",
+    "description": "Sendet genau die angezeigten Zeichen, ohne angehängten Terminator — welches Framing die Firmware erwartet, soll diese Aufzeichnung gerade herausfinden und nicht voraussetzen.",
+    "sendLabel": "„{command}“ senden",
+    "lastSentOk": "„{command}“ gesendet.",
+    "lastSentError": "„{command}“ konnte nicht gesendet werden: {error}"
+  },
+  "charDispatch": {
+    "note": "Wird an diese Firmware nicht gesendet: Sie verarbeitet Befehle Zeichen für Zeichen, jeder Buchstabe käme also als eigener Befehl an — in der offiziellen Firmware ist „user“ gleich u, s, e, r, wobei e der Encoder-Klick ist und r und s echte Bedienelemente sind. Nur eine Firmware, deren Konsole eine ganze Zeile liest, darf diese erhalten: {commands}",
+    "refused": "„{command}“ abgelehnt: Diese Firmware verarbeitet Befehle Zeichen für Zeichen, eine mehrstellige Eingabe erreichte sie also als mehrere getrennte Befehle und könnte das Radio verstimmen oder umkonfigurieren."
+  },
+  "forbidden": {
+    "note": "Werden dieser Firmware nie gesendet, weil sie überschreiben oder löschen, was das Radio gespeichert hat: {tokens}",
+    "refused": "„{command}“ abgelehnt: Es entspricht dem gesperrten Token „{token}“ dieser Firmware."
+  },
+  "pacing": {
+    "optOutLabel": "Ohne das Befehlsfenster der Firmware senden",
+    "optOutWarning": "Schreibvorgänge gehen so schnell hinaus, wie dieses Panel sie sendet. Bei einer Firmware, die pro Fenster nur einen Befehl annimmt, werden die meisten ohne jede Antwort ignoriert.",
+    "pacedNote": "Schreibvorgänge der Sonde werden auf den Abstand verteilt, den die aktive Firmware angibt."
+  },
+  "sweep": {
+    "heading": "Verzögerungsmessung",
+    "description": "Für jeden Abstand (1000 ms bis 30 ms): sendet „?“ und zeichnet die Antwort bytegenau auf, sendet „?“ N-mal im jeweiligen Abstand, wartet kurz und sendet dann erneut „?“, ebenfalls mit Aufzeichnung. Die Serie besteht aus höchstens hundert Statuszeilen-Anfragen, nicht aus hundert Encoder-Schritten: Wo eine Firmware „?“ kennt, antwortet sie mit einer Status- oder Optionszeile und ändert keine Einstellung, und der Berndt-SSTV-Build ohne Default-Zweig tut damit gar nichts. Nichts hier wertet die Antworten aus oder urteilt über Erfolg — ihre genaue Form ist eine der Unbekannten, die dieses Panel aufdecken soll; lies die Messungen davor und danach also selbst, um zu sehen, ob das Radio mitgekommen ist. „Beobachtete Rohzeilen“ ist eine sekundäre, auf addLog beruhende Zählung sonstiger zwischenzeitlich empfangener Zeilen (nur bei Firmware sinnvoll, die von sich aus Status sendet); die Messungen und „Bytes dazwischen“ stammen aus demselben Abgriff vor dem Decoder wie die Rohaufzeichnung, nicht aus addLog.",
+    "repeatsLabel": "Sendungen pro Abstand (N)",
+    "start": "Messung starten",
+    "stop": "Stoppen",
+    "statusRunning": "Abstand wird getestet: {gapMs} ms…",
+    "statusDone": "Messung abgeschlossen.",
+    "resultSummary": "Abstand {gapMs} ms — {sent} von {n} gesendet, beobachtete Rohzeilen (addLog, sekundär): {rawLinesObserved}",
+    "resultSummaryAborted": "Abstand {gapMs} ms — vorzeitig gestoppt, {sent} von {n} gesendet, beobachtete Rohzeilen (addLog, sekundär): {rawLinesObserved}",
+    "beforeReading": "Messung davor (Antwort auf „?“, abgegriffene Bytes, wörtlich)",
+    "bytesInBetween": "Dazwischen empfangene Bytes (abgegriffen, wörtlich)",
+    "afterReading": "Messung danach (Antwort auf „?“, abgegriffene Bytes, wörtlich)",
+    "noReply": "(keine Antwort aufgezeichnet)",
+    "noneObserved": "(nichts beobachtet)",
+    "gateRefused": "{refused} Schreibvorgang/Schreibvorgänge wurden vom Befehlsfenster der Firmware abgelehnt und erreichten das Radio nie."
+  },
+  "rawView": {
+    "heading": "Rohaufzeichnung (abgegriffene Bytes)",
+    "description": "Jeder Datenblock genau so, wie er vom Transport kam, abgegriffen vor dem WireDecoder der App, dargestellt als Offset / Hex / ASCII — unabhängig von Zeilenzusammenbau, Hex-Filterung und Decodierung der App. Dies ist die primäre Aufzeichnung des tatsächlich Empfangenen.",
+    "empty": "Noch keine Daten empfangen.",
+    "offsetColumn": "Offset",
+    "hexColumn": "Hex",
+    "asciiColumn": "ASCII",
+    "decoderViewHeading": "Decoder-Ansicht (addLog, sekundär — nur zum Vergleich)",
+    "decoderViewDescription": "Was der WireDecoder der App als Logzeilen ausgegeben hat, nur zum Vergleich mit der Rohaufzeichnung oben. Er kann reine Hex-Antworten stillschweigend verwerfen, unterminierte Daten mit dem Folgenden verschmelzen und gewöhnliche Zeilen mit „Received: “ versehen — er ist keine wörtliche Aufzeichnung.",
+    "decoderViewEmpty": "Noch keine decodierten Zeilen."
+  },
+  "export": "Aufzeichnung exportieren (.txt)"
+}

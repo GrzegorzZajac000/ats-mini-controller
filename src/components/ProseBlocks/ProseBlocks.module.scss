@@ -1,0 +1,105 @@
+@use '../../styles/variables' as *;
+
+.body {
+  color: $text-muted;
+  line-height: 1.65;
+
+  h2 {
+    color: $text;
+    font-size: 20px;
+    margin: 28px 0 10px;
+  }
+
+  h3 {
+    color: $text;
+    font-size: 16px;
+    margin: 20px 0 8px;
+  }
+
+  p {
+    margin-bottom: 12px;
+  }
+
+  ul,
+  ol {
+    margin-bottom: 12px;
+    padding-left: 22px;
+  }
+
+  li {
+    margin-bottom: 6px;
+  }
+
+  strong {
+    color: $text;
+  }
+
+  a {
+    color: $primary;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+
+    &:hover {
+      text-decoration-thickness: 2px;
+    }
+  }
+
+  code {
+    background-color: $help-key-bg;
+    border: 1px solid $help-key-border;
+    border-radius: 4px;
+    font-family: var(--font-geist-mono), monospace;
+    font-size: 12px;
+    padding: 1px 6px;
+  }
+}
+
+.note {
+  background-color: $boxBg;
+  border-left: 3px solid $primary;
+  border-radius: 4px;
+  margin: 16px 0;
+  padding: 12px 14px;
+}
+
+.dlRow {
+  border-bottom: 1px solid $border;
+  display: grid;
+  gap: 4px 18px;
+  grid-template-columns: 180px 1fr;
+  padding: 10px 0;
+
+  dt {
+    color: $text;
+    font-weight: 600;
+  }
+
+  @media all and (max-width: 560px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.tableWrap {
+  margin: 16px 0;
+  overflow-x: auto;
+
+  table {
+    border-collapse: collapse;
+    min-width: 420px;
+    width: 100%;
+  }
+
+  th,
+  td {
+    border: 1px solid $border;
+    padding: 8px 12px;
+    text-align: left;
+    vertical-align: top;
+  }
+
+  th {
+    background-color: $boxBg;
+    color: $text;
+    font-size: 13px;
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "title": "Teraz na antenie",
+  "source": {
+    "label": "Źródło",
+    "eibi": "EiBi",
+    "spots": "Spoty",
+    "aviation": "Lotnictwo"
+  },
+  "spots": {
+    "source": "Źródło spotów",
+    "tune": "Dostrój do {call}, {khz} kHz",
+    "refreshFailed": "Nie udało się odświeżyć. Te spoty są z {time} UTC.",
+    "psk": {
+      "prompt": "Wpisz swój lokator, aby zobaczyć, co słychać w pobliżu.",
+      "locator": "Lokator",
+      "locatorHint": "Cztery lub sześć znaków, np. JO91 albo JO91ab. Do PSK Reporter trafiają tylko pierwsze cztery.",
+      "invalid": "Lokator to dwie litery A–R i dwie cyfry, np. JO91.",
+      "use": "Pokaż spoty",
+      "change": "Zmień lokator",
+      "grid": "Słyszane w kwadracie {grid}",
+      "listening": "Nasłuch… tu pojawią się spoty usłyszane w {grid}.",
+      "report": "{db} dB",
+      "retry": "Spróbuj ponownie",
+      "failed": "Nie udało się połączyć z PSK Reporter.",
+      "reconnecting": "Utracono połączenie z PSK Reporter. Łączenie ponownie…",
+      "back": "Ponownie połączono z PSK Reporter.",
+      "status": {
+        "idle": "Wyłączone",
+        "connecting": "Łączenie…",
+        "live": "Na żywo",
+        "error": "Brak połączenia"
+      }
+    }
+  },
+  "search": "Stacja, język, częstotliwość",
+  "filter": {
+    "label": "Pokaż",
+    "inView": "W widoku",
+    "band": "To pasmo",
+    "all": "Wszystkie",
+    "bandNone": "„To pasmo” wymaga VFO na paśmie radiofonicznym."
+  },
+  "row": {
+    "tune": "Dostrój do {station}, {khz} kHz",
+    "meta": "{itu} · {language} · {from}–{to}"
+  },
+  "badge": {
+    "onAir": "Na antenie",
+    "soon": "za {min} min"
+  },
+  "empty": {
+    "noCache": "W tej przeglądarce nie ma jeszcze rozkładu EiBi."
+  },
+  "download": {
+    "label": "Pobierz rozkład",
+    "note": "Około 1 MB z EiBi (eibispace.de) przez tę stronę, przechowywane w tej przeglądarce."
+  },
+  "downloading": "Pobieranie rozkładu…",
+  "loaded": "Pobrano rozkład: {count, plural, one {# pozycja} few {# pozycje} many {# pozycji} other {# pozycji}}.",
+  "failed": "Nie udało się pobrać rozkładu: {error}",
+  "retry": "Spróbuj ponownie",
+  "footer": "Rozkład EiBi, zapisany offline. Zaktualizowano {ago}.",
+  "footerNoDate": "Rozkład EiBi, zapisany offline.",
+  "update": "Aktualizuj",
+  "none": "Żadna stacja nie nadaje tu teraz."
+}

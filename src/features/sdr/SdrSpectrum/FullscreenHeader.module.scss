@@ -1,0 +1,78 @@
+@use 'type' as *;
+
+// App code (not a port). The full-screen spectrum's read-only tuning
+// header. The toasts are the page's own stack, moved into the card
+// while it is full screen (ToastStack's data-toast-host).
+
+.header {
+  align-items: baseline;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-4);
+  padding: var(--space-1) 0 var(--space-2);
+}
+
+// The VFO's letter in its colour, on a ring of it (colour plus the letter).
+.vfo {
+  @include type('label-strong');
+
+  align-self: center;
+  border: 2px solid var(--vfo-color);
+  border-radius: var(--radius-full);
+  color: var(--color-fg-default);
+  display: inline-flex;
+  height: 28px;
+  justify-content: center;
+  line-height: 24px;
+  min-width: 28px;
+}
+
+.freq {
+  @include type('display-frequency-l');
+
+  color: var(--color-fg-default);
+  font-variant-numeric: tabular-nums;
+}
+
+.unit {
+  @include type('label-default');
+
+  color: var(--color-fg-muted);
+  margin-inline-start: var(--space-1);
+}
+
+.mode {
+  @include type('label-strong');
+
+  color: var(--color-fg-default);
+}
+
+.squelch {
+  @include type('label-default');
+}
+
+.squelchLabel {
+  color: var(--color-fg-muted);
+}
+
+.squelchState {
+  color: var(--color-fg-default);
+  font-weight: 600;
+}
+
+// The level as a bar, no numbers (the S-meter in the VFO bar is the meter).
+.meter {
+  align-self: center;
+  background: var(--color-bg-subtle);
+  border-radius: var(--radius-full);
+  flex: 0 1 200px;
+  height: 6px;
+  min-width: 80px;
+  overflow: hidden;
+}
+
+.level {
+  background: var(--color-fg-accent);
+  display: block;
+  height: 100%;
+}

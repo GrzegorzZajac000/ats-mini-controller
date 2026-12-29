@@ -1,0 +1,131 @@
+{
+  "group": {
+    "demod": "Demodulator · {mode}",
+    "squelch": "Rauschsperre",
+    "agc": "AGC und Rauschen",
+    "fm": "FM",
+    "wfm": "UKW-Rundfunk",
+    "cw": "CW",
+    "raw": "RAW"
+  },
+  "shape": {
+    "label": "Filterform",
+    "soft": "Weich",
+    "normal": "Normal",
+    "sharp": "Scharf",
+    "tip": "Wie steil die Flanken des Kanalfilters sind. Scharf hält einen starken Nachbarn besser fern und braucht mehr CPU; weich braucht weniger."
+  },
+  "passband": {
+    "label": "Passband-Shift",
+    "unit": "Hz",
+    "tip": "Verschiebt den Filter nach oben oder unten, ohne den VFO zu bewegen, um einem Signal neben dem gehörten auszuweichen."
+  },
+  "snap": {
+    "label": "Am Raster einrasten",
+    "note": "Klicks ins Spektrum landen auf dem Kanalraster."
+  },
+  "tuning": {
+    "label": "Ansicht beim Abstimmen",
+    "free": "Ansicht bleibt, VFO wandert",
+    "sticky": "Ansicht wandert am Rand mit",
+    "centre": "Ansicht folgt dem VFO",
+    "tip": "Was die Ansicht tut, wenn sich der VFO dem Rand des Erfassungsbereichs nähert: Sie bleibt, wandert am Rand mit oder folgt dem VFO."
+  },
+  "sql": {
+    "tail": "Nachlauf",
+    "openOn": "Öffnet bei",
+    "openLevel": "Pegel",
+    "openSnr": "SNR",
+    "ctcss": "CTCSS-Ton",
+    "openOnTip": "Pegel öffnet ab einem Signalpegel in dBFS, SNR ab einem Abstand zum Eigenrauschen des Kanals. Die Schwelle stellst du mit der Rauschsperre in der VFO-Leiste ein.",
+    "tailTip": "Wie lange die Rauschsperre nach dem Signal offen bleibt, damit Wortenden nicht abgeschnitten werden.",
+    "ctcssTip": "Öffnet die Rauschsperre nur, solange dieser Subaudio-Ton anliegt, sodass du auf einem geteilten Kanal nur eine Gruppe hörst."
+  },
+  "off": "Aus",
+  "ms": "{v} ms",
+  "s": "{v} s",
+  "agc": {
+    "label": "AGC",
+    "off": "Aus",
+    "slow": "Langsam",
+    "medium": "Mittel",
+    "fast": "Schnell",
+    "custom": "Eigene",
+    "tip": "Hält die Lautstärke gleichmäßig, während Signale schwinden und anschwellen. Schnell folgt raschen Änderungen, Langsam passt zu Sprache und Musik, Eigene nutzt deine Zeiten."
+  },
+  "custom": {
+    "title": "Eigene AGC",
+    "threshold": "Schwelle",
+    "decay": "Abklingzeit",
+    "hang": "Haltezeit",
+    "thresholdTip": "Unter diesem Pegel lässt die AGC die Verstärkung, wie sie ist, und hebt so das Grundrauschen nicht an. Darüber regelt sie normal.",
+    "decayTip": "Wie schnell die Verstärkung nach einem starken Signal wieder steigt.",
+    "hangTip": "Wie lange die Verstärkung nach einem starken Signal hält, bevor sie wieder steigt."
+  },
+  "nr": {
+    "label": "Rauschunterdrückung",
+    "note": "Senkt gleichmäßiges Hintergrundrauschen. Die Stärke wählst du, sobald sie eingeschaltet ist.",
+    "profile": "Stärke der Unterdrückung",
+    "light": "Leicht",
+    "normal": "Normal",
+    "strong": "Stark"
+  },
+  "nb": {
+    "label": "Störaustaster",
+    "note": "Tastet Impulsstörungen vor dem Filter aus."
+  },
+  "notch": {
+    "label": "Auto-Notch",
+    "note": "Entfernt stehende Träger im Durchlassbereich."
+  },
+  "manual": {
+    "label": "Manuelle Notch-Filter",
+    "add": "Neu",
+    "delete": "Notch-Filter entfernen",
+    "capped": "Höchstens acht Notch-Filter",
+    "tip": "Feste Notch-Filter auf Tonfrequenzen deiner Wahl, gegen ein Pfeifen, das Auto-Notch nicht erfasst.",
+    "open": "Manuelle Notch-Filter…",
+    "count": "{n, plural, =0 {Keine} one {# Notch-Filter} other {# Notch-Filter}}"
+  },
+  "deemp": {
+    "label": "De-Emphase",
+    "off": "Aus",
+    "hint": "50 µs in Europa, 75 µs in Amerika und Südkorea.",
+    "hintNfm": "NFM-Sprache: 50 µs oder aus."
+  },
+  "dev": {
+    "label": "FM-Hub",
+    "tip": "Der Hub, den der FM-Detektor erwartet: 5 kHz für 25-kHz-Kanäle, 2,5 kHz für schmale 12,5-kHz-Kanäle."
+  },
+  "hp": {
+    "label": "Hochpass (blendet CTCSS-Ton aus)",
+    "tip": "Filtert Töne unter 300 Hz heraus, wo CTCSS-Töne liegen, damit du ihr Brummen nicht hörst."
+  },
+  "stereo": {
+    "label": "Stereo",
+    "note": "Gibt Stereo wieder, solange der 19-kHz-Pilotton erkannt wird.",
+    "locked": "Auf den Pilotton bei 19 kHz eingerastet."
+  },
+  "rds": {
+    "label": "RDS-Region",
+    "off": "Aus",
+    "europe": "Europa (RDS)",
+    "americas": "Amerika (RBDS)",
+    "tip": "Liest RDS wie in Europa oder RBDS wie in Amerika: Die beiden benennen Programmarten unterschiedlich. Aus beendet das Lesen."
+  },
+  "cw": {
+    "label": "CW-Tonhöhe",
+    "unit": "Hz",
+    "tip": "Der Ton, den du für ein CW-Signal in der Mitte des Durchlassbereichs hörst."
+  },
+  "raw": {
+    "label": "RAW-Ausgang",
+    "iq": "I/Q",
+    "i": "I",
+    "q": "Q",
+    "magnitude": "Betrag",
+    "phase": "Phase",
+    "tip": "Was RAW ausgibt: I und Q als Stereo (I links, Q rechts), eins von beiden, den Betrag oder die Phase."
+  },
+  "hidden": "{n, plural, one {# Option für andere Betriebsarten ist in {mode} ausgeblendet.} other {# Optionen für andere Betriebsarten sind in {mode} ausgeblendet.}}"
+}

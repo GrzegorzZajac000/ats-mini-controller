@@ -1,0 +1,18 @@
+{
+  "title": "ATS Mini Controller",
+  "scanner": {
+    "heading": "Skaner",
+    "buttonTitle": "Przemiatanie widma lub skanowanie komórek pamięci / przefiltrowanych stacji EiBi w poszukiwaniu silnych sygnałów",
+    "open": "Otwórz skaner"
+  },
+  "seek": {
+    "heading": "Wyszukiwanie stacji",
+    "buttonTitle": "Szukaj najbliższej silniejszej stacji na bieżącym paśmie",
+    "open": "Otwórz wyszukiwanie"
+  },
+  "decoder": {
+    "heading": "Dekoder",
+    "buttonTitle": "Dekoduj CW, RTTY, FT8 lub SSTV z dźwięku radia w przeglądarce (funkcja eksperymentalna)",
+    "open": "Otwórz dekoder"
+  }
+}

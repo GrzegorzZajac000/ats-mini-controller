@@ -1,0 +1,208 @@
+@use 'type' as *;
+@use 'mixins' as *;
+@use 'breakpoints' as *;
+
+// The Tune strip: a surface card; every control in it is one height
+// (40 px, 48 on touch), the unit toggle sits inside the field, and the
+// quick bands take the far end of the line.
+.strip {
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--elevation-1);
+  container-type: inline-size;
+  padding: var(--space-3) var(--space-4);
+
+  @include mobile {
+    padding: var(--space-4);
+  }
+}
+
+// In the phone Tune sheet: the sheet is the surface and carries the title.
+.inSheet {
+  background: none;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  padding: 0;
+
+  @include mobile {
+    padding: 0;
+  }
+}
+
+// In the radio dock: no card of its own (the dock is the surface), the
+// title an overline over the field; the dock is narrow, so the container
+// queries below already put the bands on their own line.
+.dock {
+  background: none;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  padding: 0;
+
+  @include mobile {
+    padding: 0;
+  }
+
+  .row {
+    gap: var(--space-2) var(--space-4);
+  }
+
+  .title {
+    @include type('overline');
+
+    color: var(--color-fg-subtle);
+    flex-basis: 100%;
+  }
+}
+
+// Wide enough (the strip itself ≥ 940 px): one line, bands pushed to the
+// end. Narrower: the bands take a line of their own, from the start.
+.row {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3) var(--space-4);
+
+  // One column on phones. No wrapping there: a wrapping column's line is
+  // as wide as its widest item, so the field row would overflow the card.
+  @include mobile {
+    align-items: stretch;
+    flex-direction: column;
+    flex-wrap: nowrap;
+  }
+}
+
+.srOnly {
+  @include visually-hidden;
+}
+
+.title {
+  @include type('heading-h4');
+
+  flex: none;
+}
+
+.fieldRow {
+  align-items: center;
+  display: flex;
+  flex: 1 1 360px;
+  gap: var(--space-2);
+  min-width: 0;
+
+  @container (min-width: 940px) {
+    flex: none;
+  }
+
+  // Phones: the field takes the whole row and
+  // Tune goes under it, full width.
+  @include mobile {
+    flex: none;
+    flex-wrap: wrap;
+  }
+}
+
+.field {
+  flex: 1 1 auto;
+  min-width: 0;
+
+  @container (min-width: 940px) {
+    flex: none;
+    width: 264px;
+  }
+
+  @include mobile {
+    flex-basis: 100%;
+  }
+}
+
+// The frequency (Display/Frequency M, 20/28): sized to the 40 px
+// box — the 24/32 face plus the input's padding made the box 48 and the
+// placeholder shout; the placeholder is regular weight.
+.field .fieldInput {
+  font: var(--text-display-frequency-m);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: var(--tracking-display-frequency-m);
+  padding: 0;
+
+  &::placeholder {
+    font-weight: 400;
+  }
+}
+
+.tuneButton {
+  flex: none;
+
+  @include mobile {
+    flex: 1 1 auto;
+  }
+}
+
+.bands {
+  flex: 1 1 100%;
+
+  @container (min-width: 940px) {
+    flex: none;
+    margin-left: auto;
+  }
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  list-style: none;
+}
+// Band chips: 32 px pills (40 on touch), subtle fill, hairline.
+.band {
+  @include type('label-default');
+  @include state-transition;
+
+  background: var(--color-bg-subtle);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-full);
+  color: var(--color-fg-default);
+  min-height: 32px;
+  padding: 0 10px;
+
+  @include touch {
+    min-height: 40px;
+  }
+
+  &:hover:not(:disabled) {
+    background: var(--color-bg-subtle-hover);
+  }
+
+  &:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+  }
+}
+
+// The band the radio is on: accent fill + border (plus aria-pressed).
+.bandCurrent {
+  @include type('label-strong');
+
+  background: var(--color-bg-accent-subtle);
+  border-color: var(--color-fg-accent);
+  color: var(--color-fg-accent);
+}
+
+// The tuning outcome, on its own line only when there is one.
+.status {
+  @include type('body-small');
+
+  color: var(--color-fg-muted);
+  margin-top: var(--space-2);
+
+  &:empty {
+    @include visually-hidden;
+  }
+}
+
+.note {
+  @include type('body-default');
+
+  color: var(--color-fg-muted);
+}

@@ -1,0 +1,168 @@
+@use 'type' as *;
+@use 'mixins' as *;
+
+.root,
+.frame {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.top {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  justify-content: space-between;
+}
+
+.keys,
+.note {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+  margin: 0;
+  min-width: 0;
+}
+
+.keys {
+  flex: 1 1 12rem;
+}
+
+.note:empty {
+  display: none;
+}
+
+.scroll {
+  block-size: min(20rem, 60dvh);
+  container-type: inline-size;
+  min-width: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  // The sticky header never covers a row scrolled into view (WCAG 2.4.11).
+  scroll-padding-top: var(--msg-head);
+}
+
+.grid {
+  min-width: 0;
+
+  &:focus-visible {
+    outline-offset: -2px;
+  }
+}
+
+.headGroup {
+  background: var(--color-bg-surface);
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.headRow,
+.row {
+  column-gap: var(--space-3);
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  padding-inline: var(--space-2);
+}
+
+.headRow {
+  block-size: var(--msg-head);
+  grid-template-columns: max-content max-content minmax(0, 1fr);
+}
+
+.head {
+  @include type('label-small');
+
+  align-self: center;
+  color: var(--color-fg-muted);
+  font-weight: 600;
+}
+
+// Narrow (a 320 px phone; Polish "Czas (UTC) Częstotliwość Wiadomość" did
+// not fit): the header takes the rows' own shape, time and
+// frequency on the first line and the message under them, two 16 px lines
+// inside the same 32 px header (HEAD_PX).
+@container (max-width: 22rem) {
+  .headRow {
+    align-content: center;
+    grid-template-columns: max-content minmax(0, 1fr);
+  }
+
+  .headRow > :last-child {
+    grid-column: 1 / -1;
+  }
+}
+
+.body {
+  position: relative;
+}
+
+.row {
+  align-content: center;
+  block-size: var(--msg-row);
+  border-block-end: 1px solid var(--color-border-default);
+  box-sizing: border-box;
+  cursor: default;
+  inset-inline: 0;
+  position: absolute;
+
+  &:focus-visible {
+    @include focus-ring(-2px);
+  }
+}
+
+.time,
+.freq {
+  @include type('mono-small');
+
+  color: var(--color-fg-muted);
+  white-space: nowrap;
+}
+
+.text {
+  @include type('label-default');
+
+  align-items: baseline;
+  display: flex;
+  gap: var(--space-2);
+  grid-column: 1 / -1;
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+// One line with the message (the row height stays fixed, ROW_PX): the
+// marks first, cut before the message is.
+.meta {
+  @include type('mono-small');
+
+  color: var(--color-fg-muted);
+  flex: 0 1 auto;
+  max-inline-size: 60%;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.message {
+  flex: 1 1 0;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.encrypted {
+  color: var(--color-fg-muted);
+  font-style: italic;
+}
+
+.emptyRow,
+.empty {
+  @include type('label-default');
+
+  color: var(--color-fg-muted);
+  display: block;
+  padding: var(--space-2);
+}

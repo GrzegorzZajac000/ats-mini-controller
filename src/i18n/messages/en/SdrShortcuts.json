@@ -1,0 +1,247 @@
+{
+  "title": "Keyboard shortcuts",
+  "groups": [
+    {
+      "id": "tuning",
+      "label": "Tuning",
+      "rows": [
+        {
+          "keys": [
+            "↑ ↓"
+          ],
+          "label": "Step up / down"
+        },
+        {
+          "keys": [
+            "← →"
+          ],
+          "label": "Choose the digit"
+        },
+        {
+          "keys": [
+            "[ ]"
+          ],
+          "label": "Smaller / larger step"
+        },
+        {
+          "keys": [
+            "C"
+          ],
+          "label": "Centre on the VFO"
+        },
+        {
+          "keys": [
+            "PgUp PgDn"
+          ],
+          "label": "Previous / next VFO"
+        },
+        {
+          "keys": [
+            "Enter"
+          ],
+          "label": "Type a frequency (145.5M, 7074k, 162.4/12.5k)"
+        },
+        {
+          "keys": [
+            "Delete",
+            "Backspace"
+          ],
+          "label": "Remove the VFO (on its tab)"
+        }
+      ]
+    },
+    {
+      "id": "modes",
+      "label": "Modes",
+      "rows": [
+        {
+          "keys": [
+            "N"
+          ],
+          "label": "NFM"
+        },
+        {
+          "keys": [
+            "W"
+          ],
+          "label": "WFM"
+        },
+        {
+          "keys": [
+            "A"
+          ],
+          "label": "AM"
+        },
+        {
+          "keys": [
+            "U",
+            "L"
+          ],
+          "label": "USB / LSB",
+          "fileKeys": [
+            "U"
+          ],
+          "fileLabel": "USB"
+        },
+        {
+          "keys": [
+            "K"
+          ],
+          "label": "CW",
+          "fileHidden": true
+        },
+        {
+          "keys": [
+            "X"
+          ],
+          "label": "RAW"
+        }
+      ]
+    },
+    {
+      "id": "spectrum",
+      "label": "Spectrum",
+      "rows": [
+        {
+          "keys": [
+            "+ −"
+          ],
+          "label": "Zoom"
+        },
+        {
+          "keys": [
+            "0"
+          ],
+          "label": "Full capture"
+        },
+        {
+          "keys": [
+            "P"
+          ],
+          "label": "Peak hold"
+        },
+        {
+          "keys": [
+            "Z"
+          ],
+          "label": "Freeze"
+        },
+        {
+          "keys": [
+            "M"
+          ],
+          "label": "Add a marker"
+        },
+        {
+          "keys": [
+            "F"
+          ],
+          "label": "Full screen"
+        },
+        {
+          "keys": [
+            "← →"
+          ],
+          "label": "Tune by the step"
+        },
+        {
+          "keys": [
+            "↑ ↓"
+          ],
+          "label": "Narrower / wider bandwidth"
+        },
+        {
+          "keys": [
+            "Shift ← →"
+          ],
+          "label": "Pan the view"
+        },
+        {
+          "keys": [
+            "Enter"
+          ],
+          "label": "Tune to the signal (Signals in view)"
+        },
+        {
+          "keys": [
+            "B"
+          ],
+          "label": "Save the signal as a bookmark (Signals in view)"
+        }
+      ]
+    },
+    {
+      "id": "audio",
+      "label": "Audio and tools",
+      "rows": [
+        {
+          "keys": [
+            "Space"
+          ],
+          "label": "Mute"
+        },
+        {
+          "keys": [
+            "R"
+          ],
+          "label": "Record / stop"
+        },
+        {
+          "keys": [
+            "B"
+          ],
+          "label": "Bookmark this frequency"
+        },
+        {
+          "keys": [
+            "S"
+          ],
+          "label": "Scanner"
+        },
+        {
+          "keys": [
+            "D"
+          ],
+          "label": "Decoders",
+          "decoders": true
+        },
+        {
+          "keys": [
+            "⌘K"
+          ],
+          "label": "Search",
+          "otherKeys": [
+            "Ctrl K"
+          ]
+        },
+        {
+          "keys": [
+            "?"
+          ],
+          "label": "This list"
+        }
+      ]
+    }
+  ],
+  "note": "Shortcuts only work when focus is not in a text field. The spectrum keys work with the spectrum focused. Over the spectrum, the wheel tunes (Ctrl: bandwidth, Shift: passband shift) and the frequency axis zooms.",
+  "fileGroup": {
+    "id": "playback",
+    "label": "Playing a file",
+    "rows": [
+      {
+        "keys": [
+          "K"
+        ],
+        "label": "Play / pause"
+      },
+      {
+        "keys": [
+          "J",
+          "L"
+        ],
+        "label": "Back / forward 10 s"
+      }
+    ]
+  },
+  "fileNote": "While a file plays, K and L control playback: choose CW and LSB in the Mode list."
+}

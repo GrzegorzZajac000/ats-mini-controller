@@ -1,0 +1,47 @@
+{
+  "settings": {
+    "fixOneBit": "Fix one-bit errors",
+    "modeAC": "Mode A/C replies"
+  },
+  "columns": {
+    "icao": "ICAO address",
+    "call": "Call sign",
+    "country": "Flag",
+    "squawk": "Squawk",
+    "altFt": "Altitude (ft)",
+    "gsKn": "Ground speed (kn)",
+    "trackDeg": "Track",
+    "vrFpm": "Vertical rate (ft/min)",
+    "selAltFt": "Selected altitude (ft)",
+    "ias": "IAS (kn)",
+    "mach": "Mach",
+    "km": "Distance",
+    "airport": "Near airport",
+    "msgs": "Messages",
+    "lastMs": "Last heard (UTC)"
+  },
+  "alerts": {
+    "sq7500": "Squawk 7500: unlawful interference",
+    "sq7600": "Squawk 7600: radio failure",
+    "sq7700": "Squawk 7700: emergency",
+    "ss1": "Emergency alert in the position report",
+    "em1": "General emergency",
+    "em2": "Lifeguard / medical",
+    "em3": "Minimum fuel",
+    "em4": "No communications",
+    "em5": "Unlawful interference",
+    "em6": "Downed aircraft"
+  },
+  "modeAc": {
+    "code": "Squawk {code}",
+    "ifModeC": "{altitude} ft if Mode C",
+    "matched": "Same code as aircraft {icao}",
+    "spi": "Ident (SPI)",
+    "count": "{count, plural, one {# reply} other {# replies}}",
+    "special": {
+      "2000": "2000: no ATC instruction",
+      "0000": "0000: general-purpose code"
+    },
+    "note": "Radar replies heard between ADS-B messages. They carry no address and no position, so they appear in the list only, never on the map. A code can be an identity or an altitude; the altitude shown is what the code would mean as Mode C. Works best at 2.4 MS/s."
+  }
+}

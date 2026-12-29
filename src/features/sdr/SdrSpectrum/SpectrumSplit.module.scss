@@ -1,0 +1,42 @@
+@use 'breakpoints' as *;
+
+// The spectrum/waterfall split: a 24 px grip row that is its own hit area
+// (WCAG 2.5.8). It used to be 12 px with a hit area reaching 12 px into
+// the waterfall; since the mouse tunes on the waterfall, the newest
+// rows there are the waterfall's, so the split takes nothing from them.
+.split {
+  align-items: center;
+  cursor: ns-resize;
+  display: flex;
+  // Never squeezed by a short stack (SpectrumScreen's rows give way instead).
+  flex: none;
+  height: 24px;
+  justify-content: center;
+  // Above the zoom bar's row, whose track's hit area reaches into it on
+  // coarse pointers (SpectrumScreen .zoomRow).
+  position: relative;
+  touch-action: none;
+  user-select: none;
+  z-index: 1;
+}
+
+// Coarse pointers: the row is the 44 px hit area, and it reaches into
+// neither neighbour: the waterfall below takes touch.
+@include touch {
+  .split {
+    height: 44px;
+  }
+}
+
+.split:focus-visible {
+  outline: 2px solid var(--color-fg-accent);
+  outline-offset: -2px;
+}
+
+.grip {
+  color: var(--color-fg-muted);
+  height: 16px;
+  // It takes no pointer: the row does.
+  pointer-events: none;
+  width: 16px;
+}

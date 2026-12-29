@@ -1,0 +1,72 @@
+{
+  "open": "Open an IQ file",
+  "openHint": "WAV, RF64, SigMF or raw IQ. The file stays on this device.",
+  "dropHere": "Drop the file to open it",
+  "title": "Open an IQ recording",
+  "summary": "The file",
+  "name": "File",
+  "format": "Format",
+  "rate": "Sample rate",
+  "length": "Length",
+  "start": "Recorded",
+  "unknown": "Unknown",
+  "startUtc": "{date} {time} UTC",
+  "centre": "Centre frequency (MHz)",
+  "centreHint": "The frequency in the middle of the recording.",
+  "centreFromName": "From the file name.",
+  "centreApprox": "From the file name, which names the tuned frequency: the centre can differ. Check it against the spectrum.",
+  "centreChanges": "The recording changes frequency later on; it opens at its first frequency.",
+  "rateField": "Sample rate (MS/s)",
+  "rateHint": "The file does not say. From {min} to {max} MS/s.",
+  "datatype": "Sample type",
+  "datatypeHint": "Raw files do not say; the file name suggests this one.",
+  "play": "Play",
+  "cancel": "Cancel",
+  "datatypes": {
+    "cu8": "8-bit unsigned (cu8)",
+    "cs8": "8-bit signed (cs8)",
+    "cs16": "16-bit signed (cs16)",
+    "cf32": "32-bit float (cf32)"
+  },
+  "containers": {
+    "wav": "WAV",
+    "rf64": "RF64",
+    "sigmf": "SigMF",
+    "raw": "Raw IQ"
+  },
+  "errors": {
+    "centreRequired": "Type the centre frequency in MHz.",
+    "centreInvalid": "Type a frequency in MHz, such as {example}.",
+    "rateRequired": "Type the sample rate in MS/s.",
+    "rateRange": "Type a sample rate from {min} to {max} MS/s.",
+    "centreRange": "Type a centre above 0 and up to {max} MHz."
+  },
+  "refused": {
+    "notIq": "{name} is not an IQ recording this app can read: WAV, RF64, SigMF or raw IQ.",
+    "unsupported": {
+      "channels": "{name} is not an IQ WAV: an IQ recording has two channels, I and Q.",
+      "bits": "{name} uses a sample size this app does not read: 8-bit, 16-bit or 32-bit float only.",
+      "float64": "{name} uses 64-bit float samples; only 32-bit float is read.",
+      "datatype": "{name} holds {datatype} samples; this app reads cu8, ci8, ci16_le and cf32_le.",
+      "format": "{name} is a WAV this app does not read: PCM or 32-bit float only.",
+      "other": "{name} is in a form this app does not read."
+    },
+    "needsData": "That is the SigMF metadata only. Choose the .sigmf-meta and its .sigmf-data together.",
+    "empty": "{name} holds no samples.",
+    "unreadable": "Could not read {name}. If it is on a removable drive, check that it is still there.",
+    "tooFast": "{name} is recorded at {rate}; the most this app plays is {limit}.",
+    "tooSlow": "{name} is recorded at {rate}; it needs at least {limit}.",
+    "recording": "Stop the recording first: opening a file ends this session.",
+    "busy": "The receiver is busy (the tuner filter measurement or a connection). Open the file when it finishes.",
+    "invalid": "The rate or the centre is not usable. Check the fields and try again.",
+    "failed": "{name} would not play. Choose it again, or another file.",
+    "chooseAgain": "Choose again"
+  },
+  "lost": {
+    "title": "The recording can no longer be read",
+    "body": "Reading stopped {time, select, unknown {at an unknown time} other {at {time}}}: the file was moved or changed, or its drive went away.",
+    "bodyRecording": "Reading stopped {time, select, unknown {at an unknown time} other {at {time}}}: the file was moved or changed, or its drive went away. Your recording was saved up to that moment.",
+    "openAnother": "Open another file",
+    "close": "Close"
+  }
+}

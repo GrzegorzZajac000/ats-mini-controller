@@ -1,0 +1,62 @@
+{
+  "notice": "Nie do nawigacji",
+  "noticeText": "Tylko do nasłuchu. Częstotliwości się zmieniają: źródłem są oficjalne publikacje.",
+  "attribution": "Dane: OurAirports (domena publiczna), {date}",
+  "attributionNoDate": "Dane: OurAirports (domena publiczna)",
+  "search": {
+    "label": "Lotnisko, kod, lokator lub szer., dł.",
+    "placeholder": "EPWA lub JO91",
+    "submit": "Szukaj"
+  },
+  "hint": "Kod ICAO lub IATA, lokator (JO91), „szer., dł.” albo nazwa lotniska w pobliżu znalezionego miejsca.",
+  "noMatch": "Nic nie znaleziono dla „{query}”. Wpisz kod ICAO (EPWA), lokator (JO91) albo „52,2; 21,0”.",
+  "unknownCode": "W danych nie ma lotniska o kodzie {code}.",
+  "useLocation": "Użyj mojej lokalizacji",
+  "useSaved": "Użyj zapisanej lokalizacji ({grid})",
+  "locationNote": "Twoja lokalizacja zostaje w tej przeglądarce i nie jest zapisywana ani wysyłana. Pobierana jest tylko lista lotnisk dla zgrubnego obszaru 20° × 30°.",
+  "geo": {
+    "denied": "Odmówiono dostępu do lokalizacji.",
+    "unavailable": "Nie udało się ustalić twojej lokalizacji.",
+    "unsupported": "Ta przeglądarka nie udostępnia lokalizacji."
+  },
+  "loading": "Wczytywanie danych lotnisk…",
+  "loadFailed": "Dane lotnisk się nie wczytały. Sprawdź połączenie i spróbuj ponownie.",
+  "results": "{count, plural, =0 {Brak lotnisk} one {# lotnisko} few {# lotniska} many {# lotnisk} other {# lotniska}} w pobliżu {place}",
+  "place": {
+    "location": "twojej lokalizacji",
+    "saved": "zapisanej lokalizacji"
+  },
+  "showLabels": "Pokaż na widmie",
+  "airports": "Lotniska",
+  "airport": {
+    "distance": "{km} km · {deg}°",
+    "frequencies": "Częstotliwości {ident}"
+  },
+  "freq": {
+    "tune": "Dostrój do {ident} {type}, kanał {channel}, {spacing}",
+    "spacing833": "odstęp 8,33 kHz",
+    "spacing25": "odstęp 25 kHz",
+    "spacingNone": "poza siatką kanałów",
+    "uhf": "UHF"
+  },
+  "navaids": {
+    "title": "Pomoce nawigacyjne w pobliżu",
+    "none": "Brak pomocy nawigacyjnych w promieniu 150 km.",
+    "tune": "Dostrój do {ident} {type}, {freq}"
+  },
+  "monitor": {
+    "label": "Nasłuch",
+    "scan": "Skanuj te częstotliwości",
+    "scanDescription": "{count, plural, one {# częstotliwość} few {# częstotliwości} many {# częstotliwości} other {# częstotliwości}} na liście skanera",
+    "scanNone": "Tego odbiornika nie da się dostroić do żadnej z tych częstotliwości",
+    "vfos": "Słuchaj na VFO",
+    "vfosAll": "{count, plural, one {Dodaje # VFO AM} other {Dodaje # VFO AM}}",
+    "vfosPartial": "Mieści się {k} z {n}; reszta nie zostanie dodana",
+    "vfosRoom": "Mieści się {fits} z {n}, miejsca jest na {add}; reszta nie zostanie dodana",
+    "vfosNone": "Te częstotliwości zajmują {span} MHz, a przechwytywane pasmo ma {width} MHz",
+    "vfosFull": "Masz już {max} VFO",
+    "scanning": "Skanowanie {count, plural, one {# częstotliwości} few {# częstotliwości} many {# częstotliwości} other {# częstotliwości}} lotniska {ident}",
+    "added": "{count, plural, one {Dodano # VFO} other {Dodano # VFO}} dla {ident}",
+    "undo": "Cofnij"
+  }
+}

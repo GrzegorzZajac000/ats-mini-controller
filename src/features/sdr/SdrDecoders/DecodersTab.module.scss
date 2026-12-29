@@ -1,0 +1,292 @@
+@use 'type' as *;
+
+.root {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  min-width: 0;
+}
+
+.head {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+.decodeAt {
+  @include type('label-default');
+
+  align-items: center;
+  color: var(--color-fg-muted);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin: 0;
+  min-width: 0;
+}
+
+.empty,
+.lazyHost {
+  min-width: 0;
+
+  &:focus {
+    outline: none;
+  }
+}
+
+.waiting,
+.responsibility {
+  @include type('label-default');
+
+  color: var(--color-fg-muted);
+  margin: 0;
+}
+
+.cards {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.card {
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-lg);
+  display: flex;
+  container-type: inline-size;
+  flex-direction: column;
+  gap: var(--space-3);
+  min-width: 0;
+  padding: var(--space-3);
+}
+
+// Places come from the card's width alone, never from the status word:
+// "Listening" and "Decoding" take turns by themselves (2.2.2).
+.cardHead {
+  align-items: center;
+  display: grid;
+  gap: var(--space-2) var(--space-3);
+  grid-template-columns: minmax(0, 1fr) auto;
+
+  > :last-child {
+    grid-column: 2;
+    grid-row: 1;
+  }
+}
+
+.cardTitle {
+  min-width: 0;
+}
+
+.name {
+  @include type('label-strong');
+
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.target {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.status {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+  grid-column: 1 / -1;
+}
+
+@container (min-width: 30rem) {
+  .cardHead {
+    grid-template-columns: minmax(0, 1fr) auto auto;
+
+    > :last-child {
+      grid-column: 3;
+    }
+  }
+
+  .status {
+    grid-column: 2;
+    grid-row: 1;
+  }
+}
+
+.status[data-status='decoding'] {
+  color: var(--color-fg-accent);
+}
+
+.status[data-status='error'],
+.status[data-status='outside'],
+.status[data-status='unsupported'] {
+  color: var(--color-fg-warning);
+}
+
+// A grid, not a wrapping row: the figures tick, and a wider one must not
+// push its neighbour to the next line.
+.stats {
+  display: grid;
+  gap: var(--space-2) var(--space-3);
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 7rem), 1fr));
+  margin: 0;
+
+  > div {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+  }
+
+  dt {
+    @include type('overline');
+
+    color: var(--color-fg-muted);
+  }
+
+  dd {
+    @include type('mono-small');
+
+    margin: 0;
+  }
+}
+
+.cardTools {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-3);
+  justify-content: space-between;
+}
+
+.views {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+}
+
+.view {
+  min-width: 0;
+}
+
+// The settings form: native controls, labels above, full width.
+.settings {
+  min-width: 0;
+}
+
+.settingsSummary {
+  @include type('label-default');
+
+  cursor: pointer;
+  min-height: 24px;
+}
+
+.settingsBody {
+  display: grid;
+  gap: var(--space-3);
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 12rem), 1fr));
+  margin-top: var(--space-3);
+}
+
+.setting {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+.settingCheck {
+  align-items: center;
+  align-self: end;
+  display: flex;
+  gap: var(--space-2);
+  min-height: 44px;
+  min-width: 0;
+}
+
+.settingLabel {
+  @include type('label-default');
+
+  overflow-wrap: anywhere;
+}
+
+.settingInput {
+  @include type('label-default');
+
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+  color: var(--color-fg-default);
+  min-height: 44px;
+  min-width: 0;
+  padding: 0 var(--space-2);
+  width: 100%;
+
+  &[aria-invalid='true'] {
+    border-color: var(--color-fg-danger);
+  }
+}
+
+.checkbox {
+  accent-color: var(--color-fg-accent);
+  block-size: 24px;
+  flex: none;
+  inline-size: 24px;
+  margin: 0;
+}
+
+.settingHint,
+.settingError {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+  overflow-wrap: anywhere;
+}
+
+.settingError {
+  color: var(--color-fg-danger);
+}
+
+// A multi-channel run's channels.
+.channels {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.channelsHead {
+  @include type('overline');
+
+  color: var(--color-fg-muted);
+  margin: 0;
+}
+
+.channelList {
+  @include type('label-default');
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-4);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  > li {
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+    min-width: 0;
+  }
+}
+
+.channelOut {
+  @include type('label-small');
+
+  color: var(--color-fg-warning);
+}

@@ -1,0 +1,31 @@
+{
+  "title": "Tune",
+  "field": "Frequency",
+  "unit": "Unit",
+  "keypad": "Keypad",
+  "key": {
+    "delete": "Delete the last digit"
+  },
+  "echo": {
+    "entry": "{text} {unit}",
+    "empty": "Field empty"
+  },
+  "tune": "Tune",
+  "invalid": "Not a frequency the receiver can tune: type 0–{max} MHz, e.g. 145.5 or 7074k.",
+  "bands": {
+    "title": "Quick bands",
+    "anchor": "{freq} MHz · {mode}",
+    "fm": "FM 88–108",
+    "air": "Air 118–137",
+    "twoMetre": "2 m",
+    "marine": "Marine",
+    "pmr": "PMR446",
+    "seventyCm": "70 cm",
+    "ism": "ISM 433"
+  },
+  "recent": {
+    "title": "Recent",
+    "empty": "Frequencies you type appear here.",
+    "item": "{freq} {mode}"
+  }
+}

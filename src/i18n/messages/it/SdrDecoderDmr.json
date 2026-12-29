@@ -1,0 +1,118 @@
+{
+  "hfNote": "Legge chi chiama chi e i messaggi di controllo di un canale DMR, mai la voce. Le chiamate segnate come private vengono solo indicate. Serve un canale largo come l'NFM.",
+  "settings": {
+    "colourCode": "Codice colore",
+    "colourCodeValues": {
+      "any": "Qualsiasi"
+    },
+    "slot": "Slot temporale",
+    "slotValues": {
+      "both": "Entrambi"
+    }
+  },
+  "columns": {
+    "slot": "Slot",
+    "cc": "Codice colore",
+    "kind": "Tipo",
+    "src": "Da (ID)",
+    "dst": "A (ID)",
+    "group": "Chiamata",
+    "encrypted": "Privata",
+    "lastAtMs": "Ultimo ascolto (UTC)",
+    "count": "Messaggi"
+  },
+  "kinds": {
+    "call": "Chiamata",
+    "csbk": "Messaggio di controllo",
+    "dataHeader": "Intestazione dati",
+    "system": "Sistema",
+    "data": "Dati"
+  },
+  "callTypes": {
+    "group": "Di gruppo",
+    "individual": "Individuale"
+  },
+  "yesNo": {
+    "yes": "Sì",
+    "no": "No"
+  },
+  "direct": "Modo diretto",
+  "rows": {
+    "callGroup": "Chiamata di gruppo {dst} da {src}",
+    "callIndividual": "Chiamata a {dst} da {src}",
+    "callUnknown": "Chiamata, ID non ancora ascoltati",
+    "emergency": "Emergenza",
+    "privateCall": "Privata: voce e dati non vengono letti",
+    "system": "Sistema {model}, rete {net}, sito {site}",
+    "counted": "{count, plural, one {# messaggio viene contato, non mostrato.} other {# messaggi vengono contati, non mostrati.}}",
+    "tier1Mode": "Modo diretto Tier I",
+    "dataSummary": "Dati {coding}: {blocks} blocchi, {octets} ottetti",
+    "tailDst": "{dst}",
+    "tailDstSrc": "{dst} da {src}",
+    "fromId": "da {src}",
+    "answerProceed": "accettata",
+    "answerRefused": "rifiutata",
+    "announceOther": "Messaggio di sistema di tipo {type}",
+    "channelNo": "canale {pcn}",
+    "controlMessage": "Messaggio di controllo",
+    "confirmedData": "Dati {coding} confermati: {blocks, plural, one {# blocco} other {# blocchi}}, {octets, plural, one {# ottetto} other {# ottetti}}",
+    "confirmedDataSerial": "Dati {coding} confermati: {blocks, plural, one {# blocco} other {# blocchi}}, {octets, plural, one {# ottetto} other {# ottetti}}, numero {serial}",
+    "header": {
+      "proprietary": "Intestazione dati del produttore",
+      "udt": "Intestazione dati UDT",
+      "response": "Intestazione dati: risposta",
+      "unconfirmed": "Intestazione dati senza conferma",
+      "confirmed": "Intestazione dati con conferma",
+      "shortData": "Intestazione dati brevi",
+      "status": "Intestazione dati di stato",
+      "other": "Intestazione dati DPF {dpf}"
+    }
+  },
+  "models": {
+    "tiny": "Tiny",
+    "small": "Small",
+    "large": "Large",
+    "huge": "Huge"
+  },
+  "csbk": {
+    "bsDwnAct": "Attivazione del ripetitore",
+    "uuVReq": "Richiesta di chiamata",
+    "uuAnsRsp": "Risposta alla chiamata",
+    "nack": "Chiamata rifiutata",
+    "preCsbk": "Preambolo",
+    "ct": "Temporizzazione del canale",
+    "cAloha": "Annuncio del canale di controllo",
+    "cBcast": "Messaggio di sistema",
+    "cMove": "Spostamento su un canale",
+    "pvGrant": "Assegnazione del canale: voce privata",
+    "tvGrant": "Assegnazione del canale: voce di gruppo",
+    "btvGrant": "Assegnazione del canale: voce in broadcast",
+    "pdGrant": "Assegnazione del canale: dati privati",
+    "tdGrant": "Assegnazione del canale: dati di gruppo",
+    "pClear": "Canale liberato",
+    "pProtect": "Canale protetto",
+    "pvGrantDx": "Assegnazione del canale: voce privata (duplex)",
+    "pdGrantDx": "Assegnazione del canale: dati privati (duplex)"
+  },
+  "announce": {
+    "0": "Parametri del canale di controllo",
+    "1": "Timer di chiamata",
+    "2": "Votazione",
+    "3": "Ora locale",
+    "4": "Registrazione di massa",
+    "5": "Frequenza del canale",
+    "6": "Sito adiacente",
+    "7": "Parametri generali del sito"
+  },
+  "activity": {
+    "none": "Inattivo",
+    "groupCsbk": "Controllo di gruppo",
+    "individualCsbk": "Controllo individuale",
+    "groupVoice": "Voce di gruppo",
+    "individualVoice": "Voce individuale",
+    "individualData": "Dati individuali",
+    "groupData": "Dati di gruppo",
+    "emergencyGroup": "Voce di gruppo, emergenza",
+    "emergencyIndividual": "Voce individuale, emergenza"
+  }
+}

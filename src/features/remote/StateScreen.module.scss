@@ -1,0 +1,85 @@
+@use 'type' as *;
+@use 'mixins' as *;
+@use 'breakpoints' as *;
+
+.srOnly {
+  @include visually-hidden;
+}
+
+// A 40 px spacer, then the centred message; buttons fill the column.
+.screen {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin: 0 auto;
+  max-width: 440px;
+  padding-top: var(--space-10);
+  text-align: center;
+  width: 100%;
+
+  @include tablet-up {
+    padding-top: var(--space-16);
+  }
+}
+
+.badge {
+  align-items: center;
+  background: var(--color-bg-subtle);
+  border-radius: var(--radius-full);
+  display: flex;
+  height: 64px;
+  justify-content: center;
+  width: 64px;
+}
+
+.icon {
+  height: 28px;
+  width: 28px;
+}
+
+.danger { color: var(--color-fg-danger); }
+.warning { color: var(--color-fg-warning); }
+.muted { color: var(--color-fg-muted); }
+
+.title {
+  @include type('heading-h2');
+}
+
+.text {
+  @include type('body-small');
+
+  color: var(--color-fg-muted);
+}
+
+.step {
+  @include type('label-strong');
+
+  align-items: center;
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-lg);
+  display: flex;
+  gap: 10px;
+  padding: var(--space-4);
+  text-align: start;
+  width: 100%;
+}
+
+.stepIcon {
+  color: var(--color-fg-info);
+  flex: none;
+  height: var(--size-icon);
+  width: var(--size-icon);
+}
+
+.stepLabel {
+  flex: 1 1 auto;
+}
+
+.meta {
+  @include type('mono-small');
+
+  color: var(--color-fg-muted);
+  font-variant-numeric: tabular-nums;
+}

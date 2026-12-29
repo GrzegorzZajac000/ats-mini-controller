@@ -1,0 +1,166 @@
+{
+  "section": "Spektrum",
+  "title": "Spektrum",
+  "viewInfo": "{span} von {capture} · RBW {rbw}",
+  "viewInfoShort": "{span} · RBW {rbw}",
+  "toolbar": {
+    "label": "Spektrum-Werkzeuge",
+    "zoomOut": "Verkleinern (−)",
+    "zoomIn": "Vergrößern (+)",
+    "centre": "Auf VFO zentrieren (C)",
+    "peakHold": "Spitzenwert halten",
+    "markers": "Marker",
+    "freeze": "Einfrieren",
+    "autoRange": "Autobereich",
+    "savePng": "Als PNG speichern",
+    "fullscreen": "Vollbild (F)",
+    "exitFullscreen": "Vollbild beenden (F)",
+    "more": "Weitere Spektrum-Werkzeuge",
+    "on": "{tool}, an",
+    "off": "{tool}, aus",
+    "display": "Anzeigeeinstellungen",
+    "displayMore": "Anzeigeeinstellungen…"
+  },
+  "dbRange": {
+    "top": "Spektrumobergrenze",
+    "bottom": "Spektrumuntergrenze",
+    "topValue": "{db} dBFS",
+    "bottomValue": "{db} dBFS"
+  },
+  "zoomWindow": {
+    "label": "Sichtbares Spektrumfenster"
+  },
+  "split": {
+    "label": "Aufteilung Spektrum/Wasserfall",
+    "splitValue": "{pct} % Spektrum"
+  },
+  "tooltip": {
+    "value": "{freq} MHz, {db} dBFS",
+    "freq": "{freq} MHz",
+    "db": "{db} dBFS"
+  },
+  "waterfall": {
+    "hoverFreq": "{freq} MHz",
+    "hoverTime": "{time} UTC · vor {s} s",
+    "hoverFileTime": "{time} UTC · {place} in der Datei",
+    "hoverFilePlace": "{place} in der Datei"
+  },
+  "markers": {
+    "vfo": "VFO {id} bei {freq} MHz",
+    "armed": "Zum Setzen des Markers ins Spektrum klicken · Esc bricht ab",
+    "delete": "Marker löschen",
+    "value": "M{n} · {freq} · {db} dBFS",
+    "deleteNamed": "Marker M{n} löschen: {freq} MHz, {db} dBFS",
+    "deltaFreq": "Δ M1→M2 {freq}",
+    "deltaDb": "M1 {a} · M2 {b} · Δ {d} dB",
+    "deleteNamedNoLevel": "Marker M{n} löschen: {freq} MHz"
+  },
+  "altNote": "Spektrumdiagramm. Stimme mit dem Frequenzfeld des VFO ab oder wähle ein Signal aus der Liste „Signale im Bild“.",
+  "axis": {
+    "freqUnit": "MHz",
+    "timeUnit": "s",
+    "freqHint": "Mausrad: zoomen · ziehen: verschieben",
+    "dbHint": "Doppelklick: einmal Autobereich"
+  },
+  "power": {
+    "armed": "Zum Setzen der Leistungssonde ins Spektrum klicken · Esc bricht ab",
+    "value": "{db} dBFS",
+    "delete": "Leistungssonde löschen: {freq} MHz, {db} dBFS",
+    "deleteNoLevel": "Leistungssonde löschen: {freq} MHz"
+  },
+  "signals": {
+    "empty": "Keine Signale über dem Rauschen im Bild.",
+    "tune": "Auf {freq} abstimmen",
+    "level": "{db} dBFS",
+    "intro": "Alle Signale des Spektrums als Text. Enter stimmt ab, B speichert ein Lesezeichen.",
+    "caption": "Signale im Bild",
+    "col": {
+      "freq": "Frequenz",
+      "level": "Pegel",
+      "width": "Breite",
+      "bookmark": "Lesezeichen",
+      "band": "Band"
+    },
+    "width": "{w} kHz",
+    "onVfo": "VFO {id}",
+    "none": "—",
+    "pause": "Aktualisierung anhalten",
+    "pausedFocus": "Die Aktualisierung pausiert, solange du in der Liste bist.",
+    "saved": "Lesezeichen gespeichert: {name}",
+    "paused": "Aktualisierung pausiert.",
+    "saveFailed": "Das Lesezeichen konnte nicht gespeichert werden.",
+    "vfoSuffix": "(VFO {id})",
+    "sweeping": "Das Spektrum pausiert während des Scans; diese Liste zeigt das letzte Bild."
+  },
+  "display": {
+    "label": "Spektrumanzeige",
+    "keys": "Die Pfeiltasten links und rechts stimmen um einen Schritt ab, hoch und runter ändern die Bandbreite, Umschalt mit links oder rechts verschiebt die Ansicht, Umschalt+F10 oder die Kontextmenütaste öffnet die Aktionen."
+  },
+  "touchKeys": "Touch: Tippen stimmt ab, Ziehen verschiebt die Ansicht, Auf- und Zuziehen mit zwei Fingern zoomt, zwei Finger nach oben oder unten verschieben den Pegelbereich, langes Drücken öffnet die Aktionen.",
+  "announce": {
+    "freq": "{freq} MHz",
+    "bw": "Bandbreite {bw}",
+    "view": "Ansicht {lo}–{hi} MHz"
+  },
+  "passband": {
+    "rec": "REC",
+    "muted": "stummgeschaltet"
+  },
+  "scan": {
+    "sweeping": "Scan {from}–{to} MHz",
+    "holding": "Hält bei {freq}",
+    "described": "Scan {from}–{to} MHz.",
+    "describedHolding": "Scan {from}–{to} MHz, hält bei {freq} MHz."
+  },
+  "view": {
+    "scanning": "Scan {from}–{to} · Schritt {step}",
+    "scanningSpan": "Scan {from}–{to}"
+  },
+  "actions": {
+    "title": "{freq} MHz",
+    "tune": "Hier abstimmen",
+    "addVfo": "Hier VFO hinzufügen",
+    "addVfoMax": "Höchstens sechs VFOs",
+    "bookmark": "Lesezeichen für {freq}",
+    "bookmarked": "Lesezeichen gespeichert: {name}",
+    "marker": "Hier Marker setzen",
+    "decode": "Hier dekodieren"
+  },
+  "fullscreen": {
+    "unit": "MHz",
+    "squelch": "Rauschsperre",
+    "open": "offen",
+    "closed": "geschlossen",
+    "squelchOff": "aus",
+    "noStream": "Kein Stream",
+    "outside": "Nicht erfasst"
+  },
+  "flag": {
+    "name": "VFO {id}, {mode}, {bw}, Rauschsperre {state}",
+    "open": "offen",
+    "closed": "geschlossen",
+    "off": "aus"
+  },
+  "edge": {
+    "show": "VFO {id} bei {freq} zeigen",
+    "zoomIn": "Vergrößere die Ansicht, um die Breite mit der Maus zu ändern."
+  },
+  "sql": {
+    "line": "SQL {v}",
+    "snr": "SNR {v}",
+    "failed": "Die Schwelle der Rauschsperre konnte nicht geändert werden."
+  },
+  "mark": {
+    "burst": "Aussendung",
+    "hit": "Scan-Treffer",
+    "squelch": "VFO {id} geöffnet",
+    "tip": "{kind} · {freq} · {time} UTC · {dur}",
+    "dur": "{s} s",
+    "noDur": "—",
+    "tipPlace": "{kind} · {freq} · {place} in der Datei · {dur}"
+  },
+  "levelRange": "Pegelbereich…",
+  "levelRangeTitle": "Pegelbereich",
+  "levelRangeHint": "Ziehe einen Griff oder nutze die Pfeiltasten. Zwei Finger nach oben oder unten auf dem Spektrum verschieben den Bereich ebenfalls.",
+  "displayTitle": "Anzeigeeinstellungen"
+}

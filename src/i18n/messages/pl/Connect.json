@@ -1,0 +1,62 @@
+{
+  "title": "Połącz ATS Mini",
+  "lead": "Wybierz sposób połączenia z radiem. Połączenie z radiem działa w przeglądarce i nigdy nie przechodzi przez serwer.",
+  "transport": "Połączenie",
+  "usbTitle": "USB (port szeregowy)",
+  "usbBadge": "Zalecane",
+  "usbDescription": "Szybkie zrzuty ekranu i edycja motywu. Wymaga kabla USB-C do przesyłu danych, a od firmware 2.34 także ustawienia Settings → USB Port → Ad hoc w radiu.",
+  "bleTitle": "Bluetooth LE",
+  "bleBadge": "Firmware 2.34+",
+  "bleDescription": "Bez kabla, więc wyjście audio radia nie łapie zakłóceń z USB. Wymaga ustawienia Settings → Bluetooth → Ad hoc w radiu.",
+  "unsupportedUsb": "Niedostępne w tej przeglądarce",
+  "unsupportedBle": "Niedostępne w tej przeglądarce",
+  "baudRate": "Prędkość transmisji",
+  "connect": "Połącz",
+  "connecting": "Łączenie…",
+  "tryDemo": "Wypróbuj bez radia",
+  "demoFailed": "Nie udało się wczytać demo. Sprawdź połączenie z internetem i spróbuj ponownie.",
+  "cableLink": "Jakiego kabla potrzebuję?",
+  "guideLink": "Poradnik na start",
+  "browserNote": "Działa w Chrome, Edge i Operze oraz w Firefoxie 151 (maj 2026) lub nowszym na komputerze, tylko przez USB. Safari nie obsługuje ani USB, ani Bluetooth.",
+  "menuLabel": "Połączenie",
+  "connectedVia": "Połączono przez {transport}",
+  "offline": "Offline",
+  "baudValue": "{rate} Bd",
+  "intro": {
+    "title": "Czym jest ATS Mini Controller?",
+    "body": "Darmowa aplikacja, która z przeglądarki zdalnie steruje ATS Mini — kieszonkowym odbiornikiem FM, fal długich, średnich i krótkich z SSB. Bez instalacji i bez konta, a dane wymieniane z radiem nie opuszczają Twojego komputera.",
+    "featuresHeading": "Co możesz zrobić",
+    "features": {
+      "tune": {
+        "title": "Strojenie zdalne",
+        "text": "Wpisz częstotliwość, a pasmo, emisja i krok dopasują się same."
+      },
+      "screen": {
+        "title": "Podgląd ekranu radia",
+        "text": "Zrzuty wyświetlacza na żądanie lub po każdej zmianie."
+      },
+      "memory": {
+        "title": "99 komórek pamięci",
+        "text": "Odczyt, edycja i wgrywanie z weryfikacją po każdym wgraniu."
+      },
+      "stations": {
+        "title": "Co teraz nadaje",
+        "text": "Rozkłady EiBi oraz spoty POTA, DX Cluster i PSK."
+      },
+      "scan": {
+        "title": "Skanowanie i dekodowanie",
+        "text": "Skaner widma oraz dekodery CW, RTTY, FT8 i SSTV."
+      },
+      "logbook": {
+        "title": "Dziennik nasłuchu",
+        "text": "Zapisuj, co słyszysz, i eksportuj do CSV lub ADIF."
+      }
+    },
+    "moreHeading": "Dowiedz się więcej"
+  },
+  "preview": {
+    "heading": "Zobacz, jak to wygląda",
+    "desktopAlt": "Kontroler w przeglądarce na komputerze: ekran radia, strojenie, sterowanie i lista pamięci obok siebie.",
+    "phoneAlt": "Kontroler na telefonie: ekran radia, a na dole Strojenie, Pamięć, Stacje i Więcej."
+  }
+}

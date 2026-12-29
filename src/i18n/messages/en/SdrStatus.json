@@ -1,0 +1,86 @@
+{
+  "label": "Receiver status",
+  "notConnected": "Not connected",
+  "chip": {
+    "menu": "Receiver connection",
+    "deviceInfo": "Device info",
+    "disconnect": "Disconnect",
+    "lost": "Disconnected",
+    "reconnect": "Reconnect",
+    "close": "Close the receiver",
+    "fileInfo": "File info",
+    "openFile": "Open another file",
+    "closeFile": "Close the file",
+    "fileLost": "Not readable"
+  },
+  "rate": "RATE",
+  "gain": "GAIN",
+  "ppm": "PPM",
+  "stream": {
+    "ok": "Stream OK",
+    "dropped": "{count} dropped",
+    "dropping": "Dropping samples",
+    "loss": "{pct} % · {lost} lost/s",
+    "lossShort": "{pct} % lost",
+    "useRate": "Use {rate}",
+    "lowerTo": "Lower to {rate}",
+    "lost": "No stream",
+    "playing": "Playing",
+    "paused": "Paused",
+    "ended": "Ended"
+  },
+  "droppingToast": {
+    "message": "The receiver is losing samples at {rate}."
+  },
+  "tools": {
+    "label": "Radio tools",
+    "scanner": "Scanner",
+    "decoders": "Decoders",
+    "survey": "Wideband survey",
+    "signalHistory": "Signal history",
+    "calibrate": "Calibrate frequency",
+    "deviceInfo": "Device info and USB test",
+    "preferences": "Preferences",
+    "logbook": "Logbook",
+    "shortcuts": "Keyboard shortcuts",
+    "share": "Share this receiver",
+    "needsStick": "Connect the receiver first",
+    "desc": {
+      "scanner": "Range, bookmarks or a list; hits and activity",
+      "survey": "Heatmap of a whole range over time",
+      "decoders": "ADS-B, AIS, APRS, pagers and more",
+      "signalHistory": "Level of a VFO over time, CSV",
+      "calibrate": "Measure the PPM error on a known carrier",
+      "deviceInfo": "EEPROM, tuner, stable sample rates",
+      "preferences": "Background play, keeping the screen awake",
+      "logbook": "The receptions you logged",
+      "share": "Let others listen, peer to peer",
+      "shortcuts": "All keys for the SDR workspace",
+      "fileInfo": "Format, rate, length and start of the recording"
+    },
+    "fileInfo": "File info"
+  },
+  "logbook": "Logbook",
+  "gainAuto": "AGC",
+  "rec": {
+    "short": "REC",
+    "label": "Recording",
+    "paused": "paused",
+    "started": "Recording started: {file}",
+    "saved": "Recording saved: {file}",
+    "saving": "saving…"
+  },
+  "sidePanel": "Bookmarks, stations and scanner",
+  "volume": {
+    "label": "Master volume",
+    "mute": "Mute the receiver",
+    "value": "{v} %"
+  },
+  "overload": {
+    "label": "Overload",
+    "hint": "lower the gain",
+    "tip": "The input is overloaded: lower the gain (or turn AGC off and set a lower gain), or move away from strong transmitters.",
+    "settings": "Gain settings…",
+    "announce": "Input overloaded: lower the gain."
+  }
+}

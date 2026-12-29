@@ -1,0 +1,166 @@
+{
+  "section": "Widmo",
+  "title": "Widmo",
+  "viewInfo": "{span} z {capture} · RBW {rbw}",
+  "viewInfoShort": "{span} · RBW {rbw}",
+  "toolbar": {
+    "label": "Narzędzia widma",
+    "zoomOut": "Oddal (−)",
+    "zoomIn": "Przybliż (+)",
+    "centre": "Wyśrodkuj na VFO (C)",
+    "peakHold": "Trzymaj szczyty",
+    "markers": "Markery",
+    "freeze": "Zatrzymaj",
+    "autoRange": "Autozakres",
+    "savePng": "Zapisz jako PNG",
+    "fullscreen": "Pełny ekran (F)",
+    "exitFullscreen": "Zamknij pełny ekran (F)",
+    "more": "Więcej narzędzi widma",
+    "on": "{tool}, włączone",
+    "off": "{tool}, wyłączone",
+    "display": "Ustawienia wyświetlania",
+    "displayMore": "Ustawienia wyświetlania…"
+  },
+  "dbRange": {
+    "top": "Góra widma",
+    "bottom": "Dół widma",
+    "topValue": "{db} dBFS",
+    "bottomValue": "{db} dBFS"
+  },
+  "zoomWindow": {
+    "label": "Widoczne okno widma"
+  },
+  "split": {
+    "label": "Podział widmo–wodospad",
+    "splitValue": "{pct}% widma"
+  },
+  "tooltip": {
+    "value": "{freq} MHz, {db} dBFS",
+    "freq": "{freq} MHz",
+    "db": "{db} dBFS"
+  },
+  "waterfall": {
+    "hoverFreq": "{freq} MHz",
+    "hoverTime": "{time} UTC · {s} s temu",
+    "hoverFileTime": "{time} UTC · {place} w pliku",
+    "hoverFilePlace": "{place} w pliku"
+  },
+  "markers": {
+    "vfo": "VFO {id} na {freq} MHz",
+    "armed": "Kliknij spektrum, by umieścić marker · Esc anuluje",
+    "delete": "Usuń marker",
+    "value": "M{n} · {freq} · {db} dBFS",
+    "deleteNamed": "Usuń marker M{n}: {freq} MHz, {db} dBFS",
+    "deltaFreq": "Δ M1→M2 {freq}",
+    "deltaDb": "M1 {a} · M2 {b} · Δ {d} dB",
+    "deleteNamedNoLevel": "Usuń marker M{n}: {freq} MHz"
+  },
+  "altNote": "Wykres widma. Strojenie polem częstotliwości VFO albo wybór sygnału z listy „Sygnały w widoku”.",
+  "axis": {
+    "freqUnit": "MHz",
+    "timeUnit": "s",
+    "freqHint": "Kółko: zoom · przeciągnij: przesuń",
+    "dbHint": "Dwuklik: jednorazowy autozakres"
+  },
+  "power": {
+    "armed": "Kliknij spektrum, by umieścić sondę mocy · Esc anuluje",
+    "value": "{db} dBFS",
+    "delete": "Usuń sondę mocy: {freq} MHz, {db} dBFS",
+    "deleteNoLevel": "Usuń sondę mocy: {freq} MHz"
+  },
+  "signals": {
+    "empty": "Brak sygnałów nad szumem w widoku.",
+    "tune": "Stroić na {freq}",
+    "level": "{db} dBFS",
+    "intro": "Każdy sygnał widoczny na widmie, jako tekst. Enter stroi, B zapisuje zakładkę.",
+    "caption": "Sygnały w widoku",
+    "col": {
+      "freq": "Częstotliwość",
+      "level": "Poziom",
+      "width": "Szerokość",
+      "bookmark": "Zakładka",
+      "band": "Pasmo"
+    },
+    "width": "{w} kHz",
+    "onVfo": "VFO {id}",
+    "none": "—",
+    "pause": "Wstrzymaj odświeżanie",
+    "pausedFocus": "Odświeżanie jest wstrzymane, dopóki jesteś na liście.",
+    "saved": "Zakładka zapisana: {name}",
+    "paused": "Odświeżanie wstrzymane.",
+    "saveFailed": "Nie udało się zapisać zakładki.",
+    "vfoSuffix": "(VFO {id})",
+    "sweeping": "Widmo jest wstrzymane podczas przeszukiwania; ta lista pokazuje ostatnią klatkę."
+  },
+  "display": {
+    "label": "Wyświetlacz widma",
+    "keys": "Strzałki w lewo i w prawo stroją o krok, w górę i w dół zmieniają szerokość pasma, Shift ze strzałką w lewo lub w prawo przesuwa widok, Shift+F10 lub klawisz menu kontekstowego otwiera akcje."
+  },
+  "touchKeys": "Dotyk: stuknięcie stroi, przeciągnięcie przesuwa widok, ściśnięcie lub rozsunięcie dwóch palców zmienia powiększenie, dwa palce w górę lub w dół przesuwają zakres dB, przytrzymanie otwiera akcje.",
+  "announce": {
+    "freq": "{freq} MHz",
+    "bw": "Pasmo {bw}",
+    "view": "Widok {lo}–{hi} MHz"
+  },
+  "passband": {
+    "rec": "REC",
+    "muted": "wyciszony"
+  },
+  "scan": {
+    "sweeping": "Skanowanie {from}–{to} MHz",
+    "holding": "Słucham · {freq}",
+    "described": "Skanowanie {from}–{to} MHz.",
+    "describedHolding": "Skanowanie {from}–{to} MHz, słucham {freq} MHz."
+  },
+  "view": {
+    "scanning": "skanowanie {from}–{to} · krok {step}",
+    "scanningSpan": "skanowanie {from}–{to}"
+  },
+  "actions": {
+    "title": "{freq} MHz",
+    "tune": "Strój tutaj",
+    "addVfo": "Dodaj tu VFO",
+    "addVfoMax": "Najwyżej sześć VFO",
+    "bookmark": "Zapisz zakładkę {freq}",
+    "bookmarked": "Zakładka zapisana: {name}",
+    "marker": "Dodaj tu marker",
+    "decode": "Dekoduj tutaj"
+  },
+  "fullscreen": {
+    "unit": "MHz",
+    "squelch": "Squelch",
+    "open": "otwarty",
+    "closed": "zamknięty",
+    "squelchOff": "wyłączony",
+    "noStream": "Brak strumienia",
+    "outside": "Poza pasmem"
+  },
+  "flag": {
+    "name": "VFO {id}, {mode}, {bw}, squelch {state}",
+    "open": "otwarty",
+    "closed": "zamknięty",
+    "off": "wyłączony"
+  },
+  "edge": {
+    "show": "Pokaż VFO {id} na {freq}",
+    "zoomIn": "Przybliż, by zmienić szerokość myszą"
+  },
+  "sql": {
+    "line": "SQL {v}",
+    "snr": "SNR {v}",
+    "failed": "Nie udało się zmienić progu squelcha."
+  },
+  "mark": {
+    "burst": "Nadanie",
+    "hit": "Trafienie skanera",
+    "squelch": "VFO {id} otwarty",
+    "tip": "{kind} · {freq} · {time} UTC · {dur}",
+    "dur": "{s} s",
+    "noDur": "—",
+    "tipPlace": "{kind} · {freq} · {place} w pliku · {dur}"
+  },
+  "levelRange": "Zakres poziomów…",
+  "levelRangeTitle": "Zakres poziomów",
+  "levelRangeHint": "Przeciągnij uchwyt albo użyj strzałek. Dwa palce w górę lub w dół na widmie też przesuwają zakres.",
+  "displayTitle": "Ustawienia wyświetlania"
+}

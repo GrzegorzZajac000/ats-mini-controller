@@ -1,0 +1,117 @@
+@use 'type' as *;
+@use 'breakpoints' as *;
+
+// The receiver grid by presentation (SdrWorkspace.js):
+//   desktop  settings rail 280 (collapsed: its 56 px strip) | fluid centre |
+//            side panel 340 (collapsed: its strip), 16 px gutters; auto
+//            tracks follow whichever of rail and strip shows
+//   tablet   56 px strip | centre (714 px at 834); the settings overlay
+//            floats beside the strip, the side drawer is fixed to the end edge
+//   phone    one column: the centre column is the page (the Radio view); the
+//            rail and the side panel are sheets over it (MobileSheet: fixed,
+//            hidden while closed), so they take no room
+// `--sdr-sticky-top`: where the rails, the strips and the overlay stick, under
+// the header and the status strip (desktop 64 + 56 with the rails' old gap;
+// tablet 64 + 52 + the strip's hairline + 16).
+.grid {
+  --sdr-sticky-top: 128px;
+
+  align-items: start;
+  display: grid;
+  gap: var(--space-4);
+  grid-template-columns: auto minmax(0, 1fr) auto;
+
+  @include desktop {
+    :global(html[data-condensed]) & {
+      --sdr-sticky-top: 120px;
+    }
+  }
+
+  @include tablet {
+    --sdr-sticky-top: 133px;
+
+    grid-template-columns: 56px minmax(0, 1fr);
+
+    :global(html[data-condensed]) & {
+      --sdr-sticky-top: 120px;
+    }
+  }
+
+  @include mobile {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+// Desktop: the workspace is a
+// page that scrolls; the grid is as tall as its centre column (the VFO bar,
+// the spectrum card filling the first screen, the Output section; see
+// SdrCenterColumn.module.scss). The rails and the strips stretch to that
+// row and stick under the chrome (their own `max-height` keeps them inside
+// the window, each scrolling as one), so they travel with the page. The
+// class stays for that stretch; the lost banner takes a row above.
+.fitViewport {
+  @include desktop {
+    align-items: stretch;
+  }
+}
+
+// One cell for a rail and its strip (only one of them shows on desktop; on a
+// tablet the overlay shares the strip's cell and overflows it to the end).
+// Stretched to the row, so their sticky boxes travel with the page. Only
+// where the wrapper IS that grid: elsewhere it is `display: contents`, its
+// children are the workspace grid's own items, and a `grid-area` naming an
+// area that grid lacks puts them in implicit columns beside it (on a phone
+// that squeezed the centre column, spectrum and all, to 0 px). The rail and
+// the panel sit inside their phone sheet's element (MobileSheet, two
+// `display: contents` boxes above 640 px), so they are this grid's items
+// without being its children: they are named by `data-sdr-surface`.
+@mixin stack {
+  align-self: stretch;
+  display: grid;
+  grid-template-areas: 'stack';
+  grid-template-columns: minmax(0, 1fr);
+
+  > *,
+  [data-sdr-surface] {
+    grid-area: stack;
+  }
+}
+
+// Phone: both wrappers vanish from the layout; their sheets are fixed and
+// hidden while closed. Tablet: the side panel has no column; it is the fixed
+// drawer, and it has no strip (its button is the status strip's).
+.start,
+.end {
+  display: contents;
+}
+
+.start {
+  @include tablet-up {
+    @include stack;
+  }
+}
+
+.end {
+  @include desktop {
+    @include stack;
+  }
+}
+
+// A rail's or the side panel's cell on a desktop: nothing of its own any
+// more (the row is the page's, and the rails' sticky boxes keep
+// their own window-high `max-height`). Kept as a hook for SdrWorkspace.js.
+.oneScroll {
+  @include desktop {
+    min-height: 0;
+  }
+}
+
+// The wait for the engine chunk: a quiet line where the connect card will
+// appear, no spinner (it is gone in a frame or two).
+.loading {
+  @include type('body-default');
+
+  color: var(--color-fg-muted);
+  margin: 0;
+  padding: var(--space-6) 0;
+}

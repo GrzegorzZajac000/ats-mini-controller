@@ -1,0 +1,10 @@
+{
+  "title": "Poradniki",
+  "description": "Poradniki do odbiornika ATS Mini i tego przeglądarkowego pilota: łączenie przez USB lub Bluetooth, strojenie, odczyt panelu statusu, komórki pamięci i przeglądarka rozkładów EiBi.",
+  "ogTitle": "Poradniki | {siteName}",
+  "backToController": "← Powrót do kontrolera",
+  "intro": "Praktyczne poradniki do odbiornika ATS Mini i tego przeglądarkowego pilota — od pierwszego połączenia po budowanie banku pamięci i czytanie rozkładów stacji krótkofalowych. Szukasz zewnętrznych wykazów częstotliwości, narzędzi propagacyjnych i SDR-ów? Zobacz <resourcesLink>Zasoby</resourcesLink>.",
+  "backToGuides": "← Powrót do poradników",
+  "recommendedGear": "Polecane akcesoria",
+  "faqHeading": "Najczęściej zadawane pytania"
+}

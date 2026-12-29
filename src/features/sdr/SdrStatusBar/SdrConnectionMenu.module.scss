@@ -1,0 +1,79 @@
+@use 'mixins' as *;
+@use 'popover' as *;
+
+.root {
+  position: relative;
+}
+
+.trigger {
+  background: none;
+  border-radius: var(--radius-full);
+  padding: 0;
+}
+
+.chip {
+  @include state-transition;
+}
+
+@media (hover: hover) {
+  .trigger:hover .chip {
+    border-color: var(--color-border-strong);
+  }
+}
+
+.panel {
+  @include popover-panel;
+
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  left: 0;
+  min-width: 300px;
+  padding: var(--space-4);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  justify-content: space-between;
+}
+
+// A recording's chip: its icon, then its name cut to the chip's
+// width (the whole name is the trigger's accessible name and the title).
+.file {
+  align-items: center;
+  display: inline-flex;
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+.fileIcon {
+  flex: none;
+  height: 14px;
+  width: 14px;
+}
+
+.fileName {
+  max-inline-size: 12rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+
+  // From 1280 to 1439 px the strip holds the file's chip, the
+  // frequency, the transport word, the volume, Logbook and Radio tools with
+  // their words; a 12rem name squeezed the word (Polish "Odtwarzanie" 65 of
+  // 84 px, Italian 81 of 98). The full name stays in the title and the
+  // chip's accessible name.
+  @media (max-width: 1439.98px) {
+    max-inline-size: 9.5rem;
+  }
+
+  // Tablets below 1024 px: the file's icon alone, as a stick's chip is its
+  // dot below 834 (the transport word, Rate, the volume and the drawer
+  // button share 834 px; the name pushed "Playing" under the volume). The
+  // name stays in the title and the trigger's accessible name.
+  @media (min-width: 640px) and (max-width: 1023.98px) {
+    @include visually-hidden;
+  }
+}

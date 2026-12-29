@@ -1,0 +1,12 @@
+{
+  "savedToSlot": "„{name}“ in Speicherplatz {slotNumber} gespeichert. Verwende „Übertragen“, um ihn auf das Gerät zu schreiben.",
+  "freqKHz": "{freq} kHz",
+  "connected": "Radio verbunden.",
+  "connectionLost": "Funkverbindung verloren.",
+  "pipWindowTitle": "ATS-Mini-Steuerung",
+  "logged": "{freq} {mode} im Logbuch gespeichert.",
+  "loggedDuplicate": "Dieser Empfang wurde bereits innerhalb der letzten Minute protokolliert.",
+  "loggedNoFrame": "Gerätestatus nicht verfügbar. Stelle sicher, dass das Remote-Logging aktiv ist (umschalten mit Taste T).",
+  "loggedCleared": "Das Logbuch wurde gerade geleert — dieser Empfang wurde nicht gespeichert.",
+  "loggedSaveFailed": "Dieser Empfang konnte nicht im Logbuch gespeichert werden."
+}

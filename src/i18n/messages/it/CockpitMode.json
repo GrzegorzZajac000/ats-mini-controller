@@ -1,0 +1,31 @@
+{
+  "unverifiedControls": "Nessun comando mostrato: non è stato verificato che questa build del firmware li accetti. Usa i tasti della radio.",
+  "title": "Vista cockpit",
+  "exit": "Esci dal cockpit",
+  "connected": "Connesso",
+  "disconnected": "Disconnesso",
+  "battery": "{value} V",
+  "noDevice": "Nessuna radio collegata",
+  "step": "Passo",
+  "sMeter": "Intensità del segnale (RSSI)",
+  "displayRegion": "Display della radio",
+  "controlsRegion": "Controlli della radio",
+  "band": "Banda",
+  "bandDown": "Banda precedente",
+  "bandUp": "Banda successiva",
+  "mode": "Modo",
+  "modePrev": "Modo precedente",
+  "modeNext": "Modo successivo",
+  "stepLabel": "Passo",
+  "stepDown": "Passo precedente",
+  "stepUp": "Passo successivo",
+  "volume": "Volume",
+  "volumeDown": "Abbassa il volume",
+  "volumeUp": "Alza il volume",
+  "mute": "Silenzia",
+  "unmute": "Riattiva l'audio",
+  "knob": {
+    "label": "Manopola di sintonia",
+    "hint": "Trascina per sintonizzare; i tasti freccia fanno passi singoli"
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "group": {
+    "demod": "Demodulatore · {mode}",
+    "squelch": "Squelch",
+    "agc": "AGC e rumore",
+    "fm": "FM",
+    "wfm": "FM broadcast",
+    "cw": "CW",
+    "raw": "RAW"
+  },
+  "shape": {
+    "label": "Forma del filtro",
+    "soft": "Morbida",
+    "normal": "Normale",
+    "sharp": "Ripida",
+    "tip": "Quanto sono ripidi i fianchi del filtro di canale. Ripida tiene fuori meglio un vicino forte e usa più CPU; morbida ne usa meno."
+  },
+  "passband": {
+    "label": "Spostamento banda",
+    "unit": "Hz",
+    "tip": "Sposta il filtro in su o in giù senza muovere il VFO, per allontanarti da un segnale vicino a quello che ascolti."
+  },
+  "snap": {
+    "label": "Aggancia al passo",
+    "note": "I clic sullo spettro cadono sulla griglia dei canali."
+  },
+  "tuning": {
+    "label": "Vista in sintonia",
+    "free": "La vista resta, il VFO si sposta",
+    "sticky": "La vista si sposta al bordo",
+    "centre": "La vista segue il VFO",
+    "tip": "Cosa fa la vista quando il VFO si avvicina al bordo dell’intervallo catturato: resta, si sposta al bordo o segue il VFO."
+  },
+  "sql": {
+    "tail": "Coda",
+    "openOn": "Apertura su",
+    "openLevel": "Livello",
+    "openSnr": "SNR",
+    "ctcss": "Tono CTCSS",
+    "openOnTip": "Livello apre a un livello di segnale in dBFS; SNR a un margine sopra il rumore del canale. La soglia si imposta con Squelch nella barra del VFO.",
+    "tailTip": "Quanto resta aperto lo squelch dopo che il segnale cala, così le fini delle parole non vengono tagliate.",
+    "ctcssTip": "Apre lo squelch solo quando c’è questo tono subaudio, così su un canale condiviso senti un solo gruppo."
+  },
+  "off": "Off",
+  "ms": "{v} ms",
+  "s": "{v} s",
+  "agc": {
+    "label": "AGC",
+    "off": "Off",
+    "slow": "Lento",
+    "medium": "Medio",
+    "fast": "Veloce",
+    "custom": "Personalizzato",
+    "tip": "Mantiene il volume costante mentre i segnali calano e crescono. Veloce segue i cambi rapidi, Lento va bene per voce e musica, Personalizzato usa i tuoi tempi."
+  },
+  "custom": {
+    "title": "AGC personalizzato",
+    "threshold": "Soglia",
+    "decay": "Decadimento",
+    "hang": "Attesa",
+    "thresholdTip": "Sotto questo livello l’AGC lascia il guadagno com’è, così non alza il rumore di fondo. Sopra lavora normalmente.",
+    "decayTip": "Quanto in fretta il guadagno risale dopo la fine di un segnale forte.",
+    "hangTip": "Quanto resta fermo il guadagno dopo un segnale forte prima di risalire."
+  },
+  "nr": {
+    "label": "Riduzione rumore",
+    "note": "Abbassa il fruscio di fondo costante. Scegli l’intensità quando è attiva.",
+    "profile": "Intensità riduzione",
+    "light": "Leggera",
+    "normal": "Normale",
+    "strong": "Forte"
+  },
+  "nb": {
+    "label": "Soppressore impulsi",
+    "note": "Taglia i disturbi impulsivi prima del filtro."
+  },
+  "notch": {
+    "label": "Notch automatico",
+    "note": "Rimuove le portanti fisse nella banda passante."
+  },
+  "manual": {
+    "label": "Notch manuali",
+    "add": "Aggiungi",
+    "delete": "Rimuovi notch",
+    "capped": "Massimo otto notch",
+    "tip": "Notch fissi alle frequenze audio che scegli, per un fischio che il notch automatico non elimina.",
+    "open": "Notch manuali…",
+    "count": "{n, plural, =0 {Nessuno} one {# notch} other {# notch}}"
+  },
+  "deemp": {
+    "label": "De-enfasi",
+    "off": "Off",
+    "hint": "50 µs in Europa, 75 µs nelle Americhe e in Corea del Sud.",
+    "hintNfm": "Voce NFM: 50 µs oppure off."
+  },
+  "dev": {
+    "label": "Deviazione FM",
+    "tip": "La deviazione che il rivelatore FM si aspetta: 5 kHz per canali da 25 kHz, 2,5 kHz per quelli stretti da 12,5 kHz."
+  },
+  "hp": {
+    "label": "Passa-alto (nasconde tono CTCSS)",
+    "tip": "Taglia l’audio sotto 300 Hz, dove stanno i toni CTCSS, così non ne senti il ronzio."
+  },
+  "stereo": {
+    "label": "Stereo",
+    "note": "Riproduce in stereo mentre il pilota a 19 kHz è agganciato.",
+    "locked": "Pilota agganciato a 19 kHz."
+  },
+  "rds": {
+    "label": "Regione RDS",
+    "off": "Off",
+    "europe": "Europa (RDS)",
+    "americas": "Americhe (RBDS)",
+    "tip": "Legge l’RDS come in Europa o l’RBDS come nelle Americhe: nominano diversamente i tipi di programma. Off ne ferma la lettura."
+  },
+  "cw": {
+    "label": "Nota CW",
+    "unit": "Hz",
+    "tip": "Il tono che senti per un segnale CW al centro della banda passante."
+  },
+  "raw": {
+    "label": "Uscita RAW",
+    "iq": "I/Q",
+    "i": "I",
+    "q": "Q",
+    "magnitude": "Modulo",
+    "phase": "Fase",
+    "tip": "Cosa riproduce RAW: I e Q in stereo (I a sinistra, Q a destra), uno dei due, il modulo o la fase."
+  },
+  "hidden": "{n, plural, one {# opzione per altri modi è nascosta in {mode}.} other {# opzioni per altri modi sono nascoste in {mode}.}}"
+}

@@ -1,0 +1,42 @@
+{
+  "refreshed": "Odświeżono komórki pamięci z urządzenia",
+  "saveStation": {
+    "defaultName": "Stacja",
+    "noFrequency": "Stacja nie ma prawidłowej częstotliwości.",
+    "outsideBand": "{name} znajduje się poza wszystkimi obsługiwanymi pasmami.",
+    "allSlotsFull": "Wszystkie {count} {count, plural, one {komórka pamięci jest zajęta} few {komórki pamięci są zajęte} many {komórek pamięci jest zajętych} other {komórki pamięci są zajęte}}."
+  },
+  "validation": {
+    "invalidNumber": "Częstotliwość musi być prawidłową liczbą większą od 0",
+    "mustBePositive": "Częstotliwość musi być większa niż 0 Hz",
+    "unknownBand": "Nieznane pasmo: {band}",
+    "outOfRange": "Częstotliwość {freq} MHz jest poza zakresem pasma {band}. Dozwolony zakres: {min} - {max} MHz",
+    "modeIncompatible": "Tryb {mode} nie jest zgodny z pasmem {band}. Dozwolone tryby: {modes}",
+    "nameTooLong": "Nazwa jest za długa: najwyżej {max} znaków.",
+    "nameNotAscii": "Użyj liter bez polskich znaków, cyfr, spacji i podstawowych znaków interpunkcyjnych."
+  },
+  "verify": {
+    "mismatch": "Weryfikacja: potwierdzono {verified}/{total} komórek. Komórki {slots} niezweryfikowane.",
+    "allConfirmed": "Weryfikacja: wszystkie komórki ({count}) potwierdzone na urządzeniu."
+  },
+  "load": {
+    "invalidFormat": "Błąd: nieprawidłowy format JSON – oczekiwano tablicy",
+    "appended": "{count, plural, one {Wczytano i dołączono # komórkę pamięci} few {Wczytano i dołączono # komórki pamięci} many {Wczytano i dołączono # komórek pamięci} other {Wczytano i dołączono # komórki pamięci}}",
+    "loaded": "{count, plural, one {Wczytano # komórkę pamięci} few {Wczytano # komórki pamięci} many {Wczytano # komórek pamięci} other {Wczytano # komórki pamięci}}",
+    "fileError": "Błąd wczytywania pliku: {message}",
+    "readError": "Błąd odczytu pliku"
+  },
+  "upload": {
+    "notConnected": "Błąd: brak połączenia z urządzeniem",
+    "notConnectedReason": "Brak połączenia z urządzeniem",
+    "nothingToUpload": "Brak komórek pamięci do wgrania",
+    "startingUpdateOnly": "Rozpoczęto wgrywanie ({updateCount} do aktualizacji)...",
+    "startingClearOnly": "Rozpoczęto wgrywanie ({clearCount} do wyczyszczenia)...",
+    "startingBoth": "Rozpoczęto wgrywanie ({updateCount} do aktualizacji, {clearCount} do wyczyszczenia)...",
+    "slotError": "Komórka {slotIndex}: {message}",
+    "errorUploading": "Błąd wgrywania komórki {slotIndex}: {message}",
+    "progress": "Postęp: wysłano {current}/{total} komend...",
+    "complete": "{updatedCount, plural, one {Wgrywanie zakończone: zaktualizowano # komórkę} few {Wgrywanie zakończone: zaktualizowano # komórki} many {Wgrywanie zakończone: zaktualizowano # komórek} other {Wgrywanie zakończone: zaktualizowano # komórki}}{clearedCount, plural, =0 {} one {, wyczyszczono # komórkę} few {, wyczyszczono # komórki} many {, wyczyszczono # komórek} other {, wyczyszczono # komórki}}{ackedCount, plural, =0 {} other { (# ACK)}}{errorCount, plural, =0 {} one {, # błąd} few {, # błędy} many {, # błędów} other {, # błędu}}",
+    "fatalError": "Błąd krytyczny: {message}"
+  }
+}

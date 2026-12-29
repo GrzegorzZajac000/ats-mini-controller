@@ -1,0 +1,47 @@
+@use 'type' as *;
+
+.list {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  list-style: none;
+}
+
+.item {
+  @include type('body-small');
+
+  align-items: center;
+  display: inline-flex;
+  gap: var(--space-1);
+}
+
+.link {
+  color: var(--color-fg-muted);
+  display: inline-block;
+  // 20 px line + 2×4 px: a 28 px target (WCAG 2.5.8).
+  padding: var(--space-1) 0;
+  // The trail's links are underlined, so they read as links.
+  text-decoration: underline;
+  text-underline-offset: 3px;
+
+  &:hover {
+    color: var(--color-fg-default);
+  }
+}
+
+.group {
+  color: var(--color-fg-muted);
+}
+
+.current {
+  @include type('label-strong');
+
+  color: var(--color-fg-default);
+}
+
+.separator {
+  color: var(--color-fg-subtle);
+  height: 16px;
+  width: 16px;
+}

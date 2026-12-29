@@ -1,0 +1,192 @@
+@use 'type' as *;
+
+.card {
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  padding: var(--space-5);
+}
+
+.header {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+}
+
+.title {
+  @include type('heading-h4');
+}
+
+.figures {
+  display: flex;
+  gap: var(--space-8);
+}
+
+.figure {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: var(--space-1);
+}
+
+// While loading: value then label, as placeholders.
+.figureSkeleton {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.label {
+  @include type('label-default');
+
+  color: var(--color-fg-muted);
+}
+
+.value {
+  @include type('display-frequency-l');
+
+  font-variant-numeric: tabular-nums;
+}
+
+// 30 bars, bottom-aligned, the empty days as a hairline.
+.chartFigure {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  margin: 0;
+}
+
+.chart {
+  align-items: flex-end;
+  border-bottom: 1px dashed var(--color-border-strong);
+  display: flex;
+  gap: 3px;
+  height: 80px;
+}
+
+.bar {
+  flex: 1 1 0;
+  height: 0;
+}
+
+.barOn {
+  background: var(--color-bg-support);
+  border-radius: 2px 2px 0 0;
+}
+
+.skeletonBar {
+  flex: 1 1 0;
+}
+
+.axis {
+  @include type('label-small');
+
+  color: var(--color-fg-subtle);
+  display: flex;
+  justify-content: space-between;
+}
+
+.status {
+  @include type('body-small');
+
+  align-items: center;
+  color: var(--color-fg-muted);
+  display: flex;
+  gap: var(--space-2);
+
+  // Stays in the tree while empty (it is the live region); the negative
+  // margin takes back the card's gap.
+  &:empty {
+    margin-top: calc(-1 * var(--space-4));
+  }
+}
+
+.error {
+  background: var(--color-bg-danger-subtle);
+  border: 1px solid var(--color-fg-danger);
+  border-radius: var(--radius-md);
+  color: var(--color-fg-default);
+  padding: var(--space-3);
+
+  .statusIcon {
+    color: var(--color-fg-danger);
+  }
+}
+
+.statusIcon {
+  flex: none;
+  height: 18px;
+  width: 18px;
+}
+
+.listHeading {
+  @include type('overline');
+
+  color: var(--color-fg-subtle);
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  list-style: none;
+}
+
+.row {
+  @include type('body-small');
+
+  align-items: center;
+  display: flex;
+  gap: var(--space-3);
+  min-height: 32px;
+}
+
+.rowIcon {
+  color: var(--color-fg-warning);
+  height: 16px;
+  width: 16px;
+}
+
+.rowDate {
+  flex: 1 1 auto;
+}
+
+.amount {
+  @include type('mono-default');
+}
+
+.empty {
+  @include type('body-default');
+
+  align-items: center;
+  border: 1px dashed var(--color-border-strong);
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-6) var(--space-4);
+  text-align: center;
+}
+
+.emptyIcon {
+  align-items: center;
+  background: var(--color-bg-support-subtle);
+  border-radius: var(--radius-md);
+  color: var(--color-fg-warning);
+  display: flex;
+  height: 40px;
+  justify-content: center;
+  width: 40px;
+
+  svg {
+    height: 20px;
+    width: 20px;
+  }
+}
+
+.footnote {
+  @include type('body-small');
+
+  color: var(--color-fg-muted);
+}

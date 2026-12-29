@@ -1,0 +1,33 @@
+@use 'type' as *;
+
+.body {
+  gap: 14px;
+}
+
+.notice {
+  @include type('body-small');
+
+  color: var(--color-fg-muted);
+}
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  min-width: 0;
+
+  &[hidden] {
+    display: none;
+  }
+}
+
+// The dialog footer is a portal target: the tab on screen puts its actions
+// here (exports on the left, the scan button on the right).
+.footer {
+  align-items: center;
+  display: flex;
+  flex: 1 1 auto;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  min-width: 0;
+}

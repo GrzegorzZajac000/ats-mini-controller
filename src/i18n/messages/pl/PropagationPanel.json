@@ -1,0 +1,95 @@
+{
+  "title": "Propagacja i pogoda",
+  "close": "Zamknij",
+  "loadingPropagation": "Wczytywanie danych o propagacji...",
+  "loadFailed": "Nie udało się wczytać danych o propagacji",
+  "retry": "Ponów",
+  "refreshTitle": "Odśwież dane",
+  "updated": "Zaktualizowano: {updated}",
+  "sources": {
+    "solarLabel": "Dane słoneczne:",
+    "scalesLabel": "Skale:",
+    "weatherLabel": "Pogoda:",
+    "weatherChanges": ", temperatura odczuwalna obliczona"
+  },
+  "location": {
+    "title": "Lokalizacja",
+    "clear": "Wyczyść",
+    "detecting": "Wykrywanie...",
+    "autoDetect": "Wykryj automatycznie",
+    "enterManually": "Wpisz ręcznie",
+    "latitudePlaceholder": "Szerokość geogr.",
+    "latitudeTitle": "Szerokość geograficzna",
+    "longitudePlaceholder": "Długość geogr.",
+    "longitudeTitle": "Długość geograficzna",
+    "set": "Ustaw"
+  },
+  "solar": {
+    "title": "Dane słoneczne",
+    "sfi": "SFI",
+    "sn": "SN",
+    "aIndex": "A-Index",
+    "kIndex": "K-Index",
+    "xray": "X-Ray",
+    "geomag": "Geomag",
+    "solarWind": "Wiatr słoneczny",
+    "solarWindValue": "{speed} km/s",
+    "sigNoise": "Poziom szumu"
+  },
+  "weather": {
+    "title": "Pogoda lokalna",
+    "loading": "Wczytywanie pogody...",
+    "temperature": "Temperatura",
+    "temperatureValue": "{temp}°C",
+    "temperatureFeelsLikeValue": "{temp}°C (odczuwalna {feels}°C)",
+    "humidity": "Wilgotność",
+    "humidityValue": "{value}%",
+    "pressure": "Ciśnienie",
+    "pressureValue": "{value} hPa",
+    "cloudCover": "Zachmurzenie",
+    "cloudCoverValue": "{value}%",
+    "wind": "Wiatr",
+    "windValue": "{value} km/h"
+  },
+  "bandConditions": {
+    "title": "Warunki na pasmach HF",
+    "band": "Pasmo",
+    "day": "Dzień",
+    "night": "Noc"
+  },
+  "vhfConditions": {
+    "title": "Warunki VHF",
+    "locationLabels": {
+      "northernHemi": "Półkula płn.",
+      "europe": "Europa",
+      "northAmerica": "Ameryka Płn.",
+      "europe6m": "Europa 6m",
+      "europe4m": "Europa 4m"
+    },
+    "locationTitles": {
+      "northernHemi": "Półkula północna",
+      "europe": "Europa",
+      "northAmerica": "Ameryka Północna",
+      "europe6m": "Europa 6m",
+      "europe4m": "Europa 4m"
+    },
+    "nameLabels": {
+      "vhfAurora": "Aurora",
+      "eSkip": "E-Skip"
+    }
+  },
+  "noaaScales": {
+    "title": "Skale NOAA pogody kosmicznej",
+    "day": "Dzień",
+    "rLabel": "R",
+    "sLabel": "S",
+    "gLabel": "G",
+    "rTitle": "Zaniki radiowe (obecnie)",
+    "sTitle": "Burze radiacyjne (obecnie)",
+    "gTitle": "Burze geomagnetyczne (obecnie)",
+    "rForecastTitle": "Prawdopodobieństwo zaniku radiowego (R1 lub wyższy)",
+    "sForecastTitle": "Prawdopodobieństwo burzy radiacyjnej (S1 lub wyższa)",
+    "gForecastTitle": "Prognozowana skala burzy geomagnetycznej",
+    "rProbTitle": "Słaby (R1–R2): {minor}% · Silny (R3+): {major}%"
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "title": "Scorciatoie da tastiera",
+  "groups": [
+    {
+      "id": "tuning",
+      "label": "Sintonia",
+      "rows": [
+        {
+          "keys": [
+            "↑ ↓"
+          ],
+          "label": "Passo su / giù"
+        },
+        {
+          "keys": [
+            "← →"
+          ],
+          "label": "Scegli la cifra"
+        },
+        {
+          "keys": [
+            "[ ]"
+          ],
+          "label": "Passo più piccolo / più grande"
+        },
+        {
+          "keys": [
+            "C"
+          ],
+          "label": "Centra sul VFO"
+        },
+        {
+          "keys": [
+            "PgUp PgDn"
+          ],
+          "label": "VFO precedente / successivo"
+        },
+        {
+          "keys": [
+            "Enter"
+          ],
+          "label": "Digita una frequenza (145,5M, 7074k, 162,4/12,5k)"
+        },
+        {
+          "keys": [
+            "Canc",
+            "Backspace"
+          ],
+          "label": "Rimuovi il VFO (sulla sua scheda)"
+        }
+      ]
+    },
+    {
+      "id": "modes",
+      "label": "Modi",
+      "rows": [
+        {
+          "keys": [
+            "N"
+          ],
+          "label": "NFM"
+        },
+        {
+          "keys": [
+            "W"
+          ],
+          "label": "WFM"
+        },
+        {
+          "keys": [
+            "A"
+          ],
+          "label": "AM"
+        },
+        {
+          "keys": [
+            "U",
+            "L"
+          ],
+          "label": "USB / LSB",
+          "fileKeys": [
+            "U"
+          ],
+          "fileLabel": "USB"
+        },
+        {
+          "keys": [
+            "K"
+          ],
+          "label": "CW",
+          "fileHidden": true
+        },
+        {
+          "keys": [
+            "X"
+          ],
+          "label": "RAW"
+        }
+      ]
+    },
+    {
+      "id": "spectrum",
+      "label": "Spettro",
+      "rows": [
+        {
+          "keys": [
+            "+ −"
+          ],
+          "label": "Zoom"
+        },
+        {
+          "keys": [
+            "0"
+          ],
+          "label": "Cattura intera"
+        },
+        {
+          "keys": [
+            "P"
+          ],
+          "label": "Mantieni picchi"
+        },
+        {
+          "keys": [
+            "Z"
+          ],
+          "label": "Congela"
+        },
+        {
+          "keys": [
+            "M"
+          ],
+          "label": "Aggiungi un marcatore"
+        },
+        {
+          "keys": [
+            "F"
+          ],
+          "label": "Schermo intero"
+        },
+        {
+          "keys": [
+            "← →"
+          ],
+          "label": "Sintonizza di un passo"
+        },
+        {
+          "keys": [
+            "↑ ↓"
+          ],
+          "label": "Banda più stretta / più larga"
+        },
+        {
+          "keys": [
+            "Maiusc ← →"
+          ],
+          "label": "Sposta la vista"
+        },
+        {
+          "keys": [
+            "Enter"
+          ],
+          "label": "Sintonizza il segnale (Segnali in vista)"
+        },
+        {
+          "keys": [
+            "B"
+          ],
+          "label": "Salva il segnale come segnalibro (Segnali in vista)"
+        }
+      ]
+    },
+    {
+      "id": "audio",
+      "label": "Audio e strumenti",
+      "rows": [
+        {
+          "keys": [
+            "Space"
+          ],
+          "label": "Muto"
+        },
+        {
+          "keys": [
+            "R"
+          ],
+          "label": "Registra / ferma"
+        },
+        {
+          "keys": [
+            "B"
+          ],
+          "label": "Aggiungi questa frequenza ai preferiti"
+        },
+        {
+          "keys": [
+            "S"
+          ],
+          "label": "Scanner"
+        },
+        {
+          "keys": [
+            "D"
+          ],
+          "label": "Decoder",
+          "decoders": true
+        },
+        {
+          "keys": [
+            "⌘K"
+          ],
+          "label": "Cerca",
+          "otherKeys": [
+            "Ctrl K"
+          ]
+        },
+        {
+          "keys": [
+            "?"
+          ],
+          "label": "Questo elenco"
+        }
+      ]
+    }
+  ],
+  "note": "Le scorciatoie funzionano solo quando il focus non è in un campo di testo. I tasti dello spettro funzionano con lo spettro a fuoco. Sopra lo spettro la rotella sintonizza (Ctrl: banda, Maiusc: spostamento banda) e sopra l’asse delle frequenze fa lo zoom.",
+  "fileGroup": {
+    "id": "playback",
+    "label": "Riproduzione di un file",
+    "rows": [
+      {
+        "keys": [
+          "K"
+        ],
+        "label": "Riproduci / pausa"
+      },
+      {
+        "keys": [
+          "J",
+          "L"
+        ],
+        "label": "Indietro / avanti di 10 s"
+      }
+    ]
+  },
+  "fileNote": "Mentre un file è in riproduzione, K e L comandano la riproduzione: scegli CW e LSB dall'elenco dei modi."
+}

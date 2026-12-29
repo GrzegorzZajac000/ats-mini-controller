@@ -1,0 +1,51 @@
+// Layout breakpoints of the redesign: mobile 390
+// (< 640), tablet 834 (640–1279), desktop 1440 (≥ 1280).
+//   @use 'breakpoints' as *;  .x { @include tablet-up { … } }
+
+$bp-tablet: 640px;
+$bp-desktop: 1280px;
+
+// The radio dock (src/features/controller/RadioDock): 400 px beside the page
+// on desktop while a radio is connected. A 960 px layout plus the page's
+// 24 px sides needs a 1008 px page column, which a docked panel leaves only
+// from a 1408 px window up.
+$radio-dock-width: 400px;
+$bp-docked-wide: 1408px;
+
+@mixin mobile {
+  @media (max-width: #{$bp-tablet - 0.02px}) { @content; }
+}
+
+@mixin tablet-up {
+  @media (min-width: $bp-tablet) { @content; }
+}
+
+@mixin tablet {
+  @media (min-width: $bp-tablet) and (max-width: #{$bp-desktop - 0.02px}) { @content; }
+}
+
+@mixin below-desktop {
+  @media (max-width: #{$bp-desktop - 0.02px}) { @content; }
+}
+
+@mixin desktop {
+  @media (min-width: $bp-desktop) { @content; }
+}
+
+// Below desktop, or a desktop whose page column the docked radio panel made
+// narrower than a 960 px layout needs (<html data-radio-dock="docked">). For
+// the two-column layouts (article + table of contents) that are sized to
+// the page, not the window. Use inside a rule: it relies on `&`.
+@mixin below-wide-page {
+  @include below-desktop { @content; }
+
+  @media (min-width: $bp-desktop) and (max-width: #{$bp-docked-wide - 0.02px}) {
+    :global(html[data-radio-dock='docked']) & { @content; }
+  }
+}
+
+// Coarse pointers get 48 px targets instead of 40 (WCAG 2.5.8 is 24; the
+// design's touch size is 48).
+@mixin touch {
+  @media (pointer: coarse) { @content; }
+}

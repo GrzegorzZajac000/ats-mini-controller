@@ -1,0 +1,44 @@
+{
+  "errors": {
+    "PORT_BUSY": "The radio’s port would not open, so nothing reached the radio. Another program is probably using it: this app in another browser, a CAT, logging or FM-DX program, Arduino IDE or a serial monitor. Close it, then press Read the chip again. If that does not help, unplug the radio and plug it back in.",
+    "NOT_CONNECTED": "No USB port has been handed over to the installer. Go back to step 1 and select the radio's port — nothing is wrong with the radio itself.",
+    "WRONG_CHIP": "The board on this port is not an ESP32-S3, so it is not an ATS Mini. Check that you picked the radio's port and not some other USB serial device.",
+    "CONNECT_FAILED": "The radio never answered the opening handshake. Check that the USB cable carries data rather than power only, try a different port, and make sure the radio is switched on and not asleep.",
+    "BAUD_CHANGE_FAILED": "The radio answered fine at the slow rate, but the link would not speed up to 921600 baud. That points at the USB-serial adapter or the cable, not at the radio — try a different cable, or a port directly on the computer instead of through a hub.",
+    "FLASH_VERIFY_FAILED": "The ESP32-S3 answered, but its flash memory chip did not. This is not a cable problem and changing cables will not help; it points at a fault on the radio's own board.",
+    "CHIP_READ_FAILED": "The connection dropped while the chip's eFuse data was being read. The port has already been released, so just run steps 1 and 2 again.",
+    "INVALID_PSRAM_READING": "The PSRAM capacity came back as something other than a number, and the app will not guess which hardware this is. Try again; if it keeps happening it is worth reporting as a bug rather than treating as a hardware fault.",
+    "BACKUP_FAILED": "Reading the current firmware failed. Nothing has been written — the radio is exactly as it was. Press “Read the chip” in step 2 again, then read the backup again. If it fails again, use a different USB cable or a port directly on the computer rather than a hub.",
+    "WRITE_FAILED": "The write did not finish, and the radio may not start until it has been flashed successfully. It is still connected, so you can try writing again — or write the backup you made instead.",
+    "RESET_FAILED": "The firmware was written successfully. Only the automatic restart failed, so switch the radio off and on again by hand. Do not flash it a second time: the new firmware is already in place.",
+    "NOT_A_ZIP": "This file is not a ZIP archive. Download the .zip asset from a release rather than one of the loose files.",
+    "NOT_A_ZIP_RAW": "This is a single firmware image (.bin), not a release archive. Tick “I have a raw .bin image rather than a release archive” above and load it again, or get the .zip under “Download the matching release”.",
+    "TRUNCATED": "The archive is incomplete or damaged — it ends earlier than its own index says it should. Download it again.",
+    "UNSUPPORTED_COMPRESSION": "The archive uses a compression method this app cannot read. Use the original release asset rather than a repacked copy.",
+    "NO_ROOT_DIR": "The archive has loose files with no folder around them. A release archive keeps everything in one folder named like ats-mini-v2.38-ospi, the only place the version and variant can be read from, so the app will not guess. Get the .zip again under “Download the matching release” and drop it as downloaded, without unpacking it. For a single .bin from elsewhere, tick “I have a raw .bin image rather than a release archive” instead.",
+    "UNRECOGNISED_ROOT": "The archive's top-level folder is not named the way a release archive's is (for example ats-mini-v2.38-ospi), so the variant cannot be read from it and the app will not guess. GitHub's “Source code (zip)” and a repository downloaded as ZIP hold the source, not firmware images. Take the .zip for your radio under “Download the matching release” and drop it as downloaded, without renaming or repacking it. For a single .bin from elsewhere, tick “I have a raw .bin image rather than a release archive” instead.",
+    "MULTIPLE_ROOTS": "The archive has more than one item at its top level. A release archive holds a single folder named like ats-mini-v2.38-ospi, the only place the version and variant can be read from, so the app will not guess. Get the .zip again under “Download the matching release” and drop it as downloaded, without repacking it or adding files.",
+    "MISSING_FILE": "The archive is missing one of the images a release contains. Use the original release asset rather than a partial or edited copy.",
+    "DUPLICATE_FILE": "The archive contains the same file twice, and the app will not guess which copy is the real one — the entry you see in a ZIP listing is not necessarily the one that would be written. Use the original release asset rather than a repacked copy.",
+    "FILE_UNREADABLE": "The browser could not read this file. It was probably moved, replaced or deleted after you picked it, or it sits in a cloud folder and was never downloaded. Save it again to a local folder such as Downloads, then pick it again.",
+    "DOWNLOAD_FAILED": "The firmware could not be downloaded. Check your internet connection and try again, or open “Other versions, or download the file by hand” in step 3, download the .zip there and load it in step 4. Nothing has been written to the radio.",
+    "CHECKSUM_MISMATCH": "The downloaded file does not match the checksum the firmware project published, so it was thrown away. Try again. If it happens again, download the .zip by hand in step 3. Nothing has been written to the radio."
+  },
+  "portBusy": {
+    "controller": "This app is connected to a radio in another tab. Disconnect it there or close that tab, then press Read the chip again.",
+    "installer": "The firmware installer in another tab is using the radio. Finish or close it there, then press Read the chip again."
+  },
+  "detectNote": "Reading the chip restarts the radio into programming mode. Its screen stays dark until the new firmware is written, or until you switch the radio off and on.",
+  "notInstalling": "Not installing after all? Switch the radio off and on to start it again.",
+  "connectFailedForce": "Still no answer? Put the radio into programming mode by hand, then press Read the chip again. The guide shows how, also for a board without a BOOT button: <guideLink>Forcing recovery mode by hand</guideLink>.",
+  "connectError": "The browser did not hand over a USB port. The technical reason is below — a policy blocking Web Serial on this page is the usual cause.",
+  "noUsbId": "The port you chose is not a USB device, so it is probably not the radio. In step 1, choose another port: “USB JTAG/serial debug unit”, or the COM, ttyACM or cu.usbmodem port that appears when you plug the radio in.",
+  "linuxPort": "On Linux, your user also needs access to serial ports: add it to the dialout group (uucp on Arch), then log out and in again. A Snap or Flatpak browser may need the serial port permission too.",
+  "handheld": {
+    "body": "Firmware goes to the radio over a USB cable from a computer, in Chrome, Edge, Opera or Firefox 151 (May 2026) or newer. A phone or tablet cannot do it. Send yourself this page and open it on the computer.",
+    "send": "Send this page to myself",
+    "demo": "Try the demo radio",
+    "copied": "Link copied. Paste it into a message or note you can open on the computer.",
+    "copyFailed": "Could not copy. The address is {url}"
+  }
+}

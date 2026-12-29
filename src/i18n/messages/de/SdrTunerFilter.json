@@ -1,0 +1,53 @@
+{
+  "title": "Tuner-Filter messen",
+  "intro": "Experimentell. Misst den Durchlassbereich jeder Filtereinstellung dieses Empfängers, damit du eine Tuner-Bandbreite wählen kannst. Bei 2,4 MS/s dauert das etwa 6 Minuten. Ton, Aufnahme und Wiedergabe werden währenddessen beendet.",
+  "antenna": "Trenne zuerst die Antenne ab oder stecke bei ausgeschaltetem Bias-T einen Abschlusswiderstand auf: Signale von der Antenne stören die Messung und brechen sie ab.",
+  "antennaForced": "Trenne zuerst die Antenne ab. Stecke keinen Abschlusswiderstand auf: Dieser Empfänger versorgt seinen Antenneneingang immer mit Strom. Signale von der Antenne geraten in die Messung und brechen sie ab.",
+  "start": "Starten",
+  "cancel": "Abbrechen",
+  "again": "Erneut messen",
+  "forget": "Messung löschen",
+  "busyNote": "Wartet, bis die laufende Messung fertig ist.",
+  "progressLabel": "Fortschritt der Messung",
+  "progress": "{percent} %, noch etwa {eta}",
+  "progressNoEta": "{percent} %",
+  "phase": {
+    "prepare": "Empfänger wird vorbereitet",
+    "level": "Verstärkung wird eingestellt",
+    "check": "Prüfung auf Störsignale",
+    "floor": "Grundrauschen wird gemessen",
+    "lpf": "Tiefpass-Einstellungen werden gemessen",
+    "hpf": "Hochpass-Einstellungen werden gemessen",
+    "verify": "Bandbreiten werden geprüft",
+    "alias": "Eigene Filterung des Empfängers wird geprüft",
+    "repeat": "Wiederholbarkeit wird geprüft",
+    "restore": "Deine Einstellungen werden wiederhergestellt"
+  },
+  "resultTitle": "Ergebnis",
+  "done": "{count, plural, one {# Bandbreite gemessen} other {# Bandbreiten gemessen}}, von {narrowest} bis {widest}.",
+  "measuredOn": "Gemessen am {date}.",
+  "cancelled": "Messung abgebrochen. Nichts wurde gespeichert.",
+  "table": {
+    "caption": "Gemessene Durchlassbereiche",
+    "width": "Durchlassbereich (−3 dB)",
+    "from": "Von",
+    "to": "Bis"
+  },
+  "error": {
+    "noRadio": "Verbinde zuerst den Empfänger.",
+    "unsupportedTuner": "Der Tuner dieses Empfängers lässt sich nicht messen.",
+    "directSampling": "Stimme zuerst auf 24 MHz oder höher ab.",
+    "biasT": "Schalte zuerst das Bias-T aus.",
+    "busy": "Ein anderer Test läuft.",
+    "schedule": "Bald beginnt eine geplante Aufnahme. Starte die Messung erst danach.",
+    "level": "Es ließ sich keine brauchbare Verstärkung einstellen. Trenne die Antenne ab und versuche es noch einmal.",
+    "interference": "Signale sind in die Messung geraten. Trenne die Antenne ab und versuche es noch einmal.",
+    "notMeasurable": "Die Filterflanken ließen sich bei diesem Empfänger nicht messen.",
+    "inconsistent": "Die Ergebnisse waren widersprüchlich. Versuche es noch einmal; wenn das wieder passiert, bleib bei Auto.",
+    "alias": "Die eigene Filterung des Empfängers hat Signale durchgelassen. Nutze bei diesem Empfänger weiter Auto.",
+    "unstable": "Die Ergebnisse sind während der Messung gedriftet. Lass den Empfänger ein paar Minuten warmlaufen und versuche es noch einmal.",
+    "usb": "Die USB-Verbindung ist während der Messung ausgefallen.",
+    "restore": "Deine Einstellungen ließen sich nicht wiederherstellen. Trenne den Empfänger und verbinde ihn erneut.",
+    "internal": "Etwas ist schiefgelaufen. Nichts wurde gespeichert."
+  }
+}

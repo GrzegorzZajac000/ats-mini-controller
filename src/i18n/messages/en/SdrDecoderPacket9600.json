@@ -1,0 +1,3 @@
+{
+  "hfNote": "Needs an NFM VFO on a 25 kHz channel. 1200 baud packets are not decoded here; use the APRS decoder for them."
+}

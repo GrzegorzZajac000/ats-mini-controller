@@ -1,0 +1,7 @@
+{
+  "settings": {
+    "lpm": "Righe al minuto",
+    "manualStart": "Inizia senza il segnale di avvio"
+  },
+  "hfNote": "I palinsesti fax indicano di solito la frequenza assegnata: sintonizza USB 1,9 kHz più in basso."
+}

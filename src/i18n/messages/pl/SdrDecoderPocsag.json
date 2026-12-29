@@ -1,0 +1,28 @@
+{
+  "settings": {
+    "baud": "Szybkość (bit/s)",
+    "baudValues": {
+      "auto": "Automatycznie"
+    },
+    "invert": "Polaryzacja",
+    "invertValues": {
+      "auto": "Automatycznie",
+      "normal": "Normalna",
+      "inverted": "Odwrócona"
+    },
+    "content": "Rodzaj wiadomości",
+    "contentValues": {
+      "auto": "Automatycznie",
+      "numeric": "Liczbowa",
+      "alpha": "Tekstowa"
+    }
+  },
+  "kinds": {
+    "numeric": "Liczbowa",
+    "alpha": "Tekstowa",
+    "tone": "Tylko sygnał"
+  },
+  "ric": "RIC {ric}",
+  "func": "Funkcja {func}",
+  "truncated": "Wiadomość ucięta"
+}

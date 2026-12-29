@@ -1,0 +1,35 @@
+// App code (not a port). The pulses view; lazy, never initial-load.
+@use 'type' as *;
+
+.root {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.strip {
+  background: var(--color-bg-sunken);
+  block-size: 48px;
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-md);
+  inline-size: 100%;
+}
+
+.mark {
+  fill: var(--color-fg-accent);
+}
+
+.summary {
+  @include type('label-default');
+
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.time {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+  margin: 0;
+}

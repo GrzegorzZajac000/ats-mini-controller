@@ -1,0 +1,264 @@
+@use 'type' as *;
+@use 'mixins' as *;
+@use 'breakpoints' as *;
+
+// The scanner's Spectrum tab (ready and running), 880 wide.
+.tab {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 0;
+}
+
+.form {
+  display: grid;
+  gap: var(--space-3);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+
+  @include mobile {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    > :first-child {
+      grid-column: 1 / -1;
+    }
+  }
+}
+
+.labelsRow {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) 14px;
+}
+
+.legend {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) 14px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  li {
+    align-items: center;
+    display: inline-flex;
+    gap: 6px;
+  }
+}
+
+.hint {
+  @include type('label-small');
+
+  color: var(--color-fg-subtle);
+  margin-left: auto;
+}
+
+// Legend and list dots use the plot's marker colours.
+.dot {
+  border-radius: 50%;
+  flex: none;
+  height: 10px;
+  width: 10px;
+}
+
+.eibi { background: var(--color-fg-info); }
+.pota { background: var(--color-fg-warning); }
+.dxc { background: var(--color-fg-danger); }
+.psk { background: var(--color-fg-accent); }
+
+.chart {
+  background: var(--color-bg-sunken);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-md);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+  padding: 12px 12px 8px;
+}
+
+.plot {
+  position: relative;
+}
+
+.canvas {
+  display: block;
+  width: 100%;
+}
+
+.overlay {
+  @include type('label-small');
+
+  align-items: center;
+  color: var(--color-fg-muted);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  inset: 0;
+  justify-content: center;
+  padding-top: var(--space-8);
+  pointer-events: none;
+  position: absolute;
+  text-align: center;
+
+  strong {
+    @include type('label-strong');
+
+    color: var(--color-fg-default);
+  }
+}
+
+.tip {
+  @include type('label-small');
+
+  background: var(--color-bg-raised);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--elevation-3);
+  color: var(--color-fg-muted);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  max-width: 260px;
+  padding: var(--space-2) 10px;
+  pointer-events: none;
+  position: absolute;
+  top: 72px;
+  z-index: 1;
+
+  span {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+}
+
+.tipTitle {
+  color: var(--color-fg-default);
+  font-weight: 600;
+}
+
+.axis {
+  @include type('mono-small');
+
+  color: var(--color-fg-subtle);
+  display: flex;
+  justify-content: space-between;
+}
+
+.progress {
+  align-items: center;
+  display: flex;
+  gap: var(--space-3);
+  min-height: 20px;
+}
+
+.line {
+  @include type('mono-small');
+
+  color: var(--color-fg-muted);
+  flex: none;
+}
+
+.bar {
+  background: var(--color-bg-subtle);
+  border-radius: var(--radius-full);
+  flex: 1 1 auto;
+  height: 6px;
+  overflow: hidden;
+
+  span {
+    background: var(--color-bg-accent);
+    border-radius: inherit;
+    display: block;
+    height: 100%;
+  }
+}
+
+.srOnly {
+  @include visually-hidden;
+}
+
+.spacer {
+  flex: 1 1 auto;
+}
+
+.stations {
+  min-width: 0;
+}
+
+.empty {
+  @include type('body-small');
+
+  color: var(--color-fg-muted);
+  padding: var(--space-2) var(--space-3);
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  list-style: none;
+  margin: 0;
+  max-height: 240px;
+  overflow-y: auto;
+  padding: 0;
+}
+
+.station {
+  @include state-transition((background-color));
+  @include type('label-default');
+
+  align-items: center;
+  background: transparent;
+  border: 0;
+  border-radius: var(--radius-md);
+  color: var(--color-fg-default);
+  display: flex;
+  gap: var(--space-3);
+  min-height: 40px;
+  padding: 0 var(--space-3);
+  text-align: left;
+  width: 100%;
+
+  &:disabled {
+    cursor: default;
+  }
+
+  &:focus-visible {
+    @include focus-ring;
+  }
+}
+
+@media (hover: hover) {
+  .station:not(:disabled):hover {
+    background: var(--color-bg-subtle);
+  }
+}
+
+.name {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.freq,
+.mode {
+  @include type('mono-small');
+
+  flex: none;
+}
+
+.freq {
+  color: var(--color-fg-muted);
+}
+
+.mode {
+  color: var(--color-fg-subtle);
+  min-width: 3ch;
+}

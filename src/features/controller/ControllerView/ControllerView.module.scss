@@ -1,0 +1,173 @@
+@use 'mixins' as *;
+@use 'breakpoints' as *;
+
+// Main: 16 px padding (40 bottom), 16 px gap, sidebar 400 px —
+// tight enough that display, tuning and controls fit a 1440 × 900 laptop.
+.page {
+  margin: 0 auto;
+  max-width: 1600px;
+  padding: var(--space-4) var(--space-6) var(--space-10);
+
+  @include tablet {
+    padding: var(--space-5);
+  }
+
+  @include mobile {
+    padding: var(--space-4) var(--space-4) var(--space-6);
+  }
+}
+
+// The controller's sticky chrome is the site header AND the status bar under
+// it (the ATS bar or the RTL-SDR strip, same heights), taller than the 72 px
+// base.css keeps clear for the header alone: Tab scrolled controls under the
+// bar (WCAG 2.4.11; at 844 × 390 the SDR frequency sat at 84–132 under a strip
+// ending at 117). Only while this page is shown (`html:has(.page)`), so the
+// content pages keep their 72 px (their TOC scroll-spy is tuned to it). Header
+// 64 + 1 (56 + 1 on phones and condensed) plus the bar 56 / 52 tablet / 44
+// phone / 48 condensed, + 1, plus the same 7 px of room as base.css.
+:global(html):has(.page) {
+  scroll-padding-top: 129px;
+
+  @include tablet {
+    scroll-padding-top: 125px;
+  }
+
+  @include mobile {
+    scroll-padding-top: 109px;
+  }
+}
+
+:global(html[data-condensed]):has(.page) {
+  @include tablet-up {
+    scroll-padding-top: 113px;
+  }
+}
+
+.srOnly {
+  @include visually-hidden;
+}
+
+.banners:empty {
+  display: none;
+}
+
+.layout {
+  align-items: flex-start;
+  display: flex;
+  gap: var(--space-4);
+
+  // A skip-link target, not a control: no ring when focus lands here.
+  &:focus {
+    outline: none;
+  }
+
+  @include below-desktop {
+    flex-direction: column;
+  }
+
+  // A phone shows the primary column or the sidebar, never both: no gap
+  // for the empty one.
+  @include mobile {
+    gap: 0;
+  }
+}
+
+.primary {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: var(--space-4);
+  min-width: 0;
+  width: 100%;
+
+  @include mobile {
+    gap: var(--space-4);
+  }
+}
+
+.section {
+  min-width: 0;
+}
+
+// Sticky under the header (64) and status bar (56) with a 16 px gap —
+// 56 + 48 while condensed; the Memory & stations card fills what is left
+// and its slot list scrolls.
+.sidebar {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  gap: var(--space-4);
+  max-height: calc(100dvh - 136px - var(--space-4));
+  position: sticky;
+  top: 136px;
+  width: 400px;
+
+  @include desktop {
+    :global(html[data-condensed]) & {
+      max-height: calc(100dvh - 120px - var(--space-4));
+      top: 120px;
+    }
+  }
+
+  @include below-desktop {
+    max-height: none;
+    position: static;
+    width: 100%;
+  }
+}
+
+// Nested for specificity: SponsorCard's own display rule may load later.
+.sidebar .sidebarSponsor {
+  flex: none;
+
+  @include below-desktop {
+    display: none;
+  }
+}
+
+.sidebarSection {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  min-height: 0;
+}
+
+// Not connected: the Connect card and the introduction, side by side on
+// desktop (the sidebar is not there yet), one above the other elsewhere.
+.preview {
+  @include desktop {
+    grid-column: 1 / -1;
+  }
+}
+
+.welcome {
+  display: grid;
+  gap: var(--space-4);
+  grid-template-columns: minmax(0, 7fr) minmax(0, 6fr);
+  width: 100%;
+
+  @include below-desktop {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  @include mobile {
+    gap: 0;
+  }
+
+  // Desktop: both cards as tall as the taller one (the Connect card's
+  // footer drops to its bottom edge).
+  @include desktop {
+    > .section {
+      display: flex;
+    }
+
+    > .section > * {
+      flex: 1 1 auto;
+    }
+  }
+}
+
+// An empty section (the Connect card once connected) takes no gap.
+.section:empty {
+  display: none;
+}

@@ -1,0 +1,54 @@
+{
+  "heading": "Sonda di protocollo",
+  "intro": "Strumento diagnostico per catturare il protocollo su filo di firmware alternativi o personalizzati. Intercetta i byte grezzi direttamente dalla connessione, prima del decoder dell'app, e invia comandi di sonda prestabiliti uno alla volta perché le risposte restino inequivocabili. Visibile solo perché questa pagina è stata aperta con ?probe=1.",
+  "connectHint": "Collega un dispositivo qui sopra per abilitare i comandi di invio.",
+  "commands": {
+    "heading": "Comandi della sonda",
+    "description": "Invia esattamente i caratteri mostrati, senza aggiungere alcun terminatore — quale struttura si aspetti il firmware è proprio ciò che questa cattura deve scoprire, non presupporre.",
+    "sendLabel": "Invia «{command}»",
+    "lastSentOk": "«{command}» inviato.",
+    "lastSentError": "Invio di «{command}» non riuscito: {error}"
+  },
+  "charDispatch": {
+    "note": "Non inviati a questo firmware: elabora un carattere alla volta, quindi ogni lettera arriverebbe come comando a sé — nel firmware ufficiale «user» è u, s, e, r, dove e è il clic dell'encoder e r e s sono controlli reali. Solo un firmware la cui console legge un'intera riga può riceverli: {commands}",
+    "refused": "«{command}» rifiutato: questo firmware elabora un carattere alla volta, quindi un comando di più caratteri lo raggiungerebbe come diversi comandi separati e potrebbe cambiare sintonia o riconfigurare la radio."
+  },
+  "forbidden": {
+    "note": "Mai inviati a questo firmware, perché sovrascrivono o cancellano ciò che la radio ha memorizzato: {tokens}",
+    "refused": "«{command}» rifiutato: corrisponde al token bloccato «{token}» per questo firmware."
+  },
+  "pacing": {
+    "optOutLabel": "Invia ignorando la finestra dei comandi del firmware",
+    "optOutWarning": "Le scritture escono alla velocità con cui questo pannello le invia. Su un firmware che accetta un comando per finestra, la maggior parte viene ignorata senza alcuna risposta.",
+    "pacedNote": "Le scritture della sonda vengono distanziate secondo l'intervallo dichiarato dal firmware attivo."
+  },
+  "sweep": {
+    "heading": "Misura del ritardo",
+    "description": "Per ogni intervallo (da 1000 ms a 30 ms): invia «?» e cattura la risposta byte per byte, invia «?» N volte distanziate dall'intervallo, attende brevemente, poi invia di nuovo «?» catturando anche quella risposta. La raffica è al massimo un centinaio di richieste di riga di stato, non un centinaio di scatti dell'encoder: dove un firmware mappa «?» risponde con una riga di stato o di opzioni e non cambia alcuna impostazione, e la build Berndt SSTV, che non ha un ramo predefinito, non ne fa nulla. Nulla qui interpreta le risposte né giudica esito positivo o negativo — la loro forma esatta è una delle incognite che questo pannello esiste per scoprire, quindi leggi tu stesso le misure prima e dopo per capire se la radio ha tenuto il passo. «Righe grezze osservate» è un conteggio secondario basato su addLog di altre righe ricevute nel frattempo (utile solo con firmware che trasmette stato di propria iniziativa); le misure e i «byte nel mezzo» provengono dallo stesso prelievo pre-decoder della cattura grezza, non da addLog.",
+    "repeatsLabel": "Invii per intervallo (N)",
+    "start": "Avvia la misura",
+    "stop": "Ferma",
+    "statusRunning": "Intervallo in prova: {gapMs} ms…",
+    "statusDone": "Misura completata.",
+    "resultSummary": "Intervallo {gapMs} ms — inviati {sent} su {n}, righe grezze osservate (addLog, secondario): {rawLinesObserved}",
+    "resultSummaryAborted": "Intervallo {gapMs} ms — interrotto, inviati {sent} su {n}, righe grezze osservate (addLog, secondario): {rawLinesObserved}",
+    "beforeReading": "Misura precedente (risposta a «?», byte intercettati, alla lettera)",
+    "bytesInBetween": "Byte ricevuti nel mezzo (intercettati, alla lettera)",
+    "afterReading": "Misura successiva (risposta a «?», byte intercettati, alla lettera)",
+    "noReply": "(nessuna risposta catturata)",
+    "noneObserved": "(nulla osservato)",
+    "gateRefused": "{refused} scrittura/e sono state rifiutate dalla finestra dei comandi del firmware e non hanno mai raggiunto la radio."
+  },
+  "rawView": {
+    "heading": "Cattura grezza (byte intercettati)",
+    "description": "Ogni blocco esattamente come è arrivato dal trasporto, intercettato prima del WireDecoder dell'app, mostrato come offset / hex / ASCII — indipendentemente dalla ricomposizione delle righe, dal filtro hex e dalla decodifica dell'app. Questa è la registrazione primaria di ciò che è stato davvero ricevuto.",
+    "empty": "Nessun dato ricevuto finora.",
+    "offsetColumn": "Offset",
+    "hexColumn": "Hex",
+    "asciiColumn": "ASCII",
+    "decoderViewHeading": "Vista del decoder (addLog, secondaria — solo per confronto)",
+    "decoderViewDescription": "Ciò che il WireDecoder dell'app ha prodotto come righe di log, mostrato solo per confrontarlo con la cattura grezza qui sopra. Può scartare in silenzio risposte di soli caratteri hex, unire dati senza terminatore a ciò che segue e anteporre «Received: » alle righe ordinarie — non è una registrazione alla lettera.",
+    "decoderViewEmpty": "Nessuna riga decodificata."
+  },
+  "export": "Esporta la cattura (.txt)"
+}

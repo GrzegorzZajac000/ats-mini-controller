@@ -1,0 +1,16 @@
+{
+  "verifyingSerialLogging": "Weryfikacja logowania szeregowego…",
+  "enablingSerialLogging": "Włączanie logowania szeregowego…",
+  "cannotReceiveSerialData": "Nie można odebrać danych szeregowych. Naciśnij klawisz T i spróbuj ponownie.",
+  "deviceStatusNotAvailable": "Status urządzenia niedostępny.",
+  "timeoutWaitingForData": "Przekroczono czas oczekiwania na dane szeregowe",
+  "switchingBand": "Przełączanie pasma na {band}…",
+  "bandModeStatus": "Pasmo: {band}, tryb: {mode}",
+  "settingMode": "Ustawianie trybu {mode}…",
+  "tuningTo": "Dostrajanie do {freq}…",
+  "settingScanStep": "Ustawianie kroku skanowania…",
+  "settingBandwidth": "Ustawianie szerokości pasma…",
+  "sweepInProgress": "Przebieg nr {num} w toku…",
+  "sweepComplete": "Przebieg nr {num} zakończony, powrót do początku…",
+  "unknownBand": "Nieznane pasmo: {band}"
+}

@@ -1,0 +1,103 @@
+@use 'type' as *;
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+  margin: 0 auto;
+  max-width: 1200px;
+  padding: var(--space-8) var(--space-6) var(--space-16);
+}
+
+.header {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+  justify-content: space-between;
+}
+
+.title {
+  @include type('heading-h1');
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.sectionTitle {
+  @include type('overline');
+
+  color: var(--color-fg-subtle);
+}
+
+.row {
+  align-items: flex-start;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}
+
+.wide {
+  flex: 1 1 100%;
+}
+
+.field {
+  flex: 0 1 280px;
+}
+
+.stepper {
+  flex: 0 0 200px;
+}
+
+.card {
+  flex: 0 1 300px;
+}
+
+.list {
+  display: flex;
+  flex: 0 1 358px;
+  flex-direction: column;
+}
+
+.panel {
+  padding: var(--space-4) 0;
+}
+
+.inline {
+  align-items: center;
+  display: flex;
+  gap: var(--space-2);
+}
+
+.skeletons {
+  display: flex;
+  flex: 0 1 280px;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.toasts {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.tiles {
+  display: grid;
+  gap: var(--space-2);
+  grid-template-columns: repeat(auto-fill, minmax(96px, 1fr));
+}
+
+.toc {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding-left: var(--space-8);
+}
+
+.sentence {
+  max-width: 60ch;
+}

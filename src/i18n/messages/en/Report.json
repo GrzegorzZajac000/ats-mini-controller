@@ -1,0 +1,20 @@
+{
+  "title": "Send a report",
+  "intro": "Nothing is sent until you press “Send report”. Below is exactly what would be sent.",
+  "descriptionLabel": "What went wrong? (optional)",
+  "descriptionHint": "Do not enter personal data such as your name, e-mail or address. Up to {max} characters.",
+  "includeLog": "Include the connection log",
+  "includeLogDescription": "Up to {count} of the last log lines, as you see them in the app. Text from the receiver stays; share links and passwords are removed.",
+  "previewTitle": "What will be sent",
+  "previewLabel": "Content of the report",
+  "contact": "A report has no contact details, so we can't reply to it. Want an answer? Write to <link>contact@atsminiradio.com</link>.",
+  "send": "Send report",
+  "cancel": "Cancel",
+  "done": "Done",
+  "statusSending": "Sending the report…",
+  "statusSent": "Report sent. Thank you.",
+  "statusFailed": "The report could not be sent. Your text is still here: try again, or write to contact@atsminiradio.com.",
+  "action": "Send a report",
+  "footerLink": "Report a problem",
+  "toolsDescription": "Send a report with the connection log"
+}

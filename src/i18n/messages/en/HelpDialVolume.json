@@ -1,0 +1,3 @@
+{
+  "description": "Firmware 2.49 and newer can set the dial to volume. Arrow keys, the knob, scans and seeks all turn that dial, so the app has stopped sending dial turns and set the volume back. On the radio, open the menu and hold Volume for half a second until it shows “Dial: Frequency”, then press the button below."
+}

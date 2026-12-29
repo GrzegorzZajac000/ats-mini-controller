@@ -1,0 +1,153 @@
+{
+  "metaTitle": "In onda ora: stazioni in onde corte e medie",
+  "metaDescription": "Le trasmissioni in onde corte e medie previste per questo minuto: frequenza, lingua e area di destinazione. Gratis, in qualsiasi browser.",
+  "title": "In onda ora",
+  "lead": "Le trasmissioni in onde corte e medie previste proprio per questo minuto. Scegli una banda, una lingua o un’area e sintonizza la radio.",
+  "bandTitle": "{band}: in onda ora",
+  "bandMeta": "{band} ora: stazioni in onde corte in onda ({from}–{to} kHz)",
+  "bandMetaMw": "Onde medie ora: stazioni AM in onda ({from}–{to} kHz)",
+  "bandDescription": "{band} ({from}–{to} kHz) in questo minuto: stazioni in onda, lingue, aree di destinazione e orari di fine.",
+  "range": "{from}–{to} kHz",
+  "aboutHeading": "Quando ascoltare",
+  "bandsLabel": "Bande",
+  "allBands": "Tutte le bande",
+  "noteHeading": "Informazioni su questa lista",
+  "note": [
+    "È il palinsesto delle emittenti, non una conferma di ricezione. Se il segnale ti arriva dipende dall’ora, dalla stagione, dall’antenna e dall’attività del Sole.",
+    "Gli orari sono in UTC, l’ora comune di chi ascolta le onde corte; la fine di ogni trasmissione è indicata anche nella tua ora locale.",
+    "Il palinsesto è [EiBi](http://www.eibispace.de/) di Eike Bierwirth, libero e aggiornato durante la stagione. Come leggerlo: [il palinsesto EiBi nell’app](/guides/eibi-schedule-browser)."
+  ],
+  "ui": {
+    "search": "Cerca stazioni, lingue, aree",
+    "language": "Lingua",
+    "area": "Area di destinazione",
+    "any": "Tutte",
+    "soon": "Anche quelle che iniziano entro un’ora",
+    "count": "Trasmissioni: {n}",
+    "local": "{time} da te",
+    "until": "fino alle {time} UTC",
+    "untilLocal": "({time} da te)",
+    "allDay": "tutto il giorno",
+    "starts": "tra {n} min",
+    "tune": "Sintonizza",
+    "tuneLabel": "Sintonizza {station}, {freq} kHz",
+    "opensController": "apre il controller",
+    "more": "Mostra altre {n}",
+    "none": "Nessuna trasmissione corrisponde a questi filtri in questo momento.",
+    "reset": "Cancella i filtri",
+    "loading": "Carico il palinsesto…",
+    "failed": "Impossibile caricare il palinsesto. Controlla la connessione a internet.",
+    "retry": "Riprova",
+    "stale": "Impossibile caricare il palinsesto più recente: questa è la copia salvata nel tuo browser.",
+    "updated": "Palinsesto scaricato il {date}",
+    "listLabel": "Trasmissioni",
+    "noRadio": "Nessuna radio collegata: “Sintonizza” apre il controller, dove puoi collegarne una o provare la demo.",
+    "timeSignal": "segnale orario"
+  },
+  "bands": {
+    "mw": {
+      "name": "Onde medie",
+      "chip": "OM",
+      "about": [
+        "Di giorno le onde medie viaggiano lungo il suolo, quindi si sentono stazioni entro qualche centinaio di chilometri. Dopo il tramonto la ionosfera le riflette e tra quelle locali compaiono stazioni di tutto il continente.",
+        "In Europa, Africa e Asia i canali distano 9 kHz, nelle Americhe 10 kHz. Il periodo migliore sono le notti d’inverno."
+      ]
+    },
+    "90m": {
+      "name": "Banda dei 90 m",
+      "chip": "90 m",
+      "about": [
+        "Una banda tropicale: era riservata alle stazioni nazionali vicino all’equatore, dove le onde medie annegano nelle scariche. Si propaga solo se è buio lungo il percorso tra la stazione e te.",
+        "Restano poche stazioni, quindi ogni ascolto è una conquista. Prova nelle ore intorno al tramonto e all’alba."
+      ]
+    },
+    "75m": {
+      "name": "Banda dei 75 m",
+      "chip": "75 m",
+      "about": [
+        "Una banda per le notti d’inverno. Le emittenti di Europa e Asia condividono questa porzione con i radioamatori delle Americhe, quindi tra le stazioni AM sentirai anche voci in SSB.",
+        "Al meglio dal crepuscolo all’alba, fino a qualche migliaio di chilometri."
+      ]
+    },
+    "60m": {
+      "name": "Banda dei 60 m",
+      "chip": "60 m",
+      "about": [
+        "Un’altra banda tropicale, con stazioni regionali e i segnali orari su 5000 kHz, che ti dicono subito se la banda è aperta.",
+        "Ascolta dal crepuscolo all’alba; in pieno inverno può collegare continenti diversi."
+      ]
+    },
+    "49m": {
+      "name": "Banda dei 49 m",
+      "chip": "49 m",
+      "about": [
+        "La banda serale delle onde corte, affollata tutto l’anno. Di giorno copre una regione di qualche centinaio di chilometri, dopo il buio interi continenti.",
+        "Se sei alle prime armi con le onde corte, inizia da qui la sera: i segnali sono forti e la scelta è ampia."
+      ]
+    },
+    "41m": {
+      "name": "Banda dei 41 m",
+      "chip": "41 m",
+      "about": [
+        "Una banda notturna accanto ai 40 m dei radioamatori, quindi affollata, con stazioni forti a pochi kilohertz l’una dall’altra. Una larghezza di banda minore aiuta.",
+        "Buona dal tardo pomeriggio al mattino e, d’inverno, per gran parte della giornata."
+      ]
+    },
+    "31m": {
+      "name": "Banda dei 31 m",
+      "chip": "31 m",
+      "about": [
+        "La banda più affollata delle onde corte. C’è sempre qualcuno in onda e i segnali arrivano sia di giorno sia di notte: se vuoi esplorarne una sola, scegli questa.",
+        "Di giorno aspettati stazioni fino a qualche migliaio di chilometri; la sera tutto il mondo si contende gli stessi canali."
+      ]
+    },
+    "25m": {
+      "name": "Banda dei 25 m",
+      "chip": "25 m",
+      "about": [
+        "Una banda a metà tra il giorno e la notte: grandi distanze di giorno e, con il Sole attivo, fino a tarda sera.",
+        "Prova nel tardo pomeriggio, quando sono aperti sia i percorsi diurni sia quelli notturni."
+      ]
+    },
+    "22m": {
+      "name": "Banda dei 22 m",
+      "chip": "22 m",
+      "about": [
+        "Una banda diurna con spazio tra le stazioni, perciò i segnali deboli si trovano più facilmente che sui 31 m.",
+        "Al meglio da metà mattina a inizio sera, più a lungo d’estate."
+      ]
+    },
+    "19m": {
+      "name": "Banda dei 19 m",
+      "chip": "19 m",
+      "about": [
+        "La classica banda diurna per le grandi distanze. Dal mattino la riempiono trasmissioni verso Asia, Africa e Medio Oriente.",
+        "Si chiude qualche tempo dopo il tramonto, prima d’inverno."
+      ]
+    },
+    "16m": {
+      "name": "Banda dei 16 m",
+      "chip": "16 m",
+      "about": [
+        "Una banda diurna per i percorsi più lunghi. I segnali sono puliti, quasi senza scariche, ma serve la luce del giorno lungo gran parte del tragitto.",
+        "Ascolta dal mattino al tardo pomeriggio; con il Sole tranquillo resta aperta per meno ore."
+      ]
+    },
+    "15m": {
+      "name": "Banda dei 15 m",
+      "chip": "15 m",
+      "about": [
+        "La più piccola banda di radiodiffusione, con poche stazioni in palinsesto. Un posto tranquillo per sentirne una senza vicini.",
+        "Solo di giorno. Non è la banda dei 15 m dei radioamatori, intorno ai 21 MHz."
+      ]
+    },
+    "13m": {
+      "name": "Banda dei 13 m",
+      "chip": "13 m",
+      "about": [
+        "La banda di onde corte più alta ancora in uso regolare. Dipende dal Sole: negli anni attivi attraversa il mondo, in quelli tranquilli può restare muta.",
+        "Ascolta intorno a mezzogiorno."
+      ]
+    }
+  }
+}

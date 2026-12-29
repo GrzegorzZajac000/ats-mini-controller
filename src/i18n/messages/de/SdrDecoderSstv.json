@@ -1,0 +1,12 @@
+{
+  "settings": {
+    "mode": "Bildmodus",
+    "modeValues": {
+      "auto": "Automatisch (aus der VIS-Kennung)",
+      "MARTIN_M1": "Martin M1",
+      "MARTIN_M2": "Martin M2",
+      "SCOTTIE_S1": "Scottie S1",
+      "SCOTTIE_S2": "Scottie S2"
+    }
+  }
+}

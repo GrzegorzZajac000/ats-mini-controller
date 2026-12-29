@@ -1,0 +1,20 @@
+{
+  "hfNote": "Stimme genau auf die Frequenz der Station ab. Die erste Zeit erscheint nach zwei bis drei Minuten, sobald zwei Minuten übereinstimmen.",
+  "settings": {
+    "station": "Station",
+    "stationValues": {
+      "auto": "Nach Frequenz",
+      "dcf77": "DCF77",
+      "msf": "MSF",
+      "wwvb": "WWVB",
+      "jjy": "JJY",
+      "wwv": "WWV und WWVH",
+      "eczas": "e-CzasPL"
+    }
+  },
+  "rows": {
+    "fix": "{station}: {utc} UTC, Empfängeruhr {clockMs} ms gegenüber der Station",
+    "leapSoon": "Schaltsekunde angekündigt",
+    "dstSoon": "Zeitumstellung angekündigt"
+  }
+}

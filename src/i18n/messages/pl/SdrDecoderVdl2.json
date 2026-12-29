@@ -1,0 +1,21 @@
+{
+  "srcTypes": {
+    "aircraft": "Samolot",
+    "ground": "Stacja naziemna"
+  },
+  "broadcast": {
+    "allAircraft": "Wszystkie samoloty",
+    "allIcaoGround": "Wszystkie stacje naziemne ICAO",
+    "allGround": "Wszystkie stacje naziemne",
+    "allStations": "Wszystkie stacje"
+  },
+  "ag": {
+    "air": "W powietrzu",
+    "ground": "Na ziemi"
+  },
+  "cr": {
+    "cmd": "Polecenie",
+    "resp": "Odpowiedź"
+  },
+  "infoBytes": "{count, plural, one {# bajt} few {# bajty} many {# bajtów} other {# bajta}}"
+}

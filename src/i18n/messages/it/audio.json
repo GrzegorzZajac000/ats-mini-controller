@@ -1,0 +1,11 @@
+{
+  "playbackBlocked": "La riproduzione audio è stata bloccata dal browser — interagisci con la pagina e riprova.",
+  "micPermissionDenied": "Permesso del microfono negato o non disponibile.",
+  "recordingNoAudio": "Nessun flusso audio da registrare — usa prima «Collega audio».",
+  "recordingStartFailed": "Impossibile avviare la registrazione.",
+  "recordingAutoStopped": "Flusso audio terminato — finalizzazione della registrazione in corso.",
+  "recordingSaved": "Registrazione salvata come {filename}.",
+  "recordingSaveCancelled": "Salvataggio annullato — la registrazione è stata scartata.",
+  "recordingSaveFailed": "Impossibile salvare la registrazione.",
+  "outputFailed": "Impossibile cambiare il dispositivo di uscita — scegline un altro o verifica che sia collegato."
+}

@@ -1,0 +1,44 @@
+@use 'breakpoints' as *;
+
+// The capture overview (as drawn: a 10 px track, the view as the thumb).
+.track {
+  background: var(--color-bg-subtle);
+  border-radius: var(--radius-full);
+  cursor: ew-resize;
+  height: 10px;
+  position: relative;
+  touch-action: none;
+  user-select: none;
+  width: 100%;
+}
+
+// A 24 px hit area (WCAG 2.5.8) round the 10 px track, nothing drawn: the
+// whole of its row, whose 7 px padding (SpectrumScreen .zoomRow) is there
+// for it, so a press on the frequency axis above is always the axis.
+.track::before {
+  bottom: -7px;
+  content: '';
+  left: 0;
+  position: absolute;
+  right: 0;
+  top: -7px;
+
+  // 44 px on coarse pointers: the row's padding grows to 17 px for it.
+  @include touch {
+    bottom: -17px;
+    top: -17px;
+  }
+}
+
+.track:focus-visible {
+  outline: 2px solid var(--color-fg-accent);
+  outline-offset: 2px;
+}
+
+.thumb {
+  background: var(--color-fg-accent);
+  border-radius: var(--radius-full);
+  bottom: 1px;
+  position: absolute;
+  top: 1px;
+}

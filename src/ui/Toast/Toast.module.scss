@@ -1,0 +1,39 @@
+@use 'type' as *;
+@use 'mixins' as *;
+
+.toast {
+  align-items: center;
+  background: var(--color-bg-raised);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--elevation-3);
+  display: flex;
+  gap: var(--space-3);
+  max-width: 100%;
+  padding: 10px var(--space-2) 10px 14px;
+  width: 380px;
+
+  @include overlay-motion($from: translateY(8px), $ease: var(--ease-standard), $closed: "&[data-state='closing']");
+}
+
+.icon {
+  flex: none;
+  height: var(--size-icon);
+  width: var(--size-icon);
+}
+
+.success .icon { color: var(--color-fg-accent); }
+.info .icon { color: var(--color-fg-info); }
+.warning .icon { color: var(--color-fg-warning); }
+.error .icon { color: var(--color-fg-danger); }
+
+.message {
+  @include type('body-small');
+
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.dismiss {
+  flex: none;
+}

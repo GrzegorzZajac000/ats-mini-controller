@@ -1,0 +1,9 @@
+{
+  "title": "Resources",
+  "description": "Curated, link-checked resources for shortwave, ATS Mini and RTL-SDR listeners: frequency lists and station databases, propagation and space weather, time signals and utility stations, online SDRs, RTL-SDR guides and learning tools.",
+  "ogTitle": "Resources | {siteName}",
+  "backToController": "← Back to the controller",
+  "heading": "Resources for shortwave, ATS Mini and RTL-SDR listeners",
+  "intro": "A hand-picked, link-checked directory of the best free (and a few freemium) resources for getting more out of an ATS Mini or an RTL-SDR stick: where to find what is broadcasting, how to read propagation, what those mystery signals are, how to set up a stick, and where the community lives. Several of these (EiBi schedules, solar data and weather) are already built into the app, and are listed here as the original sources.",
+  "disclaimer": "These are independent external sites, not affiliated with ATS Mini Controller. Links were checked when this page was compiled; if one has moved or closed, <contactLink>let us know</contactLink>."
+}

@@ -1,0 +1,55 @@
+{
+  "group": {
+    "output": "Wyjście",
+    "tone": "Barwa",
+    "playback": "Odtwarzanie"
+  },
+  "vol": {
+    "label": "Głośność",
+    "value": "{v} ze 100"
+  },
+  "out": {
+    "label": "Wyjście",
+    "default": "Domyślne systemowe",
+    "unsupported": "Ta przeglądarka nie pozwala wybrać wyjścia.",
+    "numbered": "Wyjście {n}",
+    "tip": "Gdzie gra dźwięk odbiornika: domyślne wyjście systemu albo urządzenie dostępne dla tej przeglądarki."
+  },
+  "filter": {
+    "label": "Filtr",
+    "voice": "Mowa · 200–3400 Hz",
+    "narrow": "Wąski · 300–2700 Hz",
+    "broadcast": "Radiofonia · 50–15000 Hz",
+    "notch50": "Notch 50 Hz",
+    "notch60": "Notch 60 Hz",
+    "none": "Brak",
+    "tip": "Kształtuje dźwięk wszystkich VFO: Mowa zostawia 200–3400 Hz, Wąski 300–2700 Hz, Radiofonia 50–15000 Hz; notche usuwają przydźwięk 50 lub 60 Hz."
+  },
+  "bass": {
+    "label": "Basy",
+    "tip": "Podbija lub tłumi niskie tony dźwięku wszystkich VFO, w dB."
+  },
+  "treble": {
+    "label": "Soprany",
+    "tip": "Podbija lub tłumi wysokie tony dźwięku wszystkich VFO, w dB."
+  },
+  "db": "dB",
+  "bg": {
+    "label": "Graj dalej w tle",
+    "note": "Dźwięk gra dalej przy zgaszonym ekranie telefonu.",
+    "unsupported": "Ta przeglądarka nie potrafi grać w tle."
+  },
+  "awake": {
+    "label": "Nie wygaszaj ekranu",
+    "note": "Ekran nie gaśnie, dopóki gra dźwięk.",
+    "unsupported": "Ta przeglądarka nie potrafi powstrzymać wygaszania ekranu."
+  },
+  "perVfo": {
+    "label": "Na VFO",
+    "mute": "Wycisz VFO {id}",
+    "solo": "Solo VFO {id}"
+  },
+  "prefs": {
+    "title": "Preferencje"
+  }
+}

@@ -1,0 +1,78 @@
+@use 'type' as *;
+
+.root {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+.summary,
+.setLocator,
+.loading,
+.locatorLine {
+  @include type('label-default');
+
+  margin: 0;
+}
+
+.loading,
+.setLocator {
+  color: var(--color-fg-muted);
+}
+
+.locatorLine {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.locator {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.locatorRow {
+  align-items: flex-end;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.locatorField {
+  flex: 0 1 16rem;
+  min-width: 0;
+}
+
+.locatorSave {
+  margin-block-end: var(--space-5);
+}
+
+.area {
+  min-width: 0;
+
+  &:focus {
+    outline: none;
+  }
+}
+
+.failed {
+  @include type('label-default');
+
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+
+  p {
+    margin: 0;
+  }
+}
+
+.twinTitle {
+  @include type('label-small-strong');
+
+  margin: 0;
+}

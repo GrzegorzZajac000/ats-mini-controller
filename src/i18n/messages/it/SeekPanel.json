@@ -1,0 +1,36 @@
+{
+  "title": "Ricerca stazione",
+  "close": "Chiudi",
+  "description": "Ricerca lato software che replica il menu Seek integrato nel firmware: avanza a passi lungo la banda attuale cercando la prossima stazione il cui RSSI e SNR superano entrambi la soglia.",
+  "waitingForStatus": "In attesa dello stato del dispositivo… assicurati che il dispositivo sia connesso e stia trasmettendo frame seriali.",
+  "ssbWarning": "La ricerca non è disponibile nelle modalità SSB (LSB/USB). In SSB il firmware usa passi BFO. Passa ad AM o FM per usare la ricerca.",
+  "statusLabels": {
+    "band": "Banda",
+    "mode": "Modo",
+    "frequency": "Frequenza",
+    "rssi": "RSSI",
+    "snr": "SNR",
+    "steps": "Passi"
+  },
+  "buttons": {
+    "seekDown": "Cerca all’indietro",
+    "seekDownTitle": "Cerca la stazione forte più vicina, scansionando all’indietro",
+    "seekUp": "Cerca in avanti",
+    "seekUpTitle": "Cerca la stazione forte più vicina, scansionando in avanti",
+    "stop": "Ferma ricerca"
+  },
+  "status": {
+    "seeking": "Ricerca {direction, select, next {in avanti} other {all’indietro}}…",
+    "stopping": "Arresto…",
+    "cancelled": "Ricerca annullata",
+    "found": "Stazione: {freq} · RSSI {rssi} · SNR {snr} ({steps} passi)",
+    "noStationFound": "Ricerca terminata senza trovare una stazione",
+    "error": "Errore: {message}"
+  },
+  "toast": {
+    "deviceStatusUnavailable": "Stato del dispositivo non disponibile",
+    "ssbNotSupported": "La ricerca non è supportata nelle modalità SSB (come nel firmware)",
+    "found": "Trovata stazione su {freq}",
+    "error": "Errore di ricerca: {message}"
+  }
+}

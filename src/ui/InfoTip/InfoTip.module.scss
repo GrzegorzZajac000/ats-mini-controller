@@ -1,0 +1,118 @@
+@use 'type' as *;
+@use 'mixins' as *;
+
+// App code (not a port). The info tip: an (i) button and its popover, or
+// an icon button's visible label.
+
+.wrap {
+  display: inline-flex;
+  flex: none;
+  vertical-align: middle;
+}
+
+.anchor {
+  display: inline-flex;
+}
+
+// 24 × 24 drawn. On coarse pointers the box widens to 44 (the icon stays
+// centred) and its hit area reaches 44 tall through a pseudo-element that
+// only grows vertically: a sideways overhang would count in every scroll
+// box's width (the Switch's 4 px spill) and make the rail scroll.
+.button {
+  align-items: center;
+  background: transparent;
+  border: 0;
+  border-radius: var(--radius-full);
+  color: var(--color-fg-muted);
+  cursor: pointer;
+  display: inline-flex;
+  flex: none;
+  height: 24px;
+  justify-content: center;
+  padding: 0;
+  position: relative;
+  width: 24px;
+
+  &::after {
+    content: '';
+    inset: 0;
+    position: absolute;
+  }
+
+  @media (pointer: coarse) {
+    width: 44px;
+
+    &::after {
+      inset: -10px 0;
+    }
+  }
+
+  @media (hover: hover) {
+    &:hover {
+      color: var(--color-fg-default);
+    }
+  }
+
+  &[aria-expanded='true'] {
+    color: var(--color-fg-accent);
+  }
+}
+
+.icon {
+  height: 16px;
+  width: 16px;
+}
+
+// Closed: the text stays in the DOM (it is the control's description), not
+// shown.
+.closed {
+  @include visually-hidden;
+}
+
+// Open: a non-modal card at fixed coordinates the script works out (an info
+// tip above its (i), flipped under the control it explains when there is no
+// room; a label tip under its trigger; kept inside the window's sides).
+.open {
+  @include type('label-small');
+
+  background: var(--color-bg-raised);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-md);
+  box-shadow: var(--elevation-3);
+  color: var(--color-fg-default);
+  // Shown as a popover (the top layer): the UA's popover box (centred,
+  // inset 0, auto margins, scrolling) gives way to the script's coordinates.
+  inset: auto;
+  inset-block-start: var(--infotip-top, 0);
+  inset-inline-start: var(--infotip-left, 0);
+  margin: 0;
+  max-inline-size: min(280px, calc(100vw - 16px));
+  overflow: visible;
+  overflow-wrap: break-word;
+  padding: var(--space-2) var(--space-3);
+  position: fixed;
+  text-align: start;
+  white-space: normal;
+  width: max-content;
+  z-index: 80;
+}
+
+// The fixed coordinates are physical (they come from getBoundingClientRect).
+.open:dir(rtl) {
+  inset-inline-start: auto;
+  left: var(--infotip-left, 0);
+}
+
+// The entry fade, only when motion is allowed (the script sets data-motion
+// then; a fade is the only change, no travel).
+.open[data-motion] {
+  transition: opacity var(--dur-fast) var(--ease-standard);
+
+  @starting-style {
+    opacity: 0;
+  }
+}
+
+.labelTip {
+  pointer-events: auto;
+}

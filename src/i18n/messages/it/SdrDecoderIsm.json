@@ -1,0 +1,16 @@
+{
+  "settings": {
+    "modulation": "Modulazione",
+    "modulationValues": {
+      "auto": "Automatica",
+      "ook": "Modulazione on-off (OOK)",
+      "fsk": "Modulazione a spostamento di frequenza (FSK)"
+    },
+    "protocols": "Protocolli dei sensori",
+    "protocolsValues": {
+      "all": "Tutti i protocolli",
+      "none": "Nessuno (solo analisi degli impulsi)",
+      "oregon": "Oregon Scientific"
+    }
+  }
+}

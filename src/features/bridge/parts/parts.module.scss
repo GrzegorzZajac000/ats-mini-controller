@@ -1,0 +1,92 @@
+@use 'type' as *;
+@use 'mixins' as *;
+
+// The QR image keeps its own colours: no filter, no blend, square pixels.
+.qr {
+  border-radius: var(--radius-md);
+  display: block;
+  image-rendering: pixelated;
+}
+
+.secretField {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.fieldLabel {
+  @include type('label-strong');
+}
+
+.secret {
+  align-items: center;
+  background: var(--color-bg-sunken);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+  display: flex;
+  gap: var(--space-1);
+  min-height: 52px;
+  padding: 0 var(--space-1) 0 var(--space-3);
+}
+
+.plain {
+  @include type('display-frequency-m');
+
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+// The hidden state: a native password input, borderless inside the .secret box.
+.maskedInput {
+  @include type('display-frequency-m');
+
+  background: transparent;
+  border: 0;
+  color: var(--color-fg-default);
+  flex: 1 1 auto;
+  min-width: 0;
+  outline-offset: 2px;
+  padding: 0;
+  text-overflow: clip;
+}
+
+.level {
+  align-items: center;
+  display: flex;
+  gap: 10px;
+}
+
+.levelLabel {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+}
+
+.levelTrack {
+  background: var(--color-bg-subtle);
+  border-radius: var(--radius-full);
+  flex: 1 1 auto;
+  height: 6px;
+  overflow: hidden;
+}
+
+.levelFill {
+  background: var(--color-bg-accent);
+  display: block;
+  height: 100%;
+  width: var(--level);
+}
+
+.levelWarn {
+  background: var(--color-fg-warning);
+}
+
+.levelText {
+  @include type('mono-small');
+
+  color: var(--color-fg-muted);
+  min-width: 8ch;
+  text-align: right;
+}

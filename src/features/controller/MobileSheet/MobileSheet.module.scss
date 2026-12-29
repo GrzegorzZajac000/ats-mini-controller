@@ -1,0 +1,81 @@
+@use 'type' as *;
+@use 'mixins' as *;
+
+// Tablet and desktop: no box of its own; the children lay out as before.
+.inline {
+  display: contents;
+}
+
+// Phone: the design's sheet (as the More sheet and the side-panel sheets): raised,
+// top corners rounded, elevation 4, above the BottomBar (50) and the dock's
+// mini bar (49), under its own scrim.
+.sheet {
+  background: var(--color-bg-raised);
+  border-radius: var(--radius-xl) var(--radius-xl) 0 0;
+  border-top: 1px solid var(--color-border-default);
+  bottom: 0;
+  box-shadow: var(--elevation-4);
+  display: flex;
+  flex-direction: column;
+  left: 0;
+  max-height: 85dvh;
+  outline: none;
+  position: fixed;
+  right: 0;
+  z-index: 70;
+
+  @include overlay-motion($from: translateY(100%), $in: var(--dur-slow), $out: var(--dur-base), $closed: '&[hidden]');
+
+  &[hidden] {
+    display: none;
+  }
+
+  &:focus-visible {
+    @include focus-ring(-2px);
+  }
+}
+
+.scrim {
+  background: var(--color-bg-scrim);
+  inset: 0;
+  position: fixed;
+  transition: opacity var(--dur-base) var(--ease-standard);
+  z-index: 69;
+
+  @starting-style {
+    opacity: 0;
+  }
+}
+
+// As Dialog's sheet header: H2 title, a 48 px secondary close button.
+.header {
+  align-items: center;
+  display: flex;
+  flex: none;
+  gap: 10px;
+  padding: var(--space-4) var(--space-4) var(--space-2) var(--space-5);
+}
+
+.title {
+  @include type('heading-h2');
+
+  min-width: 0;
+}
+
+.close {
+  flex: none;
+  margin-left: auto;
+}
+
+// The sheet scrolls here; positioned so the rows' visually hidden spans stay
+// inside the scroll box (MemoryPanel's note about escaping spans).
+.body {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 0 var(--space-4) calc(var(--space-6) + env(safe-area-inset-bottom));
+  position: relative;
+}

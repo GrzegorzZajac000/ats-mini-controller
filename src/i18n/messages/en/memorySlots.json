@@ -1,0 +1,42 @@
+{
+  "refreshed": "Memory slots refreshed from device",
+  "saveStation": {
+    "defaultName": "Station",
+    "noFrequency": "Station has no valid frequency.",
+    "outsideBand": "{name} is outside any supported band.",
+    "allSlotsFull": "All {count} {count, plural, one {memory slot is} other {memory slots are}} full."
+  },
+  "validation": {
+    "invalidNumber": "Frequency must be a valid number greater than 0",
+    "mustBePositive": "Frequency must be greater than 0 Hz",
+    "unknownBand": "Unknown band: {band}",
+    "outOfRange": "Frequency {freq} MHz is out of range for {band}. Allowed range: {min} - {max} MHz",
+    "modeIncompatible": "Mode {mode} is not compatible with band {band}. Allowed modes: {modes}",
+    "nameTooLong": "Name is too long: at most {max} characters.",
+    "nameNotAscii": "Use plain letters without accents, digits, spaces and basic punctuation."
+  },
+  "verify": {
+    "mismatch": "Verification: {verified}/{total} slots confirmed. Slots {slots} not verified.",
+    "allConfirmed": "Verification: all {count} slots confirmed on device."
+  },
+  "load": {
+    "invalidFormat": "Error: Invalid JSON format - expected array",
+    "appended": "Loaded and appended {count} memory slots",
+    "loaded": "Loaded {count} memory slots",
+    "fileError": "Error loading file: {message}",
+    "readError": "Error reading file"
+  },
+  "upload": {
+    "notConnected": "Error: Not connected to device",
+    "notConnectedReason": "Not connected to device",
+    "nothingToUpload": "No memory slots to upload",
+    "startingUpdateOnly": "Starting upload ({updateCount} to update)...",
+    "startingClearOnly": "Starting upload ({clearCount} to clear)...",
+    "startingBoth": "Starting upload ({updateCount} to update, {clearCount} to clear)...",
+    "slotError": "Slot {slotIndex}: {message}",
+    "errorUploading": "Error uploading Slot {slotIndex}: {message}",
+    "progress": "Progress: {current}/{total} commands sent...",
+    "complete": "{updatedCount, plural, one {Upload complete: # slot updated} other {Upload complete: # slots updated}}{clearedCount, plural, =0 {} one {, # slot cleared} other {, # slots cleared}}{ackedCount, plural, =0 {} other { (# ACKed)}}{errorCount, plural, =0 {} one {, # error} other {, # errors}}",
+    "fatalError": "Fatal error: {message}"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "title": "ATS Mini Controller",
+  "scanner": {
+    "heading": "Scanner",
+    "buttonTitle": "Spectrum sweep, or scan memory slots / filtered EiBi for strong signals",
+    "open": "Open Scanner"
+  },
+  "seek": {
+    "heading": "Seek",
+    "buttonTitle": "Seek the nearest stronger station on the current band",
+    "open": "Open Seek"
+  },
+  "decoder": {
+    "heading": "Decoder",
+    "buttonTitle": "Decode CW, RTTY, FT8 or SSTV from the radio audio in your browser (experimental)",
+    "open": "Open Decoder"
+  }
+}

@@ -1,0 +1,150 @@
+@use 'type' as *;
+@use 'mixins' as *;
+@use 'breakpoints' as *;
+
+.jump {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.overline {
+  @include type('overline');
+
+  color: var(--color-fg-subtle);
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  list-style: none;
+}
+
+.chip {
+  @include type('label-default');
+  @include state-transition((background-color, border-color));
+
+  background: var(--color-bg-subtle);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-full);
+  display: inline-flex;
+  min-height: 32px;
+  align-items: center;
+  padding: 0 var(--space-3);
+
+  &:hover {
+    border-color: var(--color-border-strong);
+  }
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.sectionHeader {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+.sectionTitle {
+  @include type('heading-h3');
+}
+
+.sectionIntro {
+  @include type('body-default');
+
+  color: var(--color-fg-muted);
+  max-width: 680px;
+}
+
+.grid {
+  display: grid;
+  gap: var(--space-3);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  list-style: none;
+
+  @include mobile {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.card {
+  @include state-transition((border-color));
+
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: var(--space-4);
+  position: relative;
+
+  &:hover {
+    border-color: var(--color-border-strong);
+  }
+
+  &:focus-within {
+    @include focus-ring;
+  }
+
+  // Class + attribute: "Show all" hides the rest with `hidden`.
+  &[hidden] {
+    display: none;
+  }
+}
+
+.cardTop {
+  align-items: flex-start;
+  display: flex;
+  gap: var(--space-2);
+  justify-content: space-between;
+}
+
+// The whole card is the link (one Tab stop); the ring is the card's.
+.link {
+  @include type('label-strong');
+
+  color: var(--color-fg-accent);
+
+  &:focus-visible {
+    outline: none;
+  }
+
+  &::after {
+    content: '';
+    inset: 0;
+    position: absolute;
+  }
+}
+
+.external {
+  color: var(--color-fg-accent);
+  flex: none;
+  height: 16px;
+  width: 16px;
+}
+
+.meta {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.host {
+  @include type('mono-small');
+
+  color: var(--color-fg-muted);
+}
+
+.blurb {
+  @include type('body-small');
+
+  color: var(--color-fg-muted);
+}

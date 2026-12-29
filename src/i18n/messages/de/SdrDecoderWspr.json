@@ -1,0 +1,12 @@
+{
+  "columns": {
+    "time": "Zeitfenster (UTC)",
+    "snr": "SNR (dB)",
+    "dt": "Δt (s)",
+    "freq": "Frequenz",
+    "drift": "Drift (Hz)",
+    "call": "Rufzeichen",
+    "grid": "Locator",
+    "dBm": "Leistung (dBm)"
+  }
+}

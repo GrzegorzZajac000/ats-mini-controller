@@ -1,0 +1,9 @@
+{
+  "title": "Ressourcen",
+  "description": "Kuratierte, auf funktionierende Links geprüfte Ressourcen für Kurzwellen-, ATS-Mini- und RTL-SDR-Hörer: Frequenzlisten und Senderdatenbanken, Ausbreitung und Weltraumwetter, Zeitzeichen- und Utility-Sender, Online-SDRs, RTL-SDR-Anleitungen und Lernhilfen.",
+  "ogTitle": "Ressourcen | {siteName}",
+  "backToController": "← Zurück zum Controller",
+  "heading": "Ressourcen für Kurzwellen-, ATS-Mini- und RTL-SDR-Hörer",
+  "intro": "Ein handverlesenes, auf funktionierende Links geprüftes Verzeichnis der besten kostenlosen (und einiger Freemium-) Ressourcen, um mehr aus einem ATS Mini oder einem RTL-SDR-Empfänger herauszuholen: wo du findest, was gerade sendet, wie du Ausbreitungsdaten liest, was diese mysteriösen Signale sind, wie du einen Empfänger einrichtest und wo die Community zu Hause ist. Einige davon (EiBi-Sendepläne, Solardaten und Wetter) sind bereits in die App integriert und werden hier als Originalquellen gelistet.",
+  "disclaimer": "Dies sind unabhängige externe Websites ohne Verbindung zu ATS Mini Controller. Die Links wurden beim Erstellen dieser Seite geprüft; falls einer umgezogen oder verschwunden ist, <contactLink>sag uns Bescheid</contactLink>."
+}

@@ -1,0 +1,399 @@
+@use '../../styles/variables' as *;
+
+.feed {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+// Radius control ------------------------------------------------------------
+
+// Block layout, NOT flex. A <legend> is laid out specially by the UA and its
+// behaviour inside a flex fieldset is the kind of thing that has to be seen to
+// be trusted; appearance is not agent-verified on this branch, and there is no
+// other fieldset in this codebase to copy from. Margins on the children give
+// the same spacing with none of that question.
+.filter {
+  @include box-panel;
+
+  border: 1px solid $border;
+}
+
+.filterLegend {
+  color: $text;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  padding: 0 4px;
+}
+
+.filterOptions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 8px;
+  margin-bottom: 8px;
+}
+
+// The whole label is the hit target, so its box carries the 24x24 minimum
+// (WCAG 2.5.8) rather than the native radio, which is smaller than that on
+// every platform.
+.filterOption {
+  align-items: center;
+  border-radius: 6px;
+  color: $text;
+  cursor: pointer;
+  display: flex;
+  font-size: 14px;
+  gap: 6px;
+  min-height: 32px;
+  padding: 4px 8px;
+
+  input {
+    accent-color: $primary;
+    cursor: pointer;
+    height: 16px;
+    width: 16px;
+  }
+
+  // The greyed-out look is a SECOND signal only: the native `disabled`
+  // attribute is what assistive technology announces, and the reason is
+  // written out in .filterNote, which every radio points at with
+  // aria-describedby (WCAG 1.4.1).
+  &:has(input:disabled) {
+    color: $text-muted;
+    cursor: default;
+
+    input {
+      cursor: default;
+    }
+  }
+}
+
+.filterNote {
+  color: $text-muted;
+  font-size: 13px;
+  line-height: 1.5;
+
+  a {
+    color: $primary;
+    text-decoration: underline;
+  }
+}
+
+// Status / notices ----------------------------------------------------------
+
+.status {
+  color: $text-muted;
+  font-size: 13px;
+  min-height: 1em;
+}
+
+// Same element, same live region — the failure just is not a progress line.
+.statusError {
+  color: $text;
+  font-size: 14px;
+}
+
+.notice {
+  @include box-panel;
+
+  color: $text-muted;
+  display: flex;
+  flex-direction: column;
+  font-size: 14px;
+  gap: 10px;
+  line-height: 1.6;
+
+  a {
+    color: $primary;
+    text-decoration: underline;
+  }
+}
+
+.retry {
+  align-self: flex-start;
+  background-color: $button-bg;
+  border-radius: 6px;
+  color: $text;
+  font-size: 14px;
+  min-height: 32px;
+  padding: 6px 14px;
+
+  &:hover {
+    background-color: $button-bg-active;
+  }
+}
+
+.windowNote {
+  color: $text-muted;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+// The list ------------------------------------------------------------------
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  list-style: none;
+}
+
+.row {
+  @include box-panel;
+
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.rowTop,
+.rowBottom {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 10px;
+}
+
+.rowTime {
+  color: $text;
+  font-family: var(--font-geist-mono), monospace;
+  font-size: 13px;
+}
+
+.rowAge {
+  color: $text-muted;
+  font-size: 13px;
+}
+
+.rowFreq {
+  color: $text;
+  font-size: 15px;
+  font-weight: 600;
+  margin-left: auto;
+}
+
+// $text, not $text-muted: muted grey on $button-bg is 4.43:1, below SC 1.4.3's
+// 4.5:1 — the same pairing LogbookPanel's .rowBand comment already documents.
+.rowBand,
+.rowMode {
+  background-color: $button-bg;
+  border-radius: 10px;
+  color: $text;
+  flex-shrink: 0;
+  font-size: 11px;
+  letter-spacing: 0.3px;
+  padding: 1px 8px;
+  white-space: nowrap;
+}
+
+.rowStation {
+  color: $text;
+  flex: 1;
+  font-size: 14px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.rowGrid {
+  color: $text-muted;
+  flex-shrink: 0;
+  font-family: var(--font-geist-mono), monospace;
+  font-size: 13px;
+}
+
+.rowDistance {
+  color: $text-muted;
+  flex-shrink: 0;
+  font-size: 13px;
+}
+
+.rowSignal {
+  align-items: center;
+  display: flex;
+  flex-shrink: 0;
+  gap: 6px;
+}
+
+.bars {
+  align-items: flex-end;
+  display: flex;
+  gap: 2px;
+  height: 14px;
+}
+
+// Filled vs outline, not merely light vs dark: the difference survives a
+// monochrome rendering. It is decorative regardless (aria-hidden) — the
+// numbers next to it carry the same information with units.
+.barOn,
+.barOff {
+  border-radius: 1px;
+  height: 100%;
+  width: 4px;
+}
+
+.barOn {
+  background-color: $primary;
+}
+
+.barOff {
+  background-color: transparent;
+  border: 1px solid $border-input;
+}
+
+.rowSignalText {
+  color: $text-muted;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+// "Tune" link at the row's end. Underlined always, not on hover only: it sits
+// among muted plain-text metadata, and colour alone cannot mark it as a
+// control (WCAG 1.4.1). margin-left pushes it to the row's right edge when
+// there is room; flex-wrap above still lets it drop to its own line. The
+// explicit line-height plus padding makes the target 24px tall on its own
+// (13px would otherwise yield a ~15px line box and land at ~23px — just
+// under SC 2.5.8) without changing the row's text baseline.
+.rowTune {
+  color: $primary;
+  flex-shrink: 0;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 16px;
+  margin-left: auto;
+  padding: 4px 2px;
+  text-decoration: underline;
+
+  &:hover {
+    color: $text;
+  }
+}
+
+// Drawer-width (360px) shape of the row (HeardRow's `compact`). The page
+// layout assumes room for one long bottom line; at 336px of content width it
+// wraps into a one-character-per-line column instead. Here: tighter box and
+// type, and a real station name takes a full-width line of its own rather
+// than competing with grid/bars/signal/Tune for slivers. (The fallback
+// station label and the long signal text are handled in the JSX — dropped
+// and shortened respectively — not here.)
+.rowCompact {
+  gap: 4px;
+  padding: 8px 10px;
+
+  .rowTop,
+  .rowBottom {
+    gap: 4px 8px;
+  }
+
+  .rowTime,
+  .rowAge,
+  .rowGrid,
+  .rowDistance {
+    font-size: 12px;
+  }
+
+  .rowFreq {
+    font-size: 14px;
+  }
+
+  .rowStation {
+    flex-basis: 100%;
+    font-size: 13px;
+    // break-word, not the page's `anywhere`: whole words wrap first; only a
+    // single overlong token is ever split.
+    overflow-wrap: break-word;
+  }
+}
+
+// The button shape of the same control (drawer feed tab): strip the UA
+// button chrome so it renders identically to the link, and mute the
+// disabled (no radio connected) state without dropping the underline —
+// shape, not colour alone, is what marks it as a control (SC 1.4.1).
+.rowTuneBtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+
+  &:disabled {
+    color: $text-muted;
+    cursor: default;
+    opacity: 0.6;
+  }
+
+  &:disabled:hover {
+    color: $text-muted;
+  }
+}
+
+// Affiliate card -------------------------------------------------------------
+
+// SHARES .row's box (box-panel: same $boxBg, same 6px radius, same padding
+// including its 600px/400px steps — which is why the mixin is used rather than
+// the three declarations copied, an earlier draft's mistake that silently
+// dropped the responsive padding). What sets the card apart is ADDED, not
+// substituted: a border where .row has none, and a 3px $primary rule down the
+// left edge. That is the visual half of "this is not a reception"; the word
+// "Sponsored" inside the link is the half a screen reader gets, and neither is
+// load-bearing alone.
+.gearCard {
+  @include box-panel;
+
+  border: 1px solid $border;
+  border-left: 3px solid $primary;
+  color: $text;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  text-decoration: none;
+
+  &:hover,
+  &:focus-visible {
+    border-color: $primary;
+    // The left rule is already $primary, so the shorthand above would erase
+    // the only permanent marker on hover. Restate it.
+    border-left-color: $primary;
+  }
+}
+
+// $text on $button-bg, not $text-muted: muted grey on that background is
+// 4.43:1, below SC 1.4.3's 4.5:1 — the pairing .rowBand already documents.
+// Letter-spacing only, and NO text-transform: the badge renders in the case
+// its translation is written in ("Sponsored", "Materiał sponsorowany",
+// "Anzeige", "Sponsorizzato"). Uppercasing a 20-character Polish string in an
+// 11px pill is what would clip.
+.gearBadge {
+  align-self: flex-start;
+  background-color: $button-bg;
+  border-radius: 10px;
+  color: $text;
+  font-size: 11px;
+  letter-spacing: 0.4px;
+  padding: 1px 8px;
+}
+
+.gearName {
+  align-items: center;
+  display: flex;
+  font-size: 14px;
+  font-weight: 600;
+  gap: 6px;
+  justify-content: space-between;
+}
+
+.gearArrow {
+  color: $primary;
+  flex-shrink: 0;
+}
+
+.gearDesc {
+  color: $text-muted;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+@media all and (max-width: 600px) {
+  .rowFreq {
+    margin-left: 0;
+  }
+}

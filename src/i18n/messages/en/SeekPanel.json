@@ -1,0 +1,36 @@
+{
+  "title": "Seek Station",
+  "close": "Close",
+  "description": "Software-side seek that mirrors the firmware's built-in Seek menu: steps through the current band looking for the next station whose RSSI and SNR both meet the threshold.",
+  "waitingForStatus": "Waiting for device status… ensure the device is connected and broadcasting serial frames.",
+  "ssbWarning": "Seek is not available in SSB modes (LSB/USB). The firmware uses BFO stepping in SSB. Switch to AM or FM to use Seek.",
+  "statusLabels": {
+    "band": "Band",
+    "mode": "Mode",
+    "frequency": "Frequency",
+    "rssi": "RSSI",
+    "snr": "SNR",
+    "steps": "Steps"
+  },
+  "buttons": {
+    "seekDown": "Seek Down",
+    "seekDownTitle": "Seek to nearest stronger station, scanning backward",
+    "seekUp": "Seek Up",
+    "seekUpTitle": "Seek to nearest stronger station, scanning forward",
+    "stop": "Stop Seek"
+  },
+  "status": {
+    "seeking": "Seeking {direction, select, next {forward} other {backward}}…",
+    "stopping": "Stopping…",
+    "cancelled": "Seek cancelled",
+    "found": "Station: {freq} · RSSI {rssi} · SNR {snr} ({steps} steps)",
+    "noStationFound": "Seek finished without finding a station",
+    "error": "Error: {message}"
+  },
+  "toast": {
+    "deviceStatusUnavailable": "Device status not available",
+    "ssbNotSupported": "Seek is not supported in SSB modes (matches firmware)",
+    "found": "Found station at {freq}",
+    "error": "Seek error: {message}"
+  }
+}

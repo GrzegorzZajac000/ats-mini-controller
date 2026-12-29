@@ -1,0 +1,7 @@
+{
+  "bcsFailed": "Controllo non riuscito",
+  "blocks": "{count, plural, one {# blocco} other {# blocchi}}",
+  "incomplete": "Messaggio incompleto",
+  "uplink": "Da terra all’aereo",
+  "downlink": "Dall’aereo a terra"
+}

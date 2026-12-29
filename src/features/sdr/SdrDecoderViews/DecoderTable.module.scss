@@ -1,0 +1,257 @@
+@use 'type' as *;
+@use 'mixins' as *;
+
+.root {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.top {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  justify-content: space-between;
+}
+
+.hint,
+.note {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+  flex: 1 1 12rem;
+  margin: 0;
+}
+
+.note:empty {
+  display: none;
+}
+
+.scroll {
+  container-type: inline-size;
+  max-block-size: min(20rem, 60dvh);
+  min-width: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  scroll-padding-top: 40px;
+}
+
+.table {
+  border-collapse: collapse;
+  inline-size: 100%;
+  table-layout: auto;
+}
+
+.head,
+.cell {
+  // Words stay whole (a table with `anywhere` sizes its columns from single
+  // letters and splits "Service" even when there is room); only a token
+  // longer than its column breaks.
+  overflow-wrap: break-word;
+  padding: var(--space-1) 6px;
+  text-align: start;
+  vertical-align: top;
+}
+
+.number {
+  font-variant-numeric: tabular-nums;
+}
+
+.head {
+  @include type('label-small');
+
+  background: var(--color-bg-surface);
+  color: var(--color-fg-muted);
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.sort {
+  align-items: center;
+  background: transparent;
+  border: 0;
+  border-radius: var(--radius-sm);
+  color: inherit;
+  cursor: pointer;
+  display: inline-flex;
+  font: inherit;
+  font-weight: 600;
+  gap: var(--space-1);
+  min-block-size: 24px;
+  padding: 0 var(--space-1);
+  text-align: start;
+
+  &:focus-visible {
+    @include focus-ring;
+  }
+
+  @media (pointer: coarse) {
+    min-block-size: 48px;
+  }
+}
+
+.icon {
+  block-size: 14px;
+  flex: none;
+  inline-size: 14px;
+}
+
+.cell {
+  @include type('label-default');
+
+  border-block-end: 1px solid var(--color-border-default);
+}
+
+// Up to a tablet's Output card the columns may not hold their longest
+// words side by side: there a word may break anywhere, so the table never
+// overflows its card (1.4.10). Wider, words stay whole.
+@container (max-width: 45rem) {
+  .head,
+  .cell {
+    overflow-wrap: anywhere;
+  }
+}
+
+// Narrow (a phone, a narrow Output bar): tighter cells, so even a
+// seven-column table wraps inside the width instead of scrolling.
+@container (max-width: 32rem) {
+  .head,
+  .cell {
+    padding: var(--space-1) 2px;
+  }
+
+  .cell {
+    @include type('label-small');
+  }
+
+  .sort {
+    gap: 2px;
+    padding: 0;
+  }
+
+  .icon {
+    block-size: 12px;
+    inline-size: 12px;
+  }
+}
+
+.action {
+  text-align: end;
+  vertical-align: middle;
+}
+
+.empty {
+  @include type('label-default');
+
+  color: var(--color-fg-muted);
+  padding: var(--space-2);
+}
+
+// A wide table (AIS: eleven columns) in a narrow container cannot wrap
+// (1.4.10): each row becomes a two-column card of labelled
+// values, and the header row a wrapping line of sort buttons. The table
+// keeps its explicit roles (DecoderTable.js), so it still reads as one.
+// A very wide one (ADS-B: fifteen) stacks below 60rem too, so it never
+// scrolls sideways in a tablet's Output card.
+@mixin card-rows {
+  display: block;
+
+  thead,
+  tbody {
+    display: block;
+  }
+
+  thead tr {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px var(--space-2);
+    padding-block-end: var(--space-1);
+  }
+
+  .head {
+    background: none;
+    padding: 0;
+    position: static;
+  }
+
+  .row {
+    border-block-end: 1px solid var(--color-border-default);
+    display: grid;
+    gap: 2px var(--space-2);
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 9rem), 1fr));
+    padding-block: var(--space-1);
+  }
+
+  .cell {
+    border: 0;
+    display: block;
+    min-width: 0;
+    padding: 0;
+  }
+
+  // A row's button keeps a whole line: half a row would cut its label.
+  .action {
+    grid-column: 1 / -1;
+  }
+
+  .cell[data-label]::before {
+    color: var(--color-fg-muted);
+    content: attr(data-label);
+    // The header already names the cell for assistive tech: drawn only.
+    content: attr(data-label) / '';
+    display: block;
+    font-weight: 600;
+  }
+
+  .empty {
+    display: block;
+  }
+}
+
+@container (max-width: 60rem) {
+  .table[data-very-wide] {
+    @include card-rows;
+  }
+}
+
+// A table with held columns (FT8, FT4): the columns take their width from
+// the header and `ch` alone and the free text gets the rest, so a new row
+// never re-divides the table and wraps the rows above it. Too narrow for
+// that, its rows stack: each row's height is then its own.
+@container (min-width: 36.01rem) {
+  .table[data-held] {
+    .head,
+    .cell {
+      overflow-wrap: break-word;
+    }
+
+    .head[style],
+    .cell[style] {
+      inline-size: calc(var(--cell-ch) * 1ch + 12px);
+    }
+
+    .cell[style],
+    .action {
+      white-space: nowrap;
+    }
+
+    .action {
+      inline-size: 1%;
+    }
+  }
+}
+
+@container (max-width: 36rem) {
+  .table[data-held] {
+    @include card-rows;
+  }
+}
+
+@container (max-width: 22rem) {
+  .table[data-wide] {
+    @include card-rows;
+  }
+}

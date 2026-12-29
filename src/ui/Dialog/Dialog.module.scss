@@ -1,0 +1,170 @@
+@use 'type' as *;
+@use 'mixins' as *;
+@use 'breakpoints' as *;
+
+.dialog {
+  background: transparent;
+  border: 0;
+  color: var(--color-fg-default);
+  max-height: calc(100dvh - var(--space-8));
+  max-width: calc(100vw - var(--space-8));
+  overflow: visible;
+  padding: 0;
+
+  @include backdrop-motion;
+}
+
+.panel {
+  background: var(--color-bg-raised);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--elevation-4);
+  display: flex;
+  flex-direction: column;
+  max-height: inherit;
+  overflow: hidden;
+}
+
+.header {
+  align-items: center;
+  border-bottom: 1px solid var(--color-border-default);
+  display: flex;
+  flex: none;
+  gap: 10px;
+  min-height: 64px;
+  padding: 0 var(--space-2) 0 var(--space-5);
+}
+
+.headerEdge {
+  border-bottom: 0;
+  padding: var(--space-4) var(--space-4) var(--space-2) var(--space-5);
+
+  .title {
+    @include type('heading-h2');
+  }
+}
+
+.headerBare {
+  border-bottom: 0;
+  justify-content: flex-end;
+  min-height: 56px;
+}
+
+.titleIcon {
+  color: var(--color-fg-accent);
+  flex: none;
+  height: var(--size-icon);
+  width: var(--size-icon);
+}
+
+.tone-danger {
+  color: var(--color-fg-danger);
+}
+
+.tone-warning {
+  color: var(--color-fg-warning);
+}
+
+.title {
+  @include type('heading-h3');
+
+  flex: 0 1 auto;
+  min-width: 0;
+  // A title with no break in it (a file name such as
+  // 145250000_NFM_20261024T080000Z.wav in File info) breaks where it
+  // must instead of running under the close button and past the dialog.
+  overflow-wrap: anywhere;
+}
+
+.hidden {
+  @include visually-hidden;
+}
+
+.close {
+  flex: none;
+  margin-left: auto;
+}
+
+.body {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: var(--space-4);
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: var(--space-4) var(--space-5) var(--space-6);
+}
+
+.description {
+  @include type('body-default');
+
+  color: var(--color-fg-muted);
+}
+
+.footer {
+  align-items: center;
+  border-top: 1px solid var(--color-border-default);
+  display: flex;
+  flex: none;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  justify-content: flex-end;
+  padding: var(--space-3) var(--space-5);
+}
+
+// ── Centered dialog: opacity + scale .98 → 1 ──
+.center {
+  margin: auto;
+
+  @include overlay-motion($from: scale(0.98));
+}
+
+.sm { width: 440px; }
+.md { width: 640px; }
+.lg { width: 880px; }
+
+.full {
+  height: calc(100dvh - var(--space-8));
+  width: calc(100vw - var(--space-8));
+}
+
+// ── Bottom sheet (mobile): travels up from the edge ──
+.sheet {
+  margin: auto 0 0;
+  max-height: 85dvh;
+  max-width: 100vw;
+  width: 100vw;
+
+  @include overlay-motion($from: translateY(100%), $in: var(--dur-slow), $out: var(--dur-base));
+
+  .panel {
+    border-bottom: 0;
+    border-radius: var(--radius-xl) var(--radius-xl) 0 0;
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+}
+
+// ── Drawer (tablet): travels in from the end edge, the side of the menu
+// button that opens it (the start edge belongs to the radio dock's rail) ──
+.drawer {
+  height: 100dvh;
+  margin: 0 0 0 auto;
+  max-height: 100dvh;
+  max-width: min(380px, 100vw);
+  width: 380px;
+
+  @include overlay-motion($from: translateX(100%), $in: var(--dur-slow), $out: var(--dur-base));
+
+  .panel {
+    border-right: 0;
+    border-radius: var(--radius-xl) 0 0 var(--radius-xl);
+    height: 100%;
+  }
+}
+
+@include mobile {
+  .center {
+    max-width: calc(100vw - var(--space-4));
+  }
+}

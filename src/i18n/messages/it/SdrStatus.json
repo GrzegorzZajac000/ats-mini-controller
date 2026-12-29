@@ -1,0 +1,86 @@
+{
+  "label": "Stato del ricevitore",
+  "notConnected": "Non connessa",
+  "chip": {
+    "menu": "Connessione del ricevitore",
+    "deviceInfo": "Info dispositivo",
+    "disconnect": "Disconnetti",
+    "lost": "Disconnessa",
+    "reconnect": "Riconnetti",
+    "close": "Chiudi il ricevitore",
+    "fileInfo": "Info sul file",
+    "openFile": "Apri un altro file",
+    "closeFile": "Chiudi il file",
+    "fileLost": "Non leggibile"
+  },
+  "rate": "RATE",
+  "gain": "GAIN",
+  "ppm": "PPM",
+  "stream": {
+    "ok": "Stream OK",
+    "dropped": "{count} persi",
+    "dropping": "Campioni persi",
+    "loss": "{pct} % · {lost}/s persi",
+    "lossShort": "{pct} % persi",
+    "useRate": "Usa {rate}",
+    "lowerTo": "Riduci a {rate}",
+    "lost": "Nessuno stream",
+    "playing": "In riproduzione",
+    "paused": "In pausa",
+    "ended": "Terminato"
+  },
+  "droppingToast": {
+    "message": "Il ricevitore perde campioni a {rate}."
+  },
+  "tools": {
+    "label": "Strumenti radio",
+    "scanner": "Scanner",
+    "decoders": "Decoder",
+    "survey": "Scansione a banda larga",
+    "signalHistory": "Cronologia dei segnali",
+    "calibrate": "Calibra la frequenza",
+    "deviceInfo": "Info dispositivo e test USB",
+    "preferences": "Preferenze",
+    "logbook": "Diario di ascolto",
+    "shortcuts": "Scorciatoie da tastiera",
+    "share": "Condividi questo ricevitore",
+    "needsStick": "Collega prima il ricevitore",
+    "desc": {
+      "scanner": "Intervallo, segnalibri o elenco; risultati e attività",
+      "survey": "Mappa di calore di un intero intervallo nel tempo",
+      "decoders": "ADS-B, AIS, APRS, pager e altro",
+      "signalHistory": "Livello di un VFO nel tempo, CSV",
+      "calibrate": "Misura l'errore PPM su una portante nota",
+      "deviceInfo": "EEPROM, tuner, frequenze di campionamento stabili",
+      "preferences": "Riproduzione in background, schermo sempre acceso",
+      "logbook": "Le ricezioni che hai registrato",
+      "share": "Fai ascoltare gli altri, peer to peer",
+      "shortcuts": "Tutti i tasti dell'area SDR",
+      "fileInfo": "Formato, campionamento, durata e inizio della registrazione"
+    },
+    "fileInfo": "Info sul file"
+  },
+  "logbook": "Diario di ascolto",
+  "gainAuto": "AGC",
+  "rec": {
+    "short": "REC",
+    "label": "Registrazione",
+    "paused": "in pausa",
+    "started": "Registrazione avviata: {file}",
+    "saved": "Registrazione salvata: {file}",
+    "saving": "salvataggio…"
+  },
+  "sidePanel": "Segnalibri, stazioni e scanner",
+  "volume": {
+    "label": "Volume generale",
+    "mute": "Silenzia il ricevitore",
+    "value": "{v} %"
+  },
+  "overload": {
+    "label": "Sovraccarico",
+    "hint": "riduci il guadagno",
+    "tip": "L’ingresso è in sovraccarico: riduci il guadagno (oppure disattiva l’AGC e imposta un guadagno più basso) o allontanati dai trasmettitori potenti.",
+    "settings": "Impostazioni del guadagno…",
+    "announce": "Ingresso in sovraccarico: riduci il guadagno."
+  }
+}

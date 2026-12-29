@@ -1,0 +1,20 @@
+.skeleton {
+  // 1.2 s linear loop.
+  animation: shimmer 1200ms linear infinite;
+  background: linear-gradient(90deg, var(--color-bg-subtle) 0%, var(--color-bg-subtle-hover) 50%, var(--color-bg-subtle) 100%);
+  background-size: 200% 100%;
+  display: block;
+
+  @media (prefers-reduced-motion: reduce) {
+    animation: none;
+  }
+}
+
+.sm { border-radius: var(--radius-sm); }
+.md { border-radius: var(--radius-md); }
+.full { border-radius: var(--radius-full); }
+
+@keyframes shimmer {
+  from { background-position: 100% 0; }
+  to { background-position: -100% 0; }
+}

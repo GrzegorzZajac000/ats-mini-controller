@@ -1,0 +1,162 @@
+{
+  "section": {
+    "label": "Strojenie",
+    "vfo": "VFO {id}"
+  },
+  "vfo": {
+    "list": "VFO",
+    "tabPlain": "VFO {id}, {freq} MHz, {mode}",
+    "tabNamed": "{tab}, {name}",
+    "outOfView": "Poza widokiem",
+    "muted": "Wyciszony",
+    "add": "Dodaj VFO",
+    "addHint": "Shift+klik dodaje VFO",
+    "maxReached": "Osiągnięto {max} VFO",
+    "stereo": "Stereo",
+    "decoding": "Dekodowanie",
+    "removeButton": "Usuń VFO {id}",
+    "removeLast": "Odbiornik zachowuje przynajmniej jedno VFO.",
+    "removed": "Usunięto VFO {id}",
+    "undo": "Cofnij",
+    "soloButton": "Solo VFO {id}",
+    "solo": "Solo",
+    "silent": "Poza solo",
+    "outside": "Poza przechwytywanym pasmem ({capture}): VFO {id} milczy.",
+    "recentreHere": "Wyśrodkuj tutaj",
+    "hintMulti": "Wszystkie naraz ({count}); wycisz lub włącz solo każde z nich.",
+    "hintWfm": "Jedno VFO mieści audycję 200 kHz; dodaj kolejne dla innych stacji.",
+    "hintScan": "Skaner przestraja VFO {id}; środek pasma podąża za nim. Wstrzymaj, by zostać na stacji.",
+    "hintScanPaused": "Skanowanie wstrzymane: VFO {id} zostaje tu, aż wznowisz.",
+    "scanning": "Skanowanie",
+    "scanPaused": "Skanowanie wstrzymane",
+    "undoFailed": {
+      "taken": "VFO {id} nie wróciło: odbiornik ma już VFO {id}.",
+      "cap": "VFO {id} nie wróciło: limit to {max} VFO.",
+      "other": "VFO {id} nie wróciło: należy do innego odbiornika."
+    },
+    "recenterFailed": "Nie udało się wyśrodkować przechwytywanego pasma na {freq} MHz.",
+    "added": {
+      "signal": "Dodano VFO {id} na {freq} MHz: najsilniejszy sygnał w widoku",
+      "centre": "Dodano VFO {id} na {freq} MHz: środek widoku",
+      "next": "Dodano VFO {id} na {freq} MHz: obok VFO {from}"
+    }
+  },
+  "freq": {
+    "label": "Częstotliwość VFO {id}",
+    "valuetext": "{freq} MHz, {mode}",
+    "valuetextBw": "{freq} MHz, {mode}, pasmo {bw}",
+    "places": [
+      "1 GHz",
+      "100 MHz",
+      "10 MHz",
+      "1 MHz",
+      "100 kHz",
+      "10 kHz",
+      "1 kHz",
+      "100 Hz",
+      "10 Hz",
+      "1 Hz"
+    ],
+    "digit": "{digit}, cyfra {place}",
+    "zeroBelow": "Wyzeruj cyfry poniżej",
+    "invalid": "To nie częstotliwość — wpisz cyfry z k, M lub G, np. 145,5M albo 162,4/12,5k.",
+    "tuneFailed": "Nie udało się dostroić VFO {id} do {freq} MHz.",
+    "entryTipLabel": "O wpisywaniu częstotliwości",
+    "entryTip": "Wpisz częstotliwość i naciśnij Enter: 145,5M, 7074k lub 1,09G; same cyfry to MHz. Szerokość dopisz po ukośniku: 162,4/12,5k. Escape anuluje.",
+    "outsideRecording": "To nagranie obejmuje {from}–{to} MHz."
+  },
+  "unit": "MHz",
+  "signal": {
+    "label": "Sygnał",
+    "valuetext": "{s}, {db} dBFS, SNR {snr} dB",
+    "outside": "Brak sygnału: poza przechwytywanym pasmem",
+    "noStream": "Brak sygnału: odbiornik nie przesyła strumienia",
+    "short": "{db} · SNR {snr}"
+  },
+  "mode": {
+    "label": "Emisja",
+    "moreGroup": "Więcej"
+  },
+  "bandwidth": {
+    "label": "Szerokość pasma",
+    "short": "BW",
+    "labelShort": "Szerokość pasma (BW)",
+    "value": "{v} kHz",
+    "valueShort": "{v}k",
+    "down": "Węższe pasmo",
+    "up": "Szersze pasmo",
+    "invalid": "Wpisz szerokość od {min} do {max} kHz.",
+    "failed": "Nie udało się ustawić pasma VFO {id} na {bw}."
+  },
+  "step": {
+    "label": "Krok",
+    "short": "Krok {step}"
+  },
+  "squelch": {
+    "off": "Squelch wyłączony",
+    "noStream": "Brak strumienia",
+    "outside": "Poza pasmem",
+    "scanHold": "Skaner na sygnale"
+  },
+  "sql": {
+    "label": "Squelch",
+    "short": "SQL",
+    "toggle": "SQL: squelch włączony",
+    "dbfs": "{v} dBFS",
+    "snr": "+{v} dB SNR",
+    "down": "Squelch o 1 dB niżej",
+    "up": "Squelch o 1 dB wyżej",
+    "auto": "Auto",
+    "autoSet": "Squelch ustawiony na {v}",
+    "autoIdle": "Podłącz odbiornik, żeby zmierzyć poziom szumu.",
+    "autoOutside": "VFO {id} jest poza pasmem odbioru: wyśrodkuj na nim, żeby zmierzyć poziom szumu.",
+    "autoSweeping": "Automatyczny squelch poczeka, aż skaner przestanie przeszukiwać.",
+    "open": "Otwarty",
+    "closed": "Zamknięty",
+    "invalid": "Wpisz liczbę całkowitą od {min} do {max}.",
+    "failed": "VFO {id} nie przyjął tego poziomu squelcha."
+  },
+  "record": {
+    "label": "Nagrywaj"
+  },
+  "recordSettings": {
+    "label": "Ustawienia nagrywania",
+    "title": "Ustawienia nagrywania"
+  },
+  "bookmarkAdd": {
+    "label": "Dodaj zakładkę"
+  },
+  "mute": {
+    "label": "Wycisz",
+    "vfo": "Wycisz VFO {id}"
+  },
+  "volume": {
+    "label": "Głośność",
+    "value": "{v}"
+  },
+  "settings": {
+    "open": "Ustawienia odbiornika",
+    "needsStream": "Dostępne, gdy odbiornik przesyła strumień."
+  },
+  "actions": {
+    "label": "Akcje VFO {id}"
+  },
+  "recapture": {
+    "title": "Zostawić pozostałe VFO?",
+    "bodyOne": "VFO {id} → {freq} MHz jest poza przechwytywanym pasmem ({capture}). {other} nie może podążyć.",
+    "bodyMany": "VFO {id} → {freq} MHz jest poza przechwytywanym pasmem ({capture}). {others} nie mogą podążyć.",
+    "recentre": "Wyśrodkuj na {freq} MHz",
+    "recentreDescOne": "VFO {id} gra; VFO {other} zamilknie, dopóki nie wrócisz.",
+    "recentreDescMany": "VFO {id} gra; pozostałe VFO zamilkną, dopóki nie wrócisz.",
+    "cancel": "Anuluj",
+    "cancelDesc": "Zostań, gdzie jesteś.",
+    "always": "Zawsze wyśrodkuj bez pytania"
+  },
+  "rds": {
+    "line": "{ps} · {pty}"
+  },
+  "eibi": {
+    "line": "{station} · EiBi",
+    "more": "{station} · EiBi · +{count}"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "settingsLink": "Cookie-Einstellungen",
+  "banner": {
+    "title": "Cookies und deine Privatsphäre",
+    "body": "Notwendige Cookies und der Browser-Speicher halten die App am Laufen: deine Sprache, das Design und dein Logbuch. Mit deiner Einwilligung nutzen wir außerdem Analyse-Cookies, um die App zu verbessern. Die App funktioniert gleich, wie auch immer du dich entscheidest. Du kannst deine Wahl jederzeit in den Cookie-Einstellungen in der Fußzeile ändern.",
+    "settings": "Cookie-Einstellungen",
+    "privacy": "Datenschutzerklärung",
+    "rejectAll": "Alle ablehnen",
+    "acceptAll": "Alle akzeptieren"
+  },
+  "update": {
+    "title": "Ein neuer Anbieter braucht deine Einwilligung",
+    "body": "Seit deiner Wahl am {date} ist ein neuer Anbieter zur Analyse hinzugekommen, die du eingeschaltet hast. Er bleibt aus, solange du ihn nicht ebenfalls erlaubst. Deine übrigen Entscheidungen bleiben unverändert.",
+    "cookie": "Cookie {name}: {purpose}, gespeichert für {retention}",
+    "dontAllow": "Nicht erlauben",
+    "allow": "Erlauben"
+  },
+  "dialog": {
+    "title": "Cookie-Einstellungen",
+    "intro": "Wähle, welche Cookies ATS Mini Controller verwenden darf. Notwendige sind immer an, weil die App ohne sie nicht funktioniert. Analyse bleibt aus, bis du sie einschaltest.",
+    "controller": "Verantwortlicher: WebUncle Grzegorz Zając, Katowice, Polen · contact@atsminiradio.com. Deine Rechte und alles, was wir speichern: <link>Datenschutzerklärung</link>",
+    "necessary": {
+      "title": "Notwendig",
+      "subtitle": "Betreiben die App und halten sie sicher",
+      "alwaysOn": "Immer an",
+      "description": "Deine Sprache, das Design und die Anordnung der Bereiche, dein Logbuch und deine Lieblingssender, Dateien für die Offline-Nutzung und der Missbrauchsschutz von Cloudflare. Sie verfolgen dich nicht, deshalb brauchen sie keine Einwilligung.",
+      "table": "Notwendige Speicherung",
+      "items": {
+        "locale": {
+          "name": "NEXT_LOCALE",
+          "kind": "Cookie",
+          "purpose": "Merkt sich die Sprache der Seite",
+          "kept": "Bis der Browser geschlossen wird"
+        },
+        "settings": {
+          "name": "ats-mini-…, ats-spectrum-labels, ats-mini-cookie-consent, ats-mini-consent-queue, ats-mini-device-family, ats-mini-sdr-paired, ats-mini-sdr-settings",
+          "kind": "Lokaler Speicher",
+          "purpose": "Deine Einstellungen: Verbindungsart, Ansicht, helles oder dunkles Design, zuletzt eingestellte Frequenzen, Tastenkürzel, ausgeblendete Hinweise, das Radio-Panel, Alarme für Lieblingssender, Logbuch-Freigabe, die erkannte Firmware und dein gespeicherter Standort. Dazu deine Cookie-Auswahl und Änderungen, die noch auf ihre Aufzeichnung warten, und für RTL-SDR die gewählte Empfängerfamilie, die zuvor genutzten Empfänger (USB-Kennungen, Seriennummer, Tunertyp) mit ihren Einstellungen, Abstimmspeichern, Lesezeichen, Aufnahme- und Scannereinstellungen sowie Satellitendaten. Diese Daten werden nicht an den Verantwortlichen gesendet, außer in den Fällen, die in der Datenschutzerklärung beschrieben sind",
+          "kept": "Bis du sie löschst; Änderungen, die auf die Speicherung warten, verschwinden nach der Speicherung"
+        },
+        "database": {
+          "name": "ats-mini, ats-mini-logbook, ats-mini-favorites",
+          "kind": "IndexedDB",
+          "purpose": "Eine Kopie des EiBi-Senderplans für die Offline-Nutzung, dein Logbuch mit deinen Notizen und deine Lieblingssender",
+          "kept": "Bis du sie löschst; der Senderplan bis zur Aktualisierung"
+        },
+        "cache": {
+          "name": "ats-mini-precache-…, ats-mini-runtime-…",
+          "kind": "Service-Worker-Cache",
+          "purpose": "Kopien von Dateien und besuchten Seiten für schnelleres Laden und die Offline-Nutzung",
+          "kept": "Bis die Seite aktualisiert wird oder du sie löschst"
+        },
+        "cloudflare": {
+          "name": "cf_clearance, __cfruid",
+          "kind": "Cookie · Cloudflare",
+          "purpose": "Sicherheit: eine Browserprüfung und die Begrenzung der Anfragerate. Sie dienen nicht dem Tracking",
+          "kept": "Von Cloudflare gesetzt, nur wenn es sie braucht"
+        }
+      }
+    },
+    "analytics": {
+      "title": "Analyse",
+      "subtitle": "Helfen uns, die App zu verbessern",
+      "description": "Wir zählen Besuche und sehen, welche Funktionen genutzt werden und wo Fehler auftreten, damit wir wissen, was wir zuerst beheben. Google verarbeitet diese Daten für uns, und Fehlerdetails landen für 3 Tage in den Cloudflare-Logs. Wir erstellen kein Werbeprofil.",
+      "table": "Analyse-Cookies"
+    },
+    "on": "An",
+    "off": "Aus",
+    "showDetails": "Details anzeigen",
+    "hideDetails": "Details ausblenden",
+    "showDetailsFor": "Details anzeigen: {name}",
+    "hideDetailsFor": "Details ausblenden: {name}",
+    "columnName": "Name",
+    "columnPurpose": "Zweck",
+    "columnKept": "Gespeichert für",
+    "cookieKind": "Cookie · {company}",
+    "retention": "Wir merken uns deine Wahl in diesem Browser: eine Einwilligung, bis du sie änderst oder deine Browserdaten löschst, eine Ablehnung für 6 Monate, danach fragen wir erneut. Wenn du etwas erlaubst, speichern wir außerdem einen Nachweis dieser Wahl, ohne deine IP-Adresse, als Beleg der Einwilligung. Der Widerruf der Einwilligung berührt nicht die Rechtmäßigkeit der bis dahin erfolgten Verarbeitung.",
+    "savedOnAnalyticsOn": "Gespeichert am {date} · Analyse an",
+    "savedOnAnalyticsOff": "Gespeichert am {date} · Analyse aus",
+    "consentId": "Einwilligungs-ID",
+    "copyId": "Einwilligungs-ID kopieren",
+    "copied": "Einwilligungs-ID kopiert",
+    "idHint": "Nenne sie, wenn du uns zu deinen Daten fragst.",
+    "rejectAll": "Alle ablehnen",
+    "acceptAll": "Alle akzeptieren",
+    "save": "Meine Auswahl speichern"
+  },
+  "toast": {
+    "saved": "Deine Auswahl ist gespeichert. Du kannst sie jederzeit in den Cookie-Einstellungen in der Fußzeile ändern."
+  },
+  "gaVisitorPurpose": "Unterscheidet wiederkehrende Besucher",
+  "gaVisitorRetention": "13 Monate",
+  "gaSessionPurpose": "Merkt sich den Zustand eines Besuchs",
+  "gaSessionRetention": "13 Monate",
+  "transferUS": "Übermittlung außerhalb des EWR: in die USA (Google LLC)."
+}

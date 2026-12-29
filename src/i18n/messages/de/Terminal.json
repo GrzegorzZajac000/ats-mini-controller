@@ -1,0 +1,8 @@
+{
+  "toggle": "Terminal {state, select, open {▲} other {▼}}",
+  "emptyState": "Noch keine Logs. Verbinde das Gerät, um zu beginnen.",
+  "clear": "Leeren",
+  "clearTitle": "Terminal leeren",
+  "export": "Exportieren",
+  "exportTitle": "Log als Textdatei exportieren"
+}

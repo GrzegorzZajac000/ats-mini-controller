@@ -1,0 +1,37 @@
+{
+  "title": "Odbiornik",
+  "toggle": "Panel odbiornika",
+  "show": "Pokaż panel odbiornika",
+  "hide": "Zwiń panel odbiornika",
+  "usb": "USB",
+  "disconnected": "Rozłączono",
+  "openReceiver": "Otwórz odbiornik",
+  "mute": "Wycisz odbiornik",
+  "rail": {
+    "now": "VFO {id}: {freq} MHz, {mode}",
+    "nowRecording": "VFO {id}: {freq} MHz, {mode}, nagrywanie",
+    "lost": "Rozłączono. Ostatnio: VFO {id}, {freq} MHz, {mode}",
+    "lostFile": "Pliku nie da się odczytać. Ostatnio: VFO {id}, {freq} MHz, {mode}"
+  },
+  "bar": {
+    "open": "Otwórz panel odbiornika: {freq} MHz, {mode}, VFO {id}"
+  },
+  "lost": {
+    "title": "Odbiornik rozłączony",
+    "body": "Odbiornik rozłączył się o {time} UTC.",
+    "bodyRecording": "Odbiornik rozłączył się o {time} UTC. Nagranie zapisano do tej chwili.",
+    "reconnect": "Połącz ponownie",
+    "close": "Zamknij panel",
+    "notPlugged": "Podłącz odbiornik z powrotem, a potem naciśnij Połącz ponownie.",
+    "pluggedBack": "Odbiornik jest znów podłączony. Naciśnij Połącz ponownie.",
+    "fileTitle": "Nagrania nie da się już odczytać",
+    "fileBody": "Odczyt pliku został przerwany o {time} UTC.",
+    "fileBodyRecording": "Odczyt pliku został przerwany o {time} UTC. Twoje nagranie zapisano do tej chwili."
+  },
+  "shortcutsNote": "Te klawisze działają na stronie odbiornika.",
+  "overload": {
+    "state": "wejście przesterowane",
+    "settings": "Otwórz ustawienia odbiornika"
+  },
+  "file": "Plik"
+}

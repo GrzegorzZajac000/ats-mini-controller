@@ -1,0 +1,101 @@
+{
+  "metaTitle": "RTL-SDR nel browser: ricevitore, scanner e decoder",
+  "metaDescription": "Usa una chiavetta RTL-SDR in Chrome, Edge od Opera senza installare nulla: spettro, waterfall, sei VFO, registrazione, scanner e decoder FT8, ADS-B, AIS.",
+  "eyebrow": "Modalità sperimentale",
+  "heading": "RTL-SDR nel browser",
+  "lead": "Un ricevitore software gratuito che funziona in una scheda del browser. Collega una chiavetta USB RTL2832U e inizia ad ascoltare, senza installare programmi.",
+  "cta": "Apri l'app",
+  "faqHeading": "Domande",
+  "body": [
+    {
+      "type": "p",
+      "text": "ATS Mini Controller ha una seconda modalità per i ricevitori RTL-SDR. Il browser comunica con la chiavetta tramite **WebUSB** e i campioni vengono demodulati nella scheda, quindi nulla del segnale lascia il tuo computer. La modalità è contrassegnata come sperimentale."
+    },
+    {
+      "type": "image",
+      "src": "/images/app/rtl-sdr-it.webp",
+      "alt": "La schermata RTL-SDR con il tema scuro: a sinistra le impostazioni del ricevitore, in alto frequenza e modo, sotto uno spettro con tre segnali e una cascata.",
+      "caption": "La schermata RTL-SDR, qui con segnali di prova.",
+      "width": 1360,
+      "height": 850
+    },
+    {
+      "type": "h2",
+      "text": "Che cosa puoi fare"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Osservare **spettro e waterfall** e ascoltare fino a **sei VFO** insieme nella banda catturata.",
+        "Demodulare **AM, SAM, DSB, USB, LSB, CW, NFM e WFM**, con **RDS** sulle trasmissioni FM.",
+        "**Scansionare** un intervallo di frequenze, un elenco di canali o i segnalibri.",
+        "**Registrare** audio e IQ e aprire file IQ (WAV, RF64, SigMF) come sorgente.",
+        "Consultare la programmazione a onde corte **EiBi**, gli spot in tempo reale e le frequenze aeronautiche vicine."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Decoder"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Radioamatori:** CW, RTTY, SSTV, FT8, FT4, PSK31, WSPR, APRS, packet a 9600 baud, beacon NCDXF.",
+        "**Aviazione:** ADS-B, Mode A/C, ACARS, VDL2, VOR, SELCAL, ELT.",
+        "**Marittimo:** AIS, NAVTEX, DSC, WEFAX.",
+        "**Radiodiffusione e satelliti:** DAB, Meteor LRPT, radiofari SARSAT.",
+        "**Digitale e segnalazione:** DMR, dPMR, D-STAR, TETRA, POCSAG, DTMF, toni CTCSS e DCS, sensori ISM."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Il traffico cifrato viene solo segnalato, mai decifrato, e non è incluso alcun codec vocale. Sei tu a decidere che cosa puoi ricevere dove ti trovi. La [guida ai decoder](/guides/rtl-sdr-decoders) spiega che cosa legge ciascuno."
+    },
+    {
+      "type": "h2",
+      "text": "Che cosa ti serve"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Una chiavetta RTL2832U con sintonizzatore **R820T, R820T2 o R828D**, come RTL-SDR Blog V3 o V4 o una Nooelec NESDR. Per la scelta vedi [ricevitori RTL-SDR](/gear/rtl-sdr-receivers).",
+        "**Chrome, Edge od Opera** su computer, oppure **Chrome su Android**. Safari, Firefox e i browser su iPhone non hanno WebUSB.",
+        "Su Windows il driver **WinUSB** installato con Zadig. Su Linux il driver DVB bloccato. macOS non richiede driver."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Come iniziare"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Apri l'[app](/) e scegli **RTL-SDR** nel menu **Dispositivo** nell'intestazione.",
+        "Collega la chiavetta e segui i passaggi nella scheda di connessione.",
+        "Sintonizza una stazione. [Primi passi con RTL-SDR](/guides/rtl-sdr-getting-started) ti guida e la [risoluzione dei problemi](/guides/rtl-sdr-troubleshooting) copre i casi comuni."
+      ]
+    },
+    {
+      "type": "note",
+      "text": "Solo ricezione: nessuna trasmissione e nessuna sorgente rtl_tcp o di rete."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Devo installare qualcosa?",
+      "a": "Nessun programma. Su Windows e Linux serve un passaggio una tantum sul driver perché il browser possa aprire la chiavetta. Su macOS basta collegarla."
+    },
+    {
+      "q": "Quali chiavette RTL-SDR funzionano?",
+      "a": "Le chiavette RTL2832U con sintonizzatore R820T, R820T2 o R828D hanno tutte le funzioni. Quelle con altri sintonizzatori si aprono in modalità di base: vedi lo spettro e puoi registrare, ma non sintonizzare."
+    },
+    {
+      "q": "I dati del segnale lasciano il computer?",
+      "a": "No. I campioni vengono elaborati nella scheda del browser."
+    },
+    {
+      "q": "Funziona su un telefono?",
+      "a": "In Chrome su Android, con un adattatore USB OTG. I browser su iPhone e iPad non hanno WebUSB, ma lì puoi comunque aprire un file IQ."
+    }
+  ]
+}

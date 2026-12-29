@@ -1,0 +1,22 @@
+@use 'type' as *;
+@use 'mixins' as *;
+
+.note {
+  @include type('label-small');
+
+  align-items: flex-start;
+  color: var(--color-fg-muted);
+  display: flex;
+  gap: 6px;
+}
+
+.icon {
+  flex: none;
+  height: 14px;
+  margin-top: 2px;
+  width: 14px;
+}
+
+.hidden {
+  @include visually-hidden;
+}

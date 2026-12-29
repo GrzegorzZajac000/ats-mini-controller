@@ -1,0 +1,19 @@
+{
+  "title": "Share reception",
+  "scheduled": "{station} (per the EiBi schedule)",
+  "cardHeading": "Reception",
+  "screenAlt": "Radio screen",
+  "showStation": "Show the station",
+  "hint": "Made in your browser. Look at the picture before you send it: it shows whatever is on the radio’s screen.",
+  "hintCard": "Made in your browser. Look at the picture before you send it.",
+  "share": "Share…",
+  "copyImage": "Copy image",
+  "download": "Download PNG",
+  "copyLink": "Copy link",
+  "copied": "Image copied.",
+  "downloaded": "Image downloaded.",
+  "linkCopied": "Link copied. It opens the app on this frequency.",
+  "linkFailed": "The link could not be copied: {link}",
+  "failed": "That did not work. Try Download PNG.",
+  "drawFailed": "The picture could not be made. You can still copy the link."
+}

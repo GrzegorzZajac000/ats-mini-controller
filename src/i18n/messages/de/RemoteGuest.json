@@ -1,0 +1,206 @@
+{
+  "meta": {
+    "title": "Fernradio",
+    "ogTitle": "Ein geteiltes ATS-Mini-Radio hören",
+    "description": "Jemand hat sein ATS-Mini-Radio mit dir geteilt. Öffne den Link und gib das Passwort ein, das du bekommen hast."
+  },
+  "bar": {
+    "title": "Fernradio",
+    "shared": "Geteiltes ATS-Mini-Radio",
+    "device": "{label} · Firmware {firmware}",
+    "skip": "Zum Inhalt springen"
+  },
+  "chip": {
+    "notConnected": "Nicht verbunden",
+    "connecting": "Verbinde …",
+    "waiting": "Warte auf den Gastgeber",
+    "reconnecting": "Verbinde erneut …",
+    "connected": "Verbunden",
+    "direct": "Direkt",
+    "relay": "Über Relay",
+    "withDelay": "{path} · {delay} ms"
+  },
+  "join": {
+    "title": "Ein geteiltes Radio hören",
+    "intro": "Jemand hat sein ATS Mini mit dir geteilt. Gib das Passwort ein, das du bekommen hast.",
+    "password": "Passwort",
+    "placeholder": "Passwort vom Gastgeber",
+    "show": "Passwort anzeigen",
+    "connect": "Verbinden",
+    "fine": "Funktioniert in jedem aktuellen Browser, auch auf dem Handy. Der Ton startet nach dem Verbinden.",
+    "privacy": "Beim Verbinden sieht der Gastgeber deine IP-Adresse, wie bei jeder direkten Verbindung, und Cloudflare verarbeitet sie, um die Browser zu verbinden und die Verbindung bei Bedarf über einen Relay-Server zu leiten. <link>Datenschutzerklärung</link>",
+    "empty": "Gib das Passwort vom Gastgeber ein.",
+    "tooShort": "Das Passwort vom Gastgeber hat mindestens 16 Zeichen.",
+    "notShared": "Das kann kein Freigabe-Passwort sein. Prüfe deine Eingabe.",
+    "wrong": "Falsches Passwort. Prüfe es und versuche es erneut.",
+    "wrongWait": "Falsches Passwort. Ein neuer Versuch ist in {seconds} s möglich.",
+    "tryAgainIn": "Erneut in {seconds} s",
+    "canRetry": "Du kannst es jetzt erneut versuchen.",
+    "busyWait": "Das Radio lässt gerade jemand anderen herein – neuer Versuch läuft …"
+  },
+  "steps": {
+    "label": "Verbinden",
+    "server": "Server erreichen",
+    "password": "Passwort prüfen",
+    "radio": "Mit dem Radio verbinden",
+    "done": "erledigt",
+    "busy": "läuft",
+    "todo": "noch nicht begonnen",
+    "retry": "Neuer Versuch ({attempt} von {max})",
+    "cancel": "Abbrechen"
+  },
+  "screen": {
+    "tryAgain": "Erneut versuchen",
+    "joinAgain": "Wieder beitreten",
+    "waitingStep": "Warte auf den Gastgeber",
+    "timeLeft": "Noch {time}",
+    "invalid": {
+      "title": "Ungültiger Link",
+      "text": "Der Link ist unvollständig. Kopiere den ganzen Link, auch den Teil nach „#“."
+    },
+    "waitingHost": {
+      "title": "Der Gastgeber ist kurz weg",
+      "text": "Wir versuchen es weiter, bis der Timer abläuft."
+    },
+    "ended": {
+      "title": "Diese Sitzung ist beendet",
+      "text": "Der Gastgeber teilt nicht mehr, oder der Link ist nicht mehr gültig. Bitte um einen neuen Link."
+    },
+    "full": {
+      "title": "Kein Platz frei",
+      "text": "Dieses Radio hat schon 10 Zuhörer. Versuche es später erneut."
+    },
+    "version": {
+      "title": "Unterschiedliche App-Versionen",
+      "text": "Die Seite des Gastgebers ist älter oder neuer als deine. Bitte ihn, sie neu zu laden, und versuche es dann erneut."
+    },
+    "failed": {
+      "title": "Verbindung fehlgeschlagen",
+      "text": "Dein Netz blockiert die Verbindung vielleicht. Versuche ein anderes, zum Beispiel mobile Daten statt WLAN."
+    },
+    "busy": {
+      "title": "Das Radio ist beschäftigt",
+      "text": "Das Radio lässt gerade andere Zuhörer herein. Versuche es gleich noch einmal."
+    },
+    "server": {
+      "title": "Freigabe-Server nicht erreichbar",
+      "text": "Der Freigabe-Server ist gerade nicht erreichbar. Versuche es gleich noch einmal."
+    },
+    "stopped": {
+      "title": "Der Gastgeber teilt nicht mehr",
+      "text": "Das Radio wird nicht mehr geteilt. Um wieder zuzuhören, bitte um einen neuen Link."
+    },
+    "kicked": {
+      "title": "Der Gastgeber hat dich getrennt",
+      "text": "Du kannst mit demselben Passwort wieder beitreten. Um jemanden auszuschließen, teilt der Gastgeber einen neuen Link mit neuem Passwort."
+    }
+  },
+  "listen": {
+    "heading": "Du hörst {label}",
+    "title": "Hören",
+    "play": "Abspielen",
+    "pause": "Pause",
+    "volume": "Lautstärke",
+    "volumeValue": "{percent} %",
+    "volumeNote": "Lautstärke nur auf diesem Gerät. Das Radio selbst bleibt bei 75 %.",
+    "hardwareVolume": "Nutze die Lautstärketasten dieses Geräts. Das Radio selbst bleibt bei 75 %.",
+    "keepScreenOn": "Bildschirm anlassen",
+    "keepScreenOnHint": "Das Gerät sperrt sich nicht, während du zuhörst.",
+    "tapTitle": "Tippen, um den Ton zu starten",
+    "tapText": "Dein Browser braucht ein Tippen, bevor er Ton abspielt.",
+    "listenOnly": "Der Gastgeber erlaubt nur das Zuhören.",
+    "radioLost": "Das Radio ist vom Computer des Gastgebers getrennt. Ton und Werte können ausfallen, bis es wieder da ist.",
+    "audioLost": "Kein Ton vom Audioeingang des Gastgebers. Der Gastgeber weiß Bescheid.",
+    "reconnecting": "Verbindung verloren – verbinde erneut (Versuch {attempt} von {max}). Der Ton kommt von selbst zurück.",
+    "reconnected": "Wieder verbunden",
+    "disconnect": "Trennen",
+    "privacy": "Ton und Befehle gehen verschlüsselt zwischen diesem Gerät und dem Computer des Gastgebers, über einen Relay-Server nur dann, wenn keine direkte Verbindung möglich ist. Der Dienst zeichnet Ton und Befehle nicht auf und speichert sie nicht. <link>Datenschutzerklärung</link>",
+    "mediaArtist": "Fernradio"
+  },
+  "display": {
+    "label": "Radioanzeige",
+    "band": "Band",
+    "mode": "Modulation",
+    "bandwidth": "Bandbreite",
+    "step": "Schritt",
+    "agc": "AGC",
+    "agcTitle": "Automatische Verstärkungsregelung",
+    "snr": "SNR",
+    "snrTitle": "Signal-Rausch-Abstand",
+    "signal": "Signalstärke",
+    "rssiValue": "{value} dBµV",
+    "snrValue": "{value} dB",
+    "waiting": "Warte auf das Radio …"
+  },
+  "control": {
+    "title": "Steuerung",
+    "you": "Du steuerst",
+    "other": "Gast {number} steuert",
+    "otherUnknown": "Ein anderer Gast steuert",
+    "otherText": "Gast {number} stimmt gerade ab. Du kannst übernehmen, wenn er fertig ist, oder nach 2 Minuten ohne Änderung.",
+    "otherTextUnknown": "Ein anderer Gast stimmt gerade ab. Du kannst übernehmen, wenn er fertig ist, oder nach 2 Minuten ohne Änderung.",
+    "frequency": "Frequenz",
+    "unit": "Einheit",
+    "tune": "Abstimmen",
+    "mode": "Modulation fürs Abstimmen",
+    "fineTune": "Feinabstimmung · ein Schritt ({step})",
+    "fineTuneLabel": "Feinabstimmung",
+    "stepDown": "Einen Schritt nach unten",
+    "stepUp": "Einen Schritt nach oben",
+    "band": "Band",
+    "previousBand": "Vorheriges Band",
+    "nextBand": "Nächstes Band",
+    "modeStepper": "Modulation",
+    "previousMode": "Vorherige Modulation",
+    "nextMode": "Nächste Modulation",
+    "step": "Schritt",
+    "previousStep": "Vorheriger Schritt",
+    "nextStep": "Nächster Schritt",
+    "bandwidth": "Bandbreite",
+    "previousBandwidth": "Vorherige Bandbreite",
+    "nextBandwidth": "Nächste Bandbreite",
+    "agc": "AGC",
+    "agcDown": "AGC herunter",
+    "agcUp": "AGC hinauf",
+    "invalidFrequency": "Gib eine Frequenz ein, zum Beispiel 9580 kHz oder 9,58 MHz.",
+    "hint": "Mit Enter abstimmen."
+  },
+  "memory": {
+    "title": "Speicher",
+    "hint": "Zum Abstimmen einen Speicherplatz antippen",
+    "tuneTo": "Auf Speicherplatz {slot} abstimmen, {name}, {frequency} {mode}, {band}",
+    "tuneToUnnamed": "Auf Speicherplatz {slot} abstimmen, {frequency} {mode}, {band}",
+    "empty": "Das Radio hat keine belegten Speicherplätze gemeldet."
+  },
+  "announce": {
+    "tuned": "Abgestimmt auf {frequency}.",
+    "recalled": "Abgestimmt auf Speicherplatz {slot}, {frequency}.",
+    "changed": "{label}: {value}.",
+    "notice": {
+      "controlOn": "Der Gastgeber erlaubt Gästen jetzt die Steuerung.",
+      "controlOff": "Der Gastgeber hat die Steuerung abgeschaltet.",
+      "radioLost": "Das Radio ist vom Computer des Gastgebers getrennt.",
+      "radioBack": "Das Radio ist wieder da.",
+      "audioLost": "Kein Ton vom Audioeingang des Gastgebers.",
+      "audioBack": "Der Ton ist wieder da."
+    }
+  },
+  "refusal": {
+    "lease": "Gast {number} steuert das Radio gerade.",
+    "leaseUnknown": "Ein anderer Gast steuert das Radio gerade.",
+    "control": "Der Gastgeber hat die Steuerung abgeschaltet.",
+    "rate": "Zu viele Änderungen auf einmal. Warte einen Moment.",
+    "slot": "Diesen Speicherplatz gibt es im Radio nicht mehr.",
+    "radio": "Das Radio ist vom Computer des Gastgebers getrennt.",
+    "command": "Das Radio bietet diese Steuerung nicht an.",
+    "busy": "Das Radio stimmt noch ab. Versuche es gleich noch einmal.",
+    "notReady": "Das Radio hat seinen Zustand noch nicht gemeldet. Versuche es gleich noch einmal.",
+    "outOfRange": "Diese Frequenz liegt außerhalb der Bänder des Radios.",
+    "partial": "Das Radio hat vor dieser Frequenz angehalten.",
+    "unverifiable": "Gesendet, aber das Radio kann die Frequenz nicht bestätigen.",
+    "error": "Das Radio hat die Änderung nicht angenommen.",
+    "timeout": "Keine Antwort vom Gastgeber. Versuche es erneut.",
+    "disconnected": "Nicht mit dem Gastgeber verbunden.",
+    "unknown": "Der Gastgeber hat die Änderung abgelehnt."
+  }
+}

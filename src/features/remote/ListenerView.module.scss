@@ -1,0 +1,116 @@
+@use 'type' as *;
+@use 'mixins' as *;
+@use 'breakpoints' as *;
+
+.srOnly {
+  @include visually-hidden;
+}
+
+.view {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+// Phones and tablets: one column. Desktop: 560 px | the rest,
+// 24 px apart, inside a 1200 px page.
+.columns {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+
+  @include desktop {
+    align-items: flex-start;
+    flex-direction: row;
+    gap: var(--space-6);
+  }
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  min-width: 0;
+
+  @include desktop {
+    &:first-child {
+      flex: 0 0 560px;
+    }
+
+    &:last-child {
+      flex: 1 1 auto;
+    }
+  }
+}
+
+.note {
+  @include type('body-small');
+
+  align-items: flex-start;
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-lg);
+  display: flex;
+  gap: 10px;
+  padding: var(--space-3);
+}
+
+.warning {
+  border-color: var(--color-fg-warning);
+
+  .noteIcon {
+    color: var(--color-fg-warning);
+  }
+}
+
+.info .noteIcon {
+  color: var(--color-fg-info);
+}
+
+.noteIcon {
+  flex: none;
+  height: var(--size-icon);
+  width: var(--size-icon);
+}
+
+.tap {
+  align-items: center;
+  background: var(--color-bg-accent-subtle);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  text-align: center;
+}
+
+.tapTitle {
+  @include type('heading-h4');
+}
+
+.tapText,
+.privacy {
+  @include type('body-small');
+
+  color: var(--color-fg-muted);
+}
+
+.footer {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  text-align: center;
+
+  // Desktop: Disconnect is in the bar, the note in the left column.
+  @include desktop {
+    display: none;
+  }
+}
+
+.desktopOnly {
+  @include below-desktop {
+    display: none;
+  }
+}

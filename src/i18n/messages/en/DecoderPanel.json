@@ -1,0 +1,40 @@
+{
+  "title": "Digital Decoder",
+  "close": "Close",
+  "modeLabel": "Decoder mode",
+  "modes": {
+    "cw": "CW",
+    "rtty": "RTTY",
+    "ft8": "FT8",
+    "sstv": "SSTV"
+  },
+  "experimental": "Experimental — decodes digital modes from the radio's audio, entirely in your browser.",
+  "audioStarting": "Starting audio capture…",
+  "connectAudio": "Connect audio",
+  "waterfallLabel": "Audio spectrum waterfall, 0 to 3200 Hz",
+  "cwPitch": "Tone pitch (Hz)",
+  "rttyBaud": "Baud rate",
+  "rttyShift": "Shift",
+  "rttyCenter": "Center (Hz)",
+  "rttyReverse": "Reverse",
+  "ft8Decoding": "Decoding slot…",
+  "ft8Info": "FT8 decodes the whole audio passband automatically in 15-second slots (UTC-aligned) — no tuning marker needed.",
+  "sstvWaiting": "Waiting for an SSTV transmission (VIS header)…",
+  "sstvReceiving": "Receiving {mode} — line {line}/{total}",
+  "sstvComplete": "Image complete ({mode})",
+  "sstvInfo": "The mode (Martin M1/M2, Scottie S1/S2) is detected automatically from the VIS header.",
+  "sstvImageLabel": "Decoded SSTV image",
+  "savePng": "Save PNG",
+  "decodedLabel": "Decoded text",
+  "waiting": "Waiting for signal…",
+  "copy": "Copy",
+  "copied": "Copied!",
+  "downloadTxt": "Download",
+  "clear": "Clear",
+  "radioHint": {
+    "cw": "Radio hint: use CW stations in LSB/USB mode; adjust the tuning so the tone sits near your chosen pitch. Try 7.000–7.040 or 14.000–14.060 MHz.",
+    "rtty": "Radio hint: USB mode, 45.45 Bd / 170 Hz shift is the amateur standard (tones 2125/2295 Hz). Try 7.040–7.060 or 14.080–14.099 MHz.",
+    "ft8": "Radio hint: USB mode, dial exactly 7.074, 10.136, 14.074, 21.074 or 28.074 MHz, widest SSB bandwidth.",
+    "sstv": "Radio hint: USB mode; SSTV usually runs on 14.230 MHz (also 7.171 or 3.730 MHz)."
+  }
+}

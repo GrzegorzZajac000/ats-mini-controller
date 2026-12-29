@@ -1,0 +1,19 @@
+{
+  "title": "Udostępnij odbiór",
+  "scheduled": "{station} (wg rozkładu EiBi)",
+  "cardHeading": "Odbiór",
+  "screenAlt": "Ekran radia",
+  "showStation": "Pokaż stację",
+  "hint": "Obrazek powstaje w Twojej przeglądarce. Obejrzyj go przed wysłaniem: widać na nim to, co na ekranie radia.",
+  "hintCard": "Obrazek powstaje w Twojej przeglądarce. Obejrzyj go przed wysłaniem.",
+  "share": "Udostępnij…",
+  "copyImage": "Kopiuj obrazek",
+  "download": "Pobierz PNG",
+  "copyLink": "Kopiuj link",
+  "copied": "Obrazek skopiowany.",
+  "downloaded": "Obrazek pobrany.",
+  "linkCopied": "Link skopiowany. Otwiera aplikację na tej częstotliwości.",
+  "linkFailed": "Nie udało się skopiować linku: {link}",
+  "failed": "Nie udało się. Spróbuj „Pobierz PNG”.",
+  "drawFailed": "Nie udało się utworzyć obrazka. Nadal możesz skopiować link."
+}

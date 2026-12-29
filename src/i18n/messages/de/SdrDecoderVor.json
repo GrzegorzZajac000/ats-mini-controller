@@ -1,0 +1,18 @@
+{
+  "hfNote": "Nicht zur Navigation. Der Radial ist magnetisch und von der Station aus gemessen; die Peilung ist rechtweisend, von der Station zu deinem Locator.",
+  "caption": "Nicht zur Navigation. Radial: magnetisch, wie ihn die Station sendet. Peilung: rechtweisend, von der Station zu deinem Locator.",
+  "columns": {
+    "ident": "Kennung",
+    "kind": "Art",
+    "radialDeg": "Radial (magnetisch)",
+    "quality": "Qualität (%)",
+    "name": "Station",
+    "bearingTrueDeg": "Peilung zu dir (rechtweisend)",
+    "km": "Entfernung"
+  },
+  "kinds": {
+    "vor": "VOR",
+    "localizer": "ILS-Localizer"
+  },
+  "needLocator": "Lege deinen Locator fest, um Stationsnamen und Entfernung zu sehen. Ohne ihn erscheint nur die Kennung."
+}

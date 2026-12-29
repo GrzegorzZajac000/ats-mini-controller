@@ -1,0 +1,21 @@
+{
+  "screenAlt": "Ekran ATS Mini",
+  "progressKB": "{value} KB",
+  "connected": "Połączono",
+  "notConnected": "Nie połączono",
+  "gallery": "Galeria ({count})",
+  "autoScreenshot": "Automatyczny zrzut ekranu",
+  "view": {
+    "cockpit": "Kokpit",
+    "pip": "Mini okno"
+  },
+  "binaryTransfer": {
+    "warning": "Przechwytywanie ekranu w tym firmware jest powolne — cały obraz przychodzi jako surowe bajty.",
+    "progress": "{received} z {total} bajtów",
+    "progressUnknownTotal": "Odebrano {received} bajtów",
+    "cancel": "Anuluj",
+    "cancelAriaLabel": "Anuluj przechwytywanie zrzutu ekranu",
+    "cancelled": "Przechwytywanie zrzutu ekranu anulowane",
+    "autoUnavailable": "Automatyczny zrzut ekranu jest niedostępny w tym firmware — nawet pojedyncze przechwycenie jest powolne."
+  }
+}

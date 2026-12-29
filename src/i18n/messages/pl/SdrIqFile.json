@@ -1,0 +1,72 @@
+{
+  "open": "Otwórz plik IQ",
+  "openHint": "WAV, RF64, SigMF albo surowe IQ. Plik zostaje na tym urządzeniu.",
+  "dropHere": "Upuść plik, żeby go otworzyć",
+  "title": "Otwórz nagranie IQ",
+  "summary": "Plik",
+  "name": "Plik",
+  "format": "Format",
+  "rate": "Częstotliwość próbkowania",
+  "length": "Długość",
+  "start": "Nagrano",
+  "unknown": "Brak danych",
+  "startUtc": "{date} {time} UTC",
+  "centre": "Częstotliwość środkowa (MHz)",
+  "centreHint": "Częstotliwość w środku nagrania.",
+  "centreFromName": "Z nazwy pliku.",
+  "centreApprox": "Z nazwy pliku, która podaje strojoną częstotliwość: środek może być inny. Sprawdź go na widmie.",
+  "centreChanges": "Nagranie później zmienia częstotliwość; otwiera się na pierwszej.",
+  "rateField": "Częstotliwość próbkowania (MS/s)",
+  "rateHint": "Plik jej nie podaje. Od {min} do {max} MS/s.",
+  "datatype": "Typ próbek",
+  "datatypeHint": "Surowe pliki tego nie podają; nazwa pliku sugeruje ten.",
+  "play": "Odtwórz",
+  "cancel": "Anuluj",
+  "datatypes": {
+    "cu8": "8 bitów bez znaku (cu8)",
+    "cs8": "8 bitów ze znakiem (cs8)",
+    "cs16": "16 bitów ze znakiem (cs16)",
+    "cf32": "32 bity zmiennoprzecinkowo (cf32)"
+  },
+  "containers": {
+    "wav": "WAV",
+    "rf64": "RF64",
+    "sigmf": "SigMF",
+    "raw": "Surowe IQ"
+  },
+  "errors": {
+    "centreRequired": "Wpisz częstotliwość środkową w MHz.",
+    "centreInvalid": "Wpisz częstotliwość w MHz, np. {example}.",
+    "rateRequired": "Wpisz częstotliwość próbkowania w MS/s.",
+    "rateRange": "Wpisz częstotliwość próbkowania od {min} do {max} MS/s.",
+    "centreRange": "Wpisz częstotliwość środkową powyżej 0 i najwyżej {max} MHz."
+  },
+  "refused": {
+    "notIq": "{name} nie jest nagraniem IQ, które ta aplikacja czyta: WAV, RF64, SigMF albo surowe IQ.",
+    "unsupported": {
+      "channels": "{name} nie jest plikiem WAV z IQ: nagranie IQ ma dwa kanały, I i Q.",
+      "bits": "{name} ma rozmiar próbki, którego ta aplikacja nie czyta: tylko 8 bitów, 16 bitów albo 32 bity zmiennoprzecinkowo.",
+      "float64": "{name} ma próbki 64-bitowe zmiennoprzecinkowe; ta aplikacja czyta tylko 32-bitowe.",
+      "datatype": "{name} zawiera próbki {datatype}; ta aplikacja czyta cu8, ci8, ci16_le i cf32_le.",
+      "format": "{name} to WAV, którego ta aplikacja nie czyta: tylko PCM albo 32 bity zmiennoprzecinkowo.",
+      "other": "{name} ma postać, której ta aplikacja nie czyta."
+    },
+    "needsData": "To same metadane SigMF. Wybierz razem plik .sigmf-meta i jego .sigmf-data.",
+    "empty": "{name} nie zawiera próbek.",
+    "unreadable": "Nie udało się odczytać {name}. Jeśli leży na wymiennym dysku, sprawdź, czy wciąż jest podłączony.",
+    "tooFast": "{name} nagrano z częstotliwością {rate}; ta aplikacja odtwarza najwyżej {limit}.",
+    "tooSlow": "{name} nagrano z częstotliwością {rate}; potrzeba co najmniej {limit}.",
+    "recording": "Najpierw zatrzymaj nagrywanie: otwarcie pliku kończy tę sesję.",
+    "busy": "Odbiornik jest zajęty (pomiar filtra tunera albo łączenie). Otwórz plik, gdy skończy.",
+    "invalid": "Częstotliwość próbkowania albo środkowa nie nadaje się. Sprawdź pola i spróbuj ponownie.",
+    "failed": "Nie udało się odtworzyć {name}. Wybierz go ponownie albo inny plik.",
+    "chooseAgain": "Wybierz ponownie"
+  },
+  "lost": {
+    "title": "Nagrania nie da się już odczytać",
+    "body": "Odczyt został przerwany {time, select, unknown {o nieznanej porze} other {o {time}}}: plik przeniesiono albo zmieniono, albo zniknął jego dysk.",
+    "bodyRecording": "Odczyt został przerwany {time, select, unknown {o nieznanej porze} other {o {time}}}: plik przeniesiono albo zmieniono, albo zniknął jego dysk. Twoje nagranie zapisano do tej chwili.",
+    "openAnother": "Otwórz inny plik",
+    "close": "Zamknij"
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "pause": "Pause updates",
+  "paused": "Updates paused.",
+  "pausedFocus": "Updates pause while you are in the list.",
+  "none": "—",
+  "units": {
+    "mhz": "{value} MHz",
+    "km": "{value} km",
+    "deg": "{value}°",
+    "hz": "{value} Hz"
+  },
+  "columns": {
+    "time": "Time (UTC)",
+    "frequency": "Frequency",
+    "text": "Message",
+    "label": "Name",
+    "call": "Call sign",
+    "count": "Count",
+    "level": "Level",
+    "lat": "Latitude",
+    "lon": "Longitude",
+    "distance": "Distance",
+    "heading": "Heading",
+    "probe": {
+      "tone": "Tone",
+      "count": "Key-downs",
+      "last": "Last (UTC)"
+    },
+    "grid": "Locator"
+  },
+  "list": {
+    "caption": "Decoded messages",
+    "empty": "No messages yet.",
+    "encrypted": "encrypted",
+    "keys": "Up and down arrows move between messages, Page Up and Page Down by a screen, Home and End to the first and last.",
+    "dropped": "{count, plural, one {# older message is no longer shown.} other {# older messages are no longer shown.}}"
+  },
+  "table": {
+    "caption": "Decoded table",
+    "empty": "Nothing decoded yet.",
+    "sortHint": "Select a column heading to sort by it.",
+    "action": "Action",
+    "rowAction": "{action}: {row}"
+  },
+  "image": {
+    "alt": "{mode} image, {width} × {height} pixels, {lines} of {height} lines received, started {time} UTC on {freq} MHz.",
+    "altNoStart": "{mode} image, {width} × {height} pixels, {lines} of {height} lines received.",
+    "progress": "{lines} of {height} lines",
+    "empty": "No image yet.",
+    "save": "Save PNG",
+    "saveFailed": "The image could not be saved."
+  },
+  "map": {
+    "keys": "Arrow keys move the map, + and − zoom, 0 resets the view.",
+    "zoomIn": "Zoom in",
+    "zoomOut": "Zoom out",
+    "reset": "Reset the view",
+    "useMyLocation": "Use my location",
+    "locating": "Finding your location…",
+    "locationFailed": "Could not get your location.",
+    "locationDenied": "Location access was refused.",
+    "locationSet": "Receiver set to {grid}.",
+    "ringLabel": "{km} km",
+    "receiver": "Your receiver",
+    "label": "Map of decoded positions",
+    "tableCaption": "Positions on the map",
+    "summary": "{count, plural, =0 {Nothing on the map yet.} one {# position.} other {# positions.}}",
+    "summaryNearest": "{count, plural, one {# position} other {# positions}}, nearest {km} km.",
+    "setLocator": "Set your locator to see distances and range rings.",
+    "locatorLabel": "Locator",
+    "locatorHint": "4 or 6 characters, for example KO02 or KO02me.",
+    "locatorInvalid": "That is not a locator. Use 4 or 6 characters, for example KO02me.",
+    "locatorSave": "Set locator",
+    "locatorCurrent": "Receiver locator: {grid}",
+    "locatorChange": "Change locator",
+    "locatorClear": "Remove locator",
+    "loading": "Loading the map…",
+    "loadFailed": "The map could not be loaded. The table below lists every position.",
+    "retry": "Try again"
+  },
+  "export": {
+    "label": "Export",
+    "formats": {
+      "csv": "CSV",
+      "kml": "KML (Google Earth)",
+      "gpx": "GPX (tracks)",
+      "adif": "ADIF (logbook)",
+      "json": "JSON (everything)",
+      "png": "PNG image"
+    },
+    "descriptions": {
+      "csv": "The table, or the messages, for a spreadsheet.",
+      "kml": "The tracks, for Google Earth and other map apps.",
+      "gpx": "The tracks with their times, for GPS tools.",
+      "adif": "Heard calls, for a logbook.",
+      "json": "Everything this decoder shows, as data.",
+      "png": "The image as it is now."
+    }
+  },
+  "spot": {
+    "add": "Add to log",
+    "addName": "Add to log: {call}",
+    "inLog": "In the log",
+    "inLogName": "{call}: in the log",
+    "added": "{call} added to the log.",
+    "duplicate": "{call} is already in the log.",
+    "failed": "{call} could not be added to the log."
+  },
+  "pulses": {
+    "caption": "Last pulse train",
+    "summary": "{modulation} · {coding} · short {short}, long {long}, gap {gap} · {count, plural, one {# pulse} other {# pulses}}",
+    "us": "{value} µs",
+    "at": "{time} UTC",
+    "empty": "No pulse train yet.",
+    "modulation": {
+      "ook": "OOK",
+      "fsk": "FSK"
+    },
+    "coding": {
+      "pwm": "PWM",
+      "ppm": "PPM",
+      "manchester": "Manchester",
+      "unknown": "coding unknown"
+    }
+  },
+  "audio": {
+    "title": "Now playing",
+    "service": "Service",
+    "ensemble": "Ensemble",
+    "pty": "Programme type",
+    "bitrate": "Bit rate",
+    "codec": "Codec",
+    "status": "Audio",
+    "text": "Text",
+    "noText": "No text yet.",
+    "listen": "Listen",
+    "listenName": "Listen to {name}",
+    "none": "Choose a service in the table and press Listen.",
+    "readText": "Read the text",
+    "textCopy": "The text when you pressed Read the text:",
+    "slideshow": "{name} slideshow",
+    "statusValues": {
+      "idle": "Not playing",
+      "buffering": "Buffering",
+      "playing": "Playing",
+      "codec": "Codec not supported in this browser",
+      "encrypted": "Encrypted: cannot be played"
+    },
+    "codecLine": "{codec} · {rate}",
+    "codecNames": {
+      "lc": "AAC-LC",
+      "he": "HE-AAC",
+      "hev2": "HE-AAC v2",
+      "mp2": "MPEG Layer II",
+      "data": "Data"
+    },
+    "kbps": "{value} kbit/s",
+    "loading": "Loading…",
+    "loadFailed": "This panel could not be loaded.",
+    "retry": "Try again"
+  }
+}

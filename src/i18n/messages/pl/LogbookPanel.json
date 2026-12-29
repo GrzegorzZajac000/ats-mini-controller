@@ -1,0 +1,115 @@
+{
+  "title": "Dziennik nasłuchu",
+  "close": "Zamknij",
+  "tabs": {
+    "mine": "Mój dziennik",
+    "feed": "Ostatnio słyszane"
+  },
+  "empty": "Brak wpisów. Naciśnij H lub przycisk „Zapisz odbiór”, gdy jesteś nastrojony na stację.",
+  "feedLink": "Otwórz Ostatnio słyszane",
+  "feedLinkAria": "Otwórz Ostatnio słyszane — kanał społeczności, otwiera się w nowej karcie",
+  "count": "{count, plural, =0 {brak wpisów} one {# wpis} few {# wpisy} many {# wpisów} other {# wpisu}}",
+  "export": {
+    "csv": "Eksportuj CSV",
+    "adif": "Eksportuj ADIF"
+  },
+  "clear": {
+    "action": "Wyczyść dziennik",
+    "confirm": "{count, plural, one {Usunąć jedyny wpis} few {Usunąć wszystkie # wpisy} many {Usunąć wszystkie # wpisów} other {Usunąć wszystkie # wpisu}}? Tej operacji nie można cofnąć.",
+    "cancel": "Anuluj"
+  },
+  "row": {
+    "delete": "Usuń wpis {freq} zapisany o {time} UTC",
+    "noStation": "niezidentyfikowana",
+    "signalTitle": "RSSI {rssi} dBμV · SNR {snr} dB",
+    "tune": "Dostrój do {freq} — wpis zapisany o {time} UTC",
+    "tuneTitle": "Dostrój radio do częstotliwości i trybu tego wpisu",
+    "tuneDisabledTitle": "Podłącz radio, aby dostroić",
+    "editNote": "Edytuj notatkę wpisu {freq} zapisanego o {time} UTC",
+    "addNote": "Dodaj notatkę do wpisu {freq} zapisanego o {time} UTC",
+    "editNoteTitle": "Dodaj notatkę",
+    "publish": "Opublikuj wpis {freq} zapisany o {time} UTC w kanale społeczności",
+    "publishTitle": "Opublikuj ten wpis w kanale społeczności",
+    "shared": {
+      "label": "opublikowany",
+      "title": "Opublikowany w kanale społeczności. Nie można go tam edytować ani wycofać; wpisy znikają z kanału automatycznie."
+    },
+    "skip": {
+      "no-location": {
+        "label": "nieudostępniony",
+        "title": "Nieopublikowany: w chwili zapisu nie była ustawiona lokalizacja, więc nie było lokatora, którym można by umiejscowić ten odbiór."
+      },
+      "threshold": {
+        "label": "za słaby",
+        "title": "Nieopublikowany: RSSI i SNR były poniżej progu akceptowanego przez kanał — tego samego, którego używa funkcja Seek w odbiorniku."
+      },
+      "out-of-window": {
+        "label": "za stary",
+        "title": "Nieopublikowany: ten odbiór jest poza oknem akceptowanym przez kanał — starszy niż 30 dni, przez które przechowywane są wpisy, albo datowany w przyszłości."
+      },
+      "location-off": {
+        "label": "brak lokalizacji",
+        "title": "Nieopublikowany: w tej chwili nie jest ustawiona lokalizacja. Ten wpis da się opublikować — ustaw lokalizację ponownie, a przycisk Opublikuj wróci."
+      },
+      "network": {
+        "label": "błąd wysyłki",
+        "title": "Nieopublikowany: nie udało się połączyć z kanałem, był zajęty albo odpowiedział błędem serwera. Wpis został zapisany lokalnie i można go wysłać ponownie."
+      },
+      "rate-limited": {
+        "label": "za szybko",
+        "title": "Nieopublikowany: kanał ogranicza tempo napływu wpisów. Połączenie doszło, kanał na razie odmówił przyjęcia. Wpis został zapisany lokalnie i można go wysłać ponownie za chwilę."
+      },
+      "rejected": {
+        "label": "odrzucony",
+        "title": "Nieopublikowany: kanał odrzucił ten wpis. Ponowna wysyłka zakończy się tak samo."
+      },
+      "decoder": {
+        "label": "nieudostępniony",
+        "title": "Nieopublikowany: ten wpis dodano ze zgłoszenia dekodera, a zgłoszeń dekoderów nigdy nie udostępniamy w kanale społeczności."
+      }
+    },
+    "image": "Utwórz obrazek z wpisu {freq} zapisanego o {time} UTC",
+    "imageTitle": "Utwórz obrazek do udostępnienia"
+  },
+  "sharing": {
+    "title": "Udostępnianie w kanale społeczności",
+    "toggle": "Publikuj nowe wpisy w publicznym kanale",
+    "needsLocation": "Najpierw ustaw lokalizację. Kanał umiejscawia każdy odbiór przybliżonym lokatorem, więc bez niego wpisu nie da się opublikować.",
+    "onWithoutLocation": "Udostępnianie jest włączone, ale nie ustawiono lokalizacji. Nowe wpisy są zapisywane lokalnie i pozostaną nieopublikowane, dopóki jej nie ustawisz.",
+    "locator": "Zapisywane: {grid6} · Inni widzą: {grid4}. Kanał pokazuje i zwraca wyłącznie czteroznakowy kwadrat, obejmujący jeden stopień szerokości geograficznej — około 110 km z północy na południe. Twój sześcioznakowy lokator jest wysyłany i przechowywany, ale nie zawiera go żadna strona ani odpowiedź API.",
+    "coords": "{lat}°, {lon}°",
+    "clearLocation": "Wyczyść lokalizację",
+    "detect": "Wykryj moją lokalizację",
+    "detecting": "Wykrywanie…",
+    "enterManually": "Wpisz współrzędne",
+    "latitude": "Szerokość geograficzna",
+    "longitude": "Długość geograficzna",
+    "setLocation": "Ustaw lokalizację",
+    "detailsSummary": "Co jest publikowane",
+    "fieldsIntro": "Opublikowany wpis zawiera dokładnie te pola i nic poza nimi:",
+    "fields": {
+      "utc": "czas odbioru w UTC",
+      "freqHz": "częstotliwość",
+      "mode": "tryb (AM, LSB, USB lub FM)",
+      "rssi": "siłę sygnału (RSSI)",
+      "snr": "stosunek sygnału do szumu (SNR)",
+      "station": "nazwę stacji, jeśli udało się ją dopasować",
+      "grid6": "Twój sześcioznakowy lokator, z którego kanał publikuje tylko pierwsze cztery znaki"
+    },
+    "stationNote": "Nazwa stacji jest zachowywana tylko wtedy, gdy serwer potwierdzi ją we własnej kopii rozkładu EiBi dla tej częstotliwości. Jeśli nie potwierdzi, wpis jest publikowany bez nazwy — tak dzieje się z każdym wpisem, dopóki ta kopia rozkładu nie zostanie zbudowana po raz pierwszy.",
+    "permanent": "Opublikowanego wpisu nie można edytować ani wycofać: nie ma konta, którym można by to zrobić. Wpisy są usuwane automatycznie po {days} dniach."
+  },
+  "note": {
+    "title": "Notatka do wpisu",
+    "label": "Notatka do {freq} {mode}",
+    "help": "Notatki pozostają w lokalnym dzienniku i jego eksportach CSV/ADIF — nigdy nie są publikowane w kanale społeczności.",
+    "save": "Zapisz notatkę",
+    "cancel": "Anuluj"
+  },
+  "publishResult": {
+    "success": "Opublikowano w kanale społeczności."
+  },
+  "logButton": "Zapisz odbiór",
+  "logged": "Zapisano {freq} {mode}",
+  "duplicate": "Już zapisano w ciągu ostatniej minuty"
+}

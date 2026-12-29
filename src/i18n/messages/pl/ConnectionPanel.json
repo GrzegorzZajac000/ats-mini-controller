@@ -1,0 +1,12 @@
+{
+  "unsupportedBanner": "Ta przeglądarka nie połączy się z radiem. Użyj Chrome, Edge albo Opery, a na komputerze także Firefoxa 151 lub nowszego (tylko USB).",
+  "transport": "Transport",
+  "baudRate": "Baud rate",
+  "connect": "Połącz",
+  "disconnect": "Rozłącz",
+  "connectFailed": "Radio się nie połączyło.",
+  "firmwareLabel": "Firmware: {name}",
+  "notThisFirmware": "To nie ten firmware?",
+  "notThisFirmwareTitle": "Wyczyść wykryty profil firmware, aby aplikacja wykryła go ponownie przy następnym połączeniu",
+  "firmwareLabelUnconfirmed": "Firmware jeszcze nierozpoznany — używam profilu {name}"
+}

@@ -1,0 +1,97 @@
+@use 'type' as *;
+@use 'mixins' as *;
+
+// Support-subtle, radius lg, 16 px
+// padding, 12 px between the text row and the actions.
+.card {
+  background: var(--color-bg-support-subtle);
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-4);
+}
+
+// Hidden before paint for a visitor who hid it (pre-paint script), so the
+// prerendered card never flashes before hydration removes it.
+:global(:root[data-sponsor-card='dismissed']) .card {
+  display: none;
+}
+
+// Box kept, content not shown, while the access probe is out.
+.reserving {
+  visibility: hidden;
+}
+
+.row {
+  align-items: flex-start;
+  display: flex;
+  gap: var(--space-3);
+}
+
+.iconTile {
+  align-items: center;
+  background: var(--color-bg-support);
+  border-radius: var(--radius-md);
+  color: var(--color-fg-on-support);
+  display: inline-flex;
+  flex: none;
+  height: var(--size-control);
+  justify-content: center;
+  width: var(--size-control);
+}
+
+.icon {
+  height: var(--size-icon);
+  width: var(--size-icon);
+}
+
+.text {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.title {
+  @include type('label-strong');
+}
+
+.body {
+  @include type('body-small');
+
+  color: var(--color-fg-muted);
+}
+
+.hide {
+  flex: none;
+  margin: calc(var(--space-1) * -1) calc(var(--space-1) * -1) 0 0;
+}
+
+.actions {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-4);
+}
+
+// Text link, 20 px line + padding: a 24 px target (SC 2.5.8).
+.link {
+  @include type('label-default');
+
+  color: var(--color-fg-support);
+  padding: 2px 0;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+
+  &:hover {
+    text-decoration-thickness: 2px;
+  }
+
+  &:focus-visible {
+    @include focus-ring;
+
+    border-radius: var(--radius-sm);
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "title": "Dekoder cyfrowy",
+  "close": "Zamknij",
+  "modeLabel": "Tryb dekodera",
+  "modes": {
+    "cw": "CW",
+    "rtty": "RTTY",
+    "ft8": "FT8",
+    "sstv": "SSTV"
+  },
+  "experimental": "Funkcja eksperymentalna — dekoduje emisje cyfrowe z dźwięku radia, w całości w przeglądarce.",
+  "audioStarting": "Uruchamianie przechwytywania dźwięku…",
+  "connectAudio": "Podłącz audio",
+  "waterfallLabel": "Wodospad widma audio, od 0 do 3200 Hz",
+  "cwPitch": "Ton (Hz)",
+  "rttyBaud": "Szybkość (Bd)",
+  "rttyShift": "Shift",
+  "rttyCenter": "Środek (Hz)",
+  "rttyReverse": "Odwrócony",
+  "ft8Decoding": "Dekodowanie slotu…",
+  "ft8Info": "FT8 dekoduje automatycznie całe pasmo audio w 15-sekundowych slotach (zgodnych z UTC) — znacznik strojenia nie jest potrzebny.",
+  "sstvWaiting": "Oczekiwanie na transmisję SSTV (nagłówek VIS)…",
+  "sstvReceiving": "Odbiór {mode} — linia {line}/{total}",
+  "sstvComplete": "Obraz ukończony ({mode})",
+  "sstvInfo": "Tryb (Martin M1/M2, Scottie S1/S2) jest wykrywany automatycznie z nagłówka VIS.",
+  "sstvImageLabel": "Zdekodowany obraz SSTV",
+  "savePng": "Zapisz PNG",
+  "decodedLabel": "Zdekodowany tekst",
+  "waiting": "Oczekiwanie na sygnał…",
+  "copy": "Kopiuj",
+  "copied": "Skopiowano!",
+  "downloadTxt": "Pobierz",
+  "clear": "Wyczyść",
+  "radioHint": {
+    "cw": "Wskazówka: stacje CW odbieraj w trybie LSB/USB; dostrój radio tak, aby ton znalazł się blisko wybranej wysokości. Spróbuj 7,000–7,040 lub 14,000–14,060 MHz.",
+    "rtty": "Wskazówka: tryb USB, 45,45 Bd / shift 170 Hz to standard amatorski (tony 2125/2295 Hz). Spróbuj 7,040–7,060 lub 14,080–14,099 MHz.",
+    "ft8": "Wskazówka: tryb USB, dokładnie 7,074, 10,136, 14,074, 21,074 lub 28,074 MHz, najszersze pasmo SSB.",
+    "sstv": "Wskazówka: tryb USB; SSTV zwykle nadaje na 14,230 MHz (także 7,171 lub 3,730 MHz)."
+  }
+}

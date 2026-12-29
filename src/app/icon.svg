@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="12" fill="#121212"/>
+  <!-- broadcast mast: center dot + signal arcs -->
+  <circle cx="32" cy="34" r="5" fill="#3cbe6c"/>
+  <g fill="none" stroke="#3cbe6c" stroke-width="4" stroke-linecap="round">
+    <path d="M21 45a15.5 15.5 0 0 1 0-22"/>
+    <path d="M43 23a15.5 15.5 0 0 1 0 22"/>
+    <path d="M13 51a26 26 0 0 1 0-34" stroke="#b5ffb5" stroke-width="3.5"/>
+    <path d="M51 17a26 26 0 0 1 0 34" stroke="#b5ffb5" stroke-width="3.5"/>
+  </g>
+</svg>

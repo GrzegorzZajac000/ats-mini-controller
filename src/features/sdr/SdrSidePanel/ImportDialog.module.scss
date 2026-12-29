@@ -1,0 +1,198 @@
+@use 'type' as *;
+@use 'mixins' as *;
+
+// The Import and export dialog.
+
+.spacer {
+  flex: 1 1 auto;
+}
+
+// Why Import cannot run yet, at the start of the footer, next to it.
+.reason {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+  flex: 1 1 auto;
+  margin: 0;
+  min-width: 0;
+}
+
+// An unavailable button keeps its name, its focus ring and its place.
+.unavailable {
+  cursor: default;
+  opacity: 0.6;
+}
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding-top: var(--space-4);
+
+  &[hidden] {
+    display: none;
+  }
+
+  &:focus-visible {
+    @include focus-ring;
+  }
+}
+
+// The drop zone is one button: a press opens the picker, a drop reads the file.
+.drop {
+  @include type('label-strong');
+  @include state-transition;
+
+  align-items: center;
+  background: var(--color-bg-sunken);
+  border: 1px dashed var(--color-border-strong);
+  border-radius: var(--radius-lg);
+  color: var(--color-fg-default);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  justify-content: center;
+  min-height: 112px;
+  padding: var(--space-4);
+  text-align: center;
+  width: 100%;
+
+  &:focus-visible {
+    @include focus-ring;
+  }
+}
+
+@media (hover: hover) {
+  .drop:hover {
+    border-color: var(--color-fg-accent);
+  }
+}
+
+// A file held over the zone: the border and the fill say it, not colour alone
+// (the border turns solid).
+.dragging {
+  background: var(--color-bg-accent-subtle);
+  border-color: var(--color-fg-accent);
+  border-style: solid;
+}
+
+.dropIcon {
+  color: var(--color-fg-muted);
+  height: 24px;
+  pointer-events: none;
+  width: 24px;
+}
+
+.formats {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+  margin: 0;
+}
+
+// The file card: a live region that is always there, with no box until a
+// file has been read.
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.cardOn {
+  background: var(--color-bg-subtle);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-md);
+  padding: var(--space-3);
+}
+
+.fileLine {
+  @include type('label-strong');
+
+  align-items: center;
+  color: var(--color-fg-default);
+  display: flex;
+  gap: var(--space-2);
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.fileIcon {
+  color: var(--color-fg-muted);
+  flex: none;
+  height: 16px;
+  width: 16px;
+}
+
+.cardLine {
+  @include type('label-default');
+
+  color: var(--color-fg-muted);
+  margin: 0;
+}
+
+.error {
+  @include type('label-default');
+
+  color: var(--color-fg-danger);
+  margin: 0;
+}
+
+.policy {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.label {
+  @include type('label-strong');
+
+  color: var(--color-fg-default);
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.option {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.radio {
+  @include type('body-default');
+
+  align-items: center;
+  color: var(--color-fg-default);
+  cursor: pointer;
+  display: inline-flex;
+  gap: var(--space-2);
+  min-height: var(--size-control-sm);
+}
+
+.hint {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+  margin: 0;
+  padding-inline-start: var(--space-6);
+}
+
+.panel > .hint {
+  padding-inline-start: 0;
+}
+
+// The export button keeps its own width (the panel is a column).
+.exportButton {
+  align-self: flex-start;
+}
+
+.privacy {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+  margin: 0;
+}

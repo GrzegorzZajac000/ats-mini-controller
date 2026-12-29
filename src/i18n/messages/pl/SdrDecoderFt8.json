@@ -1,0 +1,9 @@
+{
+  "columns": {
+    "time": "Okno (UTC)",
+    "score": "Wynik",
+    "dt": "Δt (s)",
+    "audioHz": "Audio",
+    "message": "Wiadomość"
+  }
+}

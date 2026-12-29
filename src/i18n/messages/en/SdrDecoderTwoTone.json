@@ -1,0 +1,6 @@
+{
+  "hfNote": "Measures two tones in a row on NFM or AM audio. It reports the tones it hears: there is no table of systems.",
+  "rows": {
+    "page": "{toneA} Hz ({durA} ms), then {toneB} Hz ({durB} ms)"
+  }
+}

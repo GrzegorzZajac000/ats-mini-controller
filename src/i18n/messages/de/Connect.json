@@ -1,0 +1,62 @@
+{
+  "title": "ATS Mini verbinden",
+  "lead": "Wähle, wie das Radio verbunden ist. Die Verbindung zum Radio läuft in deinem Browser und geht nie über einen Server.",
+  "transport": "Verbindung",
+  "usbTitle": "USB (seriell)",
+  "usbBadge": "Empfohlen",
+  "usbDescription": "Schnelle Screenshots und Theme-Bearbeitung. Braucht ein datenfähiges USB-C-Kabel, ab Firmware 2.34 auch am Radio Settings → USB Port → Ad hoc.",
+  "bleTitle": "Bluetooth LE",
+  "bleBadge": "Firmware 2.34+",
+  "bleDescription": "Kein Kabel, daher bleibt der Audioausgang des Radios frei von USB-Störungen. Braucht am Radio Settings → Bluetooth → Ad hoc.",
+  "unsupportedUsb": "In diesem Browser nicht verfügbar",
+  "unsupportedBle": "In diesem Browser nicht verfügbar",
+  "baudRate": "Baudrate",
+  "connect": "Verbinden",
+  "connecting": "Verbinde …",
+  "tryDemo": "Ohne Radio ausprobieren",
+  "demoFailed": "Die Demo konnte nicht geladen werden. Prüfe deine Internetverbindung und versuche es erneut.",
+  "cableLink": "Welches Kabel brauche ich?",
+  "guideLink": "Anleitung für den Einstieg",
+  "browserNote": "Funktioniert in Chrome, Edge und Opera sowie in Firefox ab Version 151 (Mai 2026) auf dem Computer, dort nur über USB. Safari unterstützt weder USB noch Bluetooth.",
+  "menuLabel": "Verbindung",
+  "connectedVia": "Verbunden über {transport}",
+  "offline": "Offline",
+  "baudValue": "{rate} Bd",
+  "intro": {
+    "title": "Was ist ATS Mini Controller?",
+    "body": "Eine kostenlose Web-App, die den ATS Mini – einen Empfänger im Taschenformat für UKW, Lang-, Mittel- und Kurzwelle mit SSB – direkt aus dem Browser fernsteuert. Keine Installation, kein Konto, und die Kommunikation mit dem Radio verlässt nie deinen Rechner.",
+    "featuresHeading": "Was du damit tun kannst",
+    "features": {
+      "tune": {
+        "title": "Aus der Ferne abstimmen",
+        "text": "Frequenz eingeben – Band, Modus und Schritt folgen."
+      },
+      "screen": {
+        "title": "Das Display des Radios sehen",
+        "text": "Aufnahmen des Displays, auf Abruf oder nach jeder Änderung."
+      },
+      "memory": {
+        "title": "99 Speicherplätze",
+        "text": "Lesen, bearbeiten und übertragen, nach jeder Übertragung geprüft."
+      },
+      "stations": {
+        "title": "Was gerade sendet",
+        "text": "EiBi-Sendepläne sowie POTA-, DX-Cluster- und PSK-Spots."
+      },
+      "scan": {
+        "title": "Scannen und dekodieren",
+        "text": "Ein Spektrumscanner sowie Decoder für CW, RTTY, FT8 und SSTV."
+      },
+      "logbook": {
+        "title": "Logbuch",
+        "text": "Festhalten, was du hörst, und als CSV oder ADIF exportieren."
+      }
+    },
+    "moreHeading": "Mehr erfahren"
+  },
+  "preview": {
+    "heading": "So sieht es aus",
+    "desktopAlt": "Der Controller im Desktop-Browser: Radiobildschirm, Abstimmung, Bedienung und Speicherliste nebeneinander.",
+    "phoneAlt": "Der Controller auf dem Handy: der Radiobildschirm, unten Abstimmen, Speicher, Sender und Mehr."
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "screenAlt": "Schermo dell’ATS Mini",
+  "progressKB": "{value} KB",
+  "connected": "Connesso",
+  "notConnected": "Non connesso",
+  "gallery": "Galleria ({count})",
+  "autoScreenshot": "Screenshot automatico",
+  "view": {
+    "cockpit": "Cockpit",
+    "pip": "Mini finestra"
+  },
+  "binaryTransfer": {
+    "warning": "Su questo firmware l’acquisizione dello schermo è lenta: l’immagine arriva come byte grezzi.",
+    "progress": "{received} di {total} byte",
+    "progressUnknownTotal": "{received} byte ricevuti",
+    "cancel": "Annulla",
+    "cancelAriaLabel": "Annulla l’acquisizione dello screenshot",
+    "cancelled": "Acquisizione screenshot annullata",
+    "autoUnavailable": "Lo screenshot automatico non è disponibile su questo firmware: già una singola acquisizione è lenta."
+  }
+}

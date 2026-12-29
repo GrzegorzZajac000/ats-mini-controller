@@ -1,0 +1,14 @@
+{
+  "deviceAsleep": "Impossibile catturare uno screenshot mentre il dispositivo è in sospensione — riattivalo prima (Sospensione off / P).",
+  "remoteLoggingRestored": "Riattivazione del flusso di stato dopo lo screenshot",
+  "autoEnabledByDefault": "Cattura automatica attivata: firmware 2.41 o successivo via USB",
+  "aborted": "Screenshot interrotto: nessun dato dal dispositivo (è in sospensione?).",
+  "notConnected": "Non connesso al dispositivo",
+  "captureStarted": "Cattura dello schermo avviata.",
+  "captureComplete": "Cattura dello schermo completata.",
+  "captureFailed": "La cattura dello schermo non ha prodotto alcuna immagine.",
+  "commandNotSent": "Il comando di screenshot non è stato inviato — il dispositivo è occupato o la scrittura è stata rifiutata.",
+  "saved": "Screenshot salvato",
+  "failedTooShort": "Screenshot non riuscito: dati insufficienti per un BMP valido",
+  "processingError": "Errore nell’elaborazione dei dati dello screenshot: {error}"
+}

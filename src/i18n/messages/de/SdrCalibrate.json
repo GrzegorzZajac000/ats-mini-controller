@@ -1,0 +1,20 @@
+{
+  "title": "Frequenzkorrektur kalibrieren",
+  "step1": "1. Wähle ein Signal, dessen Frequenz du sicher kennst",
+  "reference": "Referenz",
+  "unit": "MHz",
+  "hint": "Ein starker, stabiler Träger eignet sich am besten: ein Pager, eine DAB-Blockkante oder ein Rundfunk-Pilotton. Lass den Empfänger zuerst 5 Minuten warmlaufen.",
+  "step2": "2. Gemessen",
+  "expected": "erwartet",
+  "peakTag": "Spitze",
+  "peak": "SPITZE",
+  "offset": "ABWEICHUNG",
+  "correction": "KORREKTUR",
+  "measure": "Messen",
+  "measureAgain": "Erneut messen",
+  "cancel": "Abbrechen",
+  "apply": "{value} ppm übernehmen",
+  "applyNone": "Korrektur übernehmen",
+  "noFrame": "Warten auf das erste Spektrumbild…",
+  "outside": "Die Referenz liegt außerhalb des Erfassungsbereichs – stimme zuerst in ihre Nähe ab."
+}

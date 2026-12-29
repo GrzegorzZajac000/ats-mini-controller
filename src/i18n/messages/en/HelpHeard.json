@@ -1,0 +1,15 @@
+{
+  "title": "Share in recently heard",
+  "public": "Everyone will see the time, frequency, mode, signal strength, station name (if the EiBi schedule confirms it) and your approximate area.",
+  "permanent": "You cannot edit or withdraw a shared reception. It disappears by itself after {days} days.",
+  "location": "Your location",
+  "why": "The feed shows roughly where each station was heard, so it needs your location.",
+  "locator": "Sent and stored: {grid6}. Others see only {grid4}, an area of about 150 × 110 km.",
+  "detect": "Detect my location",
+  "latitude": "Latitude",
+  "longitude": "Longitude",
+  "needsLocation": "Detect your location or enter both coordinates.",
+  "change": "Change location",
+  "cancel": "Cancel",
+  "share": "Share"
+}

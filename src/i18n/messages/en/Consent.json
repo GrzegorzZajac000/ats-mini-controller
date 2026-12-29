@@ -1,0 +1,96 @@
+{
+  "settingsLink": "Cookie settings",
+  "banner": {
+    "title": "Cookies and your privacy",
+    "body": "Necessary cookies and browser storage keep the app working: your language, theme and logbook. With your consent we would also use analytics cookies to improve the app. The app works the same whatever you choose. You can change your choice any time in Cookie settings in the footer.",
+    "settings": "Cookie settings",
+    "privacy": "Privacy policy",
+    "rejectAll": "Reject all",
+    "acceptAll": "Accept all"
+  },
+  "update": {
+    "title": "A new provider needs your consent",
+    "body": "Since your choice on {date} a new provider has joined Analytics, which you have on. It stays off unless you allow it too. Your other choices stay as they are.",
+    "cookie": "Cookie {name}: {purpose}, kept for {retention}",
+    "dontAllow": "Don’t allow",
+    "allow": "Allow"
+  },
+  "dialog": {
+    "title": "Cookie settings",
+    "intro": "Choose which cookies ATS Mini Controller may use. Necessary ones are always on, because the app cannot work without them. Analytics stays off until you switch it on.",
+    "controller": "Controller: WebUncle Grzegorz Zając, Katowice, Poland · contact@atsminiradio.com. Your rights and everything we store: <link>Privacy policy</link>",
+    "necessary": {
+      "title": "Necessary",
+      "subtitle": "Run the app and keep it safe",
+      "alwaysOn": "Always on",
+      "description": "Your language, theme and panel layout, your logbook and favourite stations, files for offline use, and Cloudflare’s protection against abuse. They don’t track you, so they need no consent.",
+      "table": "Necessary storage",
+      "items": {
+        "locale": {
+          "name": "NEXT_LOCALE",
+          "kind": "Cookie",
+          "purpose": "Remembers the language of the site",
+          "kept": "Until the browser is closed"
+        },
+        "settings": {
+          "name": "ats-mini-…, ats-spectrum-labels, ats-mini-cookie-consent, ats-mini-consent-queue, ats-mini-device-family, ats-mini-sdr-paired, ats-mini-sdr-settings",
+          "kind": "Local storage",
+          "purpose": "Your settings: connection type, view, light or dark appearance, recent frequencies, keyboard shortcuts, dismissed hints, the radio panel, favourite station alerts, logbook sharing, the detected firmware and your saved location. Also your cookie choice and choices waiting to be recorded, and for RTL-SDR the receiver family you picked, the receivers you used before (USB identifiers, serial number, tuner type) with their settings, tuning memories, bookmarks, recording and scanner settings and satellite data. This data is not sent to the Controller, except in the cases described in the privacy policy",
+          "kept": "Until you delete them; changes waiting to be recorded disappear once recorded"
+        },
+        "database": {
+          "name": "ats-mini, ats-mini-logbook, ats-mini-favorites",
+          "kind": "IndexedDB",
+          "purpose": "A copy of the EiBi station schedule for offline use, your logbook with your notes, and your favourite stations",
+          "kept": "Until you delete them; the schedule until it is refreshed"
+        },
+        "cache": {
+          "name": "ats-mini-precache-…, ats-mini-runtime-…",
+          "kind": "Service worker cache",
+          "purpose": "Copies of files and visited pages for faster loading and offline use",
+          "kept": "Until the site is updated or you delete them"
+        },
+        "cloudflare": {
+          "name": "cf_clearance, __cfruid",
+          "kind": "Cookie · Cloudflare",
+          "purpose": "Security: a browser check, and limiting the rate of requests. Not used for tracking",
+          "kept": "Set by Cloudflare, only when it needs them"
+        }
+      }
+    },
+    "analytics": {
+      "title": "Analytics",
+      "subtitle": "Help us improve the app",
+      "description": "Count visits, show which features get used and where errors happen, so we know what to fix first. Google processes this data for us, and error details go to Cloudflare logs for 3 days. We build no advertising profile.",
+      "table": "Analytics cookies"
+    },
+    "on": "On",
+    "off": "Off",
+    "showDetails": "Show details",
+    "hideDetails": "Hide details",
+    "showDetailsFor": "Show details: {name}",
+    "hideDetailsFor": "Hide details: {name}",
+    "columnName": "Name",
+    "columnPurpose": "Purpose",
+    "columnKept": "Kept for",
+    "cookieKind": "Cookie · {company}",
+    "retention": "We remember your choice in this browser: a consent until you change it or clear your browser data, a refusal for 6 months, then we ask again. When you allow something, we also keep a record of that choice, without your IP address, as proof of consent. Withdrawing consent does not affect what was processed before.",
+    "savedOnAnalyticsOn": "Saved on {date} · Analytics on",
+    "savedOnAnalyticsOff": "Saved on {date} · Analytics off",
+    "consentId": "Consent ID",
+    "copyId": "Copy consent ID",
+    "copied": "Consent ID copied",
+    "idHint": "Quote it if you ask us about your data.",
+    "rejectAll": "Reject all",
+    "acceptAll": "Accept all",
+    "save": "Save my choices"
+  },
+  "toast": {
+    "saved": "Your choices are saved. Change them any time in Cookie settings in the footer."
+  },
+  "gaVisitorPurpose": "Tells repeat visitors apart",
+  "gaVisitorRetention": "13 months",
+  "gaSessionPurpose": "Keeps the state of a visit",
+  "gaSessionRetention": "13 months",
+  "transferUS": "Transfers outside the EEA: to the United States (Google LLC)."
+}

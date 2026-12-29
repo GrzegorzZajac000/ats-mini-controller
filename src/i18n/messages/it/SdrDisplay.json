@@ -1,0 +1,105 @@
+{
+  "group": {
+    "spectrum": "Spettro",
+    "level": "Livello",
+    "waterfall": "Cascata",
+    "overlays": "Sovrapposizioni"
+  },
+  "fft": {
+    "label": "Dimensione FFT",
+    "hint": "{hz} Hz per bin a {rate}.",
+    "tip": "Quanto finemente viene diviso lo spettro. Più punti separano i segnali vicini, ma reagiscono più lentamente ai segnali brevi e costano più CPU."
+  },
+  "window": {
+    "label": "Finestra",
+    "rectangular": "Rettangolare",
+    "hann": "Hann",
+    "hamming": "Hamming",
+    "blackman": "Blackman",
+    "blackman-harris": "Blackman-Harris",
+    "flattop": "Flat-top",
+    "tip": "La forma applicata prima di ogni FFT. Hann va bene quasi sempre, Blackman-Harris mostra i segnali deboli accanto a quelli forti, Flat-top misura i livelli con più precisione."
+  },
+  "avg": {
+    "label": "Media",
+    "value": "{v} di 1",
+    "tip": "Quanto conta ogni nuovo fotogramma nello spettro. Valori più bassi danno uno spettro più calmo, ma più lento a mostrare i cambiamenti; 1 mostra ogni fotogramma così com’è."
+  },
+  "fps": {
+    "label": "Frequenza fotogrammi",
+    "value": "{n} fps",
+    "tip": "Quante volte al secondo si ridisegna lo spettro. Meno risparmia CPU e batteria."
+  },
+  "lowCpu": {
+    "label": "Modalità basso consumo",
+    "note": "Dimezza il lavoro di FFT e waterfall sui computer lenti."
+  },
+  "peak": {
+    "label": "Mantieni picchi",
+    "tip": "Disegna una linea al livello più alto raggiunto di recente da ogni frequenza; poi scende lentamente."
+  },
+  "min": {
+    "label": "Mantieni minimi",
+    "tip": "Disegna una linea al livello più basso raggiunto di recente da ogni frequenza, che mostra il rumore di fondo; poi risale lentamente."
+  },
+  "db": {
+    "label": "Intervallo dB",
+    "auto": "Auto",
+    "once": "Una volta",
+    "manual": "Manuale",
+    "top": "alto",
+    "bottom": "basso",
+    "tip": "Auto segue il segnale; Una volta misura ora e lo mantiene; Manuale usa il massimo e il minimo che scrivi."
+  },
+  "dbm": {
+    "label": "Offset dBm",
+    "unit": "dB",
+    "hint": "Calibra rispetto a un livello noto per leggere dBm invece di dBFS."
+  },
+  "map": {
+    "label": "Mappa colori",
+    "ionosphere": "Ionosphere",
+    "ember": "Ember",
+    "sonar": "Sonar",
+    "contrast": "Contrast",
+    "ats": "ATS Mini Controller",
+    "grey": "Grey",
+    "defaultHint": "Predefinita: Ionosphere"
+  },
+  "waterfall": {
+    "label": "Velocità waterfall",
+    "value": "{n} righe/s",
+    "tip": "Quante righe aggiunge il waterfall ogni secondo. Più veloce mostra i segnali brevi, più lento mantiene più cronologia sullo schermo."
+  },
+  "time": {
+    "label": "Marche temporali",
+    "tip": "Mostra l’ora UTC lungo il bordo del waterfall."
+  },
+  "height": {
+    "label": "Altezza spettro",
+    "value": "{n} %",
+    "tip": "Quanto spazio occupa lo spettro; il resto va al waterfall."
+  },
+  "band": {
+    "label": "Piano di banda",
+    "tip": "Mostra i segmenti del piano di banda amatoriale IARU lungo lo spettro (per ora 2 m e 70 cm)."
+  },
+  "region": {
+    "label": "Regione",
+    "region1": "Regione IARU 1",
+    "region2": "Regione IARU 2",
+    "region3": "Regione IARU 3",
+    "tip": "Quale piano di banda IARU mostrare: la Regione 1 è Europa, Africa e Medio Oriente, la Regione 2 le Americhe, la Regione 3 Asia e Pacifico."
+  },
+  "bookmarks": {
+    "label": "Segnalibri sullo spettro",
+    "tip": "Mostra i nomi dei tuoi segnalibri alle loro frequenze sullo spettro."
+  },
+  "grid": {
+    "label": "Griglia"
+  },
+  "markers": {
+    "add": "Aggiungi marcatore",
+    "power": "Potenza di canale"
+  }
+}

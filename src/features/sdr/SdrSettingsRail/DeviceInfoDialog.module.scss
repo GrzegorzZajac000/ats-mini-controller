@@ -1,0 +1,124 @@
+@use 'type' as *;
+
+// The design draws this dialog 760 px wide, between the md (640) and lg (880)
+// system sizes; the doubled class outranks the size rule.
+.dialog.dialog {
+  max-width: calc(100vw - var(--space-8));
+  width: 760px;
+}
+
+.spacer {
+  flex: 1 1 auto;
+}
+
+.details {
+  display: grid;
+  gap: var(--space-3);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 0;
+}
+
+.sectionTitle {
+  @include type('label-strong');
+
+  color: var(--color-fg-default);
+  margin: 0;
+}
+
+.caps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.cap {
+  @include type('label-small');
+
+  align-items: center;
+  background: var(--color-bg-subtle);
+  border-radius: var(--radius-full);
+  color: var(--color-fg-default);
+  display: inline-flex;
+  min-height: 28px;
+  padding: 0 var(--space-3);
+}
+
+.divider {
+  border: 0;
+  border-top: 1px solid var(--color-border-default);
+  margin: 0;
+}
+
+.testHead {
+  align-items: baseline;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-3);
+}
+
+.testHead .sectionTitle {
+  flex: 1 1 auto;
+}
+
+.ran {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+  margin: 0;
+  white-space: nowrap;
+}
+
+.tableWrap {
+  overflow-x: auto;
+}
+
+.table {
+  border-collapse: collapse;
+  min-width: 560px;
+  width: 100%;
+}
+
+.table th,
+.table td {
+  padding: var(--space-2);
+  text-align: left;
+  vertical-align: middle;
+}
+
+.table thead th {
+  @include type('overline');
+
+  color: var(--color-fg-subtle);
+  // The design's headers are sentence-case at overline metrics, not uppercase.
+  text-transform: none;
+}
+
+.table tbody th,
+.table tbody td {
+  height: 36px;
+}
+
+.rate {
+  @include type('mono-small');
+
+  color: var(--color-fg-muted);
+  white-space: nowrap;
+}
+
+.mono {
+  @include type('mono-small');
+
+  color: var(--color-fg-default);
+  white-space: nowrap;
+}
+
+// Why Save EEPROM dump and Run the test again do nothing: the stick is gone.
+.reason {
+  @include type('label-small');
+
+  color: var(--color-fg-default);
+  margin: 0;
+}

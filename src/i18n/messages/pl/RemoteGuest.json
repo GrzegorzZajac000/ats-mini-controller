@@ -1,0 +1,206 @@
+{
+  "meta": {
+    "title": "Zdalne radio",
+    "ogTitle": "Posłuchaj udostępnionego radia ATS Mini",
+    "description": "Ktoś udostępnił Ci swoje radio ATS Mini. Otwórz link i wpisz hasło od tej osoby, żeby słuchać."
+  },
+  "bar": {
+    "title": "Zdalne radio",
+    "shared": "Udostępnione radio ATS Mini",
+    "device": "{label} · firmware {firmware}",
+    "skip": "Przejdź do treści"
+  },
+  "chip": {
+    "notConnected": "Nie połączono",
+    "connecting": "Łączenie…",
+    "waiting": "Czekam na gospodarza",
+    "reconnecting": "Ponowne łączenie…",
+    "connected": "Połączono",
+    "direct": "Bezpośrednio",
+    "relay": "Przez przekaźnik",
+    "withDelay": "{path} · {delay} ms"
+  },
+  "join": {
+    "title": "Posłuchaj udostępnionego radia",
+    "intro": "Ktoś udostępnił Ci swoje ATS Mini. Wpisz hasło przekazane razem z linkiem.",
+    "password": "Hasło",
+    "placeholder": "Hasło od gospodarza",
+    "show": "Pokaż hasło",
+    "connect": "Połącz",
+    "fine": "Działa w każdej nowoczesnej przeglądarce, także na telefonie. Dźwięk startuje po połączeniu.",
+    "privacy": "Po połączeniu gospodarz widzi Twój adres IP, jak przy każdym bezpośrednim połączeniu, a Cloudflare przetwarza go przy łączeniu przeglądarek i, w razie potrzeby, w serwerze pośredniczącym. <link>Polityka prywatności</link>",
+    "empty": "Wpisz hasło od gospodarza.",
+    "tooShort": "Hasło od gospodarza ma co najmniej 16 znaków.",
+    "notShared": "To nie może być hasło udostępnienia. Sprawdź wpisany tekst.",
+    "wrong": "Złe hasło. Sprawdź je i spróbuj ponownie.",
+    "wrongWait": "Złe hasło. Kolejna próba możliwa za {seconds} s.",
+    "tryAgainIn": "Spróbuj za {seconds} s",
+    "canRetry": "Możesz spróbować ponownie.",
+    "busyWait": "Radio właśnie wpuszcza kogoś innego — próbuję ponownie…"
+  },
+  "steps": {
+    "label": "Łączenie",
+    "server": "Łączenie z serwerem",
+    "password": "Sprawdzanie hasła",
+    "radio": "Łączenie z radiem",
+    "done": "gotowe",
+    "busy": "w toku",
+    "todo": "jeszcze nie rozpoczęte",
+    "retry": "Kolejna próba ({attempt} z {max})",
+    "cancel": "Anuluj"
+  },
+  "screen": {
+    "tryAgain": "Spróbuj ponownie",
+    "joinAgain": "Dołącz ponownie",
+    "waitingStep": "Czekam na gospodarza",
+    "timeLeft": "Zostało {time}",
+    "invalid": {
+      "title": "Nieprawidłowy link",
+      "text": "Link jest niepełny. Skopiuj cały link, łącznie z częścią po znaku „#”."
+    },
+    "waitingHost": {
+      "title": "Gospodarz na chwilę zniknął",
+      "text": "Próbujemy, dopóki nie skończy się odliczanie."
+    },
+    "ended": {
+      "title": "Ta sesja się zakończyła",
+      "text": "Gospodarz przestał udostępniać radio albo link jest już nieważny. Poproś o nowy link."
+    },
+    "full": {
+      "title": "Brak wolnych miejsc",
+      "text": "Tego radia słucha już 10 osób. Spróbuj ponownie za jakiś czas."
+    },
+    "version": {
+      "title": "Różne wersje aplikacji",
+      "text": "Strona gospodarza jest starsza lub nowsza niż Twoja. Poproś o jej odświeżenie, potem spróbuj ponownie."
+    },
+    "failed": {
+      "title": "Nie udało się połączyć",
+      "text": "Twoja sieć może blokować połączenie. Spróbuj innej, na przykład danych komórkowych zamiast Wi-Fi."
+    },
+    "busy": {
+      "title": "Radio jest zajęte",
+      "text": "Radio wpuszcza właśnie innych słuchaczy. Spróbuj ponownie za chwilę."
+    },
+    "server": {
+      "title": "Brak połączenia z serwerem udostępniania",
+      "text": "Serwer udostępniania jest teraz nieosiągalny. Spróbuj ponownie za chwilę."
+    },
+    "stopped": {
+      "title": "Gospodarz zakończył udostępnianie",
+      "text": "Radio nie jest już udostępniane. Żeby znów słuchać, poproś o nowy link."
+    },
+    "kicked": {
+      "title": "Gospodarz Cię rozłączył",
+      "text": "Możesz dołączyć ponownie z tym samym hasłem. Żeby kogoś nie wpuścić, gospodarz udostępnia nowy link i hasło."
+    }
+  },
+  "listen": {
+    "heading": "Słuchasz radia {label}",
+    "title": "Słuchanie",
+    "play": "Odtwórz",
+    "pause": "Wstrzymaj",
+    "volume": "Głośność",
+    "volumeValue": "{percent}%",
+    "volumeNote": "Głośność tylko na tym urządzeniu. Samo radio zostaje na 75%.",
+    "hardwareVolume": "Użyj przycisków głośności tego urządzenia. Samo radio zostaje na 75%.",
+    "keepScreenOn": "Nie wygaszaj ekranu",
+    "keepScreenOnHint": "Urządzenie nie zablokuje się, gdy słuchasz.",
+    "tapTitle": "Dotknij, żeby włączyć dźwięk",
+    "tapText": "Przeglądarka potrzebuje jednego dotknięcia, zanim odtworzy dźwięk.",
+    "listenOnly": "Gospodarz pozwala tylko słuchać.",
+    "radioLost": "Radio odłączyło się od komputera gospodarza. Dźwięk i odczyty mogą zniknąć, dopóki nie wróci.",
+    "audioLost": "Brak dźwięku z wejścia audio gospodarza. Gospodarz już o tym wie.",
+    "reconnecting": "Utracono połączenie — łączę ponownie (próba {attempt} z {max}). Dźwięk wróci sam.",
+    "reconnected": "Połączono ponownie",
+    "disconnect": "Rozłącz",
+    "privacy": "Dźwięk i polecenia płyną zaszyfrowane między tym urządzeniem a komputerem gospodarza, przez serwer pośredniczący tylko wtedy, gdy nie da się połączyć bezpośrednio. Serwis nie nagrywa i nie przechowuje dźwięku ani poleceń. <link>Polityka prywatności</link>",
+    "mediaArtist": "Zdalne radio"
+  },
+  "display": {
+    "label": "Wyświetlacz radia",
+    "band": "Pasmo",
+    "mode": "Modulacja",
+    "bandwidth": "Szerokość pasma",
+    "step": "Krok",
+    "agc": "AGC",
+    "agcTitle": "Automatyczna regulacja wzmocnienia",
+    "snr": "SNR",
+    "snrTitle": "Stosunek sygnału do szumu",
+    "signal": "Siła sygnału",
+    "rssiValue": "{value} dBµV",
+    "snrValue": "{value} dB",
+    "waiting": "Czekam na radio…"
+  },
+  "control": {
+    "title": "Sterowanie",
+    "you": "Sterujesz radiem",
+    "other": "Steruje Gość {number}",
+    "otherUnknown": "Steruje inny gość",
+    "otherText": "Gość {number} właśnie stroi radio. Przejmiesz sterowanie, gdy skończy albo po 2 minutach bez zmian.",
+    "otherTextUnknown": "Inny gość właśnie stroi radio. Przejmiesz sterowanie, gdy skończy albo po 2 minutach bez zmian.",
+    "frequency": "Częstotliwość",
+    "unit": "Jednostka",
+    "tune": "Dostrój",
+    "mode": "Modulacja do strojenia",
+    "fineTune": "Dostrajanie · jeden krok ({step})",
+    "fineTuneLabel": "Dostrajanie",
+    "stepDown": "Krok w dół",
+    "stepUp": "Krok w górę",
+    "band": "Pasmo",
+    "previousBand": "Poprzednie pasmo",
+    "nextBand": "Następne pasmo",
+    "modeStepper": "Modulacja",
+    "previousMode": "Poprzednia modulacja",
+    "nextMode": "Następna modulacja",
+    "step": "Krok",
+    "previousStep": "Poprzedni krok",
+    "nextStep": "Następny krok",
+    "bandwidth": "Szerokość pasma",
+    "previousBandwidth": "Poprzednia szerokość pasma",
+    "nextBandwidth": "Następna szerokość pasma",
+    "agc": "AGC",
+    "agcDown": "AGC w dół",
+    "agcUp": "AGC w górę",
+    "invalidFrequency": "Wpisz częstotliwość, na przykład 9580 kHz albo 9,58 MHz.",
+    "hint": "Enter dostraja."
+  },
+  "memory": {
+    "title": "Pamięć",
+    "hint": "Dotknij komórki, żeby dostroić",
+    "tuneTo": "Dostrój do komórki {slot}, {name}, {frequency} {mode}, {band}",
+    "tuneToUnnamed": "Dostrój do komórki {slot}, {frequency} {mode}, {band}",
+    "empty": "Radio nie zgłosiło żadnych zapisanych komórek pamięci."
+  },
+  "announce": {
+    "tuned": "Dostrojono do {frequency}.",
+    "recalled": "Dostrojono do komórki {slot}, {frequency}.",
+    "changed": "{label}: {value}.",
+    "notice": {
+      "controlOn": "Gospodarz pozwolił gościom sterować radiem.",
+      "controlOff": "Gospodarz wyłączył sterowanie.",
+      "radioLost": "Radio odłączyło się od komputera gospodarza.",
+      "radioBack": "Radio wróciło.",
+      "audioLost": "Brak dźwięku z wejścia audio gospodarza.",
+      "audioBack": "Dźwięk wrócił."
+    }
+  },
+  "refusal": {
+    "lease": "Gość {number} steruje teraz radiem.",
+    "leaseUnknown": "Inny gość steruje teraz radiem.",
+    "control": "Gospodarz wyłączył sterowanie.",
+    "rate": "Za dużo zmian naraz. Poczekaj chwilę.",
+    "slot": "Tej komórki pamięci nie ma już w radiu.",
+    "radio": "Radio odłączyło się od komputera gospodarza.",
+    "command": "Radio nie udostępnia tego sterowania.",
+    "busy": "Radio jeszcze się stroi. Spróbuj za chwilę.",
+    "notReady": "Radio jeszcze nie podało swojego stanu. Spróbuj za chwilę.",
+    "outOfRange": "Ta częstotliwość jest poza pasmami radia.",
+    "partial": "Radio zatrzymało się przed tą częstotliwością.",
+    "unverifiable": "Wysłano, ale radio nie może potwierdzić częstotliwości.",
+    "error": "Radio nie przyjęło zmiany.",
+    "timeout": "Brak odpowiedzi od gospodarza. Spróbuj ponownie.",
+    "disconnected": "Brak połączenia z gospodarzem.",
+    "unknown": "Gospodarz odrzucił zmianę."
+  }
+}

@@ -1,0 +1,820 @@
+@use 'type' as *;
+@use 'mixins' as *;
+@use 'breakpoints' as *;
+
+// The SDR strip shares the ATS strip's frame (raised strip, 56 px
+// desktop / 52 tablet / 44 mobile, hairline bottom, sticky under the site
+// header) so switching families does not move the page. What it holds
+// follows the presentation (useSdrPresentation), and within each its
+// items drop by width, sized against Polish and German, the longest locales.
+// Desktop (from 1280):
+//   below 1440  the Rate / Gain / PPM readouts, the divider before them and
+//               the stream detail ("12 utraconych") go (the Source card has
+//               the readings; a Polish bar was ~1230 px of 1232 at 1280);
+//               the state stays
+// The clock is the time over "UTC", so "UTC" costs no width
+// and is never dropped (it went below 1360 when it sat beside the time).
+// The stream detail sits under the state word (two lines), so it
+// adds only what it is wider than the state: the dropping detail ("50,2 % ·
+// 1 203 968/s utraconych", 180 px) is 70 px over "Gubienie próbek" (Polish,
+// the widest) and the 1440 strip with REC had 222 px to spare (measured
+// 2026-10-16, Polish and German, with and without REC); the old "below 1600
+// while dropping, the detail goes" rung is gone.
+// Tablet (640–1279; the design): the chip, the frequency and mode, Rate,
+// the stream state, the drawer button and Radio tools; never Gain, PPM, the
+// stream detail, the clock or a Logbook button (the component renders none).
+// Measured 2026-10-15 with the tablet's 48 px touch buttons, in en, pl, de and
+// it, with "USB · Blog V4" and a real R820T's "USB · RTL2838UHIDIR", with
+// and without REC and a drop:
+//   every width  "MHz" is read, not shown; Radio tools is its icon; a chip
+//               label longer than 9.5 rem ends in an ellipsis (a Polish REC
+//               strip with the R820T's name was 43 px short at 834)
+//   below 1024  while REC shows or the stream is not fine, the chip is its
+//               dot (German "Samples gehen verloren" beside REC was 66 px
+//               short at 834); with a stick only, as below
+//   below 834   with a stick, the chip is its dot (without one the strip
+//               holds the chip and Radio tools only, and "Nie połączono"
+//               keeps its words); the frequency is one size down (20 px),
+//               the state word too (12 px, up to two lines); the gaps are
+//               8 px; while REC shows or the stream is not fine, Rate goes
+//               (the plain Polish strip was 127 px short at 640, with REC 181;
+//               Rate and the volume mute now go up to 1024 in that
+//               state, the range stays)
+// Phone (below 640; the design): the frequency (14 px) and mode, Rate
+// and the stream dot; the state word is read, not shown, while the stream
+// is fine, and shown (12 px, up to two lines) when it is not; no chip (the
+// header's says it), Radio tools or Logbook (the More sheet has them), not
+// even hidden ones:
+//   every width  "MHz" is read, not shown
+//   below 390   while REC shows or the stream is not fine, Rate goes (REC
+//               beside it left 13 px at 375, under the ~15 px an hour-long
+//               timer adds)
+//   REC and a stream that is not fine, at any phone width: those two only
+//               (German was 85 px short at 320 and 15 at 390)
+// "● REC 02:13" is never dropped, at any width: a running capture is the one
+// thing the strip must always say. While it shows (`.bar:has(.rec)`, so the
+// unrecorded strip is untouched), its own rungs make room, sized against
+// Polish (REC 00:00 · wstrzymane is 161 px; measured 2026-10-15):
+//   every width  Logbook and Radio tools are icons (Polish was 158 px short
+//               at 1440 and 2 px from it at 1600; a one-hour timer adds ~15)
+//   below 1100  "· paused" and "saving…" are read, not shown (Polish was
+//               92 px short at 880 with the words already gone)
+// With a "10:00:00" timer every width above still fits (6 px to spare, at
+// worst).
+.bar {
+  background: var(--color-bg-raised);
+  border-bottom: 1px solid var(--color-border-default);
+  box-shadow: var(--elevation-2);
+  position: sticky;
+  top: 64px;
+  transition: top var(--dur-base) var(--ease-standard);
+  z-index: 45;
+
+  @include tablet-up {
+    :global(html[data-condensed]) & {
+      top: 56px;
+    }
+  }
+
+  @include mobile {
+    top: 56px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+  }
+}
+
+.inner {
+  align-items: center;
+  display: flex;
+  gap: var(--space-4);
+  height: 56px;
+  margin: 0 auto;
+  max-width: 1600px;
+  padding: 0 var(--space-6);
+  transition: height var(--dur-base) var(--ease-standard);
+
+  @include tablet-up {
+    :global(html[data-condensed]) & {
+      height: 48px;
+    }
+  }
+
+  @include tablet {
+    gap: var(--space-3);
+    height: 52px;
+    padding: 0 var(--space-5);
+  }
+
+  // Narrow tablets: 8 px gaps leave room for an hour-long REC timer
+  // (+15 px) beside a drop warning at 640 (the tightest case had 10 px).
+  @media (min-width: $bp-tablet) and (max-width: 833.98px) {
+    gap: var(--space-2);
+  }
+
+  @include mobile {
+    gap: var(--space-2);
+    height: 44px;
+    padding: 0 var(--space-4);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+  }
+}
+
+.inner .chip {
+  flex: none;
+  margin: 0;
+  font-weight: 600;
+}
+
+// Touch: the chip's trigger takes 48 px presses without moving the
+// strip: a transparent box round the 32 px pill, 8 px above and below it and
+// 16 px into the strip's empty start padding (20 px on tablets), so a dot-only
+// chip (32 px) is 48 wide too. Nothing to its end side: a box past the chip
+// there would overflow the item (the e2e fit check reads that as a squeeze).
+.inner .chip > button {
+  @include touch {
+    position: relative;
+
+    &::before {
+      content: '';
+      inset-block: -8px;
+      inset-inline: -16px 0;
+      position: absolute;
+    }
+  }
+}
+
+.divider {
+  background: var(--color-border-default);
+  flex: none;
+  height: 24px;
+  width: 1px;
+
+  @include below-desktop {
+    display: none;
+  }
+}
+
+// The divider between the frequency and the meters goes with them.
+.metersDivider {
+  @media (max-width: 1439.98px) {
+    display: none;
+  }
+}
+
+.frequency {
+  align-items: center;
+  display: flex;
+  flex: none;
+  gap: var(--space-2);
+  margin: 0;
+  white-space: nowrap;
+}
+
+.freqValue {
+  @include type('display-frequency-l');
+
+  font-variant-numeric: tabular-nums;
+
+  @media (min-width: $bp-tablet) and (max-width: 833.98px) {
+    @include type('display-frequency-m');
+  }
+
+  @include mobile {
+    @include type('mono-default');
+  }
+}
+
+.unit {
+  @include type('label-default');
+
+  color: var(--color-fg-muted);
+}
+
+// Tablets and phones: "MHz" is read, not shown.
+.inner .unit {
+  @include below-desktop {
+    @include visually-hidden;
+  }
+}
+
+// Tablets: a long product name ends in an ellipsis (a real R820T stick says
+// "RTL2838UHIDIR"); the chip button's name keeps it whole. With a stick
+// (streaming or lost: `data-connected`), below the design's 834 px frame, and
+// below 1024 while REC shows or the stream is not fine, the chip is its
+// dot: the dot's shape says connected or not, the stream state says it in
+// words, the name stays the button's, and the header's device switch names
+// the stick. Without one the strip holds only the chip and Radio tools, so
+// "Not connected" keeps its words.
+.inner .chip [data-state] > :last-child {
+  @include tablet {
+    max-inline-size: 9.5rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .bar[data-connected] & {
+    @media (min-width: $bp-tablet) and (max-width: 833.98px) {
+      @include visually-hidden;
+    }
+  }
+
+  .bar[data-connected]:has(.rec, .stream:not([data-stream='ok'])) & {
+    @media (min-width: $bp-tablet) and (max-width: 1023.98px) {
+      @include visually-hidden;
+    }
+  }
+}
+
+.inner .chip [data-state] {
+  .bar[data-connected] & {
+    @media (min-width: $bp-tablet) and (max-width: 833.98px) {
+      padding-inline-end: 10px;
+    }
+  }
+
+  .bar[data-connected]:has(.rec, .stream:not([data-stream='ok'])) & {
+    @media (min-width: $bp-tablet) and (max-width: 1023.98px) {
+      padding-inline-end: 10px;
+    }
+  }
+}
+
+.inner .meters {
+  flex-wrap: nowrap;
+  gap: var(--space-5);
+  margin: 0;
+
+  @media (max-width: 1439.98px) {
+    display: none;
+  }
+}
+
+.stream {
+  align-items: baseline;
+  display: flex;
+  flex: 0 1 auto;
+  gap: var(--space-2);
+  margin: 0;
+  min-width: 0;
+  white-space: nowrap;
+
+  @include mobile {
+    align-items: center;
+    flex: none;
+    gap: 6px;
+  }
+
+  // Desktop: the state over its detail ("Stream OK" / "0 dropped"), two
+  // lines in one column, 20 + 16 px inside the 56 px
+  // strip (48 px condensed). Below 1440 the detail is gone and the state is
+  // the column's one line, as before.
+  @include desktop {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0;
+  }
+}
+
+// Phones: the stream as a dot (decoration; the word says it when it
+// matters). Filled accent while fine, filled warning while dropping, a muted
+// ring with no stream: the shapes of StatusChip's dot.
+.streamDot {
+  background: var(--color-bg-accent);
+  border-radius: var(--radius-full);
+  flex: none;
+  height: 8px;
+  width: 8px;
+
+  .stream[data-stream='dropping'] & {
+    background: var(--color-fg-warning);
+  }
+
+  .stream[data-stream='lost'] & {
+    background: transparent;
+    box-shadow: inset 0 0 0 2px var(--color-fg-muted);
+  }
+}
+
+.streamState {
+  @include type('label-default');
+
+  color: var(--color-fg-muted);
+
+  .stream[data-dropping] & {
+    color: var(--color-fg-warning);
+    font-weight: 600;
+  }
+
+  // Narrow tablets and phones: one size down, and two lines when the words
+  // need them ("Samples gehen / verloren" is 84 px on its first line).
+  @media (max-width: 833.98px) {
+    @include type('label-small');
+
+    max-inline-size: 6rem;
+    white-space: normal;
+
+    .stream[data-dropping] & {
+      font-weight: 600;
+    }
+  }
+
+  // Wider tablets: only the drop warning, the longest state, wraps the same
+  // way; German "Samples gehen verloren" was squeezed 2 px (160 < 162) in a
+  // loaded fit run with the strip volume in the bar.
+  @media (min-width: 834px) and (max-width: 1279.98px) {
+    .stream[data-dropping] & {
+      @include type('label-small');
+
+      font-weight: 600;
+      max-inline-size: 7.5rem;
+      white-space: normal;
+    }
+  }
+}
+
+// A file session on a tablet below 834 px: the transport word
+// (Playing, Paused, Ended; Polish "Odtwarzanie") is read, not shown, as the
+// phone's OK word is: the transport bar under the VFO bar shows the same
+// state (Play or Pause, the position), and the file's Rate ("1,02 MS/s")
+// left the word no room beside the volume (62 of 72 px in Polish). A lost
+// file is not 'ok' and keeps its words.
+.bar[data-file] .stream[data-stream='ok'] {
+  @media (min-width: $bp-tablet) and (max-width: 833.98px) {
+    @include visually-hidden;
+  }
+}
+
+.streamDetail {
+  @include type('label-small');
+
+  color: var(--color-fg-subtle);
+
+  .stream[data-dropping] & {
+    color: var(--color-fg-warning);
+  }
+
+  @media (max-width: 1439.98px) {
+    display: none;
+  }
+}
+
+// The loss detail by width (measured 2026-10-24 in pl and de,
+// with and without REC, a manual gain and the overload badge): the share
+// and the rate lost from 1680 px, the share alone below.
+.streamDetail [data-loss='short'] {
+  @media (min-width: 1680px) {
+    display: none;
+  }
+}
+
+.streamDetail [data-loss='full'] {
+  @media (max-width: 1679.98px) {
+    display: none;
+  }
+}
+
+// With the overload badge, below 1680 px, the Rate / Gain / PPM readouts
+// go as they do below 1440 (the Source settings have them): the badge and
+// a dropping state need their room (Polish was 80 px short at 1440).
+.bar:has(.overload) :is(.inner .meters, [data-meters-divider]) {
+  @media (max-width: 1679.98px) {
+    display: none;
+  }
+}
+
+// Recording (status): 8 px danger dot, "REC" in danger, the mono
+// timer in the default colour, 6 px apart. Never dropped, never shrunk.
+.inner .rec {
+  align-items: center;
+  display: flex;
+  flex: none;
+  gap: 6px;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.recDot {
+  background: var(--color-fg-danger);
+  border-radius: var(--radius-full);
+  flex: none;
+  height: 8px;
+  width: 8px;
+}
+
+.recShort {
+  @include type('label-small-strong');
+
+  color: var(--color-fg-danger);
+}
+
+.recTime {
+  @include type('mono-small');
+
+  font-variant-numeric: tabular-nums;
+}
+
+.inner .recPaused {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+
+  @media (max-width: 1099.98px) {
+    @include visually-hidden;
+  }
+}
+
+// "saving…" in place of the timer while a stopped capture's files are
+// finished: no wider than "00:00 · wstrzymane" (the Polish word is shorter),
+// and on the same rung, read and not shown below 1100 px.
+.inner .recSaving {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+
+  @media (max-width: 1099.98px) {
+    @include visually-hidden;
+  }
+}
+
+.spacer {
+  flex: 1 1 auto;
+}
+
+// Desktop only (the component renders it there).
+// Logbook and Radio tools are compact on a fine pointer (the
+// 40 px buttons were too big for the strip), 44 px on touch.
+@mixin compact-button {
+  @media (pointer: fine) {
+    @include type('label-default');
+
+    height: var(--size-control-sm);
+    min-height: var(--size-control-sm);
+    padding: 0 var(--space-2);
+  }
+
+  @media (pointer: coarse) {
+    height: 44px;
+    min-height: 44px;
+  }
+}
+
+.inner .logbook {
+  @include compact-button;
+
+  flex: none;
+}
+
+// While a capture runs, or "Lower to" shows: an icon at every width (the REC rungs above).
+.bar:has(.rec, .lowerRate) .logbookLabel {
+  @include visually-hidden;
+}
+
+// Tablets and phones: Rate alone, never squeezed.
+.inner .rate {
+  flex: none;
+  flex-wrap: nowrap;
+  margin: 0;
+}
+
+// While a capture runs or the stream is not fine, Rate goes on narrow
+// tablets (below 834) and narrow phones (below 390): REC and the state word
+// come first, and the Source settings show the rate.
+// With the strip volume, up to 1024: with REC or a drop
+// the German strip was 92 px short at 834 (measured 2026-10-21).
+.bar:has(.rec, .stream:not([data-stream='ok'])) .rate {
+  @media (min-width: $bp-tablet) and (max-width: 1023.98px) {
+    display: none;
+  }
+
+  @media (max-width: 389.98px) {
+    display: none;
+  }
+}
+
+// Phones, while REC shows AND the stream is not fine: the strip says just
+// those two (a German "Samples gehen verloren" beside REC left no room at
+// 320 or 390 px); the frequency, mode and rate are the Radio view's, right
+// below.
+.bar:has(.rec):has(.stream:not([data-stream='ok'])) :is(.frequency, .rate) {
+  @include mobile {
+    display: none;
+  }
+}
+
+// The overload badge: never squeezed, never dropped while on.
+// Where it shows it counts as "the stream is not fine" in the width rungs
+// above (the chip is its dot below 1024 on a tablet, Rate goes, and on a
+// phone beside REC the strip says just those two).
+.inner .overload {
+  flex: none;
+}
+
+// While it shows, the badge counts as "the stream is not fine" in the width
+// rungs (the same widths as theirs, kept apart from them so the unbadged
+// strip's rules stay as measured): on a tablet below 1024 px the chip is its
+// dot and Rate and the volume mute go; on a phone below 390 px Rate goes,
+// and beside REC the strip says just those two.
+.bar[data-connected]:has(.overload) .inner .chip [data-state] > :last-child {
+  @media (min-width: $bp-tablet) and (max-width: 1023.98px) {
+    @include visually-hidden;
+  }
+}
+
+.bar[data-connected]:has(.overload) .inner .chip [data-state] {
+  @media (min-width: $bp-tablet) and (max-width: 1023.98px) {
+    padding-inline-end: 10px;
+  }
+}
+
+.bar:has(.overload) .inner .rate {
+  @media (min-width: $bp-tablet) and (max-width: 1023.98px) {
+    display: none;
+  }
+
+  @media (max-width: 389.98px) {
+    display: none;
+  }
+}
+
+.bar:has(.rec):has(.overload) :is(.frequency, .rate) {
+  @include mobile {
+    display: none;
+  }
+}
+
+// Narrow tablets with REC or a stream problem beside the badge: the badge
+// is its icon (the word stays its name; the warning outline and the icon
+// show it is a warning, the panel says what), 44 px wide on touch. Measured
+// 2026-10-24 against de and pl with the tablet's touch buttons: with REC the
+// English strip was 11 px over at 640 (651) and the German 4 (644), and with
+// a drop and REC the state was squeezed to nothing.
+.bar:has(.rec, .stream:not([data-stream='ok'])) .overload [data-overload-word] {
+  @media (min-width: $bp-tablet) and (max-width: 1023.98px) {
+    @include visually-hidden;
+  }
+}
+
+.bar:has(.rec, .stream:not([data-stream='ok'])) .overload button {
+  @media (min-width: $bp-tablet) and (max-width: 1023.98px) {
+    justify-content: center;
+
+    @include touch {
+      min-inline-size: 44px;
+    }
+  }
+}
+
+// A tablet below 760 px with all three, REC, a drop and the badge: the
+// strip says those (the phone's rule for REC and a drop); the frequency and
+// mode are the VFO bar's, right below. German "Samples gehen verloren" was
+// squeezed to 6 px at 640 otherwise (measured 2026-10-24).
+.bar:has(.rec):has(.stream:not([data-stream='ok'])):has(.overload) .inner .frequency {
+  @media (min-width: $bp-tablet) and (max-width: 759.98px) {
+    display: none;
+  }
+}
+
+// The hint ("· lower the gain") only on a calm wide strip: REC or a stream
+// problem need its room (Polish dropping at 1600 px squeezed the state).
+.bar:has(.rec, .stream:not([data-stream='ok'])) .overload [data-overload-hint] {
+  display: none;
+}
+
+.bar:has(.overload) .inner .stream[data-stream='ok'] {
+  // A narrow tablet: "Stream OK" gives its place to the badge, as on a
+  // phone (still read; German and Italian were 8-15 px short at 640).
+  @media (min-width: $bp-tablet) and (max-width: 833.98px) {
+    @include visually-hidden;
+  }
+}
+
+.bar:has(.overload) :is(.volumeMute) {
+  @media (min-width: $bp-tablet) and (max-width: 1023.98px) {
+    display: none;
+  }
+}
+
+// The tablet's drawer button.
+.inner .sideToggle {
+  flex: none;
+}
+
+.inner .tools {
+  flex: none;
+}
+
+.inner .tools > button {
+  @include compact-button;
+}
+
+// Tablets: Radio tools is its icon and chevron; the words stay the
+// accessible name (visually hidden, WCAG 2.5.3).
+.inner .toolsLabel {
+  @include below-desktop {
+    @include visually-hidden;
+  }
+}
+
+.bar:has(.rec, .lowerRate) .toolsLabel {
+  @include visually-hidden;
+}
+
+// Desktop only (the component renders it there).
+.utc {
+  // The time over "UTC" in one column, no icon: two short
+  // lines take the width of the time alone, so "UTC" is never dropped.
+  align-items: center;
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.time {
+  @include type('mono-default');
+
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.15;
+}
+
+.utcSuffix {
+  @include type('label-small');
+
+  color: var(--color-fg-subtle);
+  line-height: 1.1;
+}
+
+// The master volume: mute + a compact range, never dropped
+// by width. 32 px on a fine pointer, 44 px on touch; the range is 24 px tall
+// (WCAG 2.5.8) drawing a 4 px track, accent up to the value (≥ 3:1, 1.4.11).
+.volume {
+  align-items: center;
+  display: flex;
+  flex: none;
+  gap: var(--space-1);
+}
+
+.volumeMute {
+  @media (pointer: coarse) {
+    height: 44px;
+    width: 44px;
+  }
+
+  // A tablet below 834 px keeps the range alone (0 is silence): with the
+  // 44 px mute beside it the Polish strip was 43 px short at 640 (measured
+  // 2026-10-21, sdr-tablet/strip.spec). The range never goes.
+  @media (min-width: $bp-tablet) and (max-width: 833.98px) {
+    display: none;
+  }
+
+  // And below 1024 while REC shows or the stream is not fine, as Rate.
+  .bar:has(.rec, .stream:not([data-stream='ok'])) & {
+    @media (min-width: $bp-tablet) and (max-width: 1023.98px) {
+      display: none;
+    }
+  }
+}
+
+.volumeRange {
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+  height: 24px;
+  width: 80px;
+
+  @include below-desktop {
+    width: 64px;
+  }
+
+  @media (pointer: coarse) {
+    height: 44px;
+  }
+
+  &::-webkit-slider-runnable-track {
+    background: linear-gradient(to right, var(--color-bg-accent) var(--fill), var(--color-border-strong) var(--fill));
+    border-radius: var(--radius-full);
+    height: 4px;
+  }
+
+  &::-moz-range-track {
+    background: var(--color-border-strong);
+    border-radius: var(--radius-full);
+    height: 4px;
+  }
+
+  &::-moz-range-progress {
+    background: var(--color-bg-accent);
+    border-radius: var(--radius-full);
+    height: 4px;
+  }
+
+  &::-webkit-slider-thumb {
+    appearance: none;
+    background: var(--color-fg-default);
+    border: 2px solid var(--color-bg-accent);
+    border-radius: 50%;
+    height: 16px;
+    margin-top: -6px;
+    width: 16px;
+  }
+
+  &::-moz-range-thumb {
+    background: var(--color-fg-default);
+    border: 2px solid var(--color-bg-accent);
+    border-radius: 50%;
+    height: 12px;
+    width: 12px;
+  }
+}
+
+// "Lower to 1.8 MS/s" while dropping. Never squeezed:
+// desktop shows the words, tablets the arrow and the rate (the
+// words are its name). Where it shows, Rate goes at every width (the button
+// names the rate it offers; the Source settings show the current one) and,
+// below 1680 px, the desktop readouts and their divider too, as with the
+// overload badge (sized against Polish "Zmniejsz do 1,8 MS/s").
+.inner .lowerRate {
+  flex: none;
+}
+
+.lowerShort,
+.bar[data-presentation='tablet'] .lowerFull {
+  display: none;
+}
+
+.bar[data-presentation='tablet'] .lowerShort {
+  display: inline;
+}
+
+.bar:has(.lowerRate) .inner .rate {
+  display: none;
+}
+
+.bar:has(.lowerRate) :is(.inner .meters, [data-meters-divider]) {
+  @media (max-width: 1679.98px) {
+    display: none;
+  }
+}
+
+// Narrow tablets (below 834 px): the arrow alone, its words the name (the
+// German strip at 640 px was 35 px short with the rate beside it), with
+// 8 px sides (with the drawer open it was 5 px short still). Phones have
+// no button (the component renders none there).
+.bar[data-presentation='tablet'] .lowerShort {
+  @media (max-width: 833.98px) {
+    display: none;
+  }
+}
+
+.bar[data-presentation='tablet'] .inner .lowerRate {
+  @media (max-width: 833.98px) {
+    padding-inline: var(--space-2);
+  }
+}
+
+// A tablet below 760 px with REC beside the drop and its button: the strip
+// says those (as with REC, a drop and the overload badge); the frequency and
+// mode are the VFO bar's, right below. German "Samples gehen verloren" was
+// squeezed to 12 px at 640 otherwise (measured 2026-11-04).
+.bar[data-presentation='tablet']:has(.rec):has(.lowerRate) .inner .frequency {
+  @media (max-width: 759.98px) {
+    display: none;
+  }
+}
+
+
+// Desktop: Logbook and Radio tools are icons while it shows (as with REC;
+// the rules above), and below 1440 px, or beside REC below 1680, it is the
+// arrow and the rate too (Polish at 1280 was 85 px short with the words).
+.bar[data-presentation='desktop'] .lowerFull {
+  @media (max-width: 1439.98px) {
+    display: none;
+  }
+}
+
+.bar[data-presentation='desktop'] .lowerShort {
+  @media (max-width: 1439.98px) {
+    display: inline;
+  }
+}
+
+.bar[data-presentation='desktop']:has(.rec) .lowerFull {
+  @media (max-width: 1679.98px) {
+    display: none;
+  }
+}
+
+.bar[data-presentation='desktop']:has(.rec) .lowerShort {
+  @media (max-width: 1679.98px) {
+    display: inline;
+  }
+}

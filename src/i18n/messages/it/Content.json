@@ -1,0 +1,66 @@
+{
+  "onThisPage": "In questa pagina",
+  "onThisPageCount": "In questa pagina · {count, plural, one {# sezione} other {# sezioni}}",
+  "contentsCount": "Indice · {count, plural, one {# sezione} other {# sezioni}}",
+  "readTime": "{minutes} min di lettura",
+  "updated": "Aggiornato il {date}",
+  "readGuide": "Leggi la guida",
+  "pager": {
+    "label": "Altre guide",
+    "previous": "Precedente",
+    "next": "Successiva",
+    "nextInSection": "Successiva in {section}"
+  },
+  "guides": {
+    "lead": "{count} guide passo passo per l’ATS Mini, i ricevitori RTL-SDR e questa app, dal primo collegamento USB al ripristino del firmware e ai decoder. Scritte per chi inizia, utili anche ai DXer esperti.",
+    "topic": "Argomento",
+    "all": "Tutte",
+    "searchLabel": "Cerca nelle guide",
+    "searchPlaceholder": "Cerca in {count} guide…",
+    "allInSection": "Tutte le {count} guide",
+    "moreTopics": "Altri argomenti",
+    "guideCount": "{count, plural, one {# guida} other {# guide}}",
+    "noMatch": "Nessuna guida corrisponde a «{query}».",
+    "shown": "{count, plural, =0 {Nessuna guida} one {# guida} other {# guide}} mostrate",
+    "device": "Dispositivo",
+    "allDevices": "Tutti i dispositivi"
+  },
+  "tools": {
+    "firmwareTitle": "Installer del firmware",
+    "firmwareBody": "Riconosce OSPI o QSPI e scrive la versione giusta dal browser.",
+    "firmwareCta": "Apri l’installer",
+    "controllerTitle": "Provalo sulla tua radio",
+    "controllerBody": "Collegati via USB o Bluetooth e segui passo passo nel controller.",
+    "controllerCta": "Apri il controller"
+  },
+  "gear": {
+    "browseAll": "Tutti gli accessori"
+  },
+  "resources": {
+    "jumpTo": "Vai a",
+    "linkCount": "{count, plural, one {# link} other {# link}}",
+    "showAll": "Mostra tutti ({count})",
+    "showFewer": "Mostra meno",
+    "builtIn": "Integrato nell’app"
+  },
+  "document": {
+    "print": "Stampa o salva come PDF"
+  },
+  "sponsors": {
+    "anonymous": "Anonimo",
+    "payments": "pagamenti",
+    "chartLabel": "Sostegno giorno per giorno negli ultimi {days} giorni",
+    "daysAgo": "{days} giorni fa",
+    "today": "Oggi"
+  },
+  "notFound": {
+    "home": "Apri il controller",
+    "guides": "Sfoglia le guide",
+    "search": "Cerca nel sito",
+    "popular": "Pagine più visitate",
+    "gettingStarted": "Per iniziare"
+  },
+  "devices": {
+    "label": "Dispositivi"
+  }
+}

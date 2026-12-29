@@ -1,0 +1,115 @@
+{
+  "title": "Diario di ascolto",
+  "close": "Chiudi",
+  "tabs": {
+    "mine": "Il mio diario",
+    "feed": "Ascoltate di recente"
+  },
+  "empty": "Nessuna voce ancora. Premi H oppure il pulsante \"Registra ricezione\" mentre sei sintonizzato su una stazione.",
+  "feedLink": "Apri Ascoltate di recente",
+  "feedLinkAria": "Apri Ascoltate di recente — feed della community, si apre in una nuova scheda",
+  "count": "{count, plural, =0 {nessuna voce} one {# voce} other {# voci}}",
+  "export": {
+    "csv": "Esporta CSV",
+    "adif": "Esporta ADIF"
+  },
+  "clear": {
+    "action": "Svuota diario",
+    "confirm": "{count, plural, one {Eliminare l'unica voce} other {Eliminare tutte le # voci}}? Questa azione non può essere annullata.",
+    "cancel": "Annulla"
+  },
+  "row": {
+    "delete": "Elimina la voce {freq} registrata alle {time} UTC",
+    "noStation": "non identificata",
+    "signalTitle": "RSSI {rssi} dBμV · SNR {snr} dB",
+    "tune": "Sintonizza su {freq} — voce registrata alle {time} UTC",
+    "tuneTitle": "Sintonizza la radio sulla frequenza e sul modo di questa voce",
+    "tuneDisabledTitle": "Collega la radio per sintonizzare",
+    "editNote": "Modifica la nota della voce {freq} registrata alle {time} UTC",
+    "addNote": "Aggiungi una nota alla voce {freq} registrata alle {time} UTC",
+    "editNoteTitle": "Aggiungi una nota",
+    "publish": "Pubblica la voce {freq} registrata alle {time} UTC nel feed della community",
+    "publishTitle": "Pubblica questa voce nel feed della community",
+    "shared": {
+      "label": "pubblicata",
+      "title": "Pubblicata nel feed della community. Lì non può essere modificata né ritirata; le voci scadono dal feed automaticamente."
+    },
+    "skip": {
+      "no-location": {
+        "label": "non condivisa",
+        "title": "Non pubblicata: quando questa voce è stata registrata non era impostata alcuna posizione, quindi non c'era un locatore con cui collocare questa ricezione."
+      },
+      "threshold": {
+        "label": "troppo debole",
+        "title": "Non pubblicata: RSSI e SNR erano sotto la soglia accettata dal feed, la stessa usata dalla funzione Seek della radio."
+      },
+      "out-of-window": {
+        "label": "troppo vecchia",
+        "title": "Non pubblicata: questa ricezione è fuori dalla finestra accettata dal feed — più vecchia dei 30 giorni per cui le voci sono conservate, oppure datata nel futuro."
+      },
+      "location-off": {
+        "label": "nessuna posizione",
+        "title": "Non pubblicata: al momento non è impostata alcuna posizione. Questa voce sarebbe pubblicabile: imposta di nuovo una posizione e il pulsante Pubblica ricompare."
+      },
+      "network": {
+        "label": "invio fallito",
+        "title": "Non pubblicata: il feed non è stato raggiunto, era occupato oppure ha risposto con un errore del server. La voce è salvata in locale e può essere inviata di nuovo."
+      },
+      "rate-limited": {
+        "label": "troppo veloce",
+        "title": "Non pubblicata: il feed limita la velocità con cui arrivano le voci. È stato raggiunto e per ora ha rifiutato questa. La voce è salvata in locale e può essere inviata di nuovo tra poco."
+      },
+      "rejected": {
+        "label": "non accettata",
+        "title": "Non pubblicata: il feed ha rifiutato questa voce. Inviarla di nuovo fallirebbe allo stesso modo."
+      },
+      "decoder": {
+        "label": "non condivisa",
+        "title": "Non pubblicata: questa voce viene da uno spot di un decoder, e gli spot dei decoder non vengono mai condivisi nel feed della comunità."
+      }
+    },
+    "image": "Crea un’immagine della voce {freq} registrata alle {time} UTC",
+    "imageTitle": "Crea un’immagine da condividere"
+  },
+  "sharing": {
+    "title": "Condividi nel feed della community",
+    "toggle": "Pubblica le nuove voci nel feed pubblico",
+    "needsLocation": "Imposta prima la tua posizione. Il feed colloca ogni ricezione tramite un locatore approssimativo, senza il quale una voce non può essere pubblicata.",
+    "onWithoutLocation": "La condivisione è attiva, ma non è impostata alcuna posizione. Le nuove voci vengono salvate in locale e restano non pubblicate finché non ne imposti una.",
+    "locator": "Memorizzato: {grid6} · Gli altri vedono: {grid4}. Il feed mostra e restituisce soltanto il quadrato di quattro caratteri, che copre un grado di latitudine — circa 110 km da nord a sud. Il tuo locatore di sei caratteri viene inviato e memorizzato, ma non compare in nessuna pagina né in alcuna risposta dell'API.",
+    "coords": "{lat}°, {lon}°",
+    "clearLocation": "Cancella posizione",
+    "detect": "Rileva la mia posizione",
+    "detecting": "Rilevamento…",
+    "enterManually": "Inserisci le coordinate",
+    "latitude": "Latitudine",
+    "longitude": "Longitudine",
+    "setLocation": "Imposta posizione",
+    "detailsSummary": "Che cosa viene pubblicato",
+    "fieldsIntro": "Una voce pubblicata contiene esattamente questi campi e nient'altro:",
+    "fields": {
+      "utc": "l'ora della ricezione, in UTC",
+      "freqHz": "la frequenza",
+      "mode": "il modo (AM, LSB, USB o FM)",
+      "rssi": "l'intensità del segnale (RSSI)",
+      "snr": "il rapporto segnale/rumore (SNR)",
+      "station": "il nome della stazione, se ne è stato trovato uno",
+      "grid6": "il tuo locatore di sei caratteri, del quale il feed pubblica solo i primi quattro"
+    },
+    "stationNote": "Il nome della stazione viene conservato solo quando il server riesce a confermarlo sulla propria copia del palinsesto EiBi per quella frequenza. Quando non ci riesce, la voce viene pubblicata senza nome — ed è ciò che accade a ogni voce finché quella copia del palinsesto non viene costruita per la prima volta.",
+    "permanent": "Una voce pubblicata non può essere modificata né ritirata: non esiste un account con cui farlo. Le voci vengono eliminate automaticamente dopo {days} giorni."
+  },
+  "note": {
+    "title": "Nota della voce",
+    "label": "Nota per {freq} {mode}",
+    "help": "Le note restano nel diario locale e nei suoi export CSV/ADIF — non vengono mai pubblicate nel feed della community.",
+    "save": "Salva nota",
+    "cancel": "Annulla"
+  },
+  "publishResult": {
+    "success": "Pubblicata nel feed della community."
+  },
+  "logButton": "Registra ricezione",
+  "logged": "Registrato {freq} {mode}",
+  "duplicate": "Già registrato nell'ultimo minuto"
+}

@@ -1,0 +1,56 @@
+{
+  "columns": {
+    "time": "Time (UTC)",
+    "kind": "Call",
+    "mmsi": "From (MMSI)",
+    "country": "Flag",
+    "about": "Vessel in distress or address",
+    "nature": "Nature of distress",
+    "position": "Position",
+    "utc": "Position time (UTC)",
+    "next": "Then on",
+    "working": "Working frequency",
+    "channel": "Channel"
+  },
+  "kinds": {
+    "distressAlert": "Distress alert",
+    "distressAck": "Distress acknowledgement",
+    "selfCancel": "Distress alert cancelled",
+    "distressRelay": "Distress relay",
+    "relayAck": "Distress relay acknowledged",
+    "urgency": "Urgency call",
+    "safety": "Safety call",
+    "test": "Test call",
+    "routine": "Routine call"
+  },
+  "natures": {
+    "fire": "Fire, explosion",
+    "flooding": "Flooding",
+    "collision": "Collision",
+    "grounding": "Grounding",
+    "listing": "Listing, in danger of capsizing",
+    "sinking": "Sinking",
+    "adrift": "Disabled and adrift",
+    "undesignated": "Undesignated distress",
+    "abandoning": "Abandoning ship",
+    "piracy": "Piracy or armed robbery",
+    "mob": "Man overboard",
+    "epirb": "EPIRB emission"
+  },
+  "telecommands": {
+    "f3eAll": "Radiotelephony",
+    "f3eDuplex": "Duplex radiotelephony",
+    "polling": "Polling",
+    "unable": "Unable to comply",
+    "endOfCall": "End of call",
+    "data": "Data",
+    "j3e": "Radiotelephony (SSB)",
+    "distressAck": "Distress acknowledgement",
+    "distressRelay": "Distress relay",
+    "fec": "Telex (FEC)",
+    "arq": "Telex (ARQ)",
+    "test": "Test",
+    "position": "Position",
+    "none": "Not stated"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "open": "IQ-Datei öffnen",
+  "openHint": "WAV, RF64, SigMF oder rohe IQ-Daten. Die Datei bleibt auf diesem Gerät.",
+  "dropHere": "Datei hier ablegen, um sie zu öffnen",
+  "title": "IQ-Aufnahme öffnen",
+  "summary": "Die Datei",
+  "name": "Datei",
+  "format": "Format",
+  "rate": "Abtastrate",
+  "length": "Länge",
+  "start": "Aufgenommen",
+  "unknown": "Unbekannt",
+  "startUtc": "{date} {time} UTC",
+  "centre": "Mittenfrequenz (MHz)",
+  "centreHint": "Die Frequenz in der Mitte der Aufnahme.",
+  "centreFromName": "Aus dem Dateinamen.",
+  "centreApprox": "Aus dem Dateinamen, der die abgestimmte Frequenz nennt: Die Mittenfrequenz kann abweichen. Prüfe sie am Spektrum.",
+  "centreChanges": "Die Aufnahme wechselt später die Frequenz; sie wird bei der ersten geöffnet.",
+  "rateField": "Abtastrate (MS/s)",
+  "rateHint": "Die Datei nennt sie nicht. Von {min} bis {max} MS/s.",
+  "datatype": "Sample-Typ",
+  "datatypeHint": "Rohe Dateien nennen ihn nicht; der Dateiname legt diesen nahe.",
+  "play": "Abspielen",
+  "cancel": "Abbrechen",
+  "datatypes": {
+    "cu8": "8 Bit ohne Vorzeichen (cu8)",
+    "cs8": "8 Bit mit Vorzeichen (cs8)",
+    "cs16": "16 Bit mit Vorzeichen (cs16)",
+    "cf32": "32-Bit-Gleitkomma (cf32)"
+  },
+  "containers": {
+    "wav": "WAV",
+    "rf64": "RF64",
+    "sigmf": "SigMF",
+    "raw": "Rohe IQ-Daten"
+  },
+  "errors": {
+    "centreRequired": "Gib die Mittenfrequenz in MHz ein.",
+    "centreInvalid": "Gib eine Frequenz in MHz ein, etwa {example}.",
+    "rateRequired": "Gib die Abtastrate in MS/s ein.",
+    "rateRange": "Gib eine Abtastrate von {min} bis {max} MS/s ein.",
+    "centreRange": "Gib eine Mittenfrequenz über 0 und bis {max} MHz ein."
+  },
+  "refused": {
+    "notIq": "{name} ist keine IQ-Aufnahme, die diese App lesen kann: WAV, RF64, SigMF oder rohe IQ-Daten.",
+    "unsupported": {
+      "channels": "{name} ist keine IQ-WAV: Eine IQ-Aufnahme hat zwei Kanäle, I und Q.",
+      "bits": "{name} nutzt eine Sample-Größe, die diese App nicht liest: nur 8 Bit, 16 Bit oder 32-Bit-Gleitkomma.",
+      "float64": "{name} nutzt 64-Bit-Gleitkomma-Samples; gelesen werden nur 32-Bit-Samples.",
+      "datatype": "{name} enthält {datatype}-Samples; diese App liest cu8, ci8, ci16_le und cf32_le.",
+      "format": "{name} ist eine WAV, die diese App nicht liest: nur PCM oder 32-Bit-Gleitkomma.",
+      "other": "{name} liegt in einer Form vor, die diese App nicht liest."
+    },
+    "needsData": "Das sind nur die SigMF-Metadaten. Wähle die .sigmf-meta und ihre .sigmf-data zusammen.",
+    "empty": "{name} enthält keine Samples.",
+    "unreadable": "{name} ließ sich nicht lesen. Liegt sie auf einem Wechseldatenträger, prüfe, ob er noch da ist.",
+    "tooFast": "{name} ist mit {rate} aufgenommen; diese App spielt höchstens {limit} ab.",
+    "tooSlow": "{name} ist mit {rate} aufgenommen; nötig sind mindestens {limit}.",
+    "recording": "Stoppe zuerst die Aufnahme: Eine Datei zu öffnen beendet diese Sitzung.",
+    "busy": "Der Empfänger ist beschäftigt (die Tuner-Filter-Messung oder eine Verbindung). Öffne die Datei, wenn er fertig ist.",
+    "invalid": "Abtastrate oder Mittenfrequenz ist nicht brauchbar. Prüfe die Felder und versuche es noch einmal.",
+    "failed": "{name} ließ sich nicht abspielen. Wähle sie noch einmal oder eine andere Datei.",
+    "chooseAgain": "Noch einmal wählen"
+  },
+  "lost": {
+    "title": "Die Aufnahme lässt sich nicht mehr lesen",
+    "body": "Das Lesen hat {time, select, unknown {zu einem unbekannten Zeitpunkt} other {um {time}}} aufgehört: Die Datei wurde verschoben oder geändert, oder ihr Laufwerk ist nicht mehr verfügbar.",
+    "bodyRecording": "Das Lesen hat {time, select, unknown {zu einem unbekannten Zeitpunkt} other {um {time}}} aufgehört: Die Datei wurde verschoben oder geändert, oder ihr Laufwerk ist nicht mehr verfügbar. Deine Aufnahme ist bis zu diesem Moment gespeichert.",
+    "openAnother": "Andere Datei öffnen",
+    "close": "Schließen"
+  }
+}

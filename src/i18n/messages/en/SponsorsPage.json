@@ -1,0 +1,27 @@
+{
+  "title": "Sponsors",
+  "description": "Support ATS Mini Controller with a coffee on Buy Me a Coffee and see an anonymous summary of the support the project received in the last 30 days.",
+  "backLink": "← Back to the controller",
+  "heading": "Support ATS Mini Controller",
+  "intro": "ATS Mini Controller is free, with no accounts and no paid features. If it makes your radio more fun to use, you can buy me a coffee. It helps me keep developing and maintaining the app.",
+  "cta": "Buy me a coffee",
+  "ctaNote": "Opens buymeacoffee.com. Buy Me a Coffee and Stripe handle the payment.",
+  "factsHeading": "Good to know",
+  "facts": {
+    "voluntary": "A coffee is a voluntary tip for the free app and comes with no perks. The app works the same for everyone.",
+    "anonymous": "This page shows only the day and amount of each payment. Names, email addresses and messages are never published.",
+    "refunds": "Changed your mind? Within 14 days a payment is refunded without any reason being needed. The <support>support page</support> explains how.",
+    "statement": "On your bank statement the payment usually appears as {descriptor}.",
+    "policies": "Details are in the <terms>terms of service</terms> and the <privacy>privacy policy</privacy>."
+  },
+  "counter": {
+    "heading": "Last {days} days",
+    "totalLabel": "raised",
+    "count": "{count, plural, one {# payment} other {# payments}}",
+    "listHeading": "Recent support",
+    "empty": "No support in the last {days} days yet. Yours could be the first.",
+    "loading": "Loading the support summary…",
+    "error": "The support summary is unavailable right now. Please try again later.",
+    "footnote": "Amounts before fees. Refunded payments are not counted."
+  }
+}

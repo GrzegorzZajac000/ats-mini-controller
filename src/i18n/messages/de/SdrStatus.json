@@ -1,0 +1,86 @@
+{
+  "label": "Empfängerstatus",
+  "notConnected": "Nicht verbunden",
+  "chip": {
+    "menu": "Empfängerverbindung",
+    "deviceInfo": "Geräteinfo",
+    "disconnect": "Trennen",
+    "lost": "Getrennt",
+    "reconnect": "Erneut verbinden",
+    "close": "Empfänger schließen",
+    "fileInfo": "Dateiinfo",
+    "openFile": "Andere Datei öffnen",
+    "closeFile": "Datei schließen",
+    "fileLost": "Nicht lesbar"
+  },
+  "rate": "RATE",
+  "gain": "GAIN",
+  "ppm": "PPM",
+  "stream": {
+    "ok": "Stream OK",
+    "dropped": "{count} verloren",
+    "dropping": "Samples gehen verloren",
+    "loss": "{pct} % · {lost}/s verloren",
+    "lossShort": "{pct} % verloren",
+    "useRate": "{rate} verwenden",
+    "lowerTo": "Auf {rate} senken",
+    "lost": "Kein Stream",
+    "playing": "Wiedergabe",
+    "paused": "Pausiert",
+    "ended": "Ende"
+  },
+  "droppingToast": {
+    "message": "Der Empfänger verliert Samples bei {rate}."
+  },
+  "tools": {
+    "label": "Radio-Werkzeuge",
+    "scanner": "Scanner",
+    "decoders": "Decoder",
+    "survey": "Bandübersicht",
+    "signalHistory": "Signalverlauf",
+    "calibrate": "Frequenz kalibrieren",
+    "deviceInfo": "Geräteinfo und USB-Test",
+    "preferences": "Allgemeine Einstellungen",
+    "logbook": "Logbuch",
+    "shortcuts": "Tastenkürzel",
+    "share": "Diesen Empfänger teilen",
+    "needsStick": "Verbinde zuerst den Empfänger",
+    "desc": {
+      "scanner": "Bereich, Lesezeichen oder Liste; Treffer und Aktivität",
+      "survey": "Heatmap eines ganzen Bereichs über die Zeit",
+      "decoders": "ADS-B, AIS, APRS, Pager und mehr",
+      "signalHistory": "Pegel eines VFO über die Zeit, CSV",
+      "calibrate": "PPM-Fehler an einem bekannten Träger messen",
+      "deviceInfo": "EEPROM, Tuner, stabile Abtastraten",
+      "preferences": "Wiedergabe im Hintergrund, Bildschirm wach halten",
+      "logbook": "Die Empfänge, die du ins Logbuch eingetragen hast",
+      "share": "Andere mithören lassen, Peer-to-Peer",
+      "shortcuts": "Alle Tasten des SDR-Arbeitsbereichs",
+      "fileInfo": "Format, Abtastrate, Länge und Beginn der Aufnahme"
+    },
+    "fileInfo": "Dateiinfo"
+  },
+  "logbook": "Logbuch",
+  "gainAuto": "AGC",
+  "rec": {
+    "short": "REC",
+    "label": "Aufnahme",
+    "paused": "pausiert",
+    "started": "Aufnahme gestartet: {file}",
+    "saved": "Aufnahme gespeichert: {file}",
+    "saving": "wird gespeichert…"
+  },
+  "sidePanel": "Lesezeichen, Sender und Scanner",
+  "volume": {
+    "label": "Gesamtlautstärke",
+    "mute": "Empfänger stummschalten",
+    "value": "{v} %"
+  },
+  "overload": {
+    "label": "Übersteuert",
+    "hint": "Verstärkung senken",
+    "tip": "Der Eingang ist übersteuert: Senke die Verstärkung (oder schalte die AGC aus und stelle eine niedrigere Verstärkung ein) oder halte mehr Abstand zu starken Sendern.",
+    "settings": "Verstärkung einstellen…",
+    "announce": "Eingang übersteuert: Senke die Verstärkung."
+  }
+}

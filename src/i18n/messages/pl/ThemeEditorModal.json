@@ -1,0 +1,9 @@
+{
+  "title": "Edytor motywów",
+  "close": "Zamknij",
+  "previewWaitingTitle": "Oczekiwanie na wersję firmware radia (wymagana ramka statusu), zanim będzie można zapisać motyw",
+  "themeStringPlaceholder": "Wklej tutaj kod motywu (np. x0000xFFFFxD69A...)",
+  "requestingTheme": "Wysłano żądanie motywu do urządzenia. Sprawdź odpowiedź w terminalu.",
+  "loadedColors": "{count, plural, one {Wczytano # kolor z kodu motywu} few {Wczytano # kolory z kodu motywu} many {Wczytano # kolorów z kodu motywu} other {Wczytano # koloru z kodu motywu}}",
+  "invalidThemeString": "Błąd: nieprawidłowy format kodu motywu"
+}

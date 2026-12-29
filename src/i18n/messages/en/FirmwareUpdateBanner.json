@@ -1,0 +1,8 @@
+{
+  "title": "Firmware {latest} is available",
+  "description": "This radio runs {current}. You can update it over USB with the firmware installer on this site, in Chrome, Edge, Opera or Firefox 151 or newer on a computer.",
+  "forkNote": "Using a modified version of the firmware, such as RESONIK? This update would replace it.",
+  "openInstaller": "Open the firmware installer",
+  "releaseNotes": "What’s new in {latest}",
+  "dismiss": "Hide the firmware update notice"
+}

@@ -1,0 +1,16 @@
+{
+  "settings": {
+    "modulation": "Modulation",
+    "modulationValues": {
+      "auto": "Automatic",
+      "ook": "On-off keying (OOK)",
+      "fsk": "Frequency shift keying (FSK)"
+    },
+    "protocols": "Sensor protocols",
+    "protocolsValues": {
+      "all": "All protocols",
+      "none": "None (pulse analysis only)",
+      "oregon": "Oregon Scientific"
+    }
+  }
+}

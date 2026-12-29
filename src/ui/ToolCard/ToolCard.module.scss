@@ -1,0 +1,114 @@
+@use 'type' as *;
+@use 'mixins' as *;
+
+.card {
+  @include state-transition;
+
+  align-items: center;
+  background: var(--color-bg-subtle);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-lg);
+  display: flex;
+  gap: var(--space-3);
+  min-width: 0;
+  padding: var(--space-4);
+  position: relative;
+
+  &:has(.action:focus-visible) {
+    @include focus-ring;
+  }
+}
+
+// Light: rows and tiles inside cards are white + hairline, not grey fill.
+:global([data-theme='light']) .card {
+  background: var(--color-bg-surface);
+}
+
+@media (prefers-color-scheme: light) {
+  :global(:root:not([data-theme])) .card {
+    background: var(--color-bg-surface);
+  }
+}
+
+@media (hover: hover) {
+  .card:hover {
+    background: var(--color-bg-subtle-hover);
+
+    .description {
+      color: var(--color-fg-muted);
+    }
+  }
+}
+
+.iconTile {
+  align-items: center;
+  background: var(--color-bg-accent-subtle);
+  border-radius: var(--radius-md);
+  color: var(--color-fg-accent);
+  display: inline-flex;
+  flex: none;
+  height: var(--size-control);
+  justify-content: center;
+  width: var(--size-control);
+}
+
+.icon {
+  height: var(--size-icon);
+  width: var(--size-icon);
+}
+
+.text {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.action {
+  @include type('label-strong');
+
+  background: none;
+  color: var(--color-fg-default);
+  padding: 0;
+  text-align: left;
+
+  // The whole card is the target; the ring is drawn by .card:has() above.
+  &::after {
+    border-radius: var(--radius-lg);
+    content: '';
+    inset: 0;
+    position: absolute;
+  }
+
+  &:focus-visible {
+    outline: none;
+  }
+}
+
+.description {
+  @include type('body-small');
+
+  color: var(--color-fg-muted);
+}
+
+.chevron {
+  color: var(--color-fg-subtle);
+  flex: none;
+  height: var(--size-icon);
+  width: var(--size-icon);
+}
+
+.disabled {
+  opacity: 0.55;
+
+  .action {
+    cursor: not-allowed;
+  }
+}
+
+@media (hover: hover) {
+  .card.disabled:hover {
+    background: var(--color-bg-subtle);
+  }
+}

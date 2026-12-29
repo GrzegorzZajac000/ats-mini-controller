@@ -1,0 +1,10 @@
+{
+  "ariaLabel": "Shared configuration",
+  "title": "Shared configuration",
+  "hint": "Connect the radio to apply it.",
+  "cancel": "Cancel",
+  "apply": "Apply",
+  "applyTitleConnected": "Apply this configuration to the radio",
+  "applyTitleDisconnected": "Connect the radio first",
+  "dismiss": "Dismiss"
+}

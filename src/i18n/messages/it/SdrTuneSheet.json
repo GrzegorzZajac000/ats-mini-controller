@@ -1,0 +1,31 @@
+{
+  "title": "Sintonia",
+  "field": "Frequenza",
+  "unit": "Unità",
+  "keypad": "Tastierino",
+  "key": {
+    "delete": "Cancella l’ultima cifra"
+  },
+  "echo": {
+    "entry": "{text} {unit}",
+    "empty": "Campo vuoto"
+  },
+  "tune": "Sintonizza",
+  "invalid": "Il ricevitore non può sintonizzarsi su questo valore: digita 0–{max} MHz, ad es. 145,5 o 7074k.",
+  "bands": {
+    "title": "Bande rapide",
+    "anchor": "{freq} MHz · {mode}",
+    "fm": "FM 88–108",
+    "air": "Aeronautica 118–137",
+    "twoMetre": "2 m",
+    "marine": "Nautica",
+    "pmr": "PMR446",
+    "seventyCm": "70 cm",
+    "ism": "ISM 433"
+  },
+  "recent": {
+    "title": "Recenti",
+    "empty": "Qui compaiono le frequenze che digiti.",
+    "item": "{freq} {mode}"
+  }
+}

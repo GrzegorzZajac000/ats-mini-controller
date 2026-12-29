@@ -1,0 +1,22 @@
+{
+  "connectToApply": "Podłącz radio, aby zastosować udostępnioną konfigurację.",
+  "noStatusRetry": "Brak jeszcze statusu urządzenia. Włącz logowanie szeregowe (klawisz T) i spróbuj ponownie.",
+  "tuning": "Strojenie…",
+  "applied": "Zastosowano udostępnioną konfigurację.",
+  "applyFailed": "Nie udało się zastosować konfiguracji: {message}",
+  "stoppedAfterTune": "Strojenie zatrzymane, więc pozostałe ustawienia z linku nie zostały zastosowane.",
+  "noStatusToShare": "Nie ma jeszcze statusu urządzenia do udostępnienia.",
+  "linkCopied": "Skopiowano link do tej konfiguracji.",
+  "copyFailed": "Nie udało się skopiować — link jest teraz w pasku adresu.",
+  "timeoutWaitingForData": "Przekroczono czas oczekiwania na dane szeregowe",
+  "settingStep": "Ustawianie kroku {step}…",
+  "settingBandwidth": "Ustawianie szerokości pasma {bw}…",
+  "settingAgc": "Ustawianie AGC {agc}…",
+  "settingVolume": "Ustawianie głośności {vol}…",
+  "summary": {
+    "bandwidth": "BW {bw}",
+    "step": "krok {step}",
+    "agc": "AGC {agc}",
+    "volume": "głośn. {vol}"
+  }
+}

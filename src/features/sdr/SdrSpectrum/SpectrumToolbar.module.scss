@@ -1,0 +1,75 @@
+@use 'breakpoints' as *;
+@use 'type' as *;
+
+.toolbar {
+  align-items: center;
+  display: flex;
+  // A 640 px tablet's centre column is 528 px and the full set needs up to
+  // ~620 px with 48 px touch buttons: the row wraps instead of pushing the
+  // page sideways (WCAG 1.4.10).
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  min-height: 44px;
+  row-gap: var(--space-1);
+
+  // Chromium hands a touch within ~8 px of a control to the control
+  // (measured): the buttons keep that far from the top of the screen, so
+  // a tap there is the spectrum's.
+  @include touch {
+    padding-bottom: var(--space-2);
+  }
+}
+
+// The phone's compact set: the short view info ("2.4 MHz · RBW 293
+// Hz") beside the five buttons where it has 9 characters of room (360, 375
+// and 390 px: up to three 16 px lines inside the buttons' 48 px row, the
+// one-row toolbar), else on a line of its own above them (320 px).
+.compact {
+  justify-content: flex-end;
+}
+
+.compact .viewInfo {
+  min-width: min(9ch, 100%);
+}
+
+.title {
+  @include type('label-strong');
+
+  flex: none;
+}
+
+// A tablet's set (one row at 834 and 1024 px). At 640 px the row is
+// 502 px and needs 554 with the title, so below 580 px the title goes; the
+// toolbar keeps its name ("Spectrum tools"), and the view info its 20ch.
+.tablet {
+  container-type: inline-size;
+}
+
+@container (max-width: 579px) {
+  .tablet .title {
+    display: none;
+  }
+}
+
+.viewInfo {
+  @include type('mono-small');
+
+  color: var(--color-fg-muted);
+  // Basis 0: the line breaks on the buttons alone, so a toolbar that fits
+  // stays one row (a second row would move the spectrum under the
+  // pointer). Never cut ("2.4 MHz of 2.4 MHz · RBW 29…" was): the
+  // info wraps inside its box instead, onto a second line at 1280, which
+  // the 44 px row holds. 20 characters is the narrowest it goes, so the
+  // usual "2.4 MHz of 2.4 MHz · / RBW 293 Hz" breaks into two lines, not
+  // five; below that the buttons wrap first.
+  flex: 1 1 0;
+  min-width: min(20ch, 100%);
+  overflow-wrap: anywhere;
+}
+
+.divider {
+  background: var(--color-border-default);
+  flex: none;
+  height: 20px;
+  width: 1px;
+}

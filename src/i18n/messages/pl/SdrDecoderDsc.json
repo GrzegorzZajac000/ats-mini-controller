@@ -1,0 +1,56 @@
+{
+  "columns": {
+    "time": "Czas (UTC)",
+    "kind": "Wywołanie",
+    "mmsi": "Od (MMSI)",
+    "country": "Bandera",
+    "about": "Statek w niebezpieczeństwie lub adresat",
+    "nature": "Rodzaj zagrożenia",
+    "position": "Pozycja",
+    "utc": "Czas pozycji (UTC)",
+    "next": "Dalej przez",
+    "working": "Częstotliwość robocza",
+    "channel": "Kanał"
+  },
+  "kinds": {
+    "distressAlert": "Alarm w niebezpieczeństwie",
+    "distressAck": "Potwierdzenie alarmu",
+    "selfCancel": "Alarm odwołany",
+    "distressRelay": "Retransmisja alarmu",
+    "relayAck": "Potwierdzenie retransmisji",
+    "urgency": "Wywołanie pilne",
+    "safety": "Wywołanie bezpieczeństwa",
+    "test": "Wywołanie testowe",
+    "routine": "Wywołanie rutynowe"
+  },
+  "natures": {
+    "fire": "Pożar, wybuch",
+    "flooding": "Zalanie",
+    "collision": "Kolizja",
+    "grounding": "Wejście na mieliznę",
+    "listing": "Przechył, groźba wywrócenia",
+    "sinking": "Tonięcie",
+    "adrift": "Niesprawny, dryfuje",
+    "undesignated": "Niebezpieczeństwo nieokreślone",
+    "abandoning": "Opuszczanie statku",
+    "piracy": "Piractwo lub napad",
+    "mob": "Człowiek za burtą",
+    "epirb": "Sygnał radiopławy EPIRB"
+  },
+  "telecommands": {
+    "f3eAll": "Radiotelefonia",
+    "f3eDuplex": "Radiotelefonia dupleks",
+    "polling": "Odpytywanie",
+    "unable": "Nie można wykonać",
+    "endOfCall": "Koniec połączenia",
+    "data": "Dane",
+    "j3e": "Radiotelefonia (SSB)",
+    "distressAck": "Potwierdzenie alarmu",
+    "distressRelay": "Retransmisja alarmu",
+    "fec": "Teleks (FEC)",
+    "arq": "Teleks (ARQ)",
+    "test": "Test",
+    "position": "Pozycja",
+    "none": "Nie podano"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "title": "In „Zuletzt gehört“ teilen",
+  "public": "Alle sehen Uhrzeit, Frequenz, Betriebsart, Signalstärke, Sendername (wenn der EiBi-Plan ihn bestätigt) und deine ungefähre Gegend.",
+  "permanent": "Einen geteilten Empfang kannst du weder ändern noch zurückziehen. Er verschwindet nach {days} Tagen von selbst.",
+  "location": "Dein Standort",
+  "why": "Der Feed zeigt, wo ein Sender ungefähr zu hören war. Dafür braucht er deinen Standort.",
+  "locator": "Gesendet und gespeichert: {grid6}. Andere sehen nur {grid4}, ein Gebiet von etwa 150 × 110 km.",
+  "detect": "Meinen Standort ermitteln",
+  "latitude": "Breitengrad",
+  "longitude": "Längengrad",
+  "needsLocation": "Ermittle deinen Standort oder gib beide Koordinaten ein.",
+  "change": "Standort ändern",
+  "cancel": "Abbrechen",
+  "share": "Teilen"
+}

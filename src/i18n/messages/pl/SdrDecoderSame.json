@@ -1,0 +1,6 @@
+{
+  "hfNote": "Odczytuje nagłówki alertów z NOAA Weather Radio lub dźwięku rozgłośni. Nazwy zdarzeń pozostają takie, jak nadaje je służba.",
+  "rows": {
+    "eom": "Koniec komunikatu"
+  }
+}

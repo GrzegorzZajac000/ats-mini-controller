@@ -1,0 +1,22 @@
+{
+  "connectToApply": "Verbinde das Radio, um die geteilte Konfiguration anzuwenden.",
+  "noStatusRetry": "Noch kein Gerätestatus. Aktiviere das serielle Logging (Taste T) und versuche es erneut.",
+  "tuning": "Stimme ab…",
+  "applied": "Geteilte Konfiguration angewendet.",
+  "applyFailed": "Konfiguration konnte nicht angewendet werden: {message}",
+  "stoppedAfterTune": "Die Abstimmung wurde beendet, daher wurden die übrigen geteilten Einstellungen nicht angewendet.",
+  "noStatusToShare": "Noch kein Gerätestatus zum Teilen.",
+  "linkCopied": "Link zu dieser Konfiguration kopiert.",
+  "copyFailed": "Kopieren nicht möglich — der Link steht jetzt in der Adressleiste.",
+  "timeoutWaitingForData": "Zeitüberschreitung beim Warten auf serielle Daten",
+  "settingStep": "Setze Schritt {step}…",
+  "settingBandwidth": "Setze Bandbreite {bw}…",
+  "settingAgc": "Setze AGC {agc}…",
+  "settingVolume": "Setze Lautstärke {vol}…",
+  "summary": {
+    "bandwidth": "BW {bw}",
+    "step": "Schritt {step}",
+    "agc": "AGC {agc}",
+    "volume": "Vol. {vol}"
+  }
+}

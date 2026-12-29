@@ -1,0 +1,105 @@
+{
+  "group": {
+    "spectrum": "Spectrum",
+    "level": "Level",
+    "waterfall": "Waterfall",
+    "overlays": "Overlays"
+  },
+  "fft": {
+    "label": "FFT size",
+    "hint": "{hz} Hz per bin at {rate}.",
+    "tip": "How finely the spectrum is split. More points separate close signals, but react more slowly to short signals and cost more CPU."
+  },
+  "window": {
+    "label": "Window",
+    "rectangular": "Rectangular",
+    "hann": "Hann",
+    "hamming": "Hamming",
+    "blackman": "Blackman",
+    "blackman-harris": "Blackman-Harris",
+    "flattop": "Flat-top",
+    "tip": "The shape applied before each FFT. Hann suits most uses, Blackman-Harris shows weak signals next to strong ones, Flat-top reads levels most accurately."
+  },
+  "avg": {
+    "label": "Averaging",
+    "value": "{v} of 1",
+    "tip": "How much each new frame counts in the spectrum. Lower values are calmer but slower to show changes; 1 shows each frame as it is."
+  },
+  "fps": {
+    "label": "Frame rate",
+    "value": "{n} fps",
+    "tip": "How often the spectrum redraws each second. Lower saves CPU and battery."
+  },
+  "lowCpu": {
+    "label": "Low-CPU mode",
+    "note": "Halves FFT and waterfall work on slow machines."
+  },
+  "peak": {
+    "label": "Peak hold",
+    "tip": "Draws a line at the highest recent level of each frequency; it sinks back slowly."
+  },
+  "min": {
+    "label": "Min hold",
+    "tip": "Draws a line at the lowest recent level of each frequency, which shows the noise floor; it rises back slowly."
+  },
+  "db": {
+    "label": "dB range",
+    "auto": "Auto",
+    "once": "Once",
+    "manual": "Manual",
+    "top": "top",
+    "bottom": "bottom",
+    "tip": "Auto follows the signal; Once measures it now and keeps it; Manual uses the top and bottom you type."
+  },
+  "dbm": {
+    "label": "dBm offset",
+    "unit": "dB",
+    "hint": "Calibrate against a known level to read dBm instead of dBFS."
+  },
+  "map": {
+    "label": "Colour map",
+    "ionosphere": "Ionosphere",
+    "ember": "Ember",
+    "sonar": "Sonar",
+    "contrast": "Contrast",
+    "ats": "ATS Mini Controller",
+    "grey": "Grey",
+    "defaultHint": "Default: Ionosphere"
+  },
+  "waterfall": {
+    "label": "Waterfall speed",
+    "value": "{n} rows/s",
+    "tip": "How many lines the waterfall adds each second. Faster shows short signals, slower keeps more history on screen."
+  },
+  "time": {
+    "label": "Timestamps",
+    "tip": "Shows the UTC time along the waterfall's edge."
+  },
+  "height": {
+    "label": "Spectrum height",
+    "value": "{n} %",
+    "tip": "How much of the space the spectrum takes; the waterfall gets the rest."
+  },
+  "band": {
+    "label": "Band plan",
+    "tip": "Shows the segments of the IARU amateur band plan along the spectrum (2 m and 70 cm for now)."
+  },
+  "region": {
+    "label": "Region",
+    "region1": "IARU Region 1",
+    "region2": "IARU Region 2",
+    "region3": "IARU Region 3",
+    "tip": "Which IARU band plan to show: Region 1 is Europe, Africa and the Middle East, Region 2 the Americas, Region 3 Asia and the Pacific."
+  },
+  "bookmarks": {
+    "label": "Bookmarks on the spectrum",
+    "tip": "Shows the names of your bookmarks at their frequencies on the spectrum."
+  },
+  "grid": {
+    "label": "Grid"
+  },
+  "markers": {
+    "add": "Add marker",
+    "power": "Channel power"
+  }
+}

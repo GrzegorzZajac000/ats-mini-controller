@@ -1,0 +1,92 @@
+@use '../../../styles/variables' as *;
+
+.wrap {
+  color: $text;
+  line-height: 1.6;
+  margin: 0 auto;
+  max-width: 880px;
+  padding: 24px 16px 32px;
+
+  h1 {
+    font-size: 28px;
+    margin-bottom: 12px;
+  }
+}
+
+.backLink {
+  font-size: 13px;
+  margin-bottom: 8px;
+
+  a {
+    color: $primary;
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
+
+.intro {
+  color: $text-muted;
+  margin-bottom: 16px;
+}
+
+// Deliberately ABOVE the wizard and compact enough to stay in the first
+// viewport: nobody should reach a flash button without having passed both.
+.notices {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: 1fr 1fr;
+  margin-bottom: 20px;
+
+  @media all and (max-width: 720px) {
+    grid-template-columns: 1fr;
+  }
+
+  h2 {
+    font-size: 15px;
+    letter-spacing: 0.4px;
+    margin: 0 0 6px;
+    text-transform: uppercase;
+  }
+
+  p {
+    font-size: 13px;
+    line-height: 1.5;
+  }
+
+  p + p {
+    margin-top: 6px;
+  }
+
+  a {
+    color: $primary;
+    text-decoration: underline;
+  }
+}
+
+.warranty {
+  background-color: rgba(255, 153, 0, 0.1);
+  border: 1px solid var(--color-fg-warning);
+  border-radius: 6px;
+  padding: 12px;
+
+  h2 {
+    color: var(--color-fg-warning);
+  }
+}
+
+.attribution {
+  @include box-panel;
+
+  border: 1px solid $border;
+
+  h2 {
+    color: $text-muted;
+  }
+
+  p {
+    color: $text-muted;
+  }
+}

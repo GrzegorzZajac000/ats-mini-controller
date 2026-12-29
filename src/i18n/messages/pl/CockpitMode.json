@@ -1,0 +1,31 @@
+{
+  "unverifiedControls": "Nie pokazano żadnych elementów sterowania: nie potwierdzono, że ta wersja firmware je przyjmuje. Użyj przycisków samego radia.",
+  "title": "Widok kokpitu",
+  "exit": "Zamknij kokpit",
+  "connected": "Połączono",
+  "disconnected": "Rozłączono",
+  "battery": "{value} V",
+  "noDevice": "Brak połączenia z radiem",
+  "step": "Krok",
+  "sMeter": "Siła sygnału (RSSI)",
+  "displayRegion": "Wyświetlacz radia",
+  "controlsRegion": "Sterowanie radiem",
+  "band": "Pasmo",
+  "bandDown": "Poprzednie pasmo",
+  "bandUp": "Następne pasmo",
+  "mode": "Tryb",
+  "modePrev": "Poprzedni tryb",
+  "modeNext": "Następny tryb",
+  "stepLabel": "Krok",
+  "stepDown": "Poprzedni krok",
+  "stepUp": "Następny krok",
+  "volume": "Głośność",
+  "volumeDown": "Ciszej",
+  "volumeUp": "Głośniej",
+  "mute": "Wycisz",
+  "unmute": "Wyłącz wyciszenie",
+  "knob": {
+    "label": "Pokrętło strojenia",
+    "hint": "Przeciągnij, aby stroić; strzałki to pojedyncze kroki"
+  }
+}

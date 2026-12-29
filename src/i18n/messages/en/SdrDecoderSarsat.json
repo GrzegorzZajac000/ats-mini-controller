@@ -1,0 +1,51 @@
+{
+  "hfNote": "These are real distress beacons, and the Cospas-Sarsat system already receives every alert. If one looks unknown to the rescue services, tell your national rescue centre or the local emergency number. This app never reports, sends or forwards anything.",
+  "columns": {
+    "hexId": "Beacon ID",
+    "type": "Type",
+    "country": "Country",
+    "protocol": "Protocol",
+    "lat": "Latitude",
+    "lon": "Longitude",
+    "freq": "Frequency",
+    "count": "Heard",
+    "last": "Last heard (UTC)",
+    "flags": "Mode"
+  },
+  "types": {
+    "epirb": "EPIRB (ship)",
+    "elt": "ELT (aircraft)",
+    "plb": "PLB (person)",
+    "other": "Other or unknown"
+  },
+  "flags": {
+    "none": "Normal",
+    "test": "Test",
+    "selfTest": "Self-test"
+  },
+  "protocols": {
+    "user-orbitography": "Orbitography (user protocol)",
+    "user-aviation": "Aviation (user protocol)",
+    "user-maritime": "Maritime (user protocol)",
+    "user-serial": "Serial number (user protocol)",
+    "user-national": "National (user protocol)",
+    "user-reserved": "Reserved (user protocol)",
+    "user-radio-callsign": "Radio call sign (user protocol)",
+    "user-test": "Test (user protocol)",
+    "loc-spare": "Spare (location protocol)",
+    "loc-epirb-mmsi": "EPIRB with MMSI (location protocol)",
+    "loc-elt-24bit": "ELT with 24-bit address (location protocol)",
+    "loc-elt-serial": "ELT with serial number (location protocol)",
+    "loc-elt-operator": "ELT with operator code (location protocol)",
+    "loc-epirb-serial": "EPIRB with serial number (location protocol)",
+    "loc-plb-serial": "PLB with serial number (location protocol)",
+    "loc-national-elt": "National ELT (location protocol)",
+    "loc-elt-dt": "ELT for distress tracking (location protocol)",
+    "loc-national-epirb": "National EPIRB (location protocol)",
+    "loc-national-plb": "National PLB (location protocol)",
+    "loc-ship-security": "Ship security (location protocol)",
+    "loc-rls": "Return link service (location protocol)",
+    "loc-test": "Test (location protocol)",
+    "loc-national-test": "National test (location protocol)"
+  }
+}

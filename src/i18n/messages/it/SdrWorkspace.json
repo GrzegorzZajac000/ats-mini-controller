@@ -1,0 +1,103 @@
+{
+  "rail": {
+    "title": "Ricevitore",
+    "toggle": "Impostazioni",
+    "overlayLabel": "Impostazioni del ricevitore",
+    "sheetTitle": "Impostazioni del ricevitore",
+    "short": {
+      "source": "Sorgente",
+      "radio": "Radio",
+      "audio": "Audio",
+      "display": "Schermo",
+      "recording": "Rec"
+    }
+  },
+  "section": {
+    "source": "Sorgente",
+    "radio": "Radio",
+    "audio": "Audio",
+    "display": "Schermo",
+    "recording": "Registrazione"
+  },
+  "tip": {
+    "about": "Informazioni su {label}"
+  },
+  "summary": {
+    "source": "{rate} · {gain}",
+    "gainAuto": "Guadagno auto",
+    "gainDb": "{gain} dB",
+    "hf": {
+      "upconverter": "HF con upconverter",
+      "direct": "HF campionamento diretto"
+    },
+    "radio": "{mode} · {bw}",
+    "radioSquelch": "{mode} · squelch {thr}",
+    "display": "FFT {n} · {map}",
+    "radioAgc": "{mode} · {agc}",
+    "agc": {
+      "off": "AGC off",
+      "slow": "AGC lento",
+      "medium": "AGC medio",
+      "fast": "AGC veloce",
+      "custom": "AGC personalizzato"
+    },
+    "audio": "Volume {v} % · {filter}",
+    "audioOut": "Volume {v} % · {out}",
+    "filter": {
+      "voice": "Voce",
+      "narrow": "Stretto",
+      "broadcast": "Broadcast",
+      "notch50": "Notch 50 Hz",
+      "notch60": "Notch 60 Hz",
+      "none": "nessun filtro"
+    },
+    "recIdle": "Spento · {format}",
+    "recOn": "REC {time} · {format}",
+    "recOnName": "Acceso · {format}",
+    "recSaving": "Salvataggio… · {format}",
+    "snr": "{v} dB SNR"
+  },
+  "output": {
+    "label": "Uscita",
+    "signals": "Segnali in vista",
+    "rds": "RDS",
+    "history": "Cronologia segnali",
+    "recordings": "Registrazioni",
+    "show": "Mostra il pannello di uscita",
+    "hide": "Nascondi il pannello di uscita"
+  },
+  "panel": {
+    "label": "Segnalibri, stazioni e scanner",
+    "toggle": "Pannello laterale",
+    "bookmarks": "Segnalibri",
+    "stations": "Stazioni",
+    "scanner": "Scanner",
+    "search": "Cerca nei segnalibri",
+    "importExport": "Importa, esporta",
+    "filter": "Filtra i segnalibri",
+    "filterAll": "Tutti",
+    "filterInView": "In vista",
+    "filterScenes": "Scene",
+    "footer": "Salvati in questo browser. Esporta per il backup.",
+    "short": {
+      "bookmarks": "Preferiti",
+      "stations": "Stazioni",
+      "scanner": "Scan"
+    }
+  },
+  "more": {
+    "title": "Strumenti radio",
+    "survey": "Scansione a banda larga",
+    "recordings": "Registrazioni",
+    "stations": "Stazioni",
+    "logbook": "Diario di ascolto"
+  },
+  "tone": {
+    "ctcss": "CTCSS {value}",
+    "dcs": "DCS {value}",
+    "use": "Usa come tono di squelch",
+    "isSet": "Tono di squelch impostato",
+    "heard": "VFO {id}: {tone}",
+    "setSay": "Tono di squelch del VFO {id} impostato a {value} Hz."
+  }
+}

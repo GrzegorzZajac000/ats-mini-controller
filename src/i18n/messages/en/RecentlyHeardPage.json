@@ -1,0 +1,48 @@
+{
+  "title": "Recently heard",
+  "description": "A community feed of shortwave and FM receptions logged on the ATS Mini: frequency, mode, signal reading and an approximate locator, published by listeners who opted in.",
+  "ogTitle": "Recently heard | {siteName}",
+  "backToController": "← Back to the controller",
+  "heading": "Recently heard",
+  "intro": "Every entry below was logged on someone's ATS Mini and published on purpose: sharing stays off until a listener turns it on in the controller's logbook. There are no accounts and no profiles — an entry is a time, a frequency, a mode, a signal reading and a rough location, and nothing that says who logged it.",
+  "privacyNote": "Locations are four-character Maidenhead squares, each spanning one degree of latitude — about 110 km north to south — so a locator names a region, not a place. A station name appears only when the server can match the frequency against its own copy of the EiBi schedule; entries without one are ordinary, not broken. Published entries are removed automatically after {days} days and cannot be withdrawn before that, because there is no account to withdraw them with.",
+  "filter": {
+    "legend": "Distance from your locator",
+    "all": "All entries",
+    "within": "Within {km} km",
+    "originNote": "Distances are measured from your locator, {grid4}, to the centre of each entry's square. The filtering happens in your browser — your locator is never put in a request.",
+    "noLocation": "Set a location in the controller's <controller>logbook sharing settings</controller> to filter by distance."
+  },
+  "status": {
+    "loading": "Loading the feed…",
+    "count": "{count, plural, =0 {No receptions to show} one {Showing # reception} other {Showing # receptions}}",
+    "error": "The feed could not be loaded. It may be unreachable or busy.",
+    "retry": "Try again"
+  },
+  "empty": {
+    "title": "No receptions here yet.",
+    "body": "Entries come from listeners who switched sharing on in the controller's logbook, so this fills up as people opt in. Meanwhile the <guides>guides</guides> cover getting a signal worth logging, and the <gear>gear pages</gear> cover the antennas that help.",
+    "noneNearby": "No receptions within {km} km of your locator. Try a wider radius, or switch back to all entries.",
+    "windowFull": "The feed carries at most {limit} entries, newest first, and that limit was reached — older receptions near you may exist outside it."
+  },
+  "relative": {
+    "now": "just now",
+    "minutes": "{count, plural, one {# minute ago} other {# minutes ago}}",
+    "hours": "{count, plural, one {# hour ago} other {# hours ago}}",
+    "days": "{count, plural, one {# day ago} other {# days ago}}"
+  },
+  "row": {
+    "noStation": "unidentified",
+    "unknownTime": "time unknown",
+    "gridTitle": "Approximate locator (Maidenhead square)",
+    "distance": "≈ {km} km away",
+    "signalValue": "RSSI {rssi} dBμV · SNR {snr} dB",
+    "tune": "Tune",
+    "tuneNowAria": "Tune — retune the radio to {freq} {mode}",
+    "tuneNeedsRadio": "Connect the radio to tune",
+    "tuneAria": "Tune — open the controller with {freq} {mode} ready to apply"
+  },
+  "gear": {
+    "sponsored": "Sponsored"
+  }
+}

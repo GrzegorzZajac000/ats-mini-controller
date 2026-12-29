@@ -1,0 +1,12 @@
+{
+  "title": "Zubehör",
+  "description": "Handverlesenes Zubehör für den ATS Mini und RTL-SDR-Empfänger: Antennen, Filter, Adapter und Steckverbinder, weiteres Zubehör und die Frage, welchen Empfänger du kaufen solltest — mit praktischen Kaufberatungen.",
+  "ogTitle": "Zubehör | {site}",
+  "backToController": "← Zurück zum Controller",
+  "heading": "Zubehör für den ATS Mini und RTL-SDR",
+  "intro": "Antennen, Filter, Adapter, Zubehör und die Empfänger selbst — die Dinge, mit denen der ATS Mini und ein RTL-SDR-Stick mehr Freude machen und besser empfangen. Jede Kaufberatung erklärt, was wirklich hilft und was du vermeiden solltest, und jedes Produkt ist mit dem Empfänger markiert, zu dem es passt. Neu dabei? Beginne mit den <guides>Anleitungen</guides>.",
+  "sections": {
+    "receivers": "Empfänger",
+    "accessories": "Zubehör"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "title": "Informazioni e FAQ",
+    "description": "Cosa fa ATS Mini Controller con una radio ATS Mini e con i ricevitori USB RTL-SDR, quali browser e firmware servono, come collegarsi e come l’app web gratuita tratta i tuoi dati."
+  },
+  "backLink": "← Torna al controller",
+  "title": "Informazioni su {siteName}",
+  "intro": "{siteName} è un’applicazione web gratuita che trasforma il tuo browser in un telecomando per l’<docsLink>ATS Mini</docsLink>, un ricevitore radio tascabile ESP32-S3 / SI4732 che copre FM, onde lunghe, onde medie e onde corte con supporto SSB. L’app comunica con il <firmwareLink>firmware</firmwareLink> della radio via USB (API Web Serial) o Bluetooth LE (API Web Bluetooth). Non c’è nulla da installare e il traffico radio non lascia mai il tuo computer. Ha anche una modalità sperimentale per i ricevitori USB RTL-SDR.",
+  "featuresHeading": "Cosa puoi farci",
+  "features": {
+    "tune": "<strong>Sintonizza a distanza.</strong> Digita qualsiasi frequenza e l’app sintonizza la radio per te, cambiando automaticamente banda, modo e passo. Con firmware 2.34+ usa la sintonia diretta rapida del firmware.",
+    "control": "<strong>Controlla tutto.</strong> Banda, modo (FM/AM/LSB/USB), larghezza di banda, passo di sintonia, AGC/attenuatore, volume, retroilluminazione, calibrazione e sospensione, da pulsanti su schermo o scorciatoie da tastiera.",
+    "memory": "<strong>Gestisci la memoria.</strong> Leggi, modifica e invia i 99 slot di memoria della radio con verifica dopo l’invio, e salvali in un file locale o ricaricali da lì.",
+    "eibi": "<strong>Sfoglia i palinsesti EiBi.</strong> Il database completo delle trasmissioni EiBi in onde corte, memorizzato offline nel browser, filtrabile per trasmissioni in onda ora, distanza e lingua. Sintonizzati su una stazione con un clic.",
+    "spectrum": "<strong>Scansiona lo spettro.</strong> Esegui uno sweep di un intervallo di frequenze e traccia RSSI/SNR per individuare l’attività, poi sintonizzati su un picco.",
+    "screenshots": "<strong>Cattura screenshot.</strong> Acquisisci il display della radio, anche automaticamente dopo ogni comando, con una galleria di sessione.",
+    "themes": "<strong>Modifica i temi del display.</strong> Cambia i colori su schermo del firmware direttamente dal browser.",
+    "audio": "<strong>Ascolta l’audio in streaming.</strong> Instrada l’uscita audio della radio nella scheda del browser.",
+    "propagation": "<strong>Osserva la propagazione.</strong> Dati solari in tempo reale (flusso solare, indici A/K, condizioni delle bande) e meteo locale per l’uso in portatile."
+  },
+  "sdrHeading": "Modalità ricevitore RTL-SDR",
+  "sdr": {
+    "intro": "Oltre all’ATS Mini, l’app funziona con i ricevitori RTL-SDR, le chiavette USB economiche basate sul chip Realtek RTL2832U. Scegli RTL-SDR nel menu Dispositivo nell’intestazione. Il browser apre la chiavetta tramite WebUSB e demodula il segnale nella scheda, quindi nulla di esso lascia il tuo computer. La modalità è contrassegnata come <strong>sperimentale</strong>: aspettati qualche imperfezione.",
+    "doesHeading": "Cosa fa",
+    "does": {
+      "spectrum": "Uno spettro con waterfall che sintonizzi con clic, tocco, rotellina o tastiera, con fino a sei VFO in ascolto contemporaneamente nella banda catturata.",
+      "recording": "Registrazione audio e IQ in una cartella a tua scelta, anche programmata, e riproduzione di file IQ (WAV, RF64, SigMF) come sorgente.",
+      "scanner": "Uno scanner, segnalibri e scene, RDS e stazioni dal palinsesto EiBi, dagli spot e dai dati aeronautici.",
+      "decoders": "Decoder da CW, FT8 e APRS fino ad ADS-B, AIS, DAB+ e immagini dei satelliti meteo, con l’esportazione di ciò che decodificano.",
+      "dock": "Un pannello radio nelle pagine delle guide e degli accessori mentre la chiavetta è in funzione."
+    },
+    "doesNotHeading": "Cosa non fa",
+    "doesNot": {
+      "network": "Nessuna sorgente rtl_tcp o di rete: la chiavetta è collegata al dispositivo su cui gira il browser.",
+      "transmit": "Nessuna trasmissione: una chiavetta RTL-SDR è un ricevitore.",
+      "decrypt": "Nessuna decifratura: il traffico cifrato viene solo segnalato come cifrato.",
+      "voice": "Nessuna voce digitale: per DMR, dPMR, D-STAR e TETRA i decoder mostrano la segnalazione, non le conversazioni."
+    },
+    "v4l": "L’RTL-SDR Blog V4L (tuner R828S) ha un supporto di base: sintonizza da 24 MHz, per ora senza onde corte. I tuner più vecchi si aprono in una modalità di base.",
+    "responsibility": "L’app è uno strumento di ascolto. Se puoi ricevere, registrare, esportare o condividere un determinato segnale dipende da dove ti trovi e dal segnale stesso; lo decidi tu e ne sei responsabile.",
+    "guideLink": "Inizia dai <link>primi passi con un RTL-SDR</link>; <gear>Versioni del ricevitore RTL-SDR</gear> ti dice quale chiavetta comprare."
+  },
+  "requirementsHeading": "Requisiti",
+  "requirements": {
+    "device": "Un ricevitore ATS Mini. Il controllo remoto via USB funziona anche con firmware più vecchi; Bluetooth LE e sintonia rapida richiedono il <strong>firmware 2.34 o più recente</strong>.",
+    "browser": "Chrome, Edge o Opera su desktop (USB e Bluetooth), Firefox 151 (maggio 2026) o successivo su desktop (solo USB) oppure Chrome su Android (solo Bluetooth). Safari non implementa né Web Serial né Web Bluetooth.",
+    "radioSettings": "Sulla radio: <em>Settings → USB Port → Ad hoc</em> per l’USB, oppure <em>Settings → Bluetooth → Ad hoc</em> per il BLE.",
+    "sdr": "Per la modalità RTL-SDR: una chiavetta USB con chip RTL2832U (supporto completo con un tuner R820T, R820T2 o R828D) e un browser con WebUSB: Chrome, Edge o Opera su un computer, oppure Chrome su Android con un adattatore USB OTG. Windows e Linux richiedono una sola volta un passaggio per il driver."
+  },
+  "connectHeading": "Come connettersi",
+  "connect": {
+    "step1": "Apri l’app e scegli il trasporto, USB o Bluetooth (il baud rate resta a 115200).",
+    "step2": "Fai clic su <strong>Connetti</strong> e scegli la tua radio nel selettore dei dispositivi del browser. Per motivi di sicurezza, i browser richiedono che questa scelta venga fatta manualmente.",
+    "step3": "L’app legge lo stato della radio e da quel momento hai il pieno controllo. Premi <kbd>?</kbd> nell’app per le scorciatoie da tastiera.",
+    "guideLink": "Prima volta? La guida contiene una procedura completa per <link>connettersi via USB o Bluetooth</link>, inclusa l’impostazione <em>Ad hoc</em> del firmware e quali browser funzionano."
+  },
+  "privacyHeading": "Privacy e dati",
+  "privacy": "Il controllo della radio resta tra il browser e il ricevitore: il traffico USB e Bluetooth, il diario di ascolto e le impostazioni dell’app restano sul tuo dispositivo, e così anche l’audio, a meno che tu non condivida la radio. In quel caso le persone a cui dai il link e la password ricevono il suo audio e le sue letture, cifrati, direttamente dal tuo browser o tramite un server relay di Cloudflare, e possono sintonizzarla se lo consenti. Il server del sito si limita a mettere in contatto i browser e non registra e non conserva né l’audio né i comandi; il tuo browser e quello di ogni ascoltatore vedono l’uno l’indirizzo IP dell’altro. Il sito funziona su Cloudflare e non usa cookie pubblicitari: l’unico cookie proprio che non richiede consenso ricorda la lingua, e Cloudflare può aggiungere cookie necessari alla sicurezza. L’analisi (Google Analytics) e le segnalazioni automatiche di errori funzionano solo se le consenti nelle impostazioni dei cookie, e una segnalazione di problema viene inviata solo quando premi Invia segnalazione. Gli spot di PSK Reporter arrivano direttamente da PSK Reporter, il meteo da MET Norway tramite questo sito e senza il tuo indirizzo IP, e la condivisione delle voci del diario in “Ascoltati di recente” è facoltativa. Tutti i dettagli sono nell’<link>informativa sulla privacy</link>.",
+  "faqHeading": "Domande frequenti",
+  "faq": {
+    "free": {
+      "q": "ATS Mini Controller è gratuito?",
+      "a": "Sì. È completamente gratuito, senza abbonamenti né funzioni bloccate."
+    },
+    "firmware": {
+      "q": "Funziona con la mia versione del firmware?",
+      "a": "Il controllo remoto via USB funziona con qualsiasi firmware ATS Mini ragionevolmente recente. Bluetooth LE, sintonia diretta rapida e il set di comandi più recente dell’editor dei temi richiedono il firmware 2.34+; l’app rileva la versione automaticamente e si adatta."
+    },
+    "browser": {
+      "q": "Perché non posso collegare una radio in Safari, o via Bluetooth in Firefox?",
+      "a": "Safari non implementa né Web Serial né Web Bluetooth, le API necessarie per collegare una radio. Firefox ha Web Serial su computer dalla versione 151 (maggio 2026), quindi si collega via USB, ma non ha Web Bluetooth. Entrambi possono però riprodurre una radio che qualcuno condivide con te, come qualsiasi browser attuale con WebRTC. Un banner nell’app ti avvisa quando il tuo browser non può collegare una radio."
+    },
+    "transport": {
+      "q": "Meglio USB o Bluetooth?",
+      "a": "L’USB trasferisce gli screenshot in un secondo o due, ma accoppia il rumore della linea di alimentazione nell’uscita audio della radio. Il Bluetooth LE trasporta solo il controllo, non l’audio; mantiene la radio a batteria, così l’audio portato via cavo al computer resta pulito, anche se gli screenshot richiedono molto più tempo (circa 30 secondi) per via del limite di throughput BLE del firmware."
+    },
+    "transmit": {
+      "q": "L’app può trasmettere?",
+      "a": "No. L’ATS Mini e le chiavette RTL-SDR sono ricevitori; l’app si limita ad ascoltare e a controllare le impostazioni del ricevitore."
+    },
+    "rtlsdr": {
+      "q": "Funziona con una chiavetta RTL-SDR?",
+      "a": "Sì, in una modalità RTL-SDR sperimentale: scegli RTL-SDR nel menu Dispositivo nell’intestazione. Serve un browser con WebUSB, cioè Chrome, Edge o Opera su un computer oppure Chrome su Android. Le chiavette con tuner R820T, R820T2 o R828D hanno il supporto completo; l’RTL-SDR Blog V4L ha un supporto di base, per ora senza onde corte."
+    }
+  },
+  "licencesHeading": "Licenze di terze parti",
+  "licences": {
+    "intro": "ATS Mini Controller è costruito su software open source. Ogni pacchetto qui sotto mantiene la propria nota di copyright e la propria licenza; il nome della licenza rimanda al testo completo.",
+    "item": "<nameLink>{name}</nameLink> — {holder}, <licenceLink>{licence}</licenceLink>",
+    "notes": {
+      "lucide": "Icone derivate da Feather: © 2013–oggi Cole Bemis, licenza MIT.",
+      "lame": "Versione 1.2.7, non modificata (<source>codice sorgente</source>), caricata come modulo separato e solo quando registri l’audio in MP3. La LGPL 3.0 aggiunge permessi alla <gpl>GNU GPL 3.0</gpl>. Questo software utilizza LAME — <link>lame.sourceforge.io</link>.",
+      "ft8": "Il decodificatore FT8 è un port in JavaScript di parti di questa libreria.",
+      "esptoolDeps": "Incluso insieme a esptool-js, solo nella pagina dell’installer del firmware.",
+      "rtlsdr": "Il codice USB e del driver del sintonizzatore della modalità RTL-SDR è un port modificato di parti di questo progetto.",
+      "radioreceiver": "Il codice USB e del driver del sintonizzatore della modalità RTL-SDR e il progetto del suo filtro passa-basso sono port modificati di parti di questo progetto.",
+      "signals": "Il progetto del filtro passa-basso e l’inseguimento della portante AM della modalità RTL-SDR sono port modificati di parti di questo progetto."
+    },
+    "sourceCode": "{siteName} è software libero con licenza <licenceLink>GNU Affero General Public License</licenceLink>, versione 3 o successiva. <link>Codice sorgente su GitHub</link>.",
+    "fullTexts": "<link>Licenze di terze parti (testi completi)</link>: i testi completi delle licenze Apache 2.0 e MIT, con le note di copyright del codice portato dai progetti qui sopra.",
+    "esptool": "Il flashing vero e proprio viene eseguito da <link>esptool-js</link> 0.6.1, © Espressif Systems (Shanghai) CO LTD, utilizzato sotto la Apache License, Version 2.0. Non include un file NOTICE, quindi conservare il <licenceLink>testo della licenza</licenceLink> e questo avviso di copyright soddisfa per intero l’obbligo previsto.",
+    "firmware": "Le immagini del firmware provengono dal <link>progetto firmware ATS Mini</link>, © 2025 ESP32-SI4732 Radio, pubblicato sotto <licenceLink>licenza MIT</licenceLink>.",
+    "noEndorsement": "Né Espressif Systems né il progetto firmware ATS Mini sono affiliati a questo sito, e nessuno dei due lo approva."
+  },
+  "authorHeading": "Autore e contatti",
+  "author": {
+    "intro": "Creato da <authorLink>{authorName}</authorLink>. {siteName} è un progetto indipendente, non affiliato al progetto firmware ATS Mini né ad alcun produttore di hardware.",
+    "contact": "Domande, segnalazioni di bug o feedback? Scrivi a <emailLink>{email}</emailLink>."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "connectToApply": "Connect the radio to apply the shared configuration.",
+  "noStatusRetry": "No device status yet. Enable serial logging (T key) and retry.",
+  "tuning": "Tuning…",
+  "applied": "Applied the shared configuration.",
+  "applyFailed": "Could not apply the configuration: {message}",
+  "stoppedAfterTune": "Tuning stopped, so the rest of the shared settings were not applied.",
+  "noStatusToShare": "No device status to share yet.",
+  "linkCopied": "Copied a link to this configuration.",
+  "copyFailed": "Could not copy — the link is now in the address bar.",
+  "timeoutWaitingForData": "Timeout waiting for serial data",
+  "settingStep": "Setting step {step}…",
+  "settingBandwidth": "Setting bandwidth {bw}…",
+  "settingAgc": "Setting AGC {agc}…",
+  "settingVolume": "Setting volume {vol}…",
+  "summary": {
+    "bandwidth": "BW {bw}",
+    "step": "step {step}",
+    "agc": "AGC {agc}",
+    "volume": "vol {vol}"
+  }
+}

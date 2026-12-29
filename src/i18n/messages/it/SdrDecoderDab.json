@@ -1,0 +1,27 @@
+{
+  "columns": {
+    "label": "Programma",
+    "serviceId": "SId",
+    "block": "Blocco",
+    "pty": "Tipo di programma",
+    "language": "Lingua",
+    "bitrateKbps": "kbit/s",
+    "protection": "Protezione",
+    "codec": "Codec",
+    "status": "Stato",
+    "dls": "Testo",
+    "atMs": "Visto"
+  },
+  "codec": {
+    "aac": "DAB+ (AAC)",
+    "mp2": "DAB (MP2)",
+    "data": "Dati"
+  },
+  "status": {
+    "playable": "Riproducibile",
+    "notPlayable": "Non riproducibile qui",
+    "encrypted": "Cifrato",
+    "data": "Servizio dati"
+  },
+  "listen": "Ascolta"
+}

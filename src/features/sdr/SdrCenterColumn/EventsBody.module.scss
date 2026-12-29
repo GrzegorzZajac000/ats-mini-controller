@@ -1,0 +1,146 @@
+@use 'type' as *;
+
+// The Events tab: the Signals grid's look (SignalsTable), its own
+// columns.
+.events {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+.top {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  justify-content: space-between;
+}
+
+.intro {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+  flex: 1 1 240px;
+  margin: 0;
+  min-width: 0;
+}
+
+.scroll {
+  max-height: 192px;
+  min-width: 0;
+  overflow-y: auto;
+  // The sticky header must not cover a row scrolled into view (WCAG 2.4.11).
+  scroll-padding-top: 40px;
+}
+// The Output section open for good: the grid gets most of
+// its 500 px body and still scrolls inside it.
+:global([data-sdr-output-always]) .scroll {
+  max-height: 420px;
+}
+
+
+.grid {
+  border-collapse: collapse;
+  table-layout: fixed;
+  width: 100%;
+
+  &:focus-visible {
+    outline-offset: -2px;
+  }
+}
+
+.head,
+.cell {
+  // Nothing is cut: the numbers fit their columns, the words wrap.
+  overflow-wrap: anywhere;
+  padding: var(--space-1) 6px;
+  text-align: start;
+}
+
+.time,
+.freq,
+.width,
+.dur {
+  white-space: nowrap;
+}
+
+.head {
+  @include type('label-small');
+
+  background: var(--color-bg-surface);
+  color: var(--color-fg-muted);
+  font-weight: 600;
+  position: sticky;
+  top: 0;
+  white-space: normal;
+  z-index: 1;
+}
+
+.cell {
+  @include type('label-default');
+
+  font-variant-numeric: tabular-nums;
+}
+
+th.time,
+td.time { width: 17%; }
+th.freq,
+td.freq { width: 24%; }
+th.width,
+td.width { width: 16%; }
+th.dur,
+td.dur { width: 16%; }
+th.source,
+td.source { width: 27%; }
+
+// The numbers in mono: times and frequencies line up.
+td.time,
+td.freq,
+td.width,
+td.dur {
+  @include type('mono-default');
+}
+
+.width,
+.dur {
+  color: var(--color-fg-muted);
+}
+
+.row {
+  cursor: pointer;
+
+  & + & {
+    border-top: 1px solid var(--color-border-default);
+  }
+
+  &:hover {
+    background: var(--color-bg-subtle);
+  }
+
+  &:focus-visible {
+    outline: var(--focus-ring-width) solid var(--color-border-focus);
+    outline-offset: -2px;
+  }
+}
+
+.empty {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+  padding: var(--space-2);
+}
+
+.note {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+  margin: 0;
+  min-height: 1.5em;
+}
+
+// A recording's time ("1:23 · 12:12:05 UTC") is longer than a
+// clock: it may break at its spaces rather than push the grid sideways.
+td.timeFile {
+  white-space: normal;
+}

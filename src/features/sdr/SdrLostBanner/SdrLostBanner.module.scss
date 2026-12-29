@@ -1,0 +1,58 @@
+@use 'type' as *;
+
+// The lost-stick banner across the whole grid. The danger
+// colour is the border and title only; the state is also said in words.
+.banner {
+  align-items: center;
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-fg-danger);
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3) var(--space-5);
+  grid-column: 1 / -1;
+  padding: var(--space-4) var(--space-5);
+  position: relative;
+}
+
+.text {
+  flex: 1 1 320px;
+  min-width: 0;
+}
+
+.title {
+  @include type('label-default');
+
+  color: var(--color-fg-danger);
+  margin: 0;
+}
+
+.body {
+  @include type('body-small');
+
+  color: var(--color-fg-default);
+  margin: var(--space-1) 0 0;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+
+  > * {
+    min-height: 40px;
+  }
+}
+
+.note {
+  @include type('body-small');
+
+  color: var(--color-fg-muted);
+  flex-basis: 100%;
+  margin: 0;
+
+  // Empty, the live region stays in the page (so its first text is announced) but out of the layout.
+  &:empty {
+    position: absolute;
+  }
+}

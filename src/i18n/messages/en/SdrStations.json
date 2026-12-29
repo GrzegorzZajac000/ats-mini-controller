@@ -1,0 +1,66 @@
+{
+  "title": "On air now",
+  "source": {
+    "label": "Source",
+    "eibi": "EiBi",
+    "spots": "Spots",
+    "aviation": "Aviation"
+  },
+  "spots": {
+    "source": "Spots source",
+    "tune": "Tune to {call}, {khz} kHz",
+    "refreshFailed": "Could not refresh. These spots are from {time} UTC.",
+    "psk": {
+      "prompt": "Type your locator to see what is heard near you.",
+      "locator": "Locator",
+      "locatorHint": "Four or six characters, like JO91 or JO91ab. Only the first four go to PSK Reporter.",
+      "invalid": "A locator is two letters A–R and two digits, like JO91.",
+      "use": "Show spots",
+      "change": "Change locator",
+      "grid": "Heard in grid {grid}",
+      "listening": "Listening… spots heard in {grid} appear here.",
+      "report": "{db} dB",
+      "retry": "Try again",
+      "failed": "Could not connect to PSK Reporter.",
+      "reconnecting": "Connection to PSK Reporter lost. Reconnecting…",
+      "back": "Connected to PSK Reporter again.",
+      "status": {
+        "idle": "Off",
+        "connecting": "Connecting…",
+        "live": "Live",
+        "error": "Not connected"
+      }
+    }
+  },
+  "search": "Station, language, frequency",
+  "filter": {
+    "label": "Show",
+    "inView": "In view",
+    "band": "This band",
+    "all": "All",
+    "bandNone": "This band needs a VFO on a broadcast band."
+  },
+  "row": {
+    "tune": "Tune to {station}, {khz} kHz",
+    "meta": "{itu} · {language} · {from}–{to}"
+  },
+  "badge": {
+    "onAir": "On air",
+    "soon": "in {min} min"
+  },
+  "empty": {
+    "noCache": "No EiBi schedule in this browser yet."
+  },
+  "download": {
+    "label": "Download the schedule",
+    "note": "About 1 MB from EiBi (eibispace.de) through this site, kept in this browser."
+  },
+  "downloading": "Downloading the schedule…",
+  "loaded": "Schedule downloaded: {count, plural, one {# entry} other {# entries}}.",
+  "failed": "The schedule did not download: {error}",
+  "retry": "Try again",
+  "footer": "EiBi schedule, cached offline. Updated {ago}.",
+  "footerNoDate": "EiBi schedule, cached offline.",
+  "update": "Update",
+  "none": "No station on air here now."
+}

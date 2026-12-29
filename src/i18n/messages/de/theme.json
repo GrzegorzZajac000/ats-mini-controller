@@ -1,0 +1,8 @@
+{
+  "toggled": "Theme-Editor ein-/ausgeblendet",
+  "requestingData": "Fordere Theme-Daten an",
+  "notWrittenFirmwareUnknown": "Theme nicht geschrieben: Firmware-Version noch unbekannt (warte auf einen Status-Frame).",
+  "settingTheme": "Setze Theme (Befehl ''{cmd}'', Firmware {firmware})",
+  "unknownAction": "Unbekannte Theme-Aktion: {action}",
+  "sendError": "Fehler beim Senden des Theme-Befehls: {error}"
+}

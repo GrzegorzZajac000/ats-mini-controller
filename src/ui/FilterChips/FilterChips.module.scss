@@ -1,0 +1,60 @@
+@use 'type' as *;
+@use 'mixins' as *;
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.chip {
+  @include type('label-default');
+  @include state-transition;
+
+  align-items: center;
+  background: transparent;
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-full);
+  color: var(--color-fg-muted);
+  display: inline-flex;
+  gap: var(--space-1);
+  // A label longer than the row (pl "RTL-SDR: słuchanie, nagrywanie i
+  // dekodowanie" at 320 px) wraps inside its chip, never past the page (1.4.10).
+  max-width: 100%;
+  min-height: var(--size-control-sm);
+  overflow-wrap: break-word;
+  padding: var(--space-1) var(--space-3);
+  text-align: start;
+
+  @media (pointer: coarse) {
+    min-height: var(--size-control);
+  }
+}
+
+@media (hover: hover) {
+  .chip:hover:not(.checked) {
+    background: var(--color-bg-subtle);
+    color: var(--color-fg-default);
+  }
+}
+
+.checked {
+  @include type('label-strong');
+
+  background: var(--color-bg-accent-subtle);
+  border-color: var(--color-fg-accent);
+  color: var(--color-fg-accent);
+}
+
+.icon {
+  flex-shrink: 0;
+  height: 16px;
+  width: 16px;
+}
+
+.count {
+  @include type('mono-small');
+
+  color: var(--color-fg-subtle);
+  white-space: nowrap;
+}

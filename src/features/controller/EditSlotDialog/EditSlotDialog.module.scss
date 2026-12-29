@@ -1,0 +1,23 @@
+@use 'type' as *;
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+// Same look as Field's label (the mode group is named by it, not a <label>).
+.label {
+  @include type('label-strong');
+}
+
+// Destructive action apart from Cancel / Save.
+.delete {
+  margin-inline-end: auto;
+}

@@ -1,0 +1,39 @@
+@use 'breakpoints' as *;
+
+// Toasts: bottom right, 24 px in; full width at the top on phones.
+.stack {
+  bottom: var(--space-6);
+  display: flex;
+  flex-direction: column;
+  pointer-events: none;
+  position: fixed;
+  right: var(--space-6);
+  width: 380px;
+  z-index: 75;
+
+  // Phones: at the top, so a toast never covers Disconnect at the foot of the page.
+  @include mobile {
+    bottom: auto;
+    top: calc(var(--space-4) + env(safe-area-inset-top));
+    left: var(--space-4);
+    right: var(--space-4);
+    width: auto;
+  }
+}
+
+// Never display:none while empty: a live region must stay in the
+// accessibility tree to announce what is written into it.
+.region {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.region + .region:not(:empty) {
+  margin-top: var(--space-2);
+}
+
+.toast {
+  pointer-events: auto;
+  width: 100%;
+}

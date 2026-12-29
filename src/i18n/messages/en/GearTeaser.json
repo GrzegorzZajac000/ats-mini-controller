@@ -1,0 +1,23 @@
+{
+  "heading": "Radio gear we recommend",
+  "intro": "Hand-picked buying guides for the ATS Mini — the things that make the radio hear more and live longer.",
+  "items": {
+    "antennas": {
+      "title": "Antennas",
+      "blurb": "Telescopics, wires, loops and active antennas that beat the stock whip."
+    },
+    "adapters": {
+      "title": "Adapters & connectors",
+      "blurb": "The SMA-male rule, the RP-SMA trap, and which adapter does what."
+    },
+    "accessories": {
+      "title": "Accessories & tools",
+      "blurb": "A stand, an antenna mount, the right cable and good earphones."
+    },
+    "radio": {
+      "title": "The radio itself",
+      "blurb": "V3, V3S or V4 — which ATS Mini revision to buy and what to check."
+    }
+  },
+  "browseAll": "Browse all gear →"
+}

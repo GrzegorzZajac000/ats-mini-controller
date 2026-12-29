@@ -1,0 +1,115 @@
+{
+  "title": "Logbook",
+  "close": "Close",
+  "tabs": {
+    "mine": "My log",
+    "feed": "Recently heard"
+  },
+  "empty": "No entries yet. Press H or the \"Log Reception\" button while tuned to a station.",
+  "feedLink": "Open Recently heard",
+  "feedLinkAria": "Open Recently heard — community feed, opens in new tab",
+  "count": "{count, plural, =0 {no entries} one {# entry} other {# entries}}",
+  "export": {
+    "csv": "Export CSV",
+    "adif": "Export ADIF"
+  },
+  "clear": {
+    "action": "Clear log",
+    "confirm": "{count, plural, one {Delete the one entry} other {Delete all # entries}}? This cannot be undone.",
+    "cancel": "Cancel"
+  },
+  "row": {
+    "delete": "Delete the {freq} entry logged at {time} UTC",
+    "noStation": "unidentified",
+    "signalTitle": "RSSI {rssi} dBμV · SNR {snr} dB",
+    "tune": "Tune to {freq}, the entry logged at {time} UTC",
+    "tuneTitle": "Tune the radio to this entry's frequency and mode",
+    "tuneDisabledTitle": "Connect the radio to tune",
+    "editNote": "Edit the note for the {freq} entry logged at {time} UTC",
+    "addNote": "Add a note to the {freq} entry logged at {time} UTC",
+    "editNoteTitle": "Add a note",
+    "publish": "Publish the {freq} entry logged at {time} UTC to the community feed",
+    "publishTitle": "Publish this entry to the community feed",
+    "shared": {
+      "label": "published",
+      "title": "Published to the community feed. It cannot be edited or withdrawn from there; entries expire from the feed automatically."
+    },
+    "skip": {
+      "no-location": {
+        "label": "not shared",
+        "title": "Not published: no location was set when this entry was logged, so there was no locator to place this reception with."
+      },
+      "threshold": {
+        "label": "too weak",
+        "title": "Not published: RSSI and SNR were below the threshold the feed accepts — the same one the radio's own Seek uses."
+      },
+      "out-of-window": {
+        "label": "too old",
+        "title": "Not published: this reception is outside the window the feed accepts — older than the 30 days entries are kept for, or dated in the future."
+      },
+      "location-off": {
+        "label": "no location",
+        "title": "Not published: no location is set right now. This entry could be published — set a location again and its Publish button comes back."
+      },
+      "network": {
+        "label": "send failed",
+        "title": "Not published: the feed could not be reached, was busy, or answered with a server error. The entry is saved locally and can be sent again."
+      },
+      "rate-limited": {
+        "label": "too fast",
+        "title": "Not published: the feed is limiting how quickly entries arrive. It was reached and it declined this one for now. The entry is saved locally and can be sent again in a moment."
+      },
+      "rejected": {
+        "label": "not accepted",
+        "title": "Not published: the feed rejected this entry. Sending it again would fail the same way."
+      },
+      "decoder": {
+        "label": "not shared",
+        "title": "Not published: this entry was added from a decoder spot, and decoder spots are never shared to the community feed."
+      }
+    },
+    "image": "Create an image of {freq} logged at {time} UTC",
+    "imageTitle": "Create an image to share"
+  },
+  "sharing": {
+    "title": "Share to the community feed",
+    "toggle": "Publish new entries to the public feed",
+    "needsLocation": "Set your location first. The feed places every reception by an approximate locator, so an entry cannot be published without one.",
+    "onWithoutLocation": "Sharing is on, but no location is set. New entries are saved locally and stay unpublished until you set one.",
+    "locator": "Stored: {grid6} · Others see: {grid4}. The feed shows and returns only the four-character square, which spans one degree of latitude — about 110 km north to south. Your six-character locator is sent and stored, but no page or API response contains it.",
+    "coords": "{lat}°, {lon}°",
+    "clearLocation": "Clear location",
+    "detect": "Detect my location",
+    "detecting": "Detecting…",
+    "enterManually": "Enter coordinates",
+    "latitude": "Latitude",
+    "longitude": "Longitude",
+    "setLocation": "Set location",
+    "detailsSummary": "What is published",
+    "fieldsIntro": "A published entry contains exactly these fields and nothing else:",
+    "fields": {
+      "utc": "the time of the reception, in UTC",
+      "freqHz": "the frequency",
+      "mode": "the mode (AM, LSB, USB or FM)",
+      "rssi": "the signal strength (RSSI)",
+      "snr": "the signal-to-noise ratio (SNR)",
+      "station": "the station name, when one was matched",
+      "grid6": "your six-character locator, of which the feed publishes only the first four characters"
+    },
+    "stationNote": "The station name is kept only when the server can confirm it against its own copy of the EiBi schedule for that frequency. When it cannot, the entry is published without a name — which is what happens to every entry until that schedule copy has been built for the first time.",
+    "permanent": "A published entry cannot be edited or withdrawn: there is no account to do it with. Entries are deleted automatically after {days} days."
+  },
+  "note": {
+    "title": "Entry note",
+    "label": "Note for {freq} {mode}",
+    "help": "Notes stay in your local log and its CSV/ADIF exports — they are never published to the community feed.",
+    "save": "Save note",
+    "cancel": "Cancel"
+  },
+  "publishResult": {
+    "success": "Published to the community feed."
+  },
+  "logButton": "Log Reception",
+  "logged": "Logged {freq} {mode}",
+  "duplicate": "Already logged in the last minute"
+}

@@ -1,0 +1,40 @@
+{
+  "dismiss": "Ignora",
+  "firmwareDocsLink": "Documentazione del firmware",
+  "opensInNewTab": "(si apre in una nuova scheda)",
+  "whatDoesThisMean": "Cosa significa?",
+  "berndt": {
+    "title": "Sembra il firmware di H.J. Berndt",
+    "description": "Le risposte della radio corrispondono al firmware di Berndt, non a quello ufficiale. Berndt riutilizza alcuni degli stessi tasti e non è stabilito che cosa facciano lì, quindi il cambio richiede la tua conferma. Dopo il cambio l’app offre solo quattro comandi — l’acquisizione dello schermo, l’elenco delle memorie e quello delle stazioni e l’interruttore dell’uscita dati — e li invia uno alla volta, a qualche secondo di distanza. Tutti e quattro sono stati letti dal codice del firmware stesso; due di essi hanno anche risposto su una radio vera.",
+    "confirm": "Passa al firmware Berndt"
+  },
+  "unidentified": {
+    "title": "Risposte non riconosciute dalla radio",
+    "description": "La radio ha risposto, ma nulla di ciò che ha inviato corrisponde a un firmware noto a questa app. Nessun firmware è stato selezionato né dato per scontato. I comandi partono uno alla volta, a circa {seconds} s di distanza — il ritmo più lento richiesto da uno qualsiasi dei firmware supportati — e nulla viene inviato da solo.",
+    "sampleLabel": "Cosa ha inviato la radio",
+    "actuallyBerndt": "In realtà è il firmware Berndt"
+  },
+  "adHoc": {
+    "title": "Nessuna risposta dalla radio",
+    "description": "Sulla radio imposta Settings → USB Port → Ad hoc (Bluetooth → Ad hoc per un collegamento Bluetooth), poi premi Controlla di nuovo. Nessuna risposta di solito significa che questo controllo remoto del firmware ufficiale è ancora disattivato, come su una radio nuova. Le opzioni CAT TS-2000 e FM-DX, aggiunte a questi menu dal firmware 2.47, servono ad altri programmi: con quelle la radio non risponde a questa app. Finché l'app non riesce a capire quale firmware sia, distanzia tutto ciò che invia come il firmware più restrittivo che conosce.",
+    "actuallyBerndt": "In realtà è il firmware Berndt",
+    "checkAgain": "Controlla di nuovo",
+    "checking": "Controllo in corso…",
+    "stillNoReply": "Ancora nessuna risposta dalla radio."
+  },
+  "catMode": {
+    "title": "La radio è in modalità CAT",
+    "description": "La radio ha risposto come un ricetrasmettitore Kenwood: la sua porta è impostata su CAT TS-2000 (CAT TS-480 nel firmware 2.47), la modalità per i programmi di controllo della radio. Questa app usa il protocollo Ad hoc. Sulla radio imposta Settings → USB Port → Ad hoc (Bluetooth → Ad hoc per un collegamento Bluetooth), poi riconnetti."
+  },
+  "recheck": {
+    "title": "Questa radio ha ancora il firmware Berndt?",
+    "description": "L’app ricorda per questa radio il firmware di H.J. Berndt, ma la radio non ha inviato nulla da quando ti sei connesso. Se ora ha un altro firmware, per esempio quello ufficiale, l’app si disconnette e lo riconosce alla prossima connessione.",
+    "redetect": "Disconnetti e rileva di nuovo",
+    "keep": "È ancora Berndt"
+  },
+  "reconnect": {
+    "title": "Riconnettiti per completare il cambio di firmware",
+    "description": "Il firmware Berndt è stato confermato, ma questo browser non è riuscito a riaprire automaticamente la connessione a {baudRate} baud. Disconnetti e riconnettiti — questa volta userà la velocità corretta.",
+    "dismiss": "Capito"
+  }
+}

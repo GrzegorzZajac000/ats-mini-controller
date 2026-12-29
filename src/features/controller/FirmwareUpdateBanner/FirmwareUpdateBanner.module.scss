@@ -1,0 +1,62 @@
+@use 'type' as *;
+@use 'breakpoints' as *;
+
+// Callout's accent tone (src/features/content/Callout): an offer, not a
+// warning.
+.banner {
+  align-items: flex-start;
+  background: var(--color-bg-accent-subtle);
+  border: 1px solid var(--color-fg-accent);
+  border-radius: var(--radius-lg);
+  display: flex;
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+  padding: var(--space-4) var(--space-5);
+
+  @include mobile {
+    padding: var(--space-3) var(--space-4);
+  }
+}
+
+.icon {
+  color: var(--color-fg-accent);
+  flex: none;
+  height: 20px;
+  margin-top: 2px;
+  width: 20px;
+}
+
+.body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.title {
+  @include type('label-strong');
+
+  color: var(--color-fg-default);
+  margin: 0;
+}
+
+.description {
+  @include type('body-default');
+
+  color: var(--color-fg-muted);
+  margin: 0;
+}
+
+.actions {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-4);
+  margin-top: var(--space-1);
+}
+
+.dismiss {
+  flex: none;
+  margin: calc(-1 * var(--space-2)) calc(-1 * var(--space-2)) 0 0;
+}

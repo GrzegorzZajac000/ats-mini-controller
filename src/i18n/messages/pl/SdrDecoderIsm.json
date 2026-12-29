@@ -1,0 +1,16 @@
+{
+  "settings": {
+    "modulation": "Modulacja",
+    "modulationValues": {
+      "auto": "Automatycznie",
+      "ook": "Kluczowanie amplitudy (OOK)",
+      "fsk": "Kluczowanie częstotliwości (FSK)"
+    },
+    "protocols": "Protokoły czujników",
+    "protocolsValues": {
+      "all": "Wszystkie protokoły",
+      "none": "Żaden (tylko analiza impulsów)",
+      "oregon": "Oregon Scientific"
+    }
+  }
+}

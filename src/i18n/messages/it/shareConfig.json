@@ -1,0 +1,22 @@
+{
+  "connectToApply": "Connetti la radio per applicare la configurazione condivisa.",
+  "noStatusRetry": "Ancora nessuno stato dal dispositivo. Abilita il logging seriale (tasto T) e riprova.",
+  "tuning": "Sintonizzazione…",
+  "applied": "Configurazione condivisa applicata.",
+  "applyFailed": "Impossibile applicare la configurazione: {message}",
+  "stoppedAfterTune": "Sintonia interrotta: le altre impostazioni condivise non sono state applicate.",
+  "noStatusToShare": "Ancora nessuno stato del dispositivo da condividere.",
+  "linkCopied": "Link a questa configurazione copiato.",
+  "copyFailed": "Impossibile copiare — il link è ora nella barra degli indirizzi.",
+  "timeoutWaitingForData": "Timeout in attesa dei dati seriali",
+  "settingStep": "Impostazione passo {step}…",
+  "settingBandwidth": "Impostazione larghezza di banda {bw}…",
+  "settingAgc": "Impostazione AGC {agc}…",
+  "settingVolume": "Impostazione volume {vol}…",
+  "summary": {
+    "bandwidth": "BW {bw}",
+    "step": "passo {step}",
+    "agc": "AGC {agc}",
+    "volume": "vol {vol}"
+  }
+}

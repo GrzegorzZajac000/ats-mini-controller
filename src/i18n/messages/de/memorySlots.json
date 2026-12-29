@@ -1,0 +1,42 @@
+{
+  "refreshed": "Speicherplätze vom Gerät aktualisiert",
+  "saveStation": {
+    "defaultName": "Sender",
+    "noFrequency": "Der Sender hat keine gültige Frequenz.",
+    "outsideBand": "{name} liegt außerhalb aller unterstützten Bänder.",
+    "allSlotsFull": "Alle {count} {count, plural, one {Speicherplatz ist belegt} other {Speicherplätze sind belegt}}."
+  },
+  "validation": {
+    "invalidNumber": "Die Frequenz muss eine gültige Zahl größer als 0 sein",
+    "mustBePositive": "Die Frequenz muss größer als 0 Hz sein",
+    "unknownBand": "Unbekanntes Band: {band}",
+    "outOfRange": "Frequenz {freq} MHz liegt außerhalb des Bereichs für {band}. Zulässiger Bereich: {min} - {max} MHz",
+    "modeIncompatible": "Modus {mode} ist nicht mit Band {band} kompatibel. Zulässige Modi: {modes}",
+    "nameTooLong": "Der Name ist zu lang: höchstens {max} Zeichen.",
+    "nameNotAscii": "Verwende nur Buchstaben ohne Umlaute und Akzente, Ziffern, Leerzeichen und einfache Satzzeichen."
+  },
+  "verify": {
+    "mismatch": "Verifizierung: {verified}/{total} Speicherplätze bestätigt. Plätze {slots} nicht verifiziert.",
+    "allConfirmed": "Verifizierung: alle {count} Speicherplätze auf dem Gerät bestätigt."
+  },
+  "load": {
+    "invalidFormat": "Fehler: Ungültiges JSON-Format - Array erwartet",
+    "appended": "{count} Speicherplätze geladen und angehängt",
+    "loaded": "{count} Speicherplätze geladen",
+    "fileError": "Fehler beim Laden der Datei: {message}",
+    "readError": "Fehler beim Lesen der Datei"
+  },
+  "upload": {
+    "notConnected": "Fehler: Nicht mit dem Gerät verbunden",
+    "notConnectedReason": "Nicht mit dem Gerät verbunden",
+    "nothingToUpload": "Keine Speicherplätze zum Übertragen",
+    "startingUpdateOnly": "Starte Übertragung ({updateCount} zu aktualisieren)...",
+    "startingClearOnly": "Starte Übertragung ({clearCount} zu leeren)...",
+    "startingBoth": "Starte Übertragung ({updateCount} zu aktualisieren, {clearCount} zu leeren)...",
+    "slotError": "Speicherplatz {slotIndex}: {message}",
+    "errorUploading": "Fehler beim Übertragen von Speicherplatz {slotIndex}: {message}",
+    "progress": "Fortschritt: {current}/{total} Befehle gesendet...",
+    "complete": "{updatedCount, plural, one {Übertragung abgeschlossen: # Speicherplatz aktualisiert} other {Übertragung abgeschlossen: # Speicherplätze aktualisiert}}{clearedCount, plural, =0 {} one {, # Speicherplatz geleert} other {, # Speicherplätze geleert}}{ackedCount, plural, =0 {} other { (# bestätigt)}}{errorCount, plural, =0 {} one {, # Fehler} other {, # Fehler}}",
+    "fatalError": "Schwerwiegender Fehler: {message}"
+  }
+}

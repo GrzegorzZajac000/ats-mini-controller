@@ -1,0 +1,66 @@
+{
+  "title": "Jetzt auf Sendung",
+  "source": {
+    "label": "Quelle",
+    "eibi": "EiBi",
+    "spots": "Spots",
+    "aviation": "Luftfahrt"
+  },
+  "spots": {
+    "source": "Spot-Quelle",
+    "tune": "Auf {call} abstimmen, {khz} kHz",
+    "refreshFailed": "Aktualisierung fehlgeschlagen. Stand der Spots: {time} UTC.",
+    "psk": {
+      "prompt": "Gib deinen Locator ein, um zu sehen, was in deiner Nähe empfangen wird.",
+      "locator": "Locator",
+      "locatorHint": "Vier oder sechs Zeichen, etwa JO91 oder JO91ab. Nur die ersten vier gehen an PSK Reporter.",
+      "invalid": "Ein Locator besteht aus zwei Buchstaben A–R und zwei Ziffern, etwa JO91.",
+      "use": "Spots anzeigen",
+      "change": "Locator ändern",
+      "grid": "Empfangen im Feld {grid}",
+      "listening": "Empfang läuft… Hier erscheinen Spots, die in {grid} empfangen werden.",
+      "report": "{db} dB",
+      "retry": "Erneut versuchen",
+      "failed": "Keine Verbindung zu PSK Reporter.",
+      "reconnecting": "Verbindung zu PSK Reporter unterbrochen. Neuer Versuch…",
+      "back": "Wieder mit PSK Reporter verbunden.",
+      "status": {
+        "idle": "Aus",
+        "connecting": "Verbinden…",
+        "live": "Live",
+        "error": "Nicht verbunden"
+      }
+    }
+  },
+  "search": "Sender, Sprache, Frequenz",
+  "filter": {
+    "label": "Anzeigen",
+    "inView": "Im Bild",
+    "band": "Dieses Band",
+    "all": "Alle",
+    "bandNone": "„Dieses Band“ braucht einen VFO auf einem Rundfunkband."
+  },
+  "row": {
+    "tune": "Auf {station} abstimmen, {khz} kHz",
+    "meta": "{itu} · {language} · {from}–{to}"
+  },
+  "badge": {
+    "onAir": "Auf Sendung",
+    "soon": "in {min} min"
+  },
+  "empty": {
+    "noCache": "Noch kein EiBi-Sendeplan in diesem Browser."
+  },
+  "download": {
+    "label": "Sendeplan herunterladen",
+    "note": "Etwa 1 MB von EiBi (eibispace.de) über diese Seite, in diesem Browser gespeichert."
+  },
+  "downloading": "Sendeplan wird heruntergeladen…",
+  "loaded": "Sendeplan heruntergeladen: {count, plural, one {# Eintrag} other {# Einträge}}.",
+  "failed": "Der Sendeplan konnte nicht heruntergeladen werden: {error}",
+  "retry": "Erneut versuchen",
+  "footer": "EiBi-Sendeplan, offline gespeichert. Aktualisiert {ago}.",
+  "footerNoDate": "EiBi-Sendeplan, offline gespeichert.",
+  "update": "Aktualisieren",
+  "none": "Hier sendet gerade kein Sender."
+}

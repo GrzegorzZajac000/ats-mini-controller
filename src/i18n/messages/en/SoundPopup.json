@@ -1,0 +1,11 @@
+{
+  "title": "Connect Sound",
+  "instructions": "Connect a 3.5 mm cable from the ATS Mini headphone output to an audio input on your computer, then pick that input after continuing.",
+  "desktopLabel": "Desktop PC, separate mic jack:",
+  "desktopNote": "plug the radio's output straight into the microphone input (usually pink). It appears as an input you can select.",
+  "comboLabel": "Laptop or Mac, single combo jack:",
+  "comboNote": "that 3.5 mm jack is output-only, so the radio won't show up as an input. Use a USB audio adapter — a cheap USB sound card (mic-level, so keep the radio volume low) or, best for recording, a USB interface with a real line input.",
+  "gearLink": "USB audio capture adapters →",
+  "continueInstructions": "Then click <b>Continue</b>.",
+  "soundCardLink": "Audio streaming guide →"
+}

@@ -1,0 +1,11 @@
+{
+  "playbackBlocked": "Audio playback was blocked by the browser — interact with the page and try again.",
+  "micPermissionDenied": "Microphone permission denied or unavailable.",
+  "recordingNoAudio": "No audio stream to record — use Connect sound first.",
+  "recordingStartFailed": "Could not start recording.",
+  "recordingAutoStopped": "Audio stream ended — finalizing the recording.",
+  "recordingSaved": "Recording saved as {filename}.",
+  "recordingSaveCancelled": "Save cancelled — the recording was discarded.",
+  "recordingSaveFailed": "Could not save the recording.",
+  "outputFailed": "Could not switch the output device — pick another, or check it is still connected."
+}

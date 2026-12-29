@@ -1,0 +1,7 @@
+{
+  "title": "Demo: a simulated radio",
+  "description": "The stations and signals are made up, and there is no sound. Tune, scan, edit the memory: nothing you change is kept.",
+  "connect": "Connect my radio",
+  "end": "End demo",
+  "buy": "No radio yet? Buy one"
+}

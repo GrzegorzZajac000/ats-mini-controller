@@ -1,0 +1,56 @@
+name: Bug report
+description: Something in the app does not work as it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for the report. The app's own "Send report" (Radio tools menu, footer, or the error screen) attaches the connection log for you; if you used it, say so here.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, what you got instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Connect over USB
+        2. Open Radio tools → Scanner
+        3. …
+    validations:
+      required: true
+  - type: dropdown
+    id: device
+    attributes:
+      label: Device
+      options:
+        - ATS Mini over USB
+        - ATS Mini over Bluetooth
+        - RTL-SDR
+        - Demo (no radio)
+        - Firmware installer
+        - No device involved
+    validations:
+      required: true
+  - type: input
+    id: firmware
+    attributes:
+      label: Firmware or receiver
+      description: ATS Mini firmware version (About screen on the radio), or the RTL-SDR model and tuner.
+      placeholder: "2.50 · or: RTL-SDR Blog V4 (R828D)"
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and system
+      placeholder: Chrome 143 on Windows 11
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log or screenshot
+      description: The Terminal's export, the browser console, or a screenshot. Remove anything private first.

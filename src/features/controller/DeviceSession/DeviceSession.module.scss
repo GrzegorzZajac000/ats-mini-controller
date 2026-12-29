@@ -1,0 +1,12 @@
+// The page and the radio dock beside it (RadioDock): the dock first (the
+// start edge, and first in the focus order after the header), the page
+// taking the rest. Items align to the top so the dock can be sticky.
+.frame {
+  align-items: flex-start;
+  display: flex;
+}
+
+.page {
+  flex: 1 1 auto;
+  min-width: 0;
+}

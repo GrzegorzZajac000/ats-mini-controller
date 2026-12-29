@@ -1,0 +1,26 @@
+{
+  "label": "Wiedergabe",
+  "length": "Länge {time}",
+  "play": "Abspielen",
+  "pause": "Pause",
+  "position": "Position",
+  "valueOf": "{at} von {length}",
+  "loop": "Endlos",
+  "speed": {
+    "label": "Tempo {speed}",
+    "current": "Aktuelles Tempo",
+    "audioNote": "Ton gibt es nur bei 1×."
+  },
+  "reason": {
+    "seekRecording": "Während der Aufnahme kannst du nicht springen.",
+    "speedRecording": "Stoppe die Aufnahme, um das Tempo zu ändern.",
+    "speedScanning": "Stoppe den Scan, um das Tempo zu ändern."
+  },
+  "refused": {
+    "notFile": "Es wird keine Datei abgespielt.",
+    "seekRecording": "Stoppe die Aufnahme, um in der Datei zu springen.",
+    "speedRecording": "Stoppe die Aufnahme, um das Tempo zu ändern.",
+    "speedScanning": "Stoppe den Scan, um das Tempo zu ändern.",
+    "other": "Die Datei hat das nicht übernommen. Versuche es noch einmal."
+  }
+}

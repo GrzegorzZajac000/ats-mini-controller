@@ -1,0 +1,101 @@
+{
+  "metaTitle": "RTL-SDR im Browser: Empfänger, Scanner und Decoder",
+  "metaDescription": "RTL-SDR-Empfänger in Chrome, Edge oder Opera ohne Installation nutzen: Spektrum, Wasserfall, sechs VFOs, Aufnahme, Scanner und Decoder für FT8, ADS-B, AIS.",
+  "eyebrow": "Experimenteller Modus",
+  "heading": "RTL-SDR im Browser",
+  "lead": "Ein kostenloser softwaredefinierter Empfänger, der in einem Browser-Tab läuft. Steck einen RTL2832U-USB-Empfänger ein und hör zu, ohne ein Programm zu installieren.",
+  "cta": "App öffnen",
+  "faqHeading": "Fragen",
+  "body": [
+    {
+      "type": "p",
+      "text": "ATS Mini Controller hat einen zweiten Modus für RTL-SDR-Empfänger. Der Browser spricht über **WebUSB** mit dem Empfänger, und die Samples werden im Tab demoduliert, nichts vom Signal verlässt also deinen Computer. Der Modus ist als experimentell gekennzeichnet."
+    },
+    {
+      "type": "image",
+      "src": "/images/app/rtl-sdr-de.webp",
+      "alt": "Die RTL-SDR-Ansicht im dunklen Design: links die Empfängereinstellungen, oben Frequenz und Betriebsart, darunter ein Spektrum mit drei Signalen und ein Wasserfall.",
+      "caption": "Die RTL-SDR-Ansicht, hier mit Testsignalen.",
+      "width": 1360,
+      "height": 850
+    },
+    {
+      "type": "h2",
+      "text": "Was du damit machen kannst"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Spektrum und Wasserfall** ansehen und bis zu **sechs VFOs** gleichzeitig im Erfassungsbereich hören.",
+        "**AM, SAM, DSB, USB, LSB, CW, NFM und WFM** demodulieren, mit **RDS** bei UKW-Rundfunk.",
+        "Einen Frequenzbereich, eine Kanalliste oder deine Lesezeichen **scannen**.",
+        "Audio und IQ **aufnehmen** und IQ-Dateien (WAV, RF64, SigMF) als Quelle öffnen.",
+        "Den Kurzwellen-Sendeplan **EiBi**, Live-Spots und Flugfunkfrequenzen in deiner Nähe durchsuchen."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Decoder"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Amateurfunk:** CW, RTTY, SSTV, FT8, FT4, PSK31, WSPR, APRS, 9600-Baud-Packet, NCDXF-Baken.",
+        "**Luftfahrt:** ADS-B, Mode A/C, ACARS, VDL2, VOR, SELCAL, ELT.",
+        "**Seefunk:** AIS, NAVTEX, DSC, WEFAX.",
+        "**Rundfunk und Satelliten:** DAB, Meteor LRPT, SARSAT-Baken.",
+        "**Digital und Signalisierung:** DMR, dPMR, D-STAR, TETRA, POCSAG, DTMF, CTCSS- und DCS-Töne, ISM-Sensoren."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Verschlüsselter Verkehr wird nur gekennzeichnet, nie entschlüsselt, und ein Sprachcodec ist nicht enthalten. Du entscheidest, was du dort, wo du bist, empfangen darfst. Der [Decoder-Ratgeber](/guides/rtl-sdr-decoders) erklärt, was jeder einzelne liest."
+    },
+    {
+      "type": "h2",
+      "text": "Was du brauchst"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Einen RTL2832U-Empfänger mit Tuner **R820T, R820T2 oder R828D**, etwa RTL-SDR Blog V3 oder V4 oder einen Nooelec NESDR. Hilfe beim Kauf findest du unter [RTL-SDR-Empfänger](/gear/rtl-sdr-receivers).",
+        "**Chrome, Edge oder Opera** auf dem Computer oder **Chrome auf Android**. Safari, Firefox und Browser auf dem iPhone haben kein WebUSB.",
+        "Unter Windows den mit Zadig installierten **WinUSB**-Treiber. Unter Linux den gesperrten DVB-Treiber. macOS braucht keinen Treiber."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "So fängst du an"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Öffne die [App](/) und wähle **RTL-SDR** im Menü **Gerät** in der Kopfzeile.",
+        "Steck den Empfänger ein und folge den Schritten auf der Verbindungskarte.",
+        "Stimm einen Sender ab. [Erste Schritte mit RTL-SDR](/guides/rtl-sdr-getting-started) führt dich durch alles, die [Fehlerbehebung](/guides/rtl-sdr-troubleshooting) hilft bei typischen Problemen."
+      ]
+    },
+    {
+      "type": "note",
+      "text": "Nur Empfang: kein Senden und keine rtl_tcp- oder Netzwerkquelle."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Muss ich etwas installieren?",
+      "a": "Kein Programm. Unter Windows und Linux braucht das System einmalig einen Treiberschritt, damit der Browser den Empfänger öffnen kann. Unter macOS steckst du ihn einfach ein."
+    },
+    {
+      "q": "Welche RTL-SDR-Empfänger funktionieren?",
+      "a": "RTL2832U-Empfänger mit Tuner R820T, R820T2 oder R828D haben alle Funktionen. Andere Tuner öffnen sich im Basismodus: Du siehst das Spektrum und kannst aufnehmen, aber nicht abstimmen."
+    },
+    {
+      "q": "Verlassen meine Signaldaten den Computer?",
+      "a": "Nein. Die Samples werden im Browser-Tab verarbeitet."
+    },
+    {
+      "q": "Funktioniert es auf dem Telefon?",
+      "a": "In Chrome auf Android, mit einem USB-OTG-Adapter. Browser auf iPhone und iPad haben kein WebUSB, du kannst dort aber eine IQ-Datei öffnen."
+    }
+  ]
+}

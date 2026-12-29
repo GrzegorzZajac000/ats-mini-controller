@@ -1,0 +1,131 @@
+{
+  "group": {
+    "demod": "Demodulator · {mode}",
+    "squelch": "Squelch",
+    "agc": "AGC and noise",
+    "fm": "FM",
+    "wfm": "Broadcast FM",
+    "cw": "CW",
+    "raw": "RAW"
+  },
+  "shape": {
+    "label": "Filter shape",
+    "soft": "Soft",
+    "normal": "Normal",
+    "sharp": "Sharp",
+    "tip": "How steep the channel filter's edges are. Sharp keeps a strong neighbour out better and needs more CPU; soft needs less."
+  },
+  "passband": {
+    "label": "Passband shift",
+    "unit": "Hz",
+    "tip": "Moves the filter up or down without moving the VFO, to step away from a signal next to the one you hear."
+  },
+  "snap": {
+    "label": "Snap to step",
+    "note": "Clicks on the spectrum land on the channel grid."
+  },
+  "tuning": {
+    "label": "View while tuning",
+    "free": "View stays, VFO moves",
+    "sticky": "View moves at the edge",
+    "centre": "View follows the VFO",
+    "tip": "Where the view goes as the VFO nears the edge of the capture: it stays, it moves at the edge, or it follows the VFO."
+  },
+  "sql": {
+    "tail": "Tail",
+    "openOn": "Open on",
+    "openLevel": "Level",
+    "openSnr": "SNR",
+    "ctcss": "CTCSS tone",
+    "openOnTip": "Level opens at a signal level in dBFS; SNR opens at a margin over the channel's own noise. Set the threshold with Squelch in the VFO bar.",
+    "tailTip": "How long the squelch stays open after the signal drops, so the ends of words are not cut.",
+    "ctcssTip": "Opens the squelch only while this sub-audible tone is present, so on a shared channel you hear one group."
+  },
+  "off": "Off",
+  "ms": "{v} ms",
+  "s": "{v} s",
+  "agc": {
+    "label": "AGC",
+    "off": "Off",
+    "slow": "Slow",
+    "medium": "Medium",
+    "fast": "Fast",
+    "custom": "Custom",
+    "tip": "Keeps the volume even while signals fade and swell. Fast follows quick changes, Slow suits steady speech and music, Custom uses your own times."
+  },
+  "custom": {
+    "title": "Custom AGC",
+    "threshold": "Threshold",
+    "decay": "Decay",
+    "hang": "Hang",
+    "thresholdTip": "Below this level the AGC leaves the gain alone, so it does not raise the background noise. Above it the AGC works as usual.",
+    "decayTip": "How quickly the gain comes back up after a strong signal ends.",
+    "hangTip": "How long the gain holds after a strong signal before it starts coming back up."
+  },
+  "nr": {
+    "label": "Noise reduction",
+    "note": "Lowers steady background hiss. Choose its strength once it is on.",
+    "profile": "Reduction strength",
+    "light": "Light",
+    "normal": "Normal",
+    "strong": "Strong"
+  },
+  "nb": {
+    "label": "Noise blanker",
+    "note": "Cuts impulse noise before the filter."
+  },
+  "notch": {
+    "label": "Auto notch",
+    "note": "Removes steady carriers inside the passband."
+  },
+  "manual": {
+    "label": "Manual notches",
+    "add": "Add",
+    "delete": "Remove notch",
+    "capped": "Eight notches at most",
+    "tip": "Fixed notches at audio frequencies you choose, for a whistle that Auto notch does not catch.",
+    "open": "Manual notches…",
+    "count": "{n, plural, =0 {None} one {# notch} other {# notches}}"
+  },
+  "deemp": {
+    "label": "De-emphasis",
+    "off": "Off",
+    "hint": "50 µs in Europe, 75 µs in the Americas and South Korea.",
+    "hintNfm": "NFM voice: 50 µs or off."
+  },
+  "dev": {
+    "label": "FM deviation",
+    "tip": "The swing the FM detector expects: 5 kHz for 25 kHz channels, 2.5 kHz for narrow 12.5 kHz ones."
+  },
+  "hp": {
+    "label": "High-pass (hide CTCSS tone)",
+    "tip": "Cuts audio below 300 Hz, where CTCSS tones sit, so you do not hear their hum."
+  },
+  "stereo": {
+    "label": "Stereo",
+    "note": "Plays stereo while the 19 kHz pilot is locked.",
+    "locked": "Pilot locked at 19 kHz."
+  },
+  "rds": {
+    "label": "RDS region",
+    "off": "Off",
+    "europe": "Europe (RDS)",
+    "americas": "Americas (RBDS)",
+    "tip": "Reads RDS as used in Europe, or RBDS as in the Americas: the two name programme types differently. Off stops reading it."
+  },
+  "cw": {
+    "label": "CW pitch",
+    "unit": "Hz",
+    "tip": "The tone you hear for a CW signal in the middle of the passband."
+  },
+  "raw": {
+    "label": "RAW output",
+    "iq": "I/Q",
+    "i": "I",
+    "q": "Q",
+    "magnitude": "Magnitude",
+    "phase": "Phase",
+    "tip": "What RAW plays: I and Q as stereo (I left, Q right), one of them, the magnitude or the phase."
+  },
+  "hidden": "{n, plural, one {# option for other modes is hidden in {mode}.} other {# options for other modes are hidden in {mode}.}}"
+}

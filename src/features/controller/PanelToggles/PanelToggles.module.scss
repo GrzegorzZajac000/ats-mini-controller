@@ -1,0 +1,41 @@
+@use 'popover' as *;
+
+.row {
+  align-items: center;
+  display: flex;
+  gap: var(--space-1);
+}
+
+.root {
+  position: relative;
+}
+
+.toggle {
+  white-space: nowrap;
+}
+
+// The open panel's toggle: selected fill + accent (plus aria-expanded).
+.active {
+  background-color: var(--color-bg-accent-subtle);
+  color: var(--color-fg-accent);
+}
+
+.popover {
+  @include popover-panel;
+
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  min-width: 220px;
+  padding: var(--space-2);
+  right: 0;
+}
+
+// Items in the popover read like Radio tools' (MenuButton .item): icon column,
+// text at the start. Under .popover so the rule beats Button's own
+// `justify-content: center`, whichever stylesheet loads last.
+.popover .vertical {
+  justify-content: flex-start;
+  text-align: start;
+  width: 100%;
+}

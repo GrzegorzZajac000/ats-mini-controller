@@ -1,0 +1,6 @@
+{
+  "hfNote": "Misst zwei aufeinanderfolgende Töne in NFM- oder AM-Audio. Angezeigt wird, was zu hören ist: Es gibt keine Systemtabelle.",
+  "rows": {
+    "page": "{toneA} Hz ({durA} ms), dann {toneB} Hz ({durB} ms)"
+  }
+}

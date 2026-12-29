@@ -1,0 +1,20 @@
+{
+  "title": "Wyślij raport",
+  "intro": "Nic nie zostanie wysłane, dopóki nie klikniesz „Wyślij raport”. Poniżej widzisz dokładnie to, co wyjdzie.",
+  "descriptionLabel": "Co poszło nie tak? (opcjonalnie)",
+  "descriptionHint": "Nie wpisuj danych osobowych, takich jak imię, e-mail czy adres. Maksymalnie {max} znaków.",
+  "includeLog": "Dołącz log połączenia",
+  "includeLogDescription": "Do {count} ostatnich linii logu, tak jak widzisz je w aplikacji. Tekst z odbiornika zostaje, linki do udostępnienia i hasła są usuwane.",
+  "previewTitle": "To zostanie wysłane",
+  "previewLabel": "Treść raportu",
+  "contact": "Raport nie zawiera danych kontaktowych, więc nie możemy odpisać. Chcesz dostać odpowiedź? Napisz na <link>contact@atsminiradio.com</link>.",
+  "send": "Wyślij raport",
+  "cancel": "Anuluj",
+  "done": "Gotowe",
+  "statusSending": "Wysyłam raport…",
+  "statusSent": "Raport wysłany. Dziękujemy.",
+  "statusFailed": "Nie udało się wysłać raportu. Twój opis został: spróbuj ponownie albo napisz na contact@atsminiradio.com.",
+  "action": "Wyślij raport",
+  "footerLink": "Zgłoś problem",
+  "toolsDescription": "Wyślij raport z logiem połączenia"
+}

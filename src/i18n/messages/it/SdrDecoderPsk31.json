@@ -1,0 +1,7 @@
+{
+  "settings": {
+    "rate": "Velocità (BPSK31, 63 o 125)",
+    "audioHz": "Frequenza audio (Hz)"
+  },
+  "hfNote": "Porta il segnale vicino a questa frequenza audio: il decoder lo segue fino a 50 Hz da ogni lato."
+}

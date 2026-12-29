@@ -1,0 +1,105 @@
+{
+  "group": {
+    "spectrum": "Widmo",
+    "level": "Poziom",
+    "waterfall": "Wodospad",
+    "overlays": "Nakładki"
+  },
+  "fft": {
+    "label": "Rozmiar FFT",
+    "hint": "{hz} Hz na prążek przy {rate}.",
+    "tip": "Jak drobno dzielone jest widmo. Więcej punktów rozdziela bliskie sygnały, ale wolniej reaguje na krótkie sygnały i bardziej obciąża procesor."
+  },
+  "window": {
+    "label": "Okno",
+    "rectangular": "Prostokątne",
+    "hann": "Hann",
+    "hamming": "Hamming",
+    "blackman": "Blackman",
+    "blackman-harris": "Blackman-Harris",
+    "flattop": "Flat-top",
+    "tip": "Kształt nakładany przed każdym FFT. Hann pasuje do większości zastosowań, Blackman-Harris pokazuje słabe sygnały obok silnych, Flat-top najdokładniej mierzy poziomy."
+  },
+  "avg": {
+    "label": "Uśrednianie",
+    "value": "{v} z 1",
+    "tip": "Ile waży każda nowa klatka widma. Niższa wartość daje spokojniejszy obraz, ale wolniej pokazuje zmiany; 1 pokazuje każdą klatkę bez zmian."
+  },
+  "fps": {
+    "label": "Liczba klatek",
+    "value": "{n} fps",
+    "tip": "Ile razy na sekundę widmo się odrysowuje. Mniej oszczędza procesor i baterię."
+  },
+  "lowCpu": {
+    "label": "Tryb oszczędny",
+    "note": "O połowę mniej pracy FFT i wodospadu na wolnych komputerach."
+  },
+  "peak": {
+    "label": "Trzymaj szczyty",
+    "tip": "Rysuje linię na najwyższym niedawnym poziomie każdej częstotliwości; linia powoli opada."
+  },
+  "min": {
+    "label": "Trzymaj dołki",
+    "tip": "Rysuje linię na najniższym niedawnym poziomie każdej częstotliwości; pokazuje ona poziom szumów i powoli wraca w górę."
+  },
+  "db": {
+    "label": "Zakres dB",
+    "auto": "Auto",
+    "once": "Raz",
+    "manual": "Ręcznie",
+    "top": "góra",
+    "bottom": "dół",
+    "tip": "Auto podąża za sygnałem; Raz mierzy teraz i zostawia; Ręcznie używa wpisanej góry i dołu."
+  },
+  "dbm": {
+    "label": "Offset dBm",
+    "unit": "dB",
+    "hint": "Skaluj względem znanego poziomu, by czytać dBm zamiast dBFS."
+  },
+  "map": {
+    "label": "Mapa kolorów",
+    "ionosphere": "Ionosphere",
+    "ember": "Ember",
+    "sonar": "Sonar",
+    "contrast": "Contrast",
+    "ats": "ATS Mini Controller",
+    "grey": "Grey",
+    "defaultHint": "Domyślna: Ionosphere"
+  },
+  "waterfall": {
+    "label": "Tempo wodospadu",
+    "value": "{n} wierszy/s",
+    "tip": "Ile wierszy wodospad dodaje na sekundę. Szybciej pokazuje krótkie sygnały, wolniej trzyma na ekranie dłuższą historię."
+  },
+  "time": {
+    "label": "Znaczniki czasu",
+    "tip": "Pokazuje czas UTC wzdłuż krawędzi wodospadu."
+  },
+  "height": {
+    "label": "Wysokość widma",
+    "value": "{n} %",
+    "tip": "Jaką część miejsca zajmuje widmo; resztę dostaje wodospad."
+  },
+  "band": {
+    "label": "Plan pasm",
+    "tip": "Pokazuje odcinki planu pasm amatorskich IARU wzdłuż widma (na razie 2 m i 70 cm)."
+  },
+  "region": {
+    "label": "Region",
+    "region1": "Region IARU 1",
+    "region2": "Region IARU 2",
+    "region3": "Region IARU 3",
+    "tip": "Który plan pasm IARU pokazać: Region 1 to Europa, Afryka i Bliski Wschód, Region 2 obie Ameryki, Region 3 Azja i Pacyfik."
+  },
+  "bookmarks": {
+    "label": "Zakładki na widmie",
+    "tip": "Pokazuje nazwy twoich zakładek przy ich częstotliwościach na widmie."
+  },
+  "grid": {
+    "label": "Siatka"
+  },
+  "markers": {
+    "add": "Dodaj marker",
+    "power": "Moc kanału"
+  }
+}

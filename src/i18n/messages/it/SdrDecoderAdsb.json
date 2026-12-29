@@ -1,0 +1,47 @@
+{
+  "settings": {
+    "fixOneBit": "Correggi gli errori di un bit",
+    "modeAC": "Risposte Mode A/C"
+  },
+  "columns": {
+    "icao": "Indirizzo ICAO",
+    "call": "Nominativo",
+    "country": "Bandiera",
+    "squawk": "Squawk",
+    "altFt": "Quota (ft)",
+    "gsKn": "Velocità al suolo (kn)",
+    "trackDeg": "Rotta",
+    "vrFpm": "Velocità verticale (ft/min)",
+    "selAltFt": "Quota selezionata (ft)",
+    "ias": "IAS (kn)",
+    "mach": "Mach",
+    "km": "Distanza",
+    "airport": "Aeroporto vicino",
+    "msgs": "Messaggi",
+    "lastMs": "Ultimo ascolto (UTC)"
+  },
+  "alerts": {
+    "sq7500": "Squawk 7500: interferenza illecita",
+    "sq7600": "Squawk 7600: avaria radio",
+    "sq7700": "Squawk 7700: emergenza",
+    "ss1": "Allarme di emergenza nel rapporto di posizione",
+    "em1": "Emergenza generale",
+    "em2": "Volo sanitario / di soccorso",
+    "em3": "Carburante minimo",
+    "em4": "Nessuna comunicazione",
+    "em5": "Interferenza illecita",
+    "em6": "Aeromobile precipitato"
+  },
+  "modeAc": {
+    "code": "Squawk {code}",
+    "ifModeC": "{altitude} ft come Mode C",
+    "matched": "Stesso codice dell'aeromobile {icao}",
+    "spi": "Ident (SPI)",
+    "count": "{count, plural, one {# risposta} other {# risposte}}",
+    "special": {
+      "2000": "2000: nessuna istruzione ATC",
+      "0000": "0000: codice generico"
+    },
+    "note": "Risposte ai radar sentite tra i messaggi ADS-B. Non contengono né indirizzo né posizione, quindi compaiono solo nell'elenco, mai sulla mappa. Un codice può essere un'identità o una quota; la quota mostrata è ciò che il codice significherebbe come Mode C. Funziona meglio a 2,4 MS/s."
+  }
+}

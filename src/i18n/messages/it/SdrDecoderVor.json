@@ -1,0 +1,18 @@
+{
+  "hfNote": "Non per la navigazione. Il radiale è magnetico, misurato dalla stazione; la direzione è vera, dalla stazione al tuo locatore.",
+  "caption": "Non per la navigazione. Radiale: magnetico, come lo trasmette la stazione. Direzione: vera, dalla stazione al tuo locatore.",
+  "columns": {
+    "ident": "Identificativo",
+    "kind": "Tipo",
+    "radialDeg": "Radiale (magnetico)",
+    "quality": "Qualità (%)",
+    "name": "Stazione",
+    "bearingTrueDeg": "Direzione verso di te (vera)",
+    "km": "Distanza"
+  },
+  "kinds": {
+    "vor": "VOR",
+    "localizer": "Localizzatore ILS"
+  },
+  "needLocator": "Imposta il tuo locatore per vedere il nome della stazione e la distanza. Senza, si vede solo l'identificativo."
+}

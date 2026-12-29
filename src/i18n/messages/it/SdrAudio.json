@@ -1,0 +1,55 @@
+{
+  "group": {
+    "output": "Uscita",
+    "tone": "Tono",
+    "playback": "Riproduzione"
+  },
+  "vol": {
+    "label": "Volume",
+    "value": "{v} di 100"
+  },
+  "out": {
+    "label": "Uscita",
+    "default": "Predefinita di sistema",
+    "unsupported": "Questo browser non permette di scegliere l’uscita.",
+    "numbered": "Uscita {n}",
+    "tip": "Dove suona l’audio del ricevitore: l’uscita di sistema o un dispositivo che questo browser può usare."
+  },
+  "filter": {
+    "label": "Filtro",
+    "voice": "Voce · 200–3400 Hz",
+    "narrow": "Stretto · 300–2700 Hz",
+    "broadcast": "Broadcast · 50–15000 Hz",
+    "notch50": "Notch 50 Hz",
+    "notch60": "Notch 60 Hz",
+    "none": "Nessuno",
+    "tip": "Modella l’audio di tutti i VFO: Voce tiene 200–3400 Hz, Stretto 300–2700 Hz, Broadcast 50–15000 Hz; i notch tolgono il ronzio a 50 o 60 Hz."
+  },
+  "bass": {
+    "label": "Bassi",
+    "tip": "Alza o abbassa i toni bassi dell’audio di tutti i VFO, in dB."
+  },
+  "treble": {
+    "label": "Acuti",
+    "tip": "Alza o abbassa i toni acuti dell’audio di tutti i VFO, in dB."
+  },
+  "db": "dB",
+  "bg": {
+    "label": "Continua in sottofondo",
+    "note": "L’audio continua a schermo del telefono spento.",
+    "unsupported": "Questo browser non può continuare in sottofondo."
+  },
+  "awake": {
+    "label": "Tieni sveglio lo schermo",
+    "note": "Lo schermo resta acceso mentre l’audio suona.",
+    "unsupported": "Questo browser non può tenere sveglio lo schermo."
+  },
+  "perVfo": {
+    "label": "Per VFO",
+    "mute": "Silenzia VFO {id}",
+    "solo": "VFO {id} in solo"
+  },
+  "prefs": {
+    "title": "Preferenze"
+  }
+}

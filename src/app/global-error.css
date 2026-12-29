@@ -1,0 +1,70 @@
+/* The last-resort error page. No intl provider and no component library
+   here: tokens only, so it survives whatever broke the layout. */
+
+/* tokens.css builds --font-sans from the next/font variables the root layout
+   sets; with that layout gone they are undefined and the font shorthand would
+   be invalid. System fonts stand in. */
+:root {
+  --font-geist-sans: system-ui;
+  --font-geist-mono: ui-monospace;
+}
+.global-error-page {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  justify-content: center;
+  min-height: 100dvh;
+  padding: var(--space-8) var(--space-4);
+  text-align: center;
+}
+
+.global-error-title {
+  font: var(--text-heading-h2);
+}
+
+.global-error-text {
+  color: var(--color-fg-muted);
+  font: var(--text-body-large);
+  max-width: 40ch;
+}
+
+.global-error-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  justify-content: center;
+  margin-top: var(--space-2);
+}
+
+.global-error-action {
+  align-items: center;
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+  display: inline-flex;
+  font: var(--text-label-strong);
+  justify-content: center;
+  min-height: 44px;
+  min-width: 44px;
+  padding: var(--space-2) var(--space-5);
+  cursor: pointer;
+}
+
+.global-error-primary {
+  background: var(--color-bg-accent);
+  border-color: var(--color-bg-accent);
+  color: var(--color-fg-on-accent);
+}
+
+.global-error-primary:hover {
+  background: var(--color-bg-accent-hover);
+}
+
+.global-error-secondary {
+  background: var(--color-bg-subtle);
+  color: var(--color-fg-default);
+}
+
+.global-error-secondary:hover {
+  background: var(--color-bg-subtle-hover);
+}

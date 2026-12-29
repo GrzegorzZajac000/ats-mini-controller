@@ -1,0 +1,115 @@
+@use 'type' as *;
+@use 'mixins' as *;
+
+// The 56 px strips (RailStrips.js; the design): a card like the
+// rails they stand for, sticky at the rails' height (`--sdr-sticky-top`, set
+// by the workspace grid per presentation). A toggle, a rule, then the
+// shortcuts: icon over a Label/Small word, the full inner width: 54 px. The
+// widest words, measured in Chromium with Geist: de "Merkliste" 52.6, it
+// "Sorgente" 51.4, it "Schermo" 50.2 (de "Aufnahme", 57.3, did not fit: the
+// German strip says "Rec", as the Italian one does).
+.strip {
+  align-self: start;
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--elevation-1);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  justify-self: start;
+  // Never taller than the room under the sticky header and status strip: a
+  // sticky box does not move when the page scrolls, so a button below the
+  // window could never be seen (a phone held sideways, 390 px tall, left
+  // Record there). It scrolls itself instead; focus scrolls it.
+  max-height: calc(100dvh - var(--sdr-sticky-top, 128px) - var(--space-2));
+  overflow: hidden auto;
+  overscroll-behavior: contain;
+  padding: var(--space-1) 0;
+  position: sticky;
+  scrollbar-width: thin;
+  top: var(--sdr-sticky-top, 128px);
+  width: 56px;
+}
+
+// 44 px at least on every pointer (the strip's targets), 48 on touch
+// (the primitive's own coarse size). Two classes: the primitive's size class
+// comes later in some chunk orders.
+.strip .toggle {
+  align-self: center;
+  height: 44px;
+  width: 44px;
+
+  @media (pointer: coarse) {
+    height: var(--size-target);
+    width: var(--size-target);
+  }
+
+  // Drawn inside: the strip's scroll box would clip a ring outside a 48 px
+  // button in its 54 px.
+  &:focus-visible {
+    @include focus-ring(-2px);
+  }
+}
+
+.rule {
+  background: var(--color-border-default);
+  flex: none;
+  height: 1px;
+  margin: 0 var(--space-2);
+}
+
+.shortcut {
+  @include state-transition;
+
+  align-items: center;
+  background: transparent;
+  border: 0;
+  border-radius: var(--radius-md);
+  color: var(--color-fg-muted);
+  cursor: pointer;
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  gap: 2px;
+  justify-content: center;
+  min-height: 56px;
+  padding: var(--space-2) 0;
+  width: 100%;
+
+  &:focus-visible {
+    @include focus-ring(-2px);
+  }
+}
+
+@media (hover: hover) {
+  .shortcut:hover {
+    background: var(--color-bg-subtle);
+    color: var(--color-fg-default);
+  }
+}
+
+.icon {
+  flex: none;
+  height: var(--size-icon);
+  width: var(--size-icon);
+}
+
+.label {
+  @include type('label-small');
+
+  white-space: nowrap;
+}
+
+// Short screens (a phone held sideways, 844 × 390): icons only, 44 px
+// buttons. The words stay the names (visually hidden, not removed).
+@media (max-height: 480px) {
+  .shortcut {
+    min-height: 44px;
+    padding: 0;
+  }
+
+  .label {
+    @include visually-hidden;
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "hfNote": "Tune the station's exact frequency. The first time appears after two to three minutes, once two minutes agree.",
+  "settings": {
+    "station": "Station",
+    "stationValues": {
+      "auto": "By frequency",
+      "dcf77": "DCF77",
+      "msf": "MSF",
+      "wwvb": "WWVB",
+      "jjy": "JJY",
+      "wwv": "WWV and WWVH",
+      "eczas": "e-CzasPL"
+    }
+  },
+  "rows": {
+    "fix": "{station}: {utc} UTC, receiver clock {clockMs} ms from the station",
+    "leapSoon": "leap second announced",
+    "dstSoon": "clock change announced"
+  }
+}

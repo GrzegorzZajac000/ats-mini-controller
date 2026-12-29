@@ -1,0 +1,289 @@
+@use 'type' as *;
+@use 'mixins' as *;
+@use 'breakpoints' as *;
+
+// Raised strip, 56 px desktop / 52 tablet / 44 mobile, hairline
+// bottom; sticky under the 64 px site header. Light: elevation 2.
+.bar {
+  background: var(--color-bg-raised);
+  border-bottom: 1px solid var(--color-border-default);
+  box-shadow: var(--elevation-2);
+  position: sticky;
+  top: 64px;
+  transition: top var(--dur-base) var(--ease-standard);
+  z-index: 45;
+
+  // Condensed with a radio connected (see AppHeader: 56 px header).
+  @include tablet-up {
+    :global(html[data-condensed]) & {
+      top: 56px;
+    }
+  }
+
+  @include mobile {
+    top: 56px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+  }
+}
+
+.inner {
+  align-items: center;
+  display: flex;
+  gap: var(--space-4);
+  height: 56px;
+  margin: 0 auto;
+  max-width: 1600px;
+  padding: 0 var(--space-6);
+  transition: height var(--dur-base) var(--ease-standard);
+
+  @include tablet-up {
+    :global(html[data-condensed]) & {
+      height: 48px;
+    }
+  }
+
+  @include tablet {
+    gap: var(--space-3);
+    height: 52px;
+    padding: 0 var(--space-5);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+  }
+
+  @include mobile {
+    gap: var(--space-2);
+    height: 44px;
+    padding: 0 var(--space-4);
+  }
+}
+
+.srOnly {
+  @include visually-hidden;
+}
+
+.inner .chip {
+  @include mobile {
+    display: none;
+  }
+}
+
+
+.divider {
+  background: var(--color-border-default);
+  flex: none;
+  height: 24px;
+  width: 1px;
+
+  @include below-desktop {
+    display: none;
+  }
+}
+
+.frequency {
+  align-items: center;
+  display: flex;
+  gap: var(--space-2);
+  white-space: nowrap;
+}
+
+.freqValue {
+  @include type('display-frequency-l');
+
+  font-variant-numeric: tabular-nums;
+
+  @include mobile {
+    @include type('mono-default');
+  }
+}
+
+.unit {
+  @include type('label-default');
+
+  color: var(--color-fg-muted);
+
+  @include mobile {
+    @include type('label-small');
+  }
+}
+
+.inner .band {
+  @include mobile {
+    display: none;
+  }
+
+  // The display card shows the band: below 740 the bar keeps the mode.
+  @media (min-width: $bp-tablet) and (max-width: 739.98px) {
+    display: none;
+  }
+}
+
+.inner .meters {
+  flex-wrap: nowrap;
+  gap: var(--space-5);
+
+  // Narrow desktops: the display card right below has these readings.
+  @media (max-width: 1599.98px) {
+    display: none;
+  }
+}
+
+.inner .tools {
+  flex: none;
+
+  @include mobile {
+    display: none;
+  }
+}
+
+// Below 740 Radio tools is its icon and chevron; the words stay the
+// accessible name (visually hidden).
+.inner .toolsLabel {
+  @media (min-width: $bp-tablet) and (max-width: 739.98px) {
+    @include visually-hidden;
+  }
+}
+
+.inner .sharing {
+  @include mobile {
+    display: none;
+  }
+}
+
+.spacer {
+  flex: 1 1 auto;
+}
+
+.inner .panelsWide {
+  @include below-desktop {
+    display: none;
+  }
+}
+
+.inner .panelsCompact {
+  @include desktop {
+    display: none;
+  }
+
+  @include mobile {
+    display: none;
+  }
+}
+
+// The radio is shared (the Sharing chip is in the bar). The chip adds up to
+// ~190 px (Polish), so the bar condenses in the same spirit as the other
+// narrow-width rules; the chip keeps its words wherever it can.
+//   every width the RSSI/SNR/BAT readouts are gone (the bar stops growing at
+//               1600, where a Polish bar overflowed by 110 px)
+//   1280–1599  the three panel buttons become the one "Panels" menu
+//   640–1279   the clock is gone and Panels is the menu (as without sharing)
+//   below 940  the chip is its dot + guest count (name unchanged)
+//   below 800  the band badge goes too (below 740 it always does)
+.inner:has([data-sharing-chip]) .meters {
+  display: none;
+}
+
+@media (min-width: $bp-desktop) and (max-width: 1599.98px) {
+  .inner:has([data-sharing-chip]) {
+    .panelsWide {
+      display: none;
+    }
+
+    .panelsCompact {
+      display: block;
+    }
+  }
+}
+
+@media (min-width: $bp-tablet) and (max-width: 1279.98px) {
+  .inner:has([data-sharing-chip]) .utc,
+  .inner:has([data-sharing-chip]) .utcDivider {
+    display: none;
+  }
+}
+
+@media (min-width: $bp-tablet) and (max-width: 939.98px) {
+  .inner:has([data-sharing-chip]) {
+    [data-chip-label] {
+      @include visually-hidden;
+    }
+
+    [data-chip-count] {
+      display: inline;
+    }
+  }
+}
+
+@media (min-width: $bp-tablet) and (max-width: 799.98px) {
+  .inner:has([data-sharing-chip]) .band {
+    display: none;
+  }
+}
+
+.utc {
+  align-items: center;
+  display: flex;
+  gap: 6px;
+  white-space: nowrap;
+
+  @include mobile {
+    display: none;
+  }
+
+  @media (min-width: $bp-desktop) and (max-width: 1359.98px) {
+    display: none;
+  }
+
+  // Tablets: the clock only where it fits (the tablet bar is full: connection,
+  // frequency, panels, Radio tools).
+  @media (min-width: $bp-tablet) and (max-width: 879.98px) {
+    display: none;
+  }
+}
+
+.utcDivider {
+  @include desktop {
+    display: block;
+  }
+
+  @media (min-width: $bp-desktop) and (max-width: 1359.98px) {
+    display: none;
+  }
+}
+
+.clockIcon {
+  color: var(--color-fg-subtle);
+  height: 18px;
+  width: 18px;
+}
+
+.time {
+  @include type('mono-default');
+
+  font-variant-numeric: tabular-nums;
+}
+
+.utcSuffix {
+  @include type('label-small');
+
+  color: var(--color-fg-subtle);
+}
+
+.utcShort {
+  display: none;
+
+  @include mobile {
+    display: block;
+  }
+}
+
+.timeShort {
+  @include type('mono-small');
+
+  color: var(--color-fg-muted);
+  font-variant-numeric: tabular-nums;
+}

@@ -1,0 +1,7 @@
+{
+  "upcoming": "Za {min} min: {station} na {freq} kHz",
+  "started": "Teraz nadaje: {station} na {freq} kHz",
+  "spot": "Ulubiony spot: {label} na {freq} kHz",
+  "spotAged": "Ulubiony spot: {label} na {freq} kHz · {age}",
+  "tune": "Dostrój"
+}

@@ -1,0 +1,12 @@
+{
+  "tuneVfo": "Dostrój VFO {id} do {freq}",
+  "tuneVfoMode": "Dostrój VFO {id} do {freq}, {mode}",
+  "tuneVfoBw": "Dostrój VFO {id} do {freq}, pasmo {bw}",
+  "tuneVfoModeBw": "Dostrój VFO {id} do {freq}, {mode}, pasmo {bw}",
+  "scene": "Scena · {count} VFO",
+  "needsStick": "Podłącz odbiornik, by stroić z wyszukiwarki.",
+  "needsStickLost": "Podłącz odbiornik ponownie, by stroić z wyszukiwarki.",
+  "settings": "Ustawienia odbiornika",
+  "recordings": "Nagrania",
+  "preferences": "Preferencje"
+}

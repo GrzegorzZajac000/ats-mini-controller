@@ -1,0 +1,17 @@
+{
+  "title": "Willkommen bei ATS Mini Controller",
+  "intro": "Steuere dein <strong>ATS Mini</strong> aus diesem Browser: abstimmen, den Bildschirm sehen, Speicherplätze bearbeiten. Kostenlos, ohne Installation und ohne Konto.",
+  "prepareTitle": "Erlaube zuerst am Radio die Fernsteuerung",
+  "usb": {
+    "title": "USB Serial",
+    "path": "Settings <arrow></arrow> USB Port <arrow></arrow> von <em>Off</em> auf <em>Ad hoc</em> ändern",
+    "note": "Schnelle Screenshots. Erfordert ein <cable>USB-C-Kabel mit Datenleitungen</cable>. Firmware vor 2.34 hat diese Einstellung nicht: einfach verbinden."
+  },
+  "ble": {
+    "title": "Bluetooth LE",
+    "path": "Settings <arrow></arrow> Bluetooth <arrow></arrow> Modus auf <em>Ad hoc</em> stellen",
+    "note": "Kein Kabel und keine USB-Störungen am Audioausgang des Radios, aber langsame Screenshots. Erfordert Firmware 2.34 oder neuer."
+  },
+  "guidesLink": "Guides",
+  "installFirmware": "Firmware installieren"
+}

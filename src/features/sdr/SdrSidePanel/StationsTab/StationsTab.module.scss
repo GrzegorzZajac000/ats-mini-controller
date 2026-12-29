@@ -1,0 +1,323 @@
+@use 'type' as *;
+@use 'mixins' as *;
+@use 'breakpoints' as *;
+
+// The Stations tab inside the side panel's flex column:
+// header, controls, the scrolling list, the status line, the footer.
+
+.tab {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.header {
+  align-items: center;
+  display: flex;
+  flex: none;
+  gap: var(--space-2);
+  justify-content: space-between;
+  padding: var(--space-3) var(--space-3) 0;
+}
+
+.title {
+  @include type('label-strong');
+
+  color: var(--color-fg-default);
+  margin: 0;
+  min-width: 0;
+}
+
+// The "12:43 UTC" chip: a <time>, never a live region (UtcTime).
+.utc {
+  @include type('mono-small');
+
+  background: var(--color-bg-sunken);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-full);
+  color: var(--color-fg-muted);
+  flex: none;
+  padding: 2px var(--space-2);
+  white-space: nowrap;
+}
+
+.controls {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-3) 0;
+}
+
+// EiBi / Spots (the Segmented primitive), as wide as its words.
+.source {
+  align-self: flex-start;
+}
+
+// The FilterChips look; the selected chip carries a check glyph (1.4.1).
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.chip {
+  @include type('label-default');
+  @include state-transition;
+
+  align-items: center;
+  background: transparent;
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-full);
+  color: var(--color-fg-muted);
+  display: inline-flex;
+  gap: var(--space-1);
+  min-height: var(--size-control-sm);
+  padding: 0 var(--space-3);
+  white-space: nowrap;
+
+  &:focus-visible {
+    @include focus-ring;
+  }
+
+  @media (pointer: coarse) {
+    min-height: var(--size-control);
+  }
+}
+
+.chipOn {
+  @include type('label-strong');
+
+  background: var(--color-bg-accent-subtle);
+  border-color: var(--color-fg-accent);
+  color: var(--color-fg-accent);
+}
+
+.chipIcon {
+  height: 16px;
+  width: 16px;
+}
+
+// Unavailable, still focusable: the reason is a visible line (it is not
+// a disabled look alone).
+.unavailable {
+  color: var(--color-fg-subtle);
+  cursor: default;
+}
+
+@media (hover: hover) {
+  .chip:hover:not(.chipOn, .unavailable) {
+    background: var(--color-bg-subtle);
+    color: var(--color-fg-default);
+  }
+}
+
+.reason {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+  margin: 0;
+}
+
+// Spots: the feed choice, the count line, the list and the credit in the
+// tab's column. The list scrolls itself (VirtualList), so this column does
+// not: one scroller, as in the EiBi list.
+.spots {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-height: 0;
+  padding: var(--space-3) var(--space-3) 0;
+}
+
+// The chosen feed's own column (PollBody, PskBody) inside .spots: the list
+// still scrolls itself.
+.feedBody {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-height: 0;
+}
+
+// PSK's locator: the field and "Show spots" share a line while they fit,
+// the button drops under the field when they do not (320 px, long words).
+.locatorForm {
+  align-items: flex-end;
+  display: flex;
+  flex: none;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.locatorField {
+  flex: 1 1 10rem;
+  min-width: 0;
+}
+
+.spotSource {
+  align-self: flex-start;
+  flex: none;
+  max-width: 100%;
+}
+
+// "3 spots" (the polite line) beside Refresh.
+.countRow {
+  align-items: center;
+  display: flex;
+  flex: none;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.count {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+  flex: 1 1 auto;
+  margin: 0;
+  min-width: 0;
+}
+
+// The feed's credit ("Data: Parks on the Air"), as the ATS list gives it.
+.credit {
+  @include type('label-small');
+
+  border-top: 1px solid var(--color-border-default);
+  color: var(--color-fg-muted);
+  flex: none;
+  margin: 0;
+  padding: var(--space-2) 0 var(--space-3);
+}
+
+.list {
+  flex: 1 1 auto;
+  min-height: 120px;
+  padding: 0 var(--space-2);
+
+  @include below-desktop {
+    max-height: 60dvh;
+  }
+}
+
+.row {
+  align-items: center;
+  box-sizing: border-box;
+  display: flex;
+  gap: var(--space-2);
+  height: 100%;
+  padding: var(--space-1) 0 var(--space-1) var(--space-1);
+}
+
+.khz {
+  @include type('mono-small');
+
+  color: var(--color-fg-default);
+  flex: none;
+  font-variant-numeric: tabular-nums;
+  min-width: 5ch;
+}
+
+.text {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.name {
+  @include type('label-default');
+
+  color: var(--color-fg-default);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.meta {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+  font-variant-numeric: tabular-nums;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.badge {
+  flex: none;
+}
+
+.none,
+.emptyText,
+.note {
+  @include type('body-small');
+
+  color: var(--color-fg-muted);
+  margin: 0;
+}
+
+.none {
+  padding: var(--space-3) var(--space-3);
+}
+
+.empty {
+  align-items: flex-start;
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-3) var(--space-2);
+}
+
+.emptyText {
+  color: var(--color-fg-default);
+}
+
+.note {
+  @include type('label-small');
+}
+
+// Always in the tree (a live region must exist before its text changes);
+// no box while it has nothing to say.
+.status {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+  margin: 0;
+}
+
+.statusOn {
+  padding: var(--space-1) var(--space-3) var(--space-2);
+}
+
+.footer {
+  align-items: center;
+  border-top: 1px solid var(--color-border-default);
+  display: flex;
+  flex: none;
+  gap: var(--space-2);
+  justify-content: space-between;
+  margin-top: var(--space-2);
+  min-height: 36px;
+  padding: var(--space-1) var(--space-2) var(--space-1) var(--space-3);
+}
+
+.footerText {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+  margin: 0;
+  min-width: 0;
+}
+
+// PSK's buttons (Show spots, Change locator, Try again) and its field: 48 px
+// presses on a touch screen (2.5.8; the SDR phone rule).
+@media (pointer: coarse) {
+  .locatorForm button,
+  .feedBody .pskAction {
+    min-height: var(--size-target);
+  }
+}

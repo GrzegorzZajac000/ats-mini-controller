@@ -1,0 +1,12 @@
+{
+  "tuneVfo": "Tune VFO {id} to {freq}",
+  "tuneVfoMode": "Tune VFO {id} to {freq}, {mode}",
+  "tuneVfoBw": "Tune VFO {id} to {freq}, {bw} wide",
+  "tuneVfoModeBw": "Tune VFO {id} to {freq}, {mode}, {bw} wide",
+  "scene": "Scene · {count, plural, one {# VFO} other {# VFOs}}",
+  "needsStick": "Connect the receiver to tune from search.",
+  "needsStickLost": "Reconnect the receiver to tune from search.",
+  "settings": "Receiver settings",
+  "recordings": "Recordings",
+  "preferences": "Preferences"
+}

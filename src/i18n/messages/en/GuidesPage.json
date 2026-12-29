@@ -1,0 +1,10 @@
+{
+  "title": "Guides",
+  "description": "Guides to the ATS Mini receiver and this browser remote: connecting over USB or Bluetooth, tuning, reading the status panel, memory channels and the EiBi schedule browser.",
+  "ogTitle": "Guides | {siteName}",
+  "backToController": "← Back to the controller",
+  "intro": "Practical guides to the ATS Mini receiver and this browser remote, from your first connection to building a memory bank and reading shortwave schedules. Looking for external frequency lists, propagation tools and SDRs instead? See <resourcesLink>Resources</resourcesLink>.",
+  "backToGuides": "← Back to the guides",
+  "recommendedGear": "Recommended gear",
+  "faqHeading": "Frequently asked questions"
+}

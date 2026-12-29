@@ -1,0 +1,54 @@
+@use 'type' as *;
+
+.stats {
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-md);
+  display: grid;
+
+  > div {
+    align-items: baseline;
+    border-bottom: 1px solid var(--color-border-default);
+    display: flex;
+    gap: var(--space-3);
+    justify-content: space-between;
+    padding: var(--space-2) var(--space-3);
+
+    &:last-child {
+      border-bottom: 0;
+    }
+  }
+
+  dt {
+    @include type('label-default');
+
+    color: var(--color-fg-muted);
+  }
+
+  dd {
+    @include type('label-strong');
+
+    font-variant-numeric: tabular-nums;
+    text-align: end;
+  }
+}
+
+.failed dd {
+  color: var(--color-fg-danger);
+}
+
+.note {
+  @include type('body-small');
+
+  color: var(--color-fg-muted);
+  margin-top: var(--space-4);
+}
+
+.errors {
+  @include type('mono-small');
+
+  color: var(--color-fg-danger);
+  display: grid;
+  gap: var(--space-1);
+  margin-top: var(--space-3);
+  padding-inline-start: var(--space-5);
+}

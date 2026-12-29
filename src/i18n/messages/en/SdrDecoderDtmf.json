@@ -1,0 +1,6 @@
+{
+  "title": "DTMF digits",
+  "burstEnd": "A burst ends after 1.5 s without a digit.",
+  "digits": "Digits",
+  "duration": "Duration"
+}

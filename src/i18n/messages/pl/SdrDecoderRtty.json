@@ -1,0 +1,8 @@
+{
+  "settings": {
+    "baud": "Szybkość (bodów)",
+    "shiftHz": "Odstęp (Hz)",
+    "centreHz": "Ton środkowy (Hz)",
+    "reverse": "Zamień mark i space"
+  }
+}

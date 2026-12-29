@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security problem
+    url: https://github.com/GrzegorzZajac000/ats-mini-controller/security/advisories/new
+    about: Report a vulnerability privately, not as a public issue.
+  - name: Radio firmware
+    url: https://github.com/esp32-si4732/ats-mini
+    about: Problems in the ATS Mini firmware itself belong to the firmware project.

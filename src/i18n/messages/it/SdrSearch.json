@@ -1,0 +1,12 @@
+{
+  "tuneVfo": "Sintonizza il VFO {id} su {freq}",
+  "tuneVfoMode": "Sintonizza il VFO {id} su {freq}, {mode}",
+  "tuneVfoBw": "Sintonizza il VFO {id} su {freq}, larghezza di banda {bw}",
+  "tuneVfoModeBw": "Sintonizza il VFO {id} su {freq}, {mode}, larghezza di banda {bw}",
+  "scene": "Scena · {count} VFO",
+  "needsStick": "Collega il ricevitore per sintonizzare dalla ricerca.",
+  "needsStickLost": "Ricollega il ricevitore per sintonizzare dalla ricerca.",
+  "settings": "Impostazioni del ricevitore",
+  "recordings": "Registrazioni",
+  "preferences": "Preferenze"
+}

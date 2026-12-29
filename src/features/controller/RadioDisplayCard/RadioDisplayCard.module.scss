@@ -1,0 +1,282 @@
+@use 'type' as *;
+@use 'mixins' as *;
+@use 'breakpoints' as *;
+
+.srOnly {
+  @include visually-hidden;
+}
+
+.auto {
+  gap: var(--space-2);
+  margin: 0 var(--space-2);
+}
+
+// Phones: Capture takes the row, the view buttons follow it; the switch has
+// a row of its own with a one-line explanation.
+.phoneActions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  width: 100%;
+}
+
+.phoneButtons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.captureWide {
+  flex: 1 1 auto;
+}
+
+.autoRow {
+  border-top: 1px solid var(--color-border-default);
+  padding-top: var(--space-3);
+}
+
+// Screen 360 × 191 and a readouts block, 24 px apart — on tablets
+// too (a full-width screen there was 400 px tall and pushed the controls
+// off a portrait screen). Only phones stack them.
+.body {
+  align-items: flex-start;
+  display: flex;
+  gap: var(--space-6);
+
+  @include mobile {
+    flex-direction: column;
+  }
+}
+
+.screenColumn {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  gap: var(--space-3);
+  width: 360px;
+
+  @include tablet {
+    width: min(360px, 48%);
+  }
+
+  @include mobile {
+    width: 100%;
+  }
+}
+
+.screen {
+  background: var(--color-bg-lcd);
+  border: 1px solid var(--color-border-default);
+  margin: 0;
+  overflow: hidden;
+  position: relative;
+
+  img {
+    aspect-ratio: 320 / 170;
+    display: block;
+    height: auto;
+    image-rendering: pixelated;
+    width: 100%;
+  }
+}
+
+.progress {
+  @include type('mono-small');
+
+  background: var(--color-bg-scrim);
+  bottom: var(--space-2);
+  color: var(--color-fg-lcd);
+  padding: 2px var(--space-2);
+  position: absolute;
+  right: var(--space-2);
+}
+
+// The drawn LCD (no screenshot yet): 14/18 padding, 8 gap, fg/lcd mono.
+.lcd {
+  @include type('mono-small');
+
+  aspect-ratio: 400 / 212;
+  color: var(--color-fg-lcd);
+  container-type: inline-size;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  justify-content: space-between;
+  padding: 14px 18px;
+}
+
+.lcdRow {
+  align-items: center;
+  display: flex;
+  gap: var(--space-3);
+  white-space: nowrap;
+}
+
+.lcdSpacer {
+  flex: 1 1 auto;
+}
+
+.lcdFreq {
+  align-items: baseline;
+  display: flex;
+  flex: 1 1 auto;
+  gap: var(--space-2);
+  justify-content: center;
+  white-space: nowrap;
+}
+
+// The size follows the LCD's width (container query units): "27180.20 kHz"
+// on a 360 px screen or a 320 px phone must not run off it, while a short
+// value keeps the full size (--chars is the value's length, set on the
+// element). 0.612em is one mono character with its tracking; 44px is room for
+// the unit and the gap.
+.lcdDigits {
+  font: 600 72px/80px var(--font-mono);
+  font-size: min(72px, calc((100cqi - 44px) / (var(--chars, 9) * 0.612)));
+  font-variant-numeric: tabular-nums;
+  line-height: 1.1;
+
+  @include mobile {
+    font-size: min(56px, calc((100cqi - 44px) / (var(--chars, 9) * 0.612)));
+  }
+}
+
+.lcdMeter {
+  flex: 1 1 auto;
+  height: 8px;
+  position: relative;
+
+  // The track is fg/lcd at 25 % opacity.
+  &::before {
+    background: var(--color-fg-lcd);
+    content: '';
+    inset: 0;
+    opacity: 0.25;
+    position: absolute;
+  }
+
+  span {
+    background: var(--color-fg-lcd);
+    display: block;
+    height: 100%;
+    position: relative;
+  }
+}
+
+.lcdMessage {
+  @include type('mono-default');
+
+  align-self: center;
+  margin: auto;
+}
+
+.readoutsWrap {
+  container-type: inline-size;
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: var(--space-3);
+  min-width: 0;
+  width: 100%;
+}
+
+// 4 columns of 132 px readouts, 28 px apart. The column count follows
+// the block's own width (beside the screen on a tablet it is ~370 px):
+// "103.90 MHz" needs about 80 px.
+.readouts {
+  display: grid;
+  gap: var(--space-4) var(--space-6);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+
+  @container (max-width: 380px) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  @container (max-width: 300px) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.wide {
+  grid-column: 1 / -1;
+}
+
+.abbr {
+  text-decoration: none;
+}
+
+.signalBadge {
+  margin-left: var(--space-1);
+  vertical-align: middle;
+}
+
+// A narrow column: the signal badge goes under the RSSI value instead of
+// over the next readout.
+.readouts dd:has(.signalBadge) {
+  white-space: normal;
+}
+
+.note {
+  @include type('body-small');
+
+  color: var(--color-fg-muted);
+}
+
+.hint {
+  @include type('body-small');
+
+  align-items: center;
+  background: var(--color-bg-subtle);
+  border-radius: var(--radius-md);
+  display: flex;
+  gap: var(--space-2);
+  justify-content: space-between;
+  padding: var(--space-2) var(--space-2) var(--space-2) var(--space-3);
+}
+
+.hintLink {
+  color: var(--color-fg-accent);
+  text-decoration: underline;
+}
+
+.binary {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.binaryRow {
+  @include type('mono-small');
+
+  align-items: center;
+  display: flex;
+  gap: var(--space-3);
+  min-height: var(--size-control-sm);
+}
+
+.caption {
+  @include type('body-small');
+
+  color: var(--color-fg-subtle);
+}
+
+// HeardShareButton, on this card and in the Seek dialog.
+.share {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+// The longest label (Polish) wraps on a 320 px phone instead of running out.
+.shareButton {
+  height: auto;
+  padding-block: var(--space-2);
+  white-space: normal;
+  width: 100%;
+}
+
+.shareHint {
+  @include type('body-small');
+
+  color: var(--color-fg-muted);
+}

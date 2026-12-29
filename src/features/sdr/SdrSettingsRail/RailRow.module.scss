@@ -1,0 +1,190 @@
+@use 'type' as *;
+@use 'mixins' as *;
+
+// App code (not a port). The rail's grid. Every size from the token
+// scale; nothing here may keep a label or a state line on one line (no
+// nowrap, no ellipsis: a long word wraps), and no control is wider than
+// its column.
+
+// Three levels, each its own look (a manual Chrome
+// test: section, group and option read alike): the section's title is a
+// 16 px heading (SdrSettingsRail), a group's caption an 11 px muted overline
+// under a rule, an option's label 13 px regular. Rows sit 12 px apart inside
+// a group; the body puts 24 px between groups and every group after the
+// first opens with a rule and 16 px above its caption, so the space between
+// groups is always the larger one.
+.group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+// A fieldset wraps a group where a run of controls is disabled at once
+// (Source's capture group): it counts as the group it holds.
+.group + .group,
+fieldset + .group,
+* + fieldset > .group:first-child {
+  border-top: 1px solid var(--color-border-default);
+  padding-top: var(--space-4);
+}
+
+.caption {
+  @include type('overline');
+
+  color: var(--color-fg-muted);
+  // 8 px over the first row (the group's 12 less 4).
+  margin: 0 0 calc(var(--space-1) * -1);
+  overflow-wrap: break-word;
+}
+
+.row {
+  display: grid;
+  min-width: 0;
+}
+
+// Label above, the control full width 4 px under it.
+.above {
+  grid-template-columns: minmax(0, 1fr);
+  row-gap: var(--space-1);
+}
+
+// Label at the start, the control at its natural width at the end, 12 px
+// apart; the state line under both, full width. A flex row that wraps, not
+// a grid: the label never shrinks below its longest word, so a word is
+// never cut in two („Wzmocnienie zaawansowane“, „Manuelle Notch-Filter“ were,
+// squeezed to 25–56 px by a wide control); when label and control do not
+// share the line, the control drops under the label, still at the end.
+.beside {
+  align-items: center;
+  column-gap: var(--space-3);
+  display: flex;
+  flex-wrap: wrap;
+  row-gap: var(--space-1);
+
+  .head {
+    flex: 1 1 0;
+    // The longest word (and the tip) is the floor; capped at the column,
+    // where overflow-wrap still breaks a word longer than the whole line.
+    max-width: 100%;
+    min-width: min-content;
+  }
+
+  .control {
+    flex: 0 0 auto;
+    margin-inline-start: auto;
+    max-width: 100%;
+  }
+
+  .state {
+    flex: 1 0 100%;
+  }
+}
+
+.head {
+  align-items: center;
+  display: flex;
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+.label {
+  @include type('label-default');
+
+  // A row's label is secondary to its value: 13 px over the 14 px
+  // value, still above the 12 px state line (no 13 px token exists; the
+  // weight, colour and contrast stay label-default's).
+  font-size: 13px;
+  line-height: 18px;
+
+  color: var(--color-fg-default);
+  min-width: 0;
+  // break-word, not anywhere: anywhere lowers the label's min-content to one
+  // letter, which let a row squeeze it and cut words. A word still
+  // breaks when it alone is wider than the line.
+  overflow-wrap: break-word;
+}
+
+.control {
+  min-width: 0;
+}
+
+.beside .control {
+  justify-self: end;
+}
+
+// A compact number field beside its label: the design draws 88 px; 96
+// since the unit keeps its 12 px end padding, so "−9500 Hz" (the
+// passband shift's widest value) still fits.
+.compact {
+  width: 96px;
+}
+
+.readout {
+  @include type('label-strong');
+
+  overflow-wrap: anywhere;
+}
+
+// The state line: 12 px, muted, wrapping; its link-style tool at the end.
+.help {
+  @include type('label-small');
+
+  align-items: baseline;
+  color: var(--color-fg-muted);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 var(--space-2);
+  margin: 0;
+  min-width: 0;
+}
+
+.helpText {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.link {
+  @include type('label-small');
+
+  background: transparent;
+  border: 0;
+  color: var(--color-fg-accent);
+  cursor: pointer;
+  // 24 px tall (WCAG 2.5.8) without growing the line: the box reaches
+  // above and below the text, not sideways (no spill).
+  min-height: 24px;
+  padding: 0;
+  text-align: start;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+
+  &[aria-disabled='true'] {
+    color: var(--color-fg-subtle);
+    cursor: not-allowed;
+  }
+}
+
+// Segments fill their track, one share each; the primitive stays as it
+// is elsewhere.
+.choice {
+  min-width: 0;
+
+  > [role='radiogroup'] {
+    display: flex;
+    width: 100%;
+  }
+
+  // 32 px tall like the rail's selects and inputs on a fine pointer:
+  // 24 px segments in the track's 3 px
+  // padding and 1 px border; on touch the primitive's 48 px track, restated here
+  // because this rule outranks its own.
+  [role='radio'] {
+    flex: 1 1 0;
+    min-height: 24px;
+
+    @media (pointer: coarse) {
+      min-height: calc(var(--size-target) - 8px);
+    }
+  }
+}

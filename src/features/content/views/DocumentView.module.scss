@@ -1,0 +1,79 @@
+@use 'type' as *;
+@use 'breakpoints' as *;
+
+.layout {
+  align-items: flex-start;
+  display: grid;
+  gap: var(--space-12);
+  grid-template-columns: minmax(0, 680px) 232px;
+
+  @include below-wide-page {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  min-width: 0;
+}
+
+.aside {
+  align-self: stretch;
+
+  @include below-wide-page {
+    display: none;
+  }
+}
+
+.meta {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+}
+
+.note {
+  @include type('body-small');
+
+  align-items: center;
+  background: var(--color-bg-subtle);
+  border-radius: var(--radius-md);
+  display: flex;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-3);
+
+  a {
+    color: var(--color-fg-accent);
+    text-decoration: underline;
+  }
+}
+
+.noteIcon {
+  color: var(--color-fg-muted);
+  flex: none;
+  height: 16px;
+  width: 16px;
+}
+
+// Documents read at body size (Body/Default, H4 sections, strong
+// subsections), not the article's large type.
+.prose {
+  @include type('body-default');
+
+  gap: var(--space-4);
+
+  h2 {
+    @include type('heading-h4');
+  }
+
+  h3 {
+    @include type('label-strong');
+  }
+}
+
+@media print {
+  .aside {
+    display: none;
+  }
+}

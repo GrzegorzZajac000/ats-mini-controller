@@ -1,0 +1,10 @@
+{
+  "title": "Anleitungen",
+  "description": "Anleitungen zum ATS-Mini-Empfänger und dieser Browser-Fernbedienung: Verbinden über USB oder Bluetooth, Abstimmung, Statusanzeige, Speicherkanäle und der EiBi-Sendeplan-Browser.",
+  "ogTitle": "Anleitungen | {siteName}",
+  "backToController": "← Zurück zum Controller",
+  "intro": "Praktische Anleitungen zum ATS-Mini-Empfänger und dieser Browser-Fernbedienung – von der ersten Verbindung bis zum Aufbau einer Speicherbank und dem Lesen von Kurzwellen-Sendeplänen. Suchst du stattdessen externe Frequenzlisten, Ausbreitungstools und SDRs? Siehe <resourcesLink>Ressourcen</resourcesLink>.",
+  "backToGuides": "← Zurück zu den Anleitungen",
+  "recommendedGear": "Empfohlenes Zubehör",
+  "faqHeading": "Häufig gestellte Fragen"
+}

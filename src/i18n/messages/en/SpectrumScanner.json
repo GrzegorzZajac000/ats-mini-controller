@@ -1,0 +1,68 @@
+{
+  "chart": {
+    "ariaLabel": "Spectrum scan chart: RSSI across the frequency range"
+  },
+  "fields": {
+    "band": "Band",
+    "selectBand": "Select band...",
+    "start": "Start",
+    "startPlaceholder": "e.g. 7.000",
+    "end": "End",
+    "endPlaceholder": "e.g. 7.300",
+    "mode": "Mode",
+    "step": "Step",
+    "selectStep": "Select step...",
+    "bandwidth": "Bandwidth"
+  },
+  "info": {
+    "dataPoints": "{count, plural, one {# data point} other {# data points}} per sweep",
+    "modeInfo": "· Mode: {mode}",
+    "sweepProgress": "Sweep #{sweep} · Point {point}/{total}",
+    "atFrequency": "· {freq}"
+  },
+  "export": {
+    "pngTitle": "Export chart as PNG",
+    "pngLabel": "PNG",
+    "csvTitle": "Export data as CSV",
+    "csvLabel": "CSV"
+  },
+  "buttons": {
+    "startScan": "Start Scan",
+    "stopScan": "Stop Scan"
+  },
+  "toast": {
+    "selectBandRequired": "Please select a band",
+    "invalidBand": "Invalid band",
+    "invalidFrequencies": "Enter valid frequencies",
+    "endMustExceedStart": "End frequency must be greater than start",
+    "startBelowMinimum": "Start below band minimum ({min})",
+    "endAboveMaximum": "End above band maximum ({max})",
+    "selectStepRequired": "Select a step size",
+    "rangeTooNarrow": "Range too narrow for selected step size",
+    "deviceNotConnected": "Device not connected or status unavailable",
+    "scanError": "Scan error: {message}"
+  },
+  "status": {
+    "startingScan": "Starting scan...",
+    "sweepInProgress": "Sweep #{num} in progress...",
+    "stopping": "Stopping...",
+    "scanStopped": "Scan stopped"
+  },
+  "markers": {
+    "showLabels": "Station labels",
+    "legend": {
+      "eibi": "EiBi broadcast",
+      "pota": "POTA",
+      "dxc": "DX cluster",
+      "psk": "PSK Reporter"
+    },
+    "tooltip": {
+      "allDay": "24 h",
+      "time": "{time} UTC",
+      "more": "+{count, plural, one {# more} other {# more}}"
+    },
+    "stationsInRange": "Stations in range ({count})",
+    "listEmpty": "No known stations in the scanned range right now",
+    "tuneTo": "Tune to {label}, {freq}, {mode}, {source}"
+  }
+}

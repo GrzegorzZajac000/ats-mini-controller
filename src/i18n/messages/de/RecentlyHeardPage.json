@@ -1,0 +1,48 @@
+{
+  "title": "Zuletzt gehört",
+  "description": "Ein Gemeinschafts-Feed von Kurzwellen- und UKW-Empfängen, die mit dem ATS Mini protokolliert wurden: Frequenz, Modus, Signalwerte und ein ungefährer Locator, veröffentlicht von Hörern, die dem zugestimmt haben.",
+  "ogTitle": "Zuletzt gehört | {siteName}",
+  "backToController": "← Zurück zum Controller",
+  "heading": "Zuletzt gehört",
+  "intro": "Jeder Eintrag unten wurde auf dem ATS Mini einer Person protokolliert und bewusst veröffentlicht: Das Teilen bleibt aus, bis ein Hörer es im Logbuch des Controllers einschaltet. Es gibt keine Konten und keine Profile — ein Eintrag besteht aus Zeit, Frequenz, Modus, Signalwerten und einem groben Standort, und aus nichts, was verrät, wer ihn protokolliert hat.",
+  "privacyNote": "Standorte sind vierstellige Maidenhead-Felder, die jeweils einen Breitengrad umfassen — etwa 110 km von Nord nach Süd — ein Locator benennt also eine Region, keinen Ort. Ein Stationsname erscheint nur, wenn der Server die Frequenz mit seiner eigenen Kopie des EiBi-Sendeplans abgleichen kann; Einträge ohne Namen sind normal und kein Fehler. Veröffentlichte Einträge werden nach {days} Tagen automatisch gelöscht und können vorher nicht zurückgezogen werden, weil es kein Konto gibt, mit dem das ginge.",
+  "filter": {
+    "legend": "Entfernung von deinem Locator",
+    "all": "Alle Einträge",
+    "within": "Bis {km} km",
+    "originNote": "Entfernungen werden von deinem Locator, {grid4}, zur Mitte des Feldes jedes Eintrags gemessen. Gefiltert wird in deinem Browser — dein Locator steht in keiner Anfrage.",
+    "noLocation": "Lege in den <controller>Freigabe-Einstellungen des Logbuchs</controller> im Controller einen Standort fest, um nach Entfernung zu filtern."
+  },
+  "status": {
+    "loading": "Feed wird geladen…",
+    "count": "{count, plural, =0 {Keine Empfänge anzuzeigen} one {# Empfang wird angezeigt} other {# Empfänge werden angezeigt}}",
+    "error": "Der Feed konnte nicht geladen werden. Er ist möglicherweise nicht erreichbar oder ausgelastet.",
+    "retry": "Erneut versuchen"
+  },
+  "empty": {
+    "title": "Hier gibt es noch keine Empfänge.",
+    "body": "Einträge stammen von Hörern, die das Teilen im Logbuch des Controllers eingeschaltet haben — die Liste füllt sich also, sobald mehr Leute mitmachen. Bis dahin zeigen die <guides>Anleitungen</guides>, wie man ein Signal bekommt, das sich zu protokollieren lohnt, und die <gear>Zubehörseiten</gear> die Antennen, die dabei helfen.",
+    "noneNearby": "Keine Empfänge innerhalb von {km} km um deinen Locator. Versuche einen größeren Radius oder wechsle zurück zu allen Einträgen.",
+    "windowFull": "Der Feed enthält höchstens {limit} Einträge, die neuesten zuerst, und dieses Limit wurde erreicht — ältere Empfänge in deiner Nähe kann es außerhalb davon geben."
+  },
+  "relative": {
+    "now": "gerade eben",
+    "minutes": "{count, plural, one {vor # Minute} other {vor # Minuten}}",
+    "hours": "{count, plural, one {vor # Stunde} other {vor # Stunden}}",
+    "days": "{count, plural, one {vor # Tag} other {vor # Tagen}}"
+  },
+  "row": {
+    "noStation": "nicht identifiziert",
+    "unknownTime": "Zeit unbekannt",
+    "gridTitle": "Ungefährer Locator (Maidenhead-Feld)",
+    "distance": "≈ {km} km entfernt",
+    "signalValue": "RSSI {rssi} dBμV · SNR {snr} dB",
+    "tune": "Abstimmen",
+    "tuneNowAria": "Abstimmen — Radio auf {freq} {mode} abstimmen",
+    "tuneNeedsRadio": "Zum Abstimmen das Radio verbinden",
+    "tuneAria": "Abstimmen — Controller mit {freq} {mode} zum Anwenden öffnen"
+  },
+  "gear": {
+    "sponsored": "Anzeige"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "settings": {
+    "lpm": "Zeilen pro Minute",
+    "manualStart": "Ohne Startsignal beginnen"
+  },
+  "hfNote": "Faxpläne nennen meist die zugewiesene Frequenz: Stimm USB 1,9 kHz darunter ab."
+}

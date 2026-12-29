@@ -1,0 +1,22 @@
+// Floating panel under a header control (mega menu, device switcher,
+// language, help): raised surface, radius xl, elevation 3, the menu
+// motion (opacity + translateY(-4px), --dur-base, standard). Hidden with the
+// `hidden` attribute (useDisclosure's panelProps), which this restates:
+// a class's display would otherwise beat the UA's [hidden] rule.
+@use 'mixins' as *;
+
+@mixin popover-panel {
+  background: var(--color-bg-raised);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--elevation-3);
+  position: absolute;
+  top: calc(100% + var(--space-2));
+  z-index: 60;
+
+  @include overlay-motion($from: translateY(-4px), $ease: var(--ease-standard), $closed: '&[hidden]');
+
+  &[hidden] {
+    display: none;
+  }
+}

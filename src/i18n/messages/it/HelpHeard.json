@@ -1,0 +1,15 @@
+{
+  "title": "Condividi in Ascoltati di recente",
+  "public": "Tutti vedranno ora, frequenza, modo, intensità del segnale, nome della stazione (se il programma EiBi lo conferma) e la tua zona approssimativa.",
+  "permanent": "Una ricezione condivisa non si può modificare né ritirare. Scompare da sola dopo {days} giorni.",
+  "location": "La tua posizione",
+  "why": "Il feed mostra all’incirca dove è stata sentita una stazione, quindi gli serve la tua posizione.",
+  "locator": "Inviato e memorizzato: {grid6}. Gli altri vedono solo {grid4}, un’area di circa 150 × 110 km.",
+  "detect": "Rileva la mia posizione",
+  "latitude": "Latitudine",
+  "longitude": "Longitudine",
+  "needsLocation": "Rileva la posizione o inserisci entrambe le coordinate.",
+  "change": "Cambia posizione",
+  "cancel": "Annulla",
+  "share": "Condividi"
+}

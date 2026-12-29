@@ -1,0 +1,9 @@
+{
+  "heading": "Sintonizza su frequenza",
+  "placeholderMHz": "es. 107.9",
+  "placeholderKHz": "es. 7050",
+  "tune": "Sintonizza",
+  "cancel": "Annulla",
+  "current": "Attuale: {freq} ({band} / {mode})",
+  "unavailable": "Il campo della frequenza è nascosto: non è stato verificato che questa build del firmware accetti un comando di sintonia. Sintonizza con la manopola della radio."
+}

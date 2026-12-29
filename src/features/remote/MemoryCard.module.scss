@@ -1,0 +1,86 @@
+@use 'type' as *;
+@use 'mixins' as *;
+
+.list {
+  display: flex;
+  flex-direction: column;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  li + li {
+    border-top: 1px solid var(--color-border-default);
+  }
+}
+
+// MemorySlotRow: number tile, name over meta, play glyph; the whole
+// row is the button (48 px target on touch).
+.row {
+  @include state-transition;
+  @include control-height(var(--size-target), var(--size-target));
+
+  align-items: center;
+  background: transparent;
+  border: 0;
+  border-radius: var(--radius-md);
+  color: inherit;
+  display: flex;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-1);
+  text-align: start;
+  width: 100%;
+
+  &:hover {
+    background: var(--color-bg-subtle-hover);
+  }
+}
+
+.number {
+  @include type('mono-small');
+
+  align-items: center;
+  background: var(--color-bg-accent-subtle);
+  border-radius: var(--radius-sm);
+  color: var(--color-fg-accent);
+  display: flex;
+  flex: none;
+  height: 32px;
+  justify-content: center;
+  width: 32px;
+}
+
+.text {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.name {
+  @include type('label-strong');
+}
+
+.meta {
+  @include type('mono-small');
+
+  color: var(--color-fg-muted);
+}
+
+.icon {
+  color: var(--color-fg-muted);
+  flex: none;
+  height: var(--size-icon);
+  width: var(--size-icon);
+}
+
+.empty {
+  @include type('body-small');
+
+  color: var(--color-fg-muted);
+}
+
+.refusal {
+  @include type('body-small');
+
+  color: var(--color-fg-warning);
+}

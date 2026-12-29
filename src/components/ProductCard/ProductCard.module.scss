@@ -1,0 +1,127 @@
+@use '../../styles/variables' as *;
+
+.card {
+  @include box-panel;
+
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px;
+}
+
+.media {
+  align-items: center;
+  aspect-ratio: 1 / 1;
+  background-color: $mainBg;
+  border-radius: 6px;
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.img {
+  height: 100%;
+  object-fit: cover;
+  width: 100%;
+}
+
+.noImg {
+  align-items: center;
+  color: $text-muted;
+  display: inline-flex;
+}
+
+.bodyCol {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.title {
+  color: $text;
+  font-size: 15px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.tag {
+  background: var(--color-bg-accent-subtle);
+  border-radius: 999px;
+  color: var(--color-fg-accent);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.5;
+  padding: 0 8px;
+}
+
+.desc {
+  color: $text-muted;
+  font-size: 13px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.priceRow {
+  margin-top: 2px;
+  min-height: 20px;
+}
+
+.price {
+  color: $text;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.original {
+  color: $text-muted;
+  font-size: 13px;
+  font-weight: 400;
+  margin-left: 8px;
+  text-decoration: line-through;
+}
+
+.priceNa {
+  color: $text-muted;
+  font-size: 13px;
+}
+
+// Visually hidden, still read by assistive tech (adds context to the price and
+// the otherwise-identical "View on AliExpress" links).
+.srOnly {
+  border: 0;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  padding: 0;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+}
+
+.cta {
+  background-color: $primary;
+  border-radius: 6px;
+  color: #08210f;
+  display: inline-block;
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 4px;
+  padding: 8px 12px;
+  text-align: center;
+  text-decoration: none;
+
+  &:hover {
+    filter: brightness(1.05);
+  }
+}

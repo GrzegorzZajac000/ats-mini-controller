@@ -1,0 +1,89 @@
+@use 'type' as *;
+@use 'breakpoints' as *;
+
+// The file session's transport bar. One row from tablets up: the
+// buttons, then the position (the slider and the clock) taking the rest;
+// it wraps rather than scrolls (1.4.10). Phones: two rows, the buttons and
+// then the position, 48 px targets from the primitives' coarse sizes.
+
+.frame {
+  min-width: 0;
+}
+
+.bar {
+  align-items: center;
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--elevation-1);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-3);
+  min-width: 0;
+  padding: var(--space-2) var(--space-3);
+
+  @include mobile {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+
+.buttons {
+  align-items: center;
+  display: flex;
+  flex: none;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  min-width: 0;
+
+  @include mobile {
+    flex: 1 1 auto;
+  }
+}
+
+.speed {
+  min-width: 0;
+}
+
+.note {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.position {
+  align-items: center;
+  display: flex;
+  flex: 1 1 240px;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-3);
+  min-width: 0;
+
+  // In the phone column the 240 px basis would become a height.
+  @include mobile {
+    flex: none;
+  }
+}
+
+.slider {
+  flex: 1 1 160px;
+  min-width: 0;
+}
+
+.clock {
+  @include type('mono-small');
+
+  color: var(--color-fg-muted);
+  flex: none;
+  font-variant-numeric: tabular-nums;
+}
+
+.reason {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+  flex: 1 0 100%;
+  overflow-wrap: anywhere;
+}

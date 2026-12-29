@@ -1,0 +1,36 @@
+{
+  "settings": {
+    "stations": "Stazioni",
+    "stationsValues": {
+      "all": "Tutte le stazioni"
+    },
+    "subjects": "Tipi di messaggio",
+    "subjectsValues": {
+      "all": "Tutti i tipi",
+      "warnings": "Solo avvisi e ricerca e soccorso"
+    }
+  },
+  "subjectNames": {
+    "A": "Avviso ai naviganti",
+    "B": "Avviso meteorologico",
+    "C": "Bollettino dei ghiacci",
+    "D": "Ricerca e soccorso, pirateria, tsunami",
+    "E": "Previsioni meteo",
+    "F": "Pilotaggio e VTS",
+    "G": "Servizio AIS",
+    "H": "LORAN",
+    "J": "GNSS",
+    "K": "Altri sistemi di navigazione",
+    "L": "Avviso ai naviganti (aggiuntivo)",
+    "V": "Servizio speciale",
+    "W": "Servizio speciale",
+    "X": "Servizio speciale",
+    "Y": "Servizio speciale",
+    "Z": "Nessun messaggio disponibile"
+  },
+  "header": "Stazione {station} · {subject} · n. {serial}",
+  "errors": "{count, plural, one {# carattere perso} other {# caratteri persi}}",
+  "incomplete": "Messaggio incompleto",
+  "alwaysShown": "Avvisi, ricerca e soccorso e messaggi con numero 00 vengono sempre mostrati.",
+  "hfNote": "518 e 490 kHz richiedono il percorso HF del ricevitore (l'upconverter di un Blog V4 o il campionamento diretto) e un'antenna per onde medie e lunghe."
+}

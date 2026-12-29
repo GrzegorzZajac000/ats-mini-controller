@@ -1,0 +1,55 @@
+@use 'type' as *;
+@use 'breakpoints' as *;
+
+// The Bookmarks tab inside the side panel's flex column (moved from
+// SdrSidePanel.module.scss): toolbar, filter, the scrolling list, footer.
+
+.toolbar {
+  align-items: center;
+  display: flex;
+  flex: none;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-3) 0;
+}
+
+.search {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.filter {
+  flex: none;
+  padding: var(--space-2) var(--space-3) 0;
+}
+
+.list {
+  flex: 1 1 auto;
+  min-height: 120px;
+  overflow-y: auto;
+  padding: var(--space-2) var(--space-2);
+
+  @include below-desktop {
+    max-height: 60dvh;
+  }
+}
+
+.footer {
+  @include type('label-small');
+
+  align-items: flex-start;
+  border-top: 1px solid var(--color-border-default);
+  color: var(--color-fg-muted);
+  display: flex;
+  flex: none;
+  gap: var(--space-2);
+  margin: 0;
+  min-height: 36px;
+  padding: var(--space-2) var(--space-3);
+}
+
+.footerIcon {
+  flex: none;
+  height: 14px;
+  margin-top: 1px;
+  width: 14px;
+}

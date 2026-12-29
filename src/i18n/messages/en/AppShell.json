@@ -1,0 +1,183 @@
+{
+  "homeLabel": "{siteName} home",
+  "skipToContent": "Skip to content",
+  "skipToRadio": "Skip to radio controls",
+  "nav": {
+    "label": "Main",
+    "controller": "Controller",
+    "tools": "Tools",
+    "learn": "Learn",
+    "gear": "Gear",
+    "firmware": "Firmware installer",
+    "firmwareDescription": "Flash or update your ATS Mini from the browser",
+    "onAir": "On air now",
+    "onAirDescription": "What is broadcasting on shortwave and mediumwave this minute",
+    "recentlyHeard": "Recently heard",
+    "recentlyHeardDescription": "What other listeners logged in the last 30 days",
+    "guides": "Guides",
+    "guidesDescription": "Step-by-step how-tos for your ATS Mini",
+    "rtlSdr": "RTL-SDR in your browser",
+    "rtlSdrDescription": "Spectrum, scanner and decoders with a USB stick",
+    "resources": "Resources",
+    "resourcesDescription": "Band plans, manuals and frequency lists",
+    "about": "About & FAQ",
+    "aboutDescription": "How it works, privacy, browser support",
+    "supportStrip": "Free, ad-free and open to everyone. Enjoying it?",
+    "toolsHint": "Scanner, seek, decoder and the logbook are on the Controller page.",
+    "toolsHintSdr": "Scanner, decoders and the logbook are on the Controller page.",
+    "toolsHintLink": "Open the Controller",
+    "buyCoffee": "Buy me a coffee"
+  },
+  "menu": {
+    "open": "Open menu",
+    "title": "Menu"
+  },
+  "search": {
+    "label": "Search pages and stations",
+    "placeholder": "Search pages & stations…",
+    "title": "Search",
+    "results": "Results",
+    "count": "{count, plural, =0 {No results} one {# result} other {# results}}",
+    "empty": "Nothing matches “{query}”. Try a station, a frequency such as 9580, or a page.",
+    "tuneTo": "Tune to {freq}",
+    "tuneToMode": "Tune to {freq} {mode}",
+    "tuneHint": "Opens the controller with this frequency ready to apply.",
+    "connectFirst": "Connect a radio first to tune to {freq}.",
+    "hintMove": "to move",
+    "hintOpen": "to open",
+    "hintClose": "to close",
+    "groups": {
+      "tune": "Frequency",
+      "actions": "Actions",
+      "pages": "Pages",
+      "memory": "Memory",
+      "bookmarks": "Bookmarks",
+      "stations": "Stations (EiBi)",
+      "guides": "Guides",
+      "gear": "Gear",
+      "resources": "Resources"
+    },
+    "actions": {
+      "themeLight": "Switch to light theme",
+      "themeDark": "Switch to dark theme",
+      "themeSystem": "Follow the system theme"
+    },
+    "opensInNewTab": "opens in a new tab",
+    "close": "Close search",
+    "closeEsc": "Close search, Esc",
+    "clear": "Clear the search"
+  },
+  "help": {
+    "label": "Help",
+    "gettingStarted": "Getting started",
+    "shortcuts": "Keyboard shortcuts"
+  },
+  "language": {
+    "label": "Language",
+    "button": "Language: {language}",
+    "buttonCode": "Language: {language}, {code}"
+  },
+  "sponsor": {
+    "cta": "Sponsor"
+  },
+  "theme": {
+    "label": "Theme"
+  },
+  "device": {
+    "menuTitle": "Device",
+    "switcher": "Device: {device}{firmware, select, none {} other {, {firmware}}}",
+    "atsMini": "ATS Mini",
+    "atsMiniDescription": "Si4732 receiver · serial or Bluetooth",
+    "detected": "{firmware} firmware {version} · auto-detected",
+    "detectedNoVersion": "{firmware} firmware · auto-detected",
+    "firmware": {
+      "official": "Official",
+      "monster": "Monster",
+      "berndt": "Berndt"
+    },
+    "rtlSdr": "RTL-SDR",
+    "rtlSdrDescription": "USB software-defined radio",
+    "experimental": "Experimental",
+    "note": "Switching devices keeps each one's settings. Only one can be connected at a time in this tab.",
+    "rtlSdrStick": "{stick}{tuner, select, none {} other { · {tuner}}}",
+    "rtlSdrDetected": "{summary} · WebUSB",
+    "rtlSdrFile": "{summary} · IQ file"
+  },
+  "footer": {
+    "label": "Site",
+    "about": "A free browser remote for the ATS Mini receiver. No accounts, analytics only with your consent — radio traffic never leaves your machine.",
+    "controller": "Controller",
+    "learn": "Learn",
+    "project": "Project",
+    "legal": "Legal",
+    "radio": "Radio",
+    "sponsors": "Sponsors",
+    "support": "Support",
+    "contact": "Contact",
+    "sourceCode": "Source code",
+    "firmwareRepo": "ATS Mini firmware",
+    "privacy": "Privacy policy",
+    "terms": "Terms of service",
+    "copyright": "© {year} {siteName} · Not affiliated with the ATS Mini hardware makers",
+    "bannerTitle": "Keep {siteName} free",
+    "bannerBody": "No perks, no paywall, same app for everyone.",
+    "bannerLabel": "Support this project",
+    "aboutHeading": "About {siteName}",
+    "intro": "{siteName} is a free web app that remote-controls the <a>ATS Mini</a> shortwave receiver over USB or Bluetooth, straight from your browser. Nothing to install, and radio traffic never leaves your computer.",
+    "firmwareDocs": "Firmware documentation",
+    "gear": "Gear"
+  },
+  "deviceBusyConfirm": {
+    "write": "The firmware is being written to the radio. Changing the language leaves this page and cuts the write off partway, which can leave the receiver unable to start. Leave anyway?",
+    "backup": "The radio's firmware is being read for a backup. Changing the language leaves this page and abandons the read. Leave anyway?"
+  },
+  "bottomBar": {
+    "label": "Sections",
+    "more": "More"
+  },
+  "more": {
+    "title": "More",
+    "device": "Device",
+    "panels": "Panels",
+    "explore": "Explore",
+    "settings": "Settings",
+    "decoder": "Decoder",
+    "gallery": "Gallery",
+    "cockpit": "Cockpit",
+    "miniWindow": "Mini window",
+    "themeEditor": "Theme editor",
+    "language": "Language · {language}"
+  },
+  "sponsorCard": {
+    "title": "Enjoying {siteName}?",
+    "body": "Free, no accounts, analytics only with your consent. A coffee keeps it going.",
+    "why": "Why support?",
+    "hide": "Hide this card"
+  },
+  "welcome": {
+    "getStarted": "Get started"
+  },
+  "shortcuts": {
+    "enable": "Enable keyboard shortcuts",
+    "enableHint": "Single keys control the radio on the Controller page, except while you type in a field.",
+    "or": "or",
+    "rows": {
+      "tune": "Tune one step",
+      "volume": "Volume up / down",
+      "ok": "OK",
+      "band": "Next / previous band",
+      "mode": "Next / previous mode",
+      "step": "Next / previous step",
+      "bandwidth": "Next / previous bandwidth",
+      "agc": "AGC up / down",
+      "backlight": "Backlight up / down",
+      "calibration": "Calibration up / down",
+      "sleep": "Sleep on / off",
+      "toggleLog": "Toggle status log",
+      "screenshot": "Screenshot",
+      "logEntry": "Log reception",
+      "cockpit": "Cockpit view",
+      "search": "Search pages & stations"
+    }
+  }
+}

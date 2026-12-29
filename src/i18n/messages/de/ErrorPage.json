@@ -1,0 +1,7 @@
+{
+  "heading": "Etwas ist schiefgelaufen",
+  "defaultMessage": "Ein unerwarteter Fehler ist aufgetreten.",
+  "tryAgain": "Erneut versuchen",
+  "reload": "Seite neu laden",
+  "resetDidNotHelp": "Der erneute Versuch hat nicht geholfen. Das bedeutet meist, dass der Fehler beim Laden des Seitencodes auftrat — das lässt sich nur durch Neuladen beheben."
+}

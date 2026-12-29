@@ -1,0 +1,56 @@
+{
+  "columns": {
+    "time": "Zeit (UTC)",
+    "kind": "Anruf",
+    "mmsi": "Von (MMSI)",
+    "country": "Flagge",
+    "about": "Schiff in Seenot oder Adresse",
+    "nature": "Art der Seenot",
+    "position": "Position",
+    "utc": "Zeit der Position (UTC)",
+    "next": "Weiter über",
+    "working": "Arbeitsfrequenz",
+    "channel": "Kanal"
+  },
+  "kinds": {
+    "distressAlert": "Seenotalarm",
+    "distressAck": "Seenotbestätigung",
+    "selfCancel": "Seenotalarm widerrufen",
+    "distressRelay": "Seenotweiterleitung",
+    "relayAck": "Weiterleitung bestätigt",
+    "urgency": "Dringlichkeitsanruf",
+    "safety": "Sicherheitsanruf",
+    "test": "Testanruf",
+    "routine": "Routineanruf"
+  },
+  "natures": {
+    "fire": "Feuer, Explosion",
+    "flooding": "Wassereinbruch",
+    "collision": "Kollision",
+    "grounding": "Grundberührung",
+    "listing": "Schlagseite, Kentergefahr",
+    "sinking": "Sinken",
+    "adrift": "Manövrierunfähig, treibend",
+    "undesignated": "Seenot ohne Angabe",
+    "abandoning": "Schiff wird verlassen",
+    "piracy": "Piraterie oder bewaffneter Überfall",
+    "mob": "Person über Bord",
+    "epirb": "EPIRB-Aussendung"
+  },
+  "telecommands": {
+    "f3eAll": "Sprechfunk",
+    "f3eDuplex": "Sprechfunk (Duplex)",
+    "polling": "Abfrage",
+    "unable": "Nicht ausführbar",
+    "endOfCall": "Ende des Anrufs",
+    "data": "Daten",
+    "j3e": "Sprechfunk (SSB)",
+    "distressAck": "Seenotbestätigung",
+    "distressRelay": "Seenotweiterleitung",
+    "fec": "Telex (FEC)",
+    "arq": "Telex (ARQ)",
+    "test": "Test",
+    "position": "Position",
+    "none": "Keine Angabe"
+  }
+}

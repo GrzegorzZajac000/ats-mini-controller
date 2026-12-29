@@ -1,0 +1,27 @@
+{
+  "title": "Sponsorzy",
+  "description": "Wesprzyj ATS Mini Controller kawą przez Buy Me a Coffee i zobacz anonimowe podsumowanie wsparcia z ostatnich 30 dni.",
+  "backLink": "← Powrót do kontrolera",
+  "heading": "Wesprzyj ATS Mini Controller",
+  "intro": "ATS Mini Controller jest darmowy, bez kont i bez płatnych funkcji. Jeśli dzięki niemu korzystanie z radia sprawia Ci więcej frajdy, możesz postawić mi kawę. To pomaga mi dalej rozwijać i utrzymywać aplikację.",
+  "cta": "Postaw kawę",
+  "ctaNote": "Otwiera buymeacoffee.com. Płatność obsługują Buy Me a Coffee i Stripe.",
+  "factsHeading": "Warto wiedzieć",
+  "facts": {
+    "voluntary": "Kawa to dobrowolny napiwek za darmową aplikację i nie daje żadnych dodatkowych korzyści. Aplikacja działa tak samo dla wszystkich.",
+    "anonymous": "Ta strona pokazuje tylko dzień i kwotę każdej wpłaty. Imiona, adresy e-mail i wiadomości nie są publikowane.",
+    "refunds": "Zmiana zdania? W ciągu 14 dni wpłata jest zwracana bez podawania przyczyny. Jak to zrobić, opisuje <support>strona pomocy</support>.",
+    "statement": "Na wyciągu bankowym płatność zwykle widnieje jako {descriptor}.",
+    "policies": "Szczegóły znajdziesz w <terms>regulaminie</terms> i <privacy>polityce prywatności</privacy>."
+  },
+  "counter": {
+    "heading": "Ostatnie {days} dni",
+    "totalLabel": "zebrano",
+    "count": "{count, plural, one {# wpłata} few {# wpłaty} many {# wpłat} other {# wpłaty}}",
+    "listHeading": "Ostatnie wpłaty",
+    "empty": "W ciągu ostatnich {days} dni nie było jeszcze wsparcia. Twoje może być pierwsze.",
+    "loading": "Wczytywanie podsumowania wsparcia…",
+    "error": "Podsumowanie wsparcia jest teraz niedostępne. Spróbuj ponownie później.",
+    "footnote": "Kwoty przed potrąceniem prowizji. Zwrócone wpłaty nie są liczone."
+  }
+}

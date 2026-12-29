@@ -1,0 +1,7 @@
+{
+  "settings": {
+    "lpm": "Lines a minute",
+    "manualStart": "Start without the start signal"
+  },
+  "hfNote": "Fax schedules usually list the assigned frequency: tune USB 1.9 kHz below it."
+}

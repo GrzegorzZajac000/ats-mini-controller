@@ -1,0 +1,61 @@
+{
+  "button": "Preset",
+  "custom": "Personalizzato",
+  "builtIn": "Predefiniti",
+  "saved": "Salvati",
+  "triggerShort": "Preset · {name}",
+  "save": "Salva le impostazioni attuali come preset…",
+  "manage": "Gestisci i preset…",
+  "rename": "Rinomina",
+  "delete": "Elimina",
+  "applied": "{name} applicato al VFO {id}",
+  "failed": "Non è stato possibile applicare {name} al VFO {id}.",
+  "full": "Cinquanta preset sono il massimo. Eliminane prima uno.",
+  "names": {
+    "fm": "Radio FM",
+    "air": "Banda aeronautica",
+    "voice": "Voce 2 m / 70 cm",
+    "pmr": "PMR446",
+    "ssb": "Voce SSB",
+    "cw": "CW stretto"
+  },
+  "parts": {
+    "demod": "Demodulatore (modo, larghezza, squelch, AGC…)",
+    "audio": "Audio",
+    "display": "Visualizzazione"
+  },
+  "summary": {
+    "step": "passo {step}",
+    "squelchAuto": "squelch auto",
+    "squelchOff": "squelch disattivato",
+    "squelchDbfs": "squelch {v} dBFS",
+    "squelchSnr": "squelch +{v} dB SNR",
+    "stereo": "stereo",
+    "pitch": "tono {pitch}",
+    "audio": "audio",
+    "display": "visualizzazione"
+  },
+  "dialog": {
+    "saveTitle": "Salva un preset",
+    "name": "Nome",
+    "parts": "Cosa contiene",
+    "manageTitle": "Preset",
+    "from": "Preso dal VFO {id}. Un preset non contiene mai una frequenza né la cattura (frequenza di campionamento, guadagno).",
+    "nameRequired": "Dai un nome al preset.",
+    "partRequired": "Scegli almeno una parte.",
+    "saveFailed": "Non è stato possibile salvare il preset.",
+    "cancel": "Annulla",
+    "saveButton": "Salva",
+    "close": "Chiudi",
+    "savedToast": "Preset {name} salvato",
+    "deleted": "{name} eliminato",
+    "renameNamed": "Rinomina {name}",
+    "deleteNamed": "Elimina {name}",
+    "renameField": "Nuovo nome per {name}",
+    "renameSave": "Salva il nome",
+    "renameCancel": "Mantieni il vecchio nome",
+    "noneSaved": "Ancora nessun preset salvato. Usa “Salva le impostazioni attuali come preset…” nel menu Preset.",
+    "stored": "Salvati in questo browser. {count} di {max}.",
+    "duplicate": "Esiste già un preset con questo nome."
+  }
+}

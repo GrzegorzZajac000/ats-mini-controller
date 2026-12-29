@@ -1,0 +1,16 @@
+{
+  "settings": {
+    "modulation": "Modulation",
+    "modulationValues": {
+      "auto": "Automatisch",
+      "ook": "Ein-Aus-Tastung (OOK)",
+      "fsk": "Frequenzumtastung (FSK)"
+    },
+    "protocols": "Sensorprotokolle",
+    "protocolsValues": {
+      "all": "Alle Protokolle",
+      "none": "Keine (nur Impulsanalyse)",
+      "oregon": "Oregon Scientific"
+    }
+  }
+}

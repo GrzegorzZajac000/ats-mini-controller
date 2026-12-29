@@ -1,0 +1,7 @@
+{
+  "heading": "Qualcosa è andato storto",
+  "defaultMessage": "Si è verificato un errore imprevisto.",
+  "tryAgain": "Riprova",
+  "reload": "Ricarica la pagina",
+  "resetDidNotHelp": "Riprovare non ha aiutato. Di solito significa che l'errore si è verificato durante il caricamento del codice della pagina, e solo una ricarica lo risolve."
+}

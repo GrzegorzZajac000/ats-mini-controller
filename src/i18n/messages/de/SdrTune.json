@@ -1,0 +1,162 @@
+{
+  "section": {
+    "label": "Abstimmung",
+    "vfo": "VFO {id}"
+  },
+  "vfo": {
+    "list": "VFOs",
+    "tabPlain": "VFO {id}, {freq} MHz, {mode}",
+    "tabNamed": "{tab}, {name}",
+    "outOfView": "Nicht im Bild",
+    "muted": "Stummgeschaltet",
+    "add": "VFO hinzufügen",
+    "addHint": "Umschalt+Klick fügt einen VFO hinzu",
+    "maxReached": "Bereits {max} VFOs aktiv",
+    "stereo": "Stereo",
+    "decoding": "Dekodierung",
+    "removeButton": "VFO {id} entfernen",
+    "removeLast": "Der Empfänger behält mindestens einen VFO.",
+    "removed": "VFO {id} entfernt",
+    "undo": "Rückgängig",
+    "soloButton": "VFO {id} solo hören",
+    "solo": "Solo",
+    "silent": "Durch Solo still",
+    "outside": "Außerhalb des Erfassungsbereichs ({capture}): VFO {id} ist still.",
+    "recentreHere": "Hier zentrieren",
+    "hintMulti": "Alle {count} sind gleichzeitig zu hören; schalte jeden stumm oder solo.",
+    "hintWfm": "Ein VFO reicht für einen 200-kHz-Sender; füge weitere für andere Sender hinzu.",
+    "hintScan": "Der Scanner bewegt VFO {id}; die Mittenfrequenz folgt. Mit Pause bleibst du auf einem Sender.",
+    "hintScanPaused": "Scan pausiert: VFO {id} bleibt hier, bis du den Scan fortsetzt.",
+    "scanning": "Scan läuft",
+    "scanPaused": "Scan pausiert",
+    "undoFailed": {
+      "taken": "VFO {id} konnte nicht zurückkehren: Der Empfänger hat schon einen VFO {id}.",
+      "cap": "VFO {id} konnte nicht zurückkehren: {max} VFOs sind das Maximum.",
+      "other": "VFO {id} konnte nicht zurückkehren: Er gehört zu einem anderen Empfänger."
+    },
+    "recenterFailed": "Der Erfassungsbereich ließ sich nicht auf {freq} MHz zentrieren.",
+    "added": {
+      "signal": "VFO {id} auf {freq} MHz hinzugefügt: das stärkste Signal im Bild",
+      "centre": "VFO {id} auf {freq} MHz hinzugefügt: die Bildmitte",
+      "next": "VFO {id} auf {freq} MHz hinzugefügt: neben VFO {from}"
+    }
+  },
+  "freq": {
+    "label": "Frequenz von VFO {id}",
+    "valuetext": "{freq} MHz, {mode}",
+    "valuetextBw": "{freq} MHz, {mode}, Bandbreite {bw}",
+    "places": [
+      "1 GHz",
+      "100 MHz",
+      "10 MHz",
+      "1 MHz",
+      "100 kHz",
+      "10 kHz",
+      "1 kHz",
+      "100 Hz",
+      "10 Hz",
+      "1 Hz"
+    ],
+    "digit": "{digit}, Stelle {place}",
+    "zeroBelow": "Stellen darunter nullen",
+    "invalid": "Keine Frequenz – gib Ziffern mit k, M oder G ein, z. B. 145,5M oder 162,4/12,5k.",
+    "tuneFailed": "VFO {id} ließ sich nicht auf {freq} MHz abstimmen.",
+    "entryTipLabel": "Über die Frequenzeingabe",
+    "entryTip": "Gib eine Frequenz ein und drücke Enter: 145,5M, 7074k oder 1,09G; Zahlen ohne Einheit gelten als MHz. Eine Bandbreite hängst du mit einem Schrägstrich an: 162,4/12,5k. Esc bricht ab.",
+    "outsideRecording": "Diese Aufnahme umfasst {from}–{to} MHz."
+  },
+  "unit": "MHz",
+  "signal": {
+    "label": "Signal",
+    "valuetext": "{s}, {db} dBFS, SNR {snr} dB",
+    "outside": "Kein Signal: außerhalb des Erfassungsbereichs",
+    "noStream": "Kein Signal: Der Empfänger liefert keinen Stream",
+    "short": "{db} · SNR {snr}"
+  },
+  "mode": {
+    "label": "Betriebsart",
+    "moreGroup": "Mehr"
+  },
+  "bandwidth": {
+    "label": "Bandbreite",
+    "short": "BW",
+    "labelShort": "Bandbreite (BW)",
+    "value": "{v} kHz",
+    "valueShort": "{v}k",
+    "down": "Schmalere Bandbreite",
+    "up": "Breitere Bandbreite",
+    "invalid": "Gib eine Breite von {min} bis {max} kHz ein.",
+    "failed": "Die Bandbreite von VFO {id} ließ sich nicht auf {bw} setzen."
+  },
+  "step": {
+    "label": "Schritt",
+    "short": "Schritt {step}"
+  },
+  "squelch": {
+    "off": "Rauschsperre aus",
+    "noStream": "Kein Stream",
+    "outside": "Nicht erfasst",
+    "scanHold": "Scanner hält"
+  },
+  "sql": {
+    "label": "Rauschsperre",
+    "short": "SQL",
+    "toggle": "SQL: Rauschsperre an",
+    "dbfs": "{v} dBFS",
+    "snr": "+{v} dB SNR",
+    "down": "Rauschsperre 1 dB tiefer",
+    "up": "Rauschsperre 1 dB höher",
+    "auto": "Auto",
+    "autoSet": "Rauschsperre auf {v} gesetzt",
+    "autoIdle": "Verbinde einen Empfänger, um das Grundrauschen zu messen.",
+    "autoOutside": "VFO {id} liegt außerhalb des Erfassungsbereichs: Zentriere auf ihn, um das Grundrauschen zu messen.",
+    "autoSweeping": "Die automatische Rauschsperre wartet, bis der Scan nicht mehr springt.",
+    "open": "Offen",
+    "closed": "Geschlossen",
+    "invalid": "Gib eine ganze Zahl von {min} bis {max} ein.",
+    "failed": "VFO {id} konnte diese Schwelle der Rauschsperre nicht übernehmen."
+  },
+  "record": {
+    "label": "Aufnehmen"
+  },
+  "recordSettings": {
+    "label": "Aufnahmeeinstellungen",
+    "title": "Aufnahmeeinstellungen"
+  },
+  "bookmarkAdd": {
+    "label": "Lesezeichen hinzufügen"
+  },
+  "mute": {
+    "label": "Stummschalten",
+    "vfo": "VFO {id} stummschalten"
+  },
+  "volume": {
+    "label": "Lautstärke",
+    "value": "{v}"
+  },
+  "settings": {
+    "open": "Empfängereinstellungen",
+    "needsStream": "Verfügbar, während der Empfänger streamt."
+  },
+  "actions": {
+    "label": "Aktionen für VFO {id}"
+  },
+  "recapture": {
+    "title": "Die anderen VFOs zurücklassen?",
+    "bodyOne": "VFO {id} → {freq} MHz liegt außerhalb des Erfassungsbereichs ({capture}). {other} kann nicht folgen.",
+    "bodyMany": "VFO {id} → {freq} MHz liegt außerhalb des Erfassungsbereichs ({capture}). {others} können nicht folgen.",
+    "recentre": "Auf {freq} MHz zentrieren",
+    "recentreDescOne": "VFO {id} ist zu hören; VFO {other} verstummt, bis du wieder zurück abstimmst.",
+    "recentreDescMany": "VFO {id} ist zu hören; {count} VFOs verstummen, bis du wieder zurück abstimmst.",
+    "cancel": "Abbrechen",
+    "cancelDesc": "Bleib, wo du bist.",
+    "always": "Immer ohne Nachfrage zentrieren"
+  },
+  "rds": {
+    "line": "{ps} · {pty}"
+  },
+  "eibi": {
+    "line": "{station} · EiBi",
+    "more": "{station} · EiBi · +{count}"
+  }
+}

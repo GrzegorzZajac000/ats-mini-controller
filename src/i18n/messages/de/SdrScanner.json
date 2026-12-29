@@ -1,0 +1,150 @@
+{
+  "view": {
+    "label": "Scanner-Ansicht",
+    "scan": "Scan",
+    "activity": "Aktivität"
+  },
+  "source": {
+    "label": "Scannen",
+    "range": "Bereich",
+    "bookmarks": "Lesezeichen",
+    "list": "Liste"
+  },
+  "range": {
+    "from": "Von",
+    "to": "Bis",
+    "unit": "MHz",
+    "invalid": "Keine Frequenz: Gib MHz ein, z. B. 144 oder 144,0125.",
+    "outOfRange": "Außerhalb des Bereichs: Der Empfänger reicht nur bis {max} MHz."
+  },
+  "step": "Schritt",
+  "dwell": "Verweildauer",
+  "dwellMs": "{ms} ms",
+  "resumeAfter": "Weiter nach",
+  "resumeS": "{s} s Stille",
+  "threshold": {
+    "label": "Schwelle",
+    "squelch": "Rauschsperre · {db}",
+    "squelchOff": "Rauschsperre (aus bei VFO {id})",
+    "squelchSnr": "Rauschsperre (SNR bei VFO {id}, Auto wird genutzt)",
+    "auto": "Auto · Rauschen + 10 dB",
+    "manual": "Manuell",
+    "level": "Pegel, dBFS",
+    "noteSquelchOff": "Bei VFO {id} ist die Rauschsperre aus: Der Scan nutzt Auto.",
+    "noteSquelchSnr": "VFO {id} öffnet die Rauschsperre nach SNR: Der Scan nutzt Auto.",
+    "levelBad": "Der Pegel muss zwischen −120 und 0 dBFS liegen."
+  },
+  "onSignal": {
+    "label": "Bei Signal",
+    "listen": "Anhalten und zuhören",
+    "stay": "Anhalten, bis ich überspringe",
+    "log": "Notieren und weiterscannen"
+  },
+  "bookmarks": {
+    "group": "Gruppe",
+    "all": "Alle Gruppen",
+    "gone": "{group} (keine Lesezeichen)",
+    "goneHint": "In „{group}“ ist kein Lesezeichen mehr: Wähle eine andere Gruppe oder „Alle Gruppen“.",
+    "count": "{count, plural, one {# Lesezeichen} other {# Lesezeichen}} für Scans markiert",
+    "none": "Hier ist kein Lesezeichen für Scans markiert: Schalte im Editor des Lesezeichens „In Lesezeichen-Scans einbeziehen“ ein."
+  },
+  "list": {
+    "label": "Frequenzen",
+    "hint": "Eine pro Zeile: 145,5M, 7074k, 162,4/12,5k.",
+    "count": "{count, plural, one {# Frequenz} other {# Frequenzen}}",
+    "bad": "Zeile {line} ist keine Frequenz.",
+    "untunable": "Zeile {line}: {freq} MHz liegt außerhalb des Abstimmbereichs des Empfängers (bis {max} MHz).",
+    "badWidth": "Zeile {line}: Die Breite muss zwischen 50 Hz und 500 kHz liegen.",
+    "tooMany": "{count, plural, one {# Zeile} other {# Zeilen}}: Mehr als {max, number} sind nicht möglich."
+  },
+  "plan": {
+    "fits": "{count, plural, one {# Kanal} other {# Kanäle}} · innerhalb des Erfassungsbereichs",
+    "hops": "{count} Kanäle · {windows} Fenster: Der Empfänger stimmt um, andere VFOs verstummen und das Spektrum pausiert bis zu einem Treffer.",
+    "tooMany": "{count, plural, one {# Kanal} other {# Kanäle}}: Mehr als {max, number} sind nicht möglich. Grenze den Bereich ein oder nimm einen größeren Schritt.",
+    "stepTooFine": "Der Schritt ist für diese Abtastrate zu fein: Stelle die Abtastrate {rate} ein.",
+    "stepTooFineWider": "Der Schritt ist für diese Abtastrate zu fein: Nimm einen größeren Schritt.",
+    "invalid": "„Von“ muss unter „Bis“ liegen.",
+    "locked": "Stoppe den Scan, um zu ändern, was er scannt.",
+    "recentre": "{count, plural, one {# Kanal} other {# Kanäle}} · ein Fenster: Der Erfassungsbereich springt beim Start dorthin.",
+    "fileFits": "{count, plural, one {# Kanal} other {# Kanäle}} · der Scan bleibt im Bereich der Aufnahme ({from}–{to} MHz)",
+    "outsideRecording": "Bleibe mit dem Scan im Bereich der Aufnahme: {from}–{to} MHz."
+  },
+  "start": "Scan starten",
+  "pause": "Pause",
+  "resume": "Fortsetzen",
+  "stop": "Stopp",
+  "needsStick": "Verbinde zuerst den Empfänger",
+  "status": {
+    "sweep": "Durchlauf {sweep} · {channels, plural, one {# Kanal} other {# Kanäle}} · {secs, number} s pro Durchlauf",
+    "watching": "{channels, plural, one {# Kanal wird überwacht} other {# Kanäle werden überwacht}}",
+    "holding": "Hält bei {freq} · {db} dBFS",
+    "resumesIn": "weiter in {s} s",
+    "paused": "Pausiert bei {freq}",
+    "holdOnly": "Überspringen und Ausschließen funktionieren nur, während der Scanner einen Kanal hält."
+  },
+  "progress": "Fortschritt des Durchlaufs",
+  "skip": "Überspringen",
+  "lockOut": "Ausschließen",
+  "announce": {
+    "start": "Scan läuft: {from}–{to} MHz, {count, plural, one {# Kanal} other {# Kanäle}}.",
+    "hold": "Scan hält bei {freq} MHz.",
+    "resume": "Scan läuft wieder.",
+    "paused": "Scan pausiert.",
+    "stopped": "Scan gestoppt."
+  },
+  "stopped": {
+    "tuned": "Scan gestoppt: Du hast VFO {id} abgestimmt.",
+    "recentred": "Scan gestoppt: Der Erfassungsbereich hat sich verschoben.",
+    "scene": "Scan gestoppt: Eine Szene hat den Empfänger übernommen.",
+    "rate": "Scan gestoppt: Abtastrate oder Eingang des Empfängers haben sich geändert.",
+    "removed": "Scan gestoppt: VFO {id} wurde entfernt.",
+    "schedule": "Scan gestoppt: Eine geplante Aufnahme beginnt.",
+    "busy": "Scan gestoppt: Der Empfänger ist mit einer Messung oder einem Test beschäftigt.",
+    "playback": "Scan gestoppt: Eine IQ-Datei wird abgespielt.",
+    "disconnected": "Scan gestoppt: Die Verbindung zum Empfänger wurde getrennt.",
+    "tuneFailed": "Scan gestoppt: Der Empfänger hat {freq} MHz abgelehnt.",
+    "profile": "Scan gestoppt: Die Einstellungen eines anderen Empfängers wurden geladen.",
+    "other": "Scan gestoppt."
+  },
+  "startError": {
+    "notRunning": "Verbinde zuerst den Empfänger.",
+    "busy": "Der Empfänger ist beschäftigt (eine Messung, ein Test, eine Szene oder eine Verbindung). Versuche es gleich noch einmal.",
+    "empty": "Nichts zu scannen: Bereich, Gruppe oder Liste ist leer.",
+    "invalid": "Dieser Scan ist ungültig: Prüfe Von, Bis und den Schritt.",
+    "tooMany": "{count, plural, one {# Kanal} other {# Kanäle}}: Mehr als {max, number} sind nicht möglich. Grenze den Bereich ein oder nimm einen größeren Schritt.",
+    "recordingIq": "Eine IQ-Aufnahme läuft, und dieser Scan würde ihre Mittenfrequenz verschieben.",
+    "noSquelch": "Bei VFO {id} ist die Rauschsperre aus: Schalte sie ein oder wähle eine andere Schwelle.",
+    "stepTooFine": "Der Schritt ist für diese Abtastrate zu fein: Stelle die Abtastrate {rate} ein.",
+    "stepTooFineWider": "Der Schritt ist für diese Abtastrate zu fein: Nimm einen größeren Schritt.",
+    "untunable": "Der Empfänger kann mit dem eingestellten Eingang nicht auf {freq} MHz abstimmen: Prüfe die KW-Einstellung unter Quelle oder lass den Bereich weiter oben beginnen.",
+    "notAnswering": "Der Empfänger antwortet nicht mehr. Ziehe ihn ab und verbinde ihn erneut.",
+    "other": "Der Scan ist nicht gestartet.",
+    "outsideRecording": "Dieser Scan reicht über die Aufnahme hinaus: Bleibe im Bereich {from}–{to} MHz.",
+    "speed": "Stelle zuerst das Wiedergabetempo auf 1×: Ein Scan braucht Echtzeit."
+  },
+  "hits": {
+    "title": "Treffer",
+    "list": "Treffer",
+    "keys": "↑ und ↓ wechseln zwischen den Treffern, Pos1 und Ende springen zum ersten und letzten; Enter speichert.",
+    "export": "Treffer als CSV exportieren",
+    "save": "{freq} als Lesezeichen speichern",
+    "empty": "Noch keine Treffer."
+  },
+  "lockouts": {
+    "title": "{count, plural, one {Ausgeschlossen · # Frequenz} other {Ausgeschlossen · # Frequenzen}}",
+    "unlock": "{freq} wieder zulassen",
+    "clear": "Alle wieder zulassen"
+  },
+  "activity": {
+    "label": "Aktivste Frequenzen",
+    "intro": "Aktivste Frequenzen seit {time} UTC, nach Zeit über der Schwelle des Scanners.",
+    "empty": "Starte einen Scan, um Aktivität zu sammeln.",
+    "row": "{open} offen · {count, plural, one {# Durchgang} other {# Durchgänge}}",
+    "watched": "von {watched} überwacht",
+    "live": "Live",
+    "reset": "Statistik zurücksetzen",
+    "resetDone": "Statistik zurückgesetzt."
+  },
+  "holdHint": "Um auf diesem Sender zu bleiben, drücke Pause. Stopp bringt VFO {id} dorthin zurück, wo er vorher war.",
+  "stopHint": "Stopp bringt VFO {id} dorthin zurück, wo er vorher war."
+}

@@ -1,0 +1,16 @@
+{
+  "verifyingSerialLogging": "Verifica del logging seriale…",
+  "enablingSerialLogging": "Attivazione del logging seriale…",
+  "cannotReceiveSerialData": "Impossibile ricevere dati seriali. Prova a premere il tasto T, poi riprova.",
+  "deviceStatusNotAvailable": "Stato del dispositivo non disponibile.",
+  "timeoutWaitingForData": "Timeout in attesa dei dati seriali",
+  "switchingBand": "Cambio banda a {band}…",
+  "bandModeStatus": "Banda: {band}, Modo: {mode}",
+  "settingMode": "Impostazione del modo {mode}…",
+  "tuningTo": "Sintonizzazione su {freq}…",
+  "settingScanStep": "Impostazione del passo di scansione…",
+  "settingBandwidth": "Impostazione della larghezza di banda…",
+  "sweepInProgress": "Sweep #{num} in corso…",
+  "sweepComplete": "Sweep #{num} completato, ritorno all’inizio…",
+  "unknownBand": "Banda sconosciuta: {band}"
+}

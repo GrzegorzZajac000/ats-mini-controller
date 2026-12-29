@@ -1,0 +1,23 @@
+{
+  "hfNote": "Reads who calls whom on a D-STAR channel — never the voice. Callsigns are shown as received and never looked up. Slow-data bytes are carried, never interpreted. Listens to one 6 kHz channel.",
+  "columns": {
+    "kind": "Type",
+    "from": "From (callsign)",
+    "to": "To (callsign)",
+    "lastAtMs": "Last heard (UTC)",
+    "count": "Messages"
+  },
+  "kinds": {
+    "call": "Call",
+    "data": "Data packet",
+    "end": "End of transmission"
+  },
+  "rows": {
+    "call": "Call {from} → {to} via {via}",
+    "dataHeader": "Data packet header (not parsed)",
+    "ended": "End of transmission",
+    "timedOut": "Call timed out (no frames for 1 s)",
+    "replaced": "Replaced by a new call (no end frame)",
+    "slowData": "slow-data #{frame}: {bytes}"
+  }
+}

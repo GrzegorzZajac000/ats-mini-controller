@@ -1,0 +1,182 @@
+{
+  "title": "Installatore del firmware",
+  "metaTitle": "Firmware ATS Mini: ultima versione, download e aggiornamento",
+  "description": "Scarica e installa l'ultimo firmware ufficiale dell'ATS Mini via USB dal browser: rileva la scheda V3 o V4, verifica la release e salva prima l'immagine.",
+  "latestRelease": "Ultimo firmware ufficiale al momento della pubblicazione di questa pagina: {version} ({date}). L'installatore qui sotto elenca sempre le release attuali.",
+  "ogTitle": "Installatore del firmware | {siteName}",
+  "backToController": "← Torna al controller",
+  "intro": "Questa pagina scrive un nuovo firmware sull'ATS Mini tramite il cavo USB, senza installare nulla. Confronta l'archivio che fornisci con la variante hardware riportata dal chip, perché le due build non sono intercambiabili e nelle immagini stesse non c'è nulla che indichi quale sia quale.",
+  "attribution": {
+    "heading": "Riconoscimenti e licenze",
+    "esptool": "La scrittura vera e propria è affidata a <link>esptool-js</link>, il programma per browser di Espressif Systems, usato qui con licenza Apache-2.0.",
+    "firmware": "Le immagini del firmware provengono dal <link>progetto firmware ATS Mini</link> e sono pubblicate con licenza MIT.",
+    "noEndorsement": "Né Espressif Systems né il progetto firmware ATS Mini sono collegati a questo sito, e nessuno dei due lo avalla."
+  },
+  "warranty": {
+    "heading": "Nessuna garanzia",
+    "body": "La scrittura agisce direttamente sulla memoria flash della radio. Una scrittura interrotta, o un'immagine costruita per un hardware diverso, può lasciare il ricevitore incapace di avviarsi, e per recuperarlo potrebbero servire una console seriale e una riscrittura manuale di emergenza. Lo fai interamente a tuo rischio. Questo sito non offre alcuna garanzia e non si assume alcuna responsabilità per un apparecchio danneggiato o inutilizzabile.",
+    "gateReminder": "Ancora una volta, prima di iniziare: questo può rendere il ricevitore inutilizzabile, e lo stai facendo a tuo rischio."
+  },
+  "wizard": {
+    "loading": "Caricamento dell'installatore…",
+    "stepsLabel": "Passaggi dell'installazione del firmware"
+  },
+  "writeLock": {
+    "banner": {
+      "write": "Scrittura del firmware in corso. Non chiudere questa scheda, non scollegare la radio e non lasciare questa pagina finché non termina: una scrittura interrotta può impedire l'avvio del ricevitore.",
+      "backup": "Lettura del firmware attuale della radio. Non chiudere questa scheda, non scollegare la radio e non lasciare questa pagina finché non termina: una lettura interrotta non lascia alcun backup, e il backup si può fare solo finché la radio funziona."
+    },
+    "blocked": {
+      "write": "Questo collegamento è bloccato durante la scrittura del firmware. Lasciare la pagina ora interromperebbe la scrittura a metà e la radio potrebbe non riaccendersi.",
+      "backup": "Questo collegamento è bloccato durante la lettura del backup. Lasciare la pagina ora interrompe la lettura e bisognerà ricominciarla da capo."
+    }
+  },
+  "variants": {
+    "ospi": "OSPI (8 MB di PSRAM)",
+    "qspi": "QSPI (2 MB di PSRAM)",
+    "lilygo-t-embed": "LilyGO T-Embed"
+  },
+  "steps": {
+    "connect": {
+      "title": "Collegati via USB",
+      "intro": "L'installatore ha bisogno della porta USB della radio in esclusiva. Se l'app è già collegata via USB, quella connessione viene chiusa e la porta ceduta; altrimenti il browser ti chiede di sceglierla.",
+      "action": "Scegli la porta USB della radio",
+      "retry": "Scegli un'altra porta",
+      "busy": "In attesa della porta…",
+      "handedOver": "La connessione USB del controller è stata chiusa e la sua porta ceduta all'installatore.",
+      "picked": "È stata scelta una porta USB.",
+      "cancelled": "Nessuna porta è stata scelta.",
+      "bleNotice": "La radio è collegata via Bluetooth. Il Bluetooth non può scrivere il firmware: il bootloader dell'ESP32-S3 è raggiungibile solo tramite il collegamento seriale USB. Scollega il Bluetooth e collega la radio con un cavo USB dati.",
+      "manualRoutes": "Puoi comunque scrivere il firmware con un programma per desktop — <guideLink>Installare il firmware</guideLink> descrive le strade manuali."
+    },
+    "detect": {
+      "title": "Identifica l'hardware",
+      "intro": "Le due build dell'ATS Mini differiscono soltanto per la quantità di PSRAM montata sul modulo, e nelle immagini del firmware non è registrato a quale delle due siano destinate. La capacità letta dall'eFuse del chip è l'unico segnale disponibile.",
+      "action": "Leggi il chip",
+      "busy": "Lettura del chip…",
+      "chipLabel": "Chip",
+      "psramLabel": "PSRAM",
+      "psramUnknown": "non rilevata",
+      "psramRaw": "codice di capacità {cap}, produttore {vendor}",
+      "vendorUnknown": "non indicato",
+      "featuresLabel": "Caratteristiche del chip",
+      "variantLabel": "Build del firmware richiesta da questo hardware",
+      "variantUnknown": "Non determinabile",
+      "notRecognised": "L'eFuse non ha restituito una capacità di PSRAM riconosciuta da questa app, quindi non è possibile distinguere una scheda OSPI da 8 MB da una QSPI da 2 MB. Verifica a mano quale versione possiedi prima di proseguire — <guideLink>Installare il firmware</guideLink> spiega come.",
+      "locked": "Prima scegli la porta USB della radio al passaggio 1."
+    },
+    "download": {
+      "title": "Scarica la release corrispondente",
+      "intro": "Queste sono le release pubblicate più recenti del progetto firmware su GitHub, lette in tempo reale: nulla qui è fissato dentro questa pagina.",
+      "loading": "Caricamento dell'elenco delle release…",
+      "error": "Non è stato possibile caricare l'elenco delle release: {message}",
+      "empty": "Non è arrivata nessuna release pubblicata. Apri direttamente la pagina delle release del progetto.",
+      "releasesLink": "Apri la pagina delle release su GitHub",
+      "publishedAt": "Pubblicata il {date}",
+      "recommended": "Corrisponde a questa radio",
+      "mismatchWarning": "Costruita per {variant} — non per questa radio",
+      "unknownAssetVariant": "Da questo nome di file non si ricava la variante",
+      "unknownVariantWarning": "La variante hardware è sconosciuta, quindi non si può consigliare alcun file. Tutti gli archivi qui sotto sono mostrati senza raccomandazione.",
+      "otaNote": "Vengono offerti solo gli archivi .zip. Il file -ota.bin pubblicato accanto a essi è la sola partizione applicativa, che va a un indirizzo di flash diverso e non sostituisce un'immagine completa.",
+      "deadLinkNote": "Le build pubblicate fra due release con tag vengono eliminate non appena una più recente le sostituisce, quindi un collegamento elencato qui può smettere di funzionare dopo pochi minuti. Se un download restituisce 404, ricarica questa pagina.",
+      "locked": "Prima identifica l'hardware al passaggio 2.",
+      "customSummary": "Altri firmware per questa radio",
+      "customIntro": "L'elenco qui sopra contiene solo le release del progetto ufficiale. Esistono altri due firmware e vengono usati; nessuno dei due è scaricabile da questa pagina ed entrambi vanno caricati con il percorso dell'immagine grezza qui sotto.",
+      "customMonsterName": "Fork Monster",
+      "customMonsterNote": "— un fork del firmware ufficiale. Non pubblica alcuna release; le immagini stanno in una cartella del repository ed esiste solo la build per PSRAM octal.",
+      "customBerndtName": "Firmware di H. J. Berndt",
+      "customBerndtNote": "— un progetto separato, non un fork. Un'unica immagine unita sul sito dell'autore, valida per entrambi i tipi di memoria.",
+      "customGuideLink": "Come installarlo",
+      "customWarning": "Nessuno dei due porta il nome di cartella da cui questa pagina ricava la variante, quindi qui nulla può verificarli rispetto al tuo hardware. La corrispondenza è affar tuo: leggi prima la guida.",
+      "fetch": "Scarica e carica il firmware {version}",
+      "fetching": "Scarico e verifico…",
+      "fetchNote": "La build {variant} del progetto firmware su GitHub, verificata con il checksum SHA-256 pubblicato. Sulla radio non viene ancora scritto nulla.",
+      "fetchOther": "Scarica e carica {version}",
+      "manualSummary": "Altre versioni, o scarica il file a mano"
+    },
+    "load": {
+      "title": "Carica e verifica l'immagine",
+      "intro": "Fornisci l'archivio che hai appena scaricato. Nulla lascia il tuo computer: il file viene letto nel browser.",
+      "fileLabel": "Archivio del firmware (.zip)",
+      "rawFileLabel": "Immagine grezza (.bin)",
+      "dropHint": "Puoi anche trascinare un file su questo riquadro.",
+      "dropActive": "Rilascia per caricare questo file",
+      "rawToggle": "Ho un'immagine .bin grezza invece di un archivio di release",
+      "rawExplain": "Un semplice .bin non porta con sé alcun marcatore di variante, quindi non potrà mai essere confrontato con l'hardware. L'app legge l'intestazione dell'immagine per capire dove va scritta, invece di dare per scontato un indirizzo.",
+      "reading": "Lettura del file…",
+      "archiveHeading": "Contenuto dell'archivio",
+      "versionLabel": "Versione",
+      "variantLabel": "Variante",
+      "changelogHeading": "Elenco delle modifiche dall'archivio",
+      "bandResetNote": "La radio ha il firmware 2.42 o precedente? Al primo avvio la 2.43 e le successive riportano ai valori predefiniti frequenza, modo, passo, larghezza di banda e calibrazione SSB salvati di ogni banda. Le memorie restano.",
+      "rawHeading": "Immagine grezza",
+      "rawKindMerged": "Questa è un'immagine unificata completa. Verrà scritta a 0x0 e copre l'intera flash, quindi tutto ciò che la radio ha memorizzato viene sostituito.",
+      "rawKindApp": "Questa è la sola partizione applicativa, esattamente ciò che il progetto pubblica come file -ota.bin. Verrà scritta a 0x10000, non a 0x0. Scriverla a 0x0 la sovrapporrebbe al bootloader e la radio non si avvierebbe affatto.",
+      "rawKindUnknown": "Questo file non è un'immagine ESP32 riconoscibile. Non se ne può ricavare alcun indirizzo di flash, quindi non verrà scritto da nessuna parte.",
+      "rawAddress": "Indirizzo di flash: {address}",
+      "rawNoVariant": "Un'immagine grezza non porta alcun marcatore di variante, quindi non può essere confrontata con questo hardware in alcun modo.",
+      "override": "Capisco che non è stato possibile confermare che l'immagine sia adatta a questa radio e voglio scriverla comunque",
+      "overrideHint": "Spuntare questa casella sblocca la scrittura. Non rende l'immagine adatta a questa scheda.",
+      "clear": "Rimuovi questo file",
+      "locked": "Prima identifica l'hardware al passaggio 2.",
+      "fetched": "Il file è scaricato, verificato e caricato. Vai al passo 5."
+    },
+    "write": {
+      "title": "Prima la copia di sicurezza, poi la scrittura",
+      "intro": "La copia di sicurezza è un'immagine di tutto ciò che si trova ora nella flash della radio. È l'unica via di ritorno se il nuovo firmware si rivelasse sbagliato per questo hardware.",
+      "backupToggle": "Leggi prima una copia del firmware attuale (consigliato)",
+      "backupAction": "Leggi il firmware attuale",
+      "backupBusy": "Lettura…",
+      "backupProgressLabel": "Avanzamento della copia di sicurezza",
+      "backupDone": "Copia completata — {size}. Il browser la salva come {name}.",
+      "backupDownload": "Scaricala di nuovo",
+      "backupHint": "Leggere tutti gli 8 MB richiede qualche minuto. Alla fine il browser scarica il file da solo: conservalo dove riuscirai a ritrovarlo.",
+      "modeLabel": "Cosa scrivere",
+      "modeThreeFile": "Tre file (circa 1,7 MB)",
+      "modeThreeFileHint": "Bootloader, tabella delle partizioni, selettore di avvio e applicazione, scritti separatamente. Le impostazioni e le memorie della radio stanno fuori da queste aree e di solito sopravvivono.",
+      "modeMerged": "Immagine unificata (8 MB)",
+      "modeMergedHint": "Una sola immagine sull'intera flash. Più lenta, e cancella sempre le impostazioni e le memorie della radio.",
+      "modeRawNote": "Un'immagine grezza viene scritta esattamente com'è, all'indirizzo indicato sopra. Non c'è scelta di modalità.",
+      "risk": "Accetto che la scrittura possa rendere inutilizzabile questa radio e che lo sto facendo a mio rischio.",
+      "riskGuide": "Prima di spuntare quella casella, leggi <guideLink>Copia di sicurezza e recupero del firmware</guideLink>: spiega cosa fare se la radio smette di avviarsi.",
+      "action": "Scrivi il firmware",
+      "busy": "Scrittura…",
+      "progressLabel": "Avanzamento della scrittura",
+      "fileProgress": "File {index} di {count}",
+      "percent": "{percent}%",
+      "done": "Scritto. Il nuovo firmware è sulla radio.",
+      "logHeading": "Messaggi del programma di scrittura",
+      "logLabel": "Messaggi in tempo reale del programma di scrittura",
+      "failureHeading": "Scrittura non riuscita",
+      "locked": "Prima carica e verifica un'immagine del firmware al passaggio 4.",
+      "afterHeading": "Firmware installato. Due passi sulla radio, poi collegala",
+      "afterPowerCycle": "<b>Spegni e riaccendi la radio.</b> L'installer chiede al chip di riavviarsi da solo, ma funziona solo sulle schede che collegano la linea di reset: uno schermo spento non significa quindi che la scrittura sia fallita.",
+      "afterAdHoc": "<b>Riattiva l'interfaccia remota.</b> Sulla radio imposta <b>USB Port → Ad hoc</b> per il cavo o <b>Bluetooth → Ad hoc</b> per il Bluetooth. Dal firmware 2.34 sono entrambe disattivate per impostazione predefinita: una scrittura unita azzera sempre queste impostazioni e una scrittura a tre file può farlo. Finché non ne riattivi una, questa app non riesce a comunicare con la radio.",
+      "connectApp": "Collega la radio all’app"
+    }
+  },
+  "reasons": {
+    "unsupported": "Questo browser non supporta Web Serial, quindi nulla in questa pagina può funzionare. Usa Chrome, Edge, Opera o Firefox 151 o successivo su un computer.",
+    "noPort": "All'installatore non è ancora stata ceduta alcuna porta USB.",
+    "noChip": "L'hardware non è ancora stato identificato.",
+    "noImage": "Non è stata caricata alcuna immagine del firmware.",
+    "imageRefused": "Il file caricato non è un'immagine del firmware utilizzabile.",
+    "overrideRequired": "Non è stato possibile confermare che l'immagine sia adatta a questa radio: spunta la deroga al passaggio 4 per continuare.",
+    "riskRequired": "Spunta la presa d'atto qui sopra per continuare.",
+    "backupRequired": "Leggi prima la copia di sicurezza, oppure disattivala.",
+    "backupAlreadyRead": "Una copia di sicurezza è già stata letta in questa sessione.",
+    "alreadyWritten": "Il firmware è già stato scritto in questa sessione. Ricarica la pagina per scriverlo di nuovo."
+  },
+  "verdict": {
+    "MATCH": "Il chip riporta hardware {detected} e questa immagine è la build {archive}. Coincidono.",
+    "MISMATCH": "Il chip riporta hardware {detected}, ma questa immagine è la build {archive}. Scriverla lascerà quasi certamente la radio incapace di avviarsi.",
+    "NOT_DETECTED": "Non è stato possibile leggere la variante hardware dal chip, quindi questa immagine {archive} non può essere confrontata con essa.",
+    "TEMBED_NEEDS_CONFIRMATION": "Questa è la build per LilyGO T-Embed, che è una scheda diversa e non una variante di PSRAM dell'ATS Mini. Nessuna lettura dell'eFuse potrà mai confermarla, quindi l'app non è in grado di stabilire se sia adatta a questo apparecchio."
+  },
+  "errors": {
+    "UNKNOWN": "Qualcosa è andato storto e questa pagina non ha un consiglio specifico al riguardo: {message}"
+  },
+  "handheld": {
+    "title": "Per questo serve un computer"
+  }
+}

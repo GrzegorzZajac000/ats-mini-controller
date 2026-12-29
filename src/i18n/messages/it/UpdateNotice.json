@@ -1,0 +1,6 @@
+{
+  "title": "È disponibile una nuova versione di ATS Mini Controller",
+  "description": "Questa scheda usa ancora la versione precedente. Ricarica la pagina per passare a quella nuova. Il ricaricamento disconnette la radio, se è collegata.",
+  "reload": "Ricarica",
+  "dismiss": "Ignora"
+}

@@ -1,0 +1,37 @@
+{
+  "title": "Receiver",
+  "toggle": "Receiver panel",
+  "show": "Show the receiver panel",
+  "hide": "Fold the receiver panel",
+  "usb": "USB",
+  "disconnected": "Disconnected",
+  "openReceiver": "Open the receiver",
+  "mute": "Mute the receiver",
+  "rail": {
+    "now": "VFO {id}: {freq} MHz, {mode}",
+    "nowRecording": "VFO {id}: {freq} MHz, {mode}, recording",
+    "lost": "Disconnected. Last: VFO {id}, {freq} MHz, {mode}",
+    "lostFile": "File unreadable. Last: VFO {id}, {freq} MHz, {mode}"
+  },
+  "bar": {
+    "open": "Open the receiver panel: {freq} MHz, {mode}, VFO {id}"
+  },
+  "lost": {
+    "title": "Receiver disconnected",
+    "body": "Receiver disconnected at {time} UTC.",
+    "bodyRecording": "Receiver disconnected at {time} UTC. The recording was saved up to that moment.",
+    "reconnect": "Reconnect",
+    "close": "Close panel",
+    "notPlugged": "Plug the receiver back in, then press Reconnect.",
+    "pluggedBack": "The receiver is plugged in again. Press Reconnect.",
+    "fileTitle": "The recording can no longer be read",
+    "fileBody": "Reading the file stopped at {time} UTC.",
+    "fileBodyRecording": "Reading the file stopped at {time} UTC. Your recording was saved up to that moment."
+  },
+  "shortcutsNote": "These keys work on the receiver page.",
+  "overload": {
+    "state": "input overloaded",
+    "settings": "Open the receiver settings"
+  },
+  "file": "File"
+}

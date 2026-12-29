@@ -1,0 +1,36 @@
+{
+  "settings": {
+    "stations": "Stacje",
+    "stationsValues": {
+      "all": "Wszystkie stacje"
+    },
+    "subjects": "Rodzaje komunikatów",
+    "subjectsValues": {
+      "all": "Wszystkie rodzaje",
+      "warnings": "Tylko ostrzeżenia i poszukiwanie i ratownictwo"
+    }
+  },
+  "subjectNames": {
+    "A": "Ostrzeżenie nawigacyjne",
+    "B": "Ostrzeżenie meteorologiczne",
+    "C": "Raport lodowy",
+    "D": "Poszukiwanie i ratownictwo, piractwo, tsunami",
+    "E": "Prognoza pogody",
+    "F": "Pilotaż i VTS",
+    "G": "Komunikat AIS",
+    "H": "LORAN",
+    "J": "GNSS",
+    "K": "Inne systemy nawigacyjne",
+    "L": "Ostrzeżenie nawigacyjne (dodatkowe)",
+    "V": "Usługa specjalna",
+    "W": "Usługa specjalna",
+    "X": "Usługa specjalna",
+    "Y": "Usługa specjalna",
+    "Z": "Brak komunikatów"
+  },
+  "header": "Stacja {station} · {subject} · nr {serial}",
+  "errors": "{count, plural, one {# znak utracony} few {# znaki utracone} many {# znaków utraconych} other {# znaku utraconego}}",
+  "incomplete": "Komunikat niekompletny",
+  "alwaysShown": "Ostrzeżenia, poszukiwanie i ratownictwo oraz komunikaty z numerem 00 są zawsze pokazywane.",
+  "hfNote": "518 i 490 kHz wymagają toru KF odbiornika (konwertera w Blog V4 albo próbkowania bezpośredniego) i anteny na fale średnie i długie."
+}

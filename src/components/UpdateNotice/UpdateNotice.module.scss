@@ -1,0 +1,100 @@
+@use '../../styles/variables' as *;
+
+// Same horizontal box as SiteHeader's inner row and the page container, so the
+// notice lines up with the content above and below it.
+.wrapper {
+  margin: 0 auto;
+  max-width: 1200px;
+  padding: 12px 1.5rem 0;
+
+  @media all and (max-width: 600px) { padding: 10px 1rem 0; }
+  @media all and (max-width: 400px) { padding: 8px 0.75rem 0; }
+  @media all and (min-width: 1400px) { max-width: 1400px; }
+  @media all and (min-width: 1920px) { max-width: 1600px; }
+}
+
+// Same shell as ShareConfigBanner: informational, so $primary, not $danger.
+.banner {
+  align-items: center;
+  background-color: $boxBg;
+  border: 2px solid $primary;
+  border-radius: 6px;
+  display: flex;
+  gap: 12px;
+  padding: 12px 14px;
+
+  @media all and (max-width: 600px) {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+.icon {
+  color: $primary;
+  flex-shrink: 0;
+
+  @media all and (max-width: 600px) {
+    display: none;
+  }
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  gap: 2px;
+  min-width: 0;
+}
+
+.title {
+  color: $text;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.description {
+  color: $text-muted;
+  font-size: 13px;
+}
+
+.actions {
+  align-items: center;
+  display: flex;
+  flex-shrink: 0;
+  gap: 8px;
+
+  @media all and (max-width: 600px) {
+    align-self: flex-end;
+  }
+}
+
+// $text-on-primary, not white: white on $primary is 2.39:1 (WCAG 1.4.3).
+.reload {
+  background-color: $primary;
+  border-radius: 6px;
+  color: $text-on-primary;
+  font-weight: 600;
+  padding: 8px 18px;
+  white-space: nowrap;
+
+  &:hover {
+    background-color: $primary-dark;
+  }
+}
+
+// 16px icon + 6px padding each side = 28px target (WCAG 2.5.8 asks for 24px).
+.dismiss {
+  align-items: center;
+  background-color: transparent;
+  border-radius: 6px;
+  color: $text-muted;
+  display: inline-flex;
+  justify-content: center;
+  padding: 6px;
+
+  &:hover {
+    background-color: $button-bg;
+    color: $text;
+  }
+}

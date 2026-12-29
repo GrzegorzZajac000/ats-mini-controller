@@ -1,0 +1,332 @@
+@use 'type' as *;
+@use 'mixins' as *;
+@use 'breakpoints' as *;
+
+// Left rail (280 px): sticky card under the
+// header (64) and status bar (48) with a 16 px gap. The card scrolls as one
+// within the window's height: no section body has a scroll box of
+// its own.
+.rail {
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--elevation-1);
+  display: flex;
+  flex-direction: column;
+  max-height: calc(100dvh - 128px - var(--space-4));
+  min-height: 0;
+  min-width: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: sticky;
+  top: 128px;
+  width: 280px;
+
+  @include desktop {
+    :global(html[data-condensed]) & {
+      max-height: calc(100dvh - 120px - var(--space-4));
+      top: 120px;
+    }
+  }
+
+  // Closed or collapsed it stays mounted (`hidden`); a dialog of its own
+  // still open inside (the 6-minute filter measurement, a confirmation) keeps
+  // it drawn: a modal <dialog> under a display: none ancestor shows nothing
+  // and still blocks the page. Only a resize or Back can get here.
+  // `display: flex` above would defeat the attribute.
+  &[hidden] {
+    display: none;
+  }
+
+  &[hidden]:has(dialog[open]) {
+    display: flex;
+  }
+}
+
+// Tablet: the same card as a 320 px non-modal overlay over the page,
+// beside the 56 px strip, as tall as the window allows; it scrolls as one,
+// as the desktop rail does.
+.overlay {
+  // Fixed, not sticky: a sticky card moved with the page once its cell ran
+  // out (scrolled 400 px at 1024 × 768 its header went under the status
+  // strip), and Tab into a body below the window scrolled the page instead
+  // of the card (WCAG 2.4.11). Placed by SdrSettingsRail
+  // (useOverlayPlace): under the status strip, level with the settings strip
+  // when that sits lower, 16 px from its end edge; as tall as the window
+  // allows, the whole card scrolling inside.
+  box-shadow: var(--elevation-3);
+  inset-inline-start: var(--sdr-overlay-left, calc(56px + var(--space-4) * 2));
+  max-height: calc(100dvh - var(--sdr-overlay-top, 133px) - var(--space-4));
+  max-width: calc(100vw - 56px - var(--space-4) * 3);
+  position: fixed;
+  top: var(--sdr-overlay-top, 133px);
+  width: 320px;
+  z-index: 30;
+
+  @media (prefers-reduced-motion: no-preference) {
+    transition:
+      opacity var(--dur-base) var(--ease-emphasized),
+      transform var(--dur-base) var(--ease-emphasized);
+
+    @starting-style {
+      opacity: 0;
+      transform: translateX(-8px);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    transition: opacity var(--dur-base) var(--ease-standard);
+
+    @starting-style {
+      opacity: 0;
+    }
+  }
+}
+
+// Scrolls with the card: a header held at the top would cover the
+// controls scrolled under it (WCAG 2.4.11, and axe's target-size).
+.header {
+  align-items: center;
+  border-bottom: 1px solid var(--color-border-default);
+  display: flex;
+  flex: none;
+  gap: var(--space-2);
+  min-height: 48px;
+  padding: 0 var(--space-1) 0 var(--space-4);
+}
+
+.headerIcon {
+  color: var(--color-fg-muted);
+  flex: none;
+  height: 18px;
+  width: 18px;
+}
+
+.title {
+  @include type('heading-h3');
+
+  flex: 1 1 auto;
+  margin: 0;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.collapse {
+  flex: none;
+}
+
+.section {
+  border-bottom: 1px solid var(--color-border-default);
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  min-height: 0;
+
+  &:last-child {
+    border-bottom: 0;
+  }
+}
+
+// The open section is as tall as its body: the card scrolls, not the body.
+.sectionOpen {
+  flex: none;
+}
+
+.trigger {
+  align-items: center;
+  background: transparent;
+  border: 0;
+  color: var(--color-fg-default);
+  cursor: pointer;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-2);
+  min-height: 44px;
+  padding: var(--space-2) var(--space-3) var(--space-2) var(--space-2);
+  text-align: start;
+  width: 100%;
+
+  // Inside the card's scroll box: the ring drawn inside, where it is not
+  // clipped.
+  &:focus-visible {
+    @include focus-ring(-2px);
+  }
+}
+
+.chevron {
+  color: var(--color-fg-muted);
+  flex: none;
+  height: 16px;
+  transition: transform var(--dur-fast) var(--ease-standard);
+  width: 16px;
+
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+  }
+}
+
+.chevronOpen {
+  transform: rotate(180deg);
+}
+
+.sectionIcon {
+  color: var(--color-fg-muted);
+  flex: none;
+  height: 16px;
+  width: 16px;
+}
+
+.sectionTitle {
+  // The top level of the rail's three: a heading step over
+  // the groups' overlines and the options' 13 px labels.
+  @include type('heading-h4');
+
+  flex: none;
+}
+
+.summary {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+  flex: 1 1 auto;
+  margin-inline-start: auto;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  text-align: end;
+}
+
+// The section's controls (16 px padding, 24 px between groups, the
+// groups' own 16 px between rows). Never a scroll box (the card is one).
+.body {
+  border-top: 1px solid var(--color-border-default);
+  flex: none;
+  min-width: 0;
+  padding: var(--space-4);
+}
+
+// Phone: the card is the content of the sheet "Receiver settings"
+// (MobileSheet), which has the surface, the corners, the title and the one
+// scroll; the tablist stays at its top. Two classes, so the card's own
+// scroll box (.rail) never applies here.
+.rail.inSheet {
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  flex: none;
+  // Across the sheet body's side padding, so the tablist spans the sheet
+  // edge to edge; the body puts the padding back. The card itself, not the
+  // tablist, reaches out: a tablist wider than its card made the card wider
+  // inside than its box (a sideways spill).
+  margin-inline: calc(var(--space-4) * -1);
+  max-height: none;
+  overflow: visible;
+  position: static;
+  width: auto;
+
+  .section {
+    border-bottom: 0;
+  }
+
+  .sectionOpen,
+  .body {
+    flex: none;
+  }
+
+  // 24 px between the tab bar and the section's first caption,
+  // as between the rail's groups.
+  .body {
+    border-top: 0;
+    overflow: visible;
+    padding: var(--space-6) var(--space-4) 0;
+  }
+}
+
+// Values at the labels' size in every presentation: a select or
+// an input no longer outsizes the words that name it, and the phone sheet
+// uses the same 14 px as the rail, not the 16 px of the primitives.
+.body :is(select, input) {
+  @include type('label-default');
+}
+
+// The rail's selects and input boxes are a step denser than the primitives
+// (a manual Chrome test): 32 px on a fine pointer, the 48 px
+// target on touch as everywhere. Only here: the shared Select and
+// Input keep their 40 px, and so do the rail's own dialogs (Calibrate,
+// Device info), which sit inside these bodies in the DOM.
+.body select:not(dialog *) {
+  @include control-height(32px);
+}
+
+.body div:not(dialog *):has(> input:not([type='checkbox'], [type='radio'], [type='range'])) {
+  @include control-height(32px);
+}
+
+.body input:not(dialog *, [type='checkbox'], [type='radio'], [type='range']) {
+  padding-block: var(--space-1);
+}
+
+// Source · Radio · Audio · Display · Recording: five equal tabs
+// across the sheet, edge to edge (64 px each at 320), each an icon over the
+// strip's short word, which wraps onto a second line (a soft hyphen where the copy
+// puts one) instead of pushing the row wider. Never a scroll box: the
+// primitive's sideways scroll is switched off here. Held at the top of the
+// sheet's scroll, on the sheet's own surface.
+.sheetTabs {
+  background: var(--color-bg-raised);
+  gap: 0;
+  overflow: visible;
+  padding-inline: 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+
+  [role='tab'] {
+    flex: 1 1 0;
+    flex-direction: column;
+    gap: 2px;
+    hyphens: manual;
+    justify-content: center;
+    min-height: 56px;
+    min-width: 0;
+    padding: var(--space-1) 2px;
+    text-align: center;
+    white-space: normal;
+  }
+}
+
+.sheetTabIcon {
+  flex: none;
+  height: 20px;
+  width: 20px;
+}
+
+.sheetTabLabel {
+  @include type('label-small');
+
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+// Selected = underline + weight (the primitive's rule), kept on the word.
+.sheetTabs [aria-selected='true'] .sheetTabLabel {
+  @include type('label-small-strong');
+}
+
+// The sheet's own element (MobileSheet; `display: contents` above 640 px).
+// Closed while a dialog of its own is still open inside (Back during the
+// filter measurement, the stick lost under a confirmation), it stays drawn,
+// without its scrim and no longer modal, under that dialog: a modal
+// <dialog> under a display: none ancestor shows nothing and still blocks the
+// page. MobileSheet's `[hidden]` rule has one class less.
+.sheetFrame[hidden]:has(dialog[open]) {
+  display: flex;
+}
+
+// The sheet's scroll box (MobileSheet's body, its last child): a control that
+// focus scrolls to the top (Shift+Tab) stops below the sticky tablist (57 px:
+// a 56 px tab and its hairline), never under it (WCAG 2.4.11).
+.sheetFrame > :last-child {
+  scroll-padding-top: 64px;
+}

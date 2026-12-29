@@ -1,0 +1,117 @@
+@use 'type' as *;
+
+// The VFO flags on the always-black screen: fg/lcd text (≥ 7:1 in both
+// themes), the VFO's fixed colour on the border and the dot, never alone
+// (the letter says which VFO, the name says the squelch). Above the
+// passbands (z 3), the active flag above the rest (z 5), under the
+// frequency markers and the edge markers (z 6), which the user placed or
+// asked for.
+.flag {
+  @include type('label-small');
+
+  align-items: center;
+  background: var(--color-bg-lcd);
+  border: 1px solid var(--vfo-color);
+  border-radius: var(--radius-sm);
+  color: var(--color-fg-lcd);
+  cursor: pointer;
+  display: flex;
+  gap: var(--space-1);
+  justify-content: center;
+  // At most 240 px (VfoFlags' FLAG_MAX_PX): a long bookmark name ends in an
+  // ellipsis instead of taking the whole row from the other flags.
+  max-width: min(100%, 240px);
+  // 24 × 24 at least, the box itself (WCAG 2.5.8; axe measures the box, not
+  // a pseudo-element's area): a collapsed letter included.
+  min-height: 24px;
+  min-width: 24px;
+  padding: 0 var(--space-1);
+  position: absolute;
+  top: 2px;
+  white-space: nowrap;
+  z-index: 4;
+
+  // Focused, it comes to the top: never covered by a neighbour (WCAG 2.4.11).
+  &:focus-visible {
+    outline: var(--focus-ring-width) solid var(--color-border-focus);
+    outline-offset: 1px;
+    z-index: 7;
+  }
+}
+
+// The second row: a letter with no room in the first (VfoFlags), a whole
+// flag lower (24 px + 4).
+.flag[data-row='1'] {
+  top: 30px;
+}
+
+.active {
+  border-width: 2px;
+  z-index: 5;
+}
+
+.text {
+  min-width: 0;
+  overflow: hidden;
+  // A long bookmark name ends in an ellipsis, never a silent cut.
+  text-overflow: ellipsis;
+}
+
+// Collapsed to the letter: the details (and the dot) give way to the
+// neighbour; the name is still whole.
+.flag[data-collapsed] {
+  .details,
+  .dot {
+    display: none;
+  }
+}
+
+// The squelch dot: filled = open, a ring = closed (none with the squelch
+// off: the name says "off").
+.dot {
+  border: 1.5px solid var(--vfo-color);
+  border-radius: 50%;
+  flex: none;
+  height: 8px;
+  width: 8px;
+}
+
+.dot[data-squelch='open'] {
+  background: var(--vfo-color);
+}
+
+// The squelch line: across the active passband at the threshold,
+// 2 px in the VFO's colour, dragged up and down with a mouse or a pen.
+.sqlLine {
+  border-top: 2px solid var(--vfo-color);
+  cursor: ns-resize;
+  height: 0;
+  position: absolute;
+  touch-action: none;
+  z-index: 4;
+
+  // The handle: 24 px tall round the line (WCAG 2.5.8), nothing drawn.
+  &::before {
+    content: '';
+    height: 24px;
+    left: 0;
+    position: absolute;
+    right: 0;
+    top: -12px;
+  }
+}
+
+// "SQL −62" just above the line's end, on the screen's black.
+.sqlLabel {
+  @include type('label-small');
+
+  background: var(--color-bg-lcd);
+  border-radius: var(--radius-sm);
+  color: var(--color-fg-lcd);
+  padding: 0 2px;
+  pointer-events: none;
+  position: absolute;
+  right: 0;
+  top: -18px;
+  white-space: nowrap;
+}

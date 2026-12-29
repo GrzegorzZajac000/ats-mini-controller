@@ -1,0 +1,9 @@
+{
+  "heading": "Auf Frequenz abstimmen",
+  "placeholderMHz": "z. B. 107.9",
+  "placeholderKHz": "z. B. 7050",
+  "tune": "Abstimmen",
+  "cancel": "Abbrechen",
+  "current": "Aktuell: {freq} ({band} / {mode})",
+  "unavailable": "Die Frequenzeingabe ist ausgeblendet: Für diesen Firmware-Build ist nicht bestätigt, dass er einen Abstimmbefehl annimmt. Stimme am Drehregler des Empfängers ab."
+}

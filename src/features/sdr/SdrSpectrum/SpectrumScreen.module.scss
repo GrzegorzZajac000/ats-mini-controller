@@ -1,0 +1,689 @@
+@use 'breakpoints' as *;
+@use 'type' as *;
+@use 'mixins' as *;
+
+// The spectrum screen grid: the axis gutter + fluid canvas + 32 px rail
+// (as drawn). The gutter is 64 px from tablets up, so the clock ruler's
+// "12:10:40" (mono) fits whole; the phone has neither gutter nor rail.
+// Screen colours live on --sdr-* custom properties so both the
+// SCSS and the canvas paint read the same values per theme.
+// The instrument screen stays dark in both themes (a scope, not paper):
+// the --sdr-* tokens below are the same in the light and dark palettes,
+// except the grid (fg/muted), which only draws lines. Text on the screen
+// uses fg/lcd, or sits on its own surface (markers, chips, tooltip).
+.screen {
+  --sdr-screen-bg: var(--color-bg-lcd);
+  --sdr-screen-grid: var(--color-fg-muted);
+  --sdr-trace: var(--color-fg-lcd);
+  --sdr-trace-peak: var(--color-fg-on-danger);
+  --sdr-axis-w: 64px;
+
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+
+  // The phone: no gutter and no rail, the canvases span the screen;
+  // the dB and time labels sit inside the canvases' start edge on chips of
+  // the screen's black (.dbTick, .timeTick), the dB range is "Level
+  // range…" in More spectrum tools, the colour scale goes.
+  @include mobile {
+    --sdr-axis-w: 0px;
+    --sdr-rail-w: 0px;
+  }
+}
+
+.gutter {
+  flex: none;
+  width: var(--sdr-axis-w);
+}
+
+.rail {
+  flex: none;
+  width: var(--sdr-rail-w, 32px);
+}
+
+.bandStrip {
+  display: flex;
+  // The strip, the axis, the zoom bar and the split keep their heights in
+  // a short stack (the desktop frame's 320 px floor): only the two
+  // canvas rows give way. Their content is absolutely placed, so a flex
+  // item's automatic minimum would let them shrink to nothing.
+  flex: none;
+  height: 20px;
+}
+
+.bandTrack {
+  flex: 1 1 auto;
+  min-width: 0;
+  // Nothing in the strip reaches past the canvas's width (a 320 px phone
+  // has no rail after it): the segments are clamped to it, their labels
+  // clipped to their segments, and this clips what is left.
+  overflow: clip;
+  position: relative;
+}
+
+.band {
+  background: var(--color-bg-subtle);
+  border-left: 1px solid var(--color-border-default);
+  border-radius: var(--radius-sm);
+  height: 14px;
+  overflow: hidden;
+  position: absolute;
+  top: 3px;
+}
+
+// At its natural width (absolute, max-content), so SpectrumScreen can
+// measure it against its segment; a segment that cannot hold it hides it
+// rather than cut it. The segment's title keeps the name.
+.bandLabel {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+  left: 0;
+  line-height: 14px;
+  padding: 0 var(--space-1);
+  position: absolute;
+  top: 0;
+  white-space: nowrap;
+  width: max-content;
+}
+
+.band[data-tight] .bandLabel {
+  visibility: hidden;
+}
+
+.specRow {
+  display: flex;
+  flex-basis: 0;
+  min-height: 120px;
+
+  // Touch is ours here (tap, pan, pinch, the dB shift): the page never
+  // scrolls or zooms from the spectrum, and a long press selects nothing.
+  touch-action: none;
+  user-select: none;
+
+  // The phone's 244 px stack (SdrSpectrum.module.scss) keeps 131 px for
+  // the two rows once the band strip, the axis, the zoom bar and the split
+  // have their touch sizes: too little for the ratio alone (25 % would be a
+  // 33 px trace). Each row starts from a floor (72 px: a trace worth
+  // reading, the dB handles apart on the track; 40 px of waterfall) and the
+  // ratio shares out the rest, so every split option moves the rows. The
+  // split's value text says the share drawn (SpectrumSplit).
+  @include mobile {
+    flex-basis: 72px;
+    min-height: 72px;
+  }
+}
+
+.dbAxis {
+  // Double-click: auto range once (the title says so; Display → dB range
+  // "Once" is its twin).
+  cursor: ns-resize;
+  flex: none;
+  position: relative;
+  user-select: none;
+  width: var(--sdr-axis-w);
+
+  // Inside the canvas's start edge, above it.
+  @include mobile {
+    pointer-events: none;
+    z-index: 1;
+  }
+}
+
+// The axes in tabular mono: digits line up and do not jitter.
+.dbTick {
+  @include type('mono-small');
+
+  color: var(--color-fg-muted);
+  position: absolute;
+  right: var(--space-1);
+  transform: translateY(50%);
+  white-space: nowrap;
+
+  // On the canvas: fg/lcd on the screen's black (≥ 7:1 in both themes), as
+  // the phone's time labels.
+  @include mobile {
+    background: var(--sdr-screen-bg);
+    border-radius: var(--radius-sm);
+    color: var(--color-fg-lcd);
+    left: 2px;
+    padding: 0 2px;
+    right: auto;
+  }
+}
+
+.canvasWrap {
+  flex: 1 1 auto;
+  min-width: 0;
+  position: relative;
+}
+
+.canvas {
+  display: block;
+  height: 100%;
+  left: 0;
+  position: absolute;
+  top: 0;
+  width: 100%;
+}
+
+.overlay {
+  cursor: crosshair;
+  height: 100%;
+  left: 0;
+  overflow: hidden;
+  position: absolute;
+  top: 0;
+  touch-action: none;
+  user-select: none;
+  width: 100%;
+}
+
+// The overlay is the spectrum's tab stop (←/→ tune, ↑/↓ bandwidth,
+// Shift+←/→ pan): the ring goes inside, over the screen, so the axes
+// around it never cover it.
+.overlay:focus-visible {
+  @include focus-ring(-2px);
+}
+
+.dbRail {
+  flex: none;
+  padding: var(--space-1) 0;
+  width: 32px;
+
+  // The handles' 44 px hit areas reach past the row with a handle near
+  // either end of the track: clipped here (8 px out), they stay off the
+  // toolbar above and the frequency axis below. The 16 px padding keeps a
+  // handle at either end hittable across 30 px (16 + 6 + the 8 px margin;
+  // Never under 24) and 44 px from 14 px in; more would cost the
+  // phone's short track its resolution.
+  @include touch {
+    overflow: clip;
+    overflow-clip-margin: var(--space-2);
+    padding: 16px 0;
+  }
+}
+
+// The scan range: a wash like the passbands' (opacity on its own layer; the
+// colour rule forbids color-mix), aria-hidden, under the markers.
+.scanRange {
+  background: var(--color-fg-accent);
+  bottom: 0;
+  opacity: 0.14;
+  pointer-events: none;
+  position: absolute;
+  top: 0;
+}
+
+// "Holding · 145.625": fg/lcd on the black screen (7:1 in both themes).
+.scanFlag {
+  @include type('label-small');
+
+  background: var(--color-bg-lcd);
+  color: var(--color-fg-lcd);
+  padding: 0 var(--space-1);
+  // The bottom of the screen: the top rows belong to the passband labels,
+  // markers and bookmark flags, and the scan VFO sits on the held hit.
+  bottom: 4px;
+  pointer-events: none;
+  position: absolute;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  z-index: 3;
+}
+
+// A hopping sweep stands the display still: say so over it, centred.
+.scanSweeping {
+  @include type('label-default');
+
+  background: var(--color-bg-lcd);
+  border-radius: var(--radius-md);
+  color: var(--color-fg-lcd);
+  left: 50%;
+  padding: var(--space-1) var(--space-3);
+  pointer-events: none;
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  white-space: nowrap;
+  z-index: 3;
+}
+
+.armedHint {
+  @include type('label-small');
+
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-md);
+  color: var(--color-fg-default);
+  left: 50%;
+  padding: var(--space-1) var(--space-2);
+  pointer-events: none;
+  position: absolute;
+  top: var(--space-2);
+  transform: translateX(-50%);
+  white-space: nowrap;
+  z-index: 5;
+}
+
+.passband {
+  border-left: 1px solid var(--vfo-color);
+  border-right: 1px solid var(--vfo-color);
+  bottom: 0;
+  opacity: 0.75;
+  pointer-events: none;
+  position: absolute;
+  top: 0;
+  // Above the M1→M2 box (z 2), below the markers (z 4): the box never
+  // covers a passband label.
+  z-index: 3;
+}
+
+.passActive {
+  opacity: 1;
+}
+
+// The wash is a separate layer (opacity, not a mixed colour: the colour
+// rule forbids color-mix() in redesign stylesheets).
+.passWash {
+  background: var(--vfo-color);
+  inset: 0;
+  opacity: 0.18;
+  position: absolute;
+}
+
+.bookmark {
+  align-items: center;
+  // On the always-black screen: fg/lcd (fg/muted is ~2.7:1 there in the
+  // light theme). Above the M1→M2 box, like the passbands.
+  color: var(--color-fg-lcd);
+  display: flex;
+  gap: 2px;
+  pointer-events: none;
+  position: absolute;
+  top: 26px;
+  transform: translateX(-4px);
+  z-index: 3;
+}
+
+.bookmarkIcon {
+  height: 10px;
+  width: 10px;
+}
+
+.bookmarkName {
+  @include type('label-small');
+
+  // The trace is drawn in fg/lcd too: the name keeps its own black behind it.
+  background: var(--sdr-screen-bg);
+  padding: 0 2px;
+  white-space: nowrap;
+}
+
+.marker {
+  @include type('label-small');
+
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-fg-accent);
+  border-radius: var(--radius-sm);
+  color: var(--color-fg-default);
+  cursor: pointer;
+  padding: 0 var(--space-1);
+  position: absolute;
+  top: 4px;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  // Above the VFO flags (z 4, the active one 5) that share its row: a
+  // marker is the user's own placement, and its 24 px area must reach it.
+  z-index: 6;
+}
+
+// A 24 px hit area (WCAG 2.5.8) round the label, nothing drawn.
+.marker::before {
+  content: '';
+  height: max(100%, 24px);
+  left: 50%;
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: max(100%, 24px);
+}
+
+.markerPower {
+  border-color: var(--color-fg-info);
+}
+
+.offScreen {
+  @include type('label-small');
+
+  align-items: center;
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-md);
+  color: var(--color-fg-default);
+  cursor: pointer;
+  display: flex;
+  gap: 2px;
+  padding: var(--space-1);
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  white-space: nowrap;
+  z-index: 4;
+}
+
+// In the flags' row at the start or end edge;
+// several VFOs off one edge stack down it (`--edge-row`), each with its
+// VFO's colour on its border beside the letter. Above the flags.
+.offLeft,
+.offRight {
+  border-color: var(--vfo-color, var(--color-border-default));
+  top: calc(4px + var(--edge-row, 0) * 28px);
+  transform: none;
+  z-index: 6;
+}
+
+.offScreen svg {
+  height: 12px;
+  width: 12px;
+}
+
+.offLeft {
+  left: var(--space-1);
+}
+
+.offRight {
+  right: var(--space-1);
+}
+
+.hoverLine {
+  background: var(--color-fg-muted);
+  bottom: 0;
+  pointer-events: none;
+  position: absolute;
+  top: 0;
+  width: 1px;
+}
+
+.tooltip {
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-md);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: var(--space-1) var(--space-2);
+  pointer-events: none;
+  position: absolute;
+  top: 70px;
+  transform: translateX(8px);
+  white-space: nowrap;
+  z-index: 6;
+}
+
+.tooltipFreq {
+  @include type('label-default');
+}
+
+.tooltipDb {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+}
+
+.freqAxis {
+  position: relative;
+  // Wheel zooms, drag pans (the title says so). Sideways touch drags are
+  // ours; vertical ones still scroll the page.
+  cursor: grab;
+  display: flex;
+  flex: none;
+  height: 22px;
+  touch-action: pan-y;
+  user-select: none;
+}
+
+// The hidden label the tick spacing is measured from: the axis's
+// font, never seen, never in the way.
+.tickProbe {
+  left: 0;
+  pointer-events: none;
+  top: 0;
+  transform: none;
+  visibility: hidden;
+}
+
+.freqAxis[data-dragging] {
+  cursor: grabbing;
+}
+
+.freqTrack {
+  flex: 1 1 auto;
+  min-width: 0;
+  // Sideways only: a label is clamped inside the canvas width from the
+  // canvas's measured box (--x, --room), and that box lags a resize by a
+  // frame. On a phone (no rail after the axis) that one frame's label ended
+  // at 322.9 px after 390 → 320, and Chrome zoomed the page out for ~2 s
+  // (measured). Clipped, the first frame can only cut a label,
+  // which the next frame places whole again.
+  overflow-x: clip;
+  position: relative;
+}
+
+.freqTick {
+  @include type('mono-small');
+
+  color: var(--color-fg-muted);
+  position: absolute;
+  top: 3px;
+  // Centred on the tick, the shift clamped so the label stays inside the
+  // canvas's width: --x is the room before the tick, --room after it.
+  transform: translateX(clamp(calc(-1 * var(--x, 1000px)), -50%, calc(var(--room, 1000px) - 100%)));
+  white-space: nowrap;
+}
+
+.zoomRow {
+  align-items: center;
+  display: flex;
+  flex: none;
+  min-height: 10px;
+  // 7 + 10 + 7: the scrollbar's 24 px hit area (WCAG 2.5.8) fits inside its
+  // own row instead of taking the bottom of the frequency axis.
+  padding: 7px 0;
+
+  // On coarse pointers the bar sits 17 px under the axis and the
+  // split's 44 px row starts right under it (2.7: a 17 + 44 px band of
+  // nothing used to sit between the bar and the waterfall). The track's
+  // 44 px hit area (ZoomScrollbar) reaches 17 px into the split's row,
+  // which lies above it there: the bar keeps 27 px of it (WCAG 2.5.8),
+  // the split all 44.
+  @include touch {
+    padding: 17px 0 0;
+  }
+}
+
+// The M1→M2 readout: top right, LCD text on the LCD
+// screen (fg/lcd on bg/lcd, at least 7:1 in both themes).
+// Under the passbands and bookmarks (z 3) and the markers (z 4), so it
+// never covers a label and a marker near the right edge stays clickable;
+// it takes no pointer itself. Its border is a screen colour, the same in
+// both themes.
+.delta {
+  @include type('label-small');
+
+  background: var(--sdr-screen-bg);
+  border: 1px solid var(--sdr-trace);
+  border-radius: var(--radius-sm);
+  color: var(--color-fg-lcd);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: var(--space-1) var(--space-2);
+  pointer-events: none;
+  position: absolute;
+  right: var(--space-2);
+  top: var(--space-2);
+  white-space: nowrap;
+  z-index: 2;
+}
+
+.waterRow {
+  display: flex;
+  flex-basis: 0;
+  min-height: 80px;
+
+  // The waterfall takes touch like the spectrum.
+  touch-action: none;
+  user-select: none;
+
+  @include mobile {
+    flex-basis: 40px;
+    min-height: 40px;
+  }
+}
+
+.timeAxis {
+  flex: none;
+  position: relative;
+  width: var(--sdr-axis-w);
+
+  // Above the canvas: the phone's labels overhang onto it.
+  @include mobile {
+    z-index: 1;
+  }
+}
+
+// "12:10:40" (UTC) on the row it names, never wrapped; timeTicks keeps
+// every tick half a label from the row's top and bottom, so none is cut.
+.timeTick {
+  @include type('mono-small');
+
+  color: var(--color-fg-muted);
+  pointer-events: none;
+  position: absolute;
+  right: var(--space-1);
+  transform: translateY(-50%);
+  white-space: nowrap;
+
+  // No gutter: inside the canvas's start edge, on the screen's own
+  // black, in fg/lcd (≥ 7:1 in both themes).
+  @include mobile {
+    background: var(--sdr-screen-bg);
+    border-radius: var(--radius-sm);
+    color: var(--color-fg-lcd);
+    left: 2px;
+    padding: 0 2px;
+    right: auto;
+  }
+}
+
+// The waterfall takes the mouse and the pen as the spectrum does.
+.waterCanvas {
+  cursor: crosshair;
+}
+
+// The VFO lines on the waterfall: the canvas's own box, clipped, so
+// a line at either edge never reaches past it. Under the hover readout
+// (later in the DOM, z 6), above the canvas.
+.waterLines {
+  inset: 0;
+  overflow: clip;
+  pointer-events: none;
+  position: absolute;
+}
+
+// One VFO's tuned frequency, top to bottom, in the VFO's colour (≥ 7:1 on
+// the screen's black). The waterfall's hot colours sit under it too: a
+// 1 px edge of the screen's black on each side keeps it visible there
+// (WCAG 1.4.11). The others are thinner and fainter than the active one.
+.waterVfo {
+  background: var(--vfo-color);
+  bottom: 0;
+  box-shadow: -1px 0 0 var(--sdr-screen-bg), 1px 0 0 var(--sdr-screen-bg);
+  opacity: 0.7;
+  position: absolute;
+  top: 0;
+  transform: translateX(-50%);
+  width: 1px;
+}
+
+.waterVfo[data-active] {
+  opacity: 1;
+  width: 2px;
+}
+
+// The waterfall's readout follows the pointer down the rows, and turns to
+// the other side of it near the canvas's end and bottom (it never pushes
+// the page sideways).
+.waterTooltip {
+  transform: translate(8px, 8px);
+
+  // Mono ("145.6250 MHz · 12:10:42 UTC", digits that line up and do
+  // not jitter as the pointer moves), the mark's tip too.
+  .tooltipFreq {
+    @include type('mono-default');
+  }
+
+  .tooltipDb {
+    @include type('mono-small');
+  }
+}
+
+.waterTooltip[data-flip-x] {
+  transform: translate(calc(-100% - 8px), 8px);
+}
+
+.waterTooltip[data-flip-y] {
+  transform: translate(8px, calc(-100% - 8px));
+}
+
+.waterTooltip[data-flip-x][data-flip-y] {
+  transform: translate(calc(-100% - 8px), calc(-100% - 8px));
+}
+
+.colourScale {
+  flex: none;
+  padding: var(--space-1) 0;
+  width: 32px;
+
+  // The phone's waterfall spans the screen: the colours speak for
+  // themselves, the Display section names the map.
+  @include mobile {
+    display: none;
+  }
+}
+
+.colourBar {
+  border-radius: var(--radius-sm);
+  display: block;
+  height: 100%;
+  margin: 0 auto;
+  width: 8px;
+}
+
+// In the desktop frame the card can be held at its 400 px floor:
+// the canvas rows then start from the phone's floors (72 px
+// of trace, 40 px of waterfall) and share the rest by the split's ratio.
+:global([data-sdr-fill]) .specRow {
+  min-height: 72px;
+}
+
+:global([data-sdr-fill]) .waterRow {
+  min-height: 40px;
+}
+
+// Coarse pointers: the right-hand column is 44 px, so the dB handles'
+// 44 px hit areas fit inside it; every row's rail follows, or the canvases
+// would not line up. Last in the file: it overrides the 32 px above.
+@include touch {
+  .rail {
+    width: var(--sdr-rail-w, 44px);
+  }
+
+  .dbRail,
+  .colourScale {
+    width: 44px;
+  }
+}

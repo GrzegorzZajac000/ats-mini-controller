@@ -1,0 +1,18 @@
+{
+  "title": "ATS Mini Controller",
+  "scanner": {
+    "heading": "Scanner",
+    "buttonTitle": "Sweep dello spettro, oppure scansione delle memorie / dell’elenco EiBi filtrato in cerca di segnali forti",
+    "open": "Apri scanner"
+  },
+  "seek": {
+    "heading": "Ricerca",
+    "buttonTitle": "Cerca la stazione forte più vicina sulla banda attuale",
+    "open": "Apri ricerca"
+  },
+  "decoder": {
+    "heading": "Decoder",
+    "buttonTitle": "Decodifica CW, RTTY, FT8 o SSTV dall'audio della radio nel browser (sperimentale)",
+    "open": "Apri decoder"
+  }
+}

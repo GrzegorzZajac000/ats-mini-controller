@@ -1,0 +1,44 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      NEXT_TELEMETRY_DISABLED: 1
+      TZ: UTC
+      # Timing tests need a quiet machine of a known CPU family; see
+      # tests/unit/helpers/decoderBudget.js.
+      CPU_BUDGETS: skip
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+      # Node 25 and later ship without Corepack.
+      - run: npm install --global corepack && corepack enable
+      - run: yarn install --immutable
+      - run: yarn lint
+      - run: node scripts/generate-messages.mjs --check
+      - run: node scripts/build-aviation-data.mjs --check
+      - run: node scripts/build-map-data.mjs --check
+      - run: yarn test:node
+      # The build comes before the unit tests: a few of them read its output.
+      - run: yarn build
+      - run: node scripts/check-bridge-chunks.mjs
+      - run: yarn test:unit
+      # Runs the OpenNext adapter build, the step `yarn build` leaves out and
+      # where adapter failures show, then compares the Worker's size.
+      - run: node scripts/check-worker-size.mjs

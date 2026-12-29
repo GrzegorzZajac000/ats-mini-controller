@@ -1,0 +1,7 @@
+{
+  "settings": {
+    "lpm": "Linie na minutę",
+    "manualStart": "Zacznij bez sygnału startu"
+  },
+  "hfNote": "Rozkłady faksów podają zwykle częstotliwość przydzieloną: dostrój USB 1,9 kHz niżej."
+}

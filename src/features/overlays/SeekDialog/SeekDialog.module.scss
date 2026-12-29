@@ -1,0 +1,96 @@
+@use 'type' as *;
+@use 'breakpoints' as *;
+
+// 560 wide. Element + class to outrank the primitive's size class.
+dialog.dialog {
+  width: 560px;
+}
+
+.description {
+  @include type('body-small');
+
+  color: var(--color-fg-muted);
+}
+
+.warning {
+  @include type('body-small');
+
+  align-items: flex-start;
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-md);
+  display: flex;
+  gap: var(--space-2);
+  padding: var(--space-3);
+}
+
+.icon {
+  color: var(--color-fg-warning);
+  flex: none;
+  height: 18px;
+  margin-top: 1px;
+  width: 18px;
+}
+
+dl.readouts {
+  display: grid;
+  gap: var(--space-3);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+
+  @include mobile {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.thresholds {
+  display: grid;
+  gap: var(--space-4);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+
+  @include mobile {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.threshold {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.thresholdLabel {
+  @include type('label-strong');
+
+  color: var(--color-fg-default);
+}
+
+// Status (aria-live=polite): a surface box; collapses while empty
+// (the region itself stays in the tree).
+.status {
+  @include type('label-default');
+
+  align-items: center;
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-lg);
+  display: flex;
+  gap: 10px;
+  padding: var(--space-3);
+
+  &:empty {
+    border-color: transparent;
+    background: transparent;
+    padding: 0;
+  }
+}
+
+.statusIcon {
+  color: var(--color-fg-accent);
+  flex: none;
+  height: 18px;
+  width: 18px;
+}
+
+.half {
+  flex: 1 1 0;
+}

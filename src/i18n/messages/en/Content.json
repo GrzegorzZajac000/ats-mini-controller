@@ -1,0 +1,66 @@
+{
+  "onThisPage": "On this page",
+  "onThisPageCount": "On this page · {count, plural, one {# section} other {# sections}}",
+  "contentsCount": "Contents · {count, plural, one {# section} other {# sections}}",
+  "readTime": "{minutes} min read",
+  "updated": "Updated {date}",
+  "readGuide": "Read guide",
+  "pager": {
+    "label": "More guides",
+    "previous": "Previous",
+    "next": "Next",
+    "nextInSection": "Next in {section}"
+  },
+  "guides": {
+    "lead": "{count} step-by-step guides for the ATS Mini, RTL-SDR receivers and this app, from the first USB connection to firmware recovery and decoders. Written for beginners, still useful for seasoned DXers.",
+    "topic": "Topic",
+    "all": "All",
+    "searchLabel": "Search the guides",
+    "searchPlaceholder": "Search {count} guides…",
+    "allInSection": "All {count} guides",
+    "moreTopics": "More topics",
+    "guideCount": "{count, plural, one {# guide} other {# guides}}",
+    "noMatch": "No guide matches “{query}”.",
+    "shown": "{count, plural, =0 {No guides} one {# guide} other {# guides}} shown",
+    "device": "Device",
+    "allDevices": "All devices"
+  },
+  "tools": {
+    "firmwareTitle": "Firmware installer",
+    "firmwareBody": "Detects OSPI or QSPI and writes the right build from the browser.",
+    "firmwareCta": "Open installer",
+    "controllerTitle": "Try it on your radio",
+    "controllerBody": "Connect over USB or Bluetooth and follow along on the controller.",
+    "controllerCta": "Open the controller"
+  },
+  "gear": {
+    "browseAll": "Browse all gear"
+  },
+  "resources": {
+    "jumpTo": "Jump to",
+    "linkCount": "{count, plural, one {# link} other {# links}}",
+    "showAll": "Show all {count}",
+    "showFewer": "Show fewer",
+    "builtIn": "Built into the app"
+  },
+  "document": {
+    "print": "Print or save as PDF"
+  },
+  "sponsors": {
+    "anonymous": "Anonymous",
+    "payments": "payments",
+    "chartLabel": "Support per day over the last {days} days",
+    "daysAgo": "{days} days ago",
+    "today": "Today"
+  },
+  "notFound": {
+    "home": "Open the controller",
+    "guides": "Browse the guides",
+    "search": "Search the site",
+    "popular": "Popular pages",
+    "gettingStarted": "Getting started"
+  },
+  "devices": {
+    "label": "Devices"
+  }
+}

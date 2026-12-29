@@ -1,0 +1,9 @@
+{
+  "heading": "Strojenie do częstotliwości",
+  "placeholderMHz": "np. 107.9",
+  "placeholderKHz": "np. 7050",
+  "tune": "Dostrój",
+  "cancel": "Anuluj",
+  "current": "Obecnie: {freq} ({band} / {mode})",
+  "unavailable": "Pole wpisywania częstotliwości jest ukryte: nie potwierdzono, że ta wersja firmware przyjmuje polecenie strojenia. Stroj pokrętłem samego radia."
+}

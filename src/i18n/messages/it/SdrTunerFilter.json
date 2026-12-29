@@ -1,0 +1,53 @@
+{
+  "title": "Misura il filtro del tuner",
+  "intro": "Funzione sperimentale. Misura la banda passante di ogni impostazione del filtro di questa chiavetta, così puoi scegliere una banda del tuner. A 2,4 MS/s richiede circa 6 minuti. Audio, registrazione e riproduzione si fermano nel frattempo.",
+  "antenna": "Prima scollega l'antenna, oppure monta un terminatore con il bias-T spento: i segnali dell'antenna entrano nella misura e la interrompono.",
+  "antennaForced": "Prima scollega l'antenna. Non montare un terminatore: questa chiavetta alimenta sempre il suo ingresso d'antenna. I segnali dell'antenna entrano nella misura e la interrompono.",
+  "start": "Avvia",
+  "cancel": "Annulla",
+  "again": "Misura di nuovo",
+  "forget": "Elimina la misura",
+  "busyNote": "Attende che la misura in corso finisca.",
+  "progressLabel": "Avanzamento della misura",
+  "progress": "{percent} %, circa {eta} rimanenti",
+  "progressNoEta": "{percent} %",
+  "phase": {
+    "prepare": "Preparo la chiavetta",
+    "level": "Imposto il guadagno",
+    "check": "Controllo le interferenze",
+    "floor": "Misuro il rumore di fondo",
+    "lpf": "Misuro le impostazioni passa-basso",
+    "hpf": "Misuro le impostazioni passa-alto",
+    "verify": "Verifico le bande",
+    "alias": "Controllo il filtraggio del ricevitore stesso",
+    "repeat": "Controllo la ripetibilità",
+    "restore": "Ripristino le tue impostazioni"
+  },
+  "resultTitle": "Risultato",
+  "done": "{count, plural, one {Misurata # banda} other {Misurate # bande}}, da {narrowest} a {widest}.",
+  "measuredOn": "Misurato il {date}.",
+  "cancelled": "Misura annullata. Non è stato salvato nulla.",
+  "table": {
+    "caption": "Bande passanti misurate",
+    "width": "Banda passante (−3 dB)",
+    "from": "Da",
+    "to": "A"
+  },
+  "error": {
+    "noRadio": "Collega prima la chiavetta.",
+    "unsupportedTuner": "Il tuner di questa chiavetta non si può misurare.",
+    "directSampling": "Sintonizzati prima a 24 MHz o più.",
+    "biasT": "Spegni prima il bias-T.",
+    "busy": "È in corso un altro test.",
+    "schedule": "Tra poco inizia una registrazione pianificata. Misura dopo.",
+    "level": "Non è stato possibile impostare un guadagno utilizzabile. Scollega l'antenna e riprova.",
+    "interference": "Dei segnali sono entrati nella misura. Scollega l'antenna e riprova.",
+    "notMeasurable": "Non è stato possibile misurare i bordi del filtro su questa chiavetta.",
+    "inconsistent": "I risultati erano incoerenti. Riprova; se si ripete, resta su Auto.",
+    "alias": "Il filtraggio del ricevitore stesso ha lasciato passare dei segnali. Su questa chiavetta resta su Auto.",
+    "unstable": "I risultati sono cambiati durante la misura. Lascia scaldare la chiavetta qualche minuto e riprova.",
+    "usb": "La connessione USB si è interrotta durante la misura.",
+    "restore": "Non è stato possibile ripristinare le tue impostazioni. Scollega la chiavetta e ricollegala.",
+    "internal": "Qualcosa è andato storto. Non è stato salvato nulla."
+  }
+}

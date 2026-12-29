@@ -1,0 +1,360 @@
+@use 'type' as *;
+@use 'mixins' as *;
+@use 'breakpoints' as *;
+
+// The not-connected page:
+// desktop two columns, connecting (the connect card and what-is) at the
+// start, "Before you connect" at the end, so the driver help is above the
+// fold at 900 px; tablets and phones one column of cards, ~860 px at most,
+// in the same reading order.
+.page {
+  display: grid;
+  gap: var(--space-5);
+  grid-template-columns: minmax(0, 1fr);
+  inline-size: 100%;
+  margin-inline: auto;
+  max-inline-size: 56rem;
+
+  @include desktop {
+    align-items: start;
+    grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+    max-inline-size: none;
+  }
+}
+
+.startColumn,
+.endColumn {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  min-inline-size: 0;
+}
+
+.card {
+  inline-size: 100%;
+}
+
+.lead {
+  color: var(--color-fg-default);
+  margin: 0;
+  max-inline-size: 70ch;
+}
+
+// --- the receivers this browser may use ---------------------------------------
+
+.paired {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.pairedTitle {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.stickList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+// One receiver: its name and details, the plugged-in badge, and (plugged
+// in) its own Connect. The row wraps on a narrow card: the badge and the
+// button go under the name rather than squeeze it (WCAG 1.4.10).
+.stickRow {
+  align-items: center;
+  background: transparent;
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-md);
+  color: var(--color-fg-default);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-3);
+  inline-size: 100%;
+  padding-block: var(--space-3);
+  padding-inline: var(--space-4);
+  text-align: start;
+}
+
+// Not plugged in: the row is information, no button; its words keep their
+// full contrast (the badge says the state).
+.stickRow[data-plugged='false'] {
+  border-style: dashed;
+}
+
+.stickText {
+  display: flex;
+  flex: 1 1 12rem;
+  flex-direction: column;
+  gap: var(--space-1);
+  min-inline-size: 0;
+}
+
+.stickName {
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.stickSub {
+  color: var(--color-fg-muted);
+  font-size: 0.875rem;
+  overflow-wrap: anywhere;
+}
+
+.stickBadge {
+  flex: none;
+}
+
+.stickConnect {
+  flex: none;
+}
+
+// --- buttons + quiet line + chips -----------------------------------------
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+.quiet {
+  color: var(--color-fg-muted);
+  margin: 0;
+}
+
+// The IQ file, the second way in, under the receivers.
+.fileWay {
+  align-items: flex-start;
+  border-top: 1px solid var(--color-border-default);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding-top: var(--space-4);
+
+  > * {
+    max-width: 100%;
+  }
+}
+
+.fileHint {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+// Files dragged over the page: the connect card says it takes them.
+.page[data-dragging] .startColumn > :first-child {
+  outline: 2px dashed var(--color-border-focus);
+  outline-offset: 2px;
+}
+
+.worksWith {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.worksWithLabel {
+  color: var(--color-fg-muted);
+  font-size: 0.875rem;
+  margin: 0;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+// A chip wider than the card wraps instead of pushing the page sideways
+// (German "E4000 · FC0012/13 · FC2580 (weniger Optionen)" was 290 px of
+// nowrap in a 254 px list at 320, WCAG 1.4.10). The radius is half a
+// one-line chip's height: a pill on one line, a rounded box on two.
+.chips li {
+  min-inline-size: 0;
+}
+
+.chips li > * {
+  border-radius: 10px;
+  max-inline-size: 100%;
+  white-space: normal;
+}
+
+// --- what-is features ------------------------------------------------------
+
+.features {
+  display: grid;
+  gap: var(--space-3);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  @include mobile {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.feature {
+  // The icon sits by the FIRST line of its text, never in
+  // the middle of a two-line item ("Decoders: CW, RTTY, …" wraps).
+  align-items: flex-start;
+  display: flex;
+  gap: var(--space-3);
+}
+
+.featureIcon {
+  color: var(--color-fg-accent);
+  flex: none;
+  inline-size: 1.25rem;
+  block-size: 1.25rem;
+  // Centred on the first line box: (line height − icon) / 2 from the top.
+  margin-block-start: max(0px, calc((1lh - 1.25rem) / 2));
+}
+
+// --- driver help -----------------------------------------------------------
+
+// The gap under the heading was too big and the gap
+// above the Zadig button too small. The card's own 16 px gap between its
+// heading, the tabs and the panel gives way to 8 px (the heading belongs to
+// its tabs), and the button sits 16 px under the steps it follows.
+.helpCard.helpCard {
+  gap: var(--space-2);
+}
+
+// The Windows tab's two links (the app's guide, Zadig's download page):
+// side by side, wrapping under each other on a narrow card.
+.zadigLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-block-start: var(--space-4);
+}
+
+// The sample-rate select on the connect card: a normal field
+// above the buttons, as wide as the lead's column allows.
+.rateField {
+  max-inline-size: 22rem;
+}
+
+// The system tabs wrap onto a second line on a narrow card
+// (on a phone they were a sideways scroller with a hidden scrollbar,
+// the last tabs off screen). Two classes: the primitive's own `.list`
+// (overflow-x: auto, no wrap) may come later in the chunk order. 48 px tabs
+// on touch.
+.helpTabs.helpTabs {
+  flex-wrap: wrap;
+  overflow: visible;
+
+  @include touch {
+    > [role='tab'] {
+      min-height: 48px;
+    }
+  }
+}
+
+.stepList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin: 0;
+  padding-inline-start: var(--space-5);
+}
+
+.linuxIntro {
+  margin: 0;
+}
+
+.codeRow {
+  align-items: center;
+  display: flex;
+  gap: var(--space-3);
+
+  @include mobile {
+    align-items: stretch;
+    flex-direction: column;
+  }
+}
+
+.code {
+  background: var(--color-bg-sunken);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-sm);
+  flex: 1 1 auto;
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  overflow-x: auto;
+  padding-block: var(--space-3);
+  padding-inline: var(--space-3);
+  white-space: nowrap;
+}
+
+.osNote {
+  color: var(--color-fg-muted);
+  margin: 0;
+}
+
+// The footnotes under the tabs: which browsers can open a stick, and
+// that iPhone and iPad cannot. Close together, set off
+// from the panels by the rule.
+.notes {
+  border-block-start: 1px solid var(--color-border-default);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding-block-start: var(--space-4);
+}
+
+.browserNote {
+  color: var(--color-fg-muted);
+  font-size: 0.875rem;
+  margin: 0;
+}
+
+// --- error states -----------------------------------------------------------
+
+.error {
+  background: var(--color-bg-danger-subtle);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-md);
+  display: grid;
+  gap: var(--space-2);
+  grid-template-columns: auto minmax(0, 1fr);
+  padding-block: var(--space-4);
+  padding-inline: var(--space-4);
+}
+
+.errorIcon {
+  color: var(--color-fg-danger);
+  grid-row: span 3;
+  inline-size: 1.25rem;
+  block-size: 1.25rem;
+  margin-block-start: var(--space-1);
+}
+
+.errorTitle {
+  font-weight: 600;
+  margin: 0;
+}
+
+.errorBody {
+  margin: 0;
+}
+
+.errorActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  grid-column: 2;
+  margin-block-start: var(--space-2);
+}

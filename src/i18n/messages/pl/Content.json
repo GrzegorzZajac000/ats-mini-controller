@@ -1,0 +1,66 @@
+{
+  "onThisPage": "Na tej stronie",
+  "onThisPageCount": "Na tej stronie · {count, plural, one {# sekcja} few {# sekcje} many {# sekcji} other {# sekcji}}",
+  "contentsCount": "Spis treści · {count, plural, one {# sekcja} few {# sekcje} many {# sekcji} other {# sekcji}}",
+  "readTime": "{minutes} min czytania",
+  "updated": "Zaktualizowano {date}",
+  "readGuide": "Czytaj poradnik",
+  "pager": {
+    "label": "Więcej poradników",
+    "previous": "Poprzedni",
+    "next": "Następny",
+    "nextInSection": "Następny w dziale {section}"
+  },
+  "guides": {
+    "lead": "Poradniki krok po kroku do ATS Mini, odbiorników RTL-SDR i tej aplikacji ({count}), od pierwszego połączenia przez USB po odzyskiwanie firmware’u i dekodery. Pisane dla początkujących, przydatne także doświadczonym DX-erom.",
+    "topic": "Temat",
+    "all": "Wszystkie",
+    "searchLabel": "Szukaj w poradnikach",
+    "searchPlaceholder": "Szukaj w {count} poradnikach…",
+    "allInSection": "Wszystkie ({count})",
+    "moreTopics": "Więcej tematów",
+    "guideCount": "{count, plural, one {# poradnik} few {# poradniki} many {# poradników} other {# poradnika}}",
+    "noMatch": "Żaden poradnik nie pasuje do „{query}”.",
+    "shown": "{count, plural, =0 {Brak poradników} one {# poradnik} few {# poradniki} many {# poradników} other {# poradnika}}",
+    "device": "Urządzenie",
+    "allDevices": "Wszystkie urządzenia"
+  },
+  "tools": {
+    "firmwareTitle": "Instalator firmware'u",
+    "firmwareBody": "Rozpoznaje OSPI lub QSPI i wgrywa właściwą wersję z przeglądarki.",
+    "firmwareCta": "Otwórz instalator",
+    "controllerTitle": "Wypróbuj na swoim radiu",
+    "controllerBody": "Połącz się przez USB lub Bluetooth i sprawdzaj na bieżąco w kontrolerze.",
+    "controllerCta": "Otwórz kontroler"
+  },
+  "gear": {
+    "browseAll": "Wszystkie akcesoria"
+  },
+  "resources": {
+    "jumpTo": "Przejdź do",
+    "linkCount": "{count, plural, one {# link} few {# linki} many {# linków} other {# linku}}",
+    "showAll": "Pokaż wszystkie ({count})",
+    "showFewer": "Pokaż mniej",
+    "builtIn": "Wbudowane w aplikację"
+  },
+  "document": {
+    "print": "Drukuj lub zapisz jako PDF"
+  },
+  "sponsors": {
+    "anonymous": "Anonimowo",
+    "payments": "wpłat",
+    "chartLabel": "Wsparcie dzień po dniu w ostatnich {days} dniach",
+    "daysAgo": "{days} dni temu",
+    "today": "Dziś"
+  },
+  "notFound": {
+    "home": "Otwórz kontroler",
+    "guides": "Przeglądaj poradniki",
+    "search": "Szukaj w serwisie",
+    "popular": "Popularne strony",
+    "gettingStarted": "Pierwsze kroki"
+  },
+  "devices": {
+    "label": "Urządzenia"
+  }
+}

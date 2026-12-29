@@ -1,0 +1,14 @@
+{
+  "deviceAsleep": "Cannot take a screenshot while the device is asleep — wake it first (Sleep Off / P).",
+  "remoteLoggingRestored": "Re-enabling status stream after screenshot",
+  "autoEnabledByDefault": "Auto-capture turned on: firmware 2.41 or newer over USB",
+  "aborted": "Screenshot aborted: no data from device (is it asleep?).",
+  "notConnected": "Not connected to device",
+  "captureStarted": "Screen capture started.",
+  "captureComplete": "Screen capture complete.",
+  "captureFailed": "Screen capture produced no image.",
+  "commandNotSent": "The screenshot command was not sent — the device is busy or the write was refused.",
+  "saved": "Screenshot saved",
+  "failedTooShort": "Screenshot failed: data too short for a valid BMP",
+  "processingError": "Error processing screenshot data: {error}"
+}

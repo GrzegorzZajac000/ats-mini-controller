@@ -1,0 +1,15 @@
+# Parsed by Cloudflare Workers Static Assets before the Worker runs (not served
+# as an asset itself).
+#
+# Fonts asked for at /media/<hash>.woff2: ~100 404s a week (November 2026,
+# Chrome, Edge and Firefox on Windows and macOS). The CSS names its fonts
+# relative to itself (url(../media/…) inside /_next/static/chunks/), so a
+# client that copies that CSS into a <style> on a /<locale> page (a page
+# restyling extension, for instance) resolves it to /media/. Send it to the
+# real file without waking the Worker.
+/media/* /_next/static/media/:splat 301
+
+# The changelog page was removed on 2026-12-27; old links and search results
+# go to About. The bare path lets the middleware pick the language.
+/changelog /about 301
+/:locale/changelog /:locale/about 301

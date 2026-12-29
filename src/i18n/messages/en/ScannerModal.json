@@ -1,0 +1,24 @@
+{
+  "title": "Scanner",
+  "close": "Close",
+  "connectDeviceFirst": "Connect a device first",
+  "noMemorySlots": "No saved memory slots to scan",
+  "openEibiFilter": "Open the Spots tab in the sidebar, pick EiBi and filter the list",
+  "filterEibiUnder100": "Filter the EiBi list to under 100 stations first",
+  "loadingSpots": "Loading spots…",
+  "noSpots": "No spots right now",
+  "pskNeedsLocation": "Set your location first (Spots tab → PSK Live)",
+  "pskWaiting": "Waiting for live spots…",
+  "sourceLabel": "Scan source",
+  "tabs": {
+    "spectrum": "Spectrum",
+    "stations": "Stations"
+  },
+  "sources": {
+    "memory": "{count, plural, =0 {Memory slots} other {Memory slots · #}}",
+    "eibi": "{count, plural, =0 {EiBi} other {EiBi · #}}",
+    "pota": "{count, plural, =0 {POTA} other {POTA · #}}",
+    "dxc": "{count, plural, =0 {DX cluster} other {DX cluster · #}}",
+    "psk": "{count, plural, =0 {PSK Live} other {PSK Live · #}}"
+  }
+}

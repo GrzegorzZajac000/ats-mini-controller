@@ -1,0 +1,210 @@
+@use 'type' as *;
+@use 'mixins' as *;
+@use 'popover' as *;
+@use 'breakpoints' as *;
+
+.root {
+  position: relative;
+}
+
+// DeviceSwitch: 36 px, subtle fill, hairline, radius md.
+.trigger {
+  @include state-transition;
+
+  align-items: center;
+  background: var(--color-bg-subtle);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-md);
+  color: var(--color-fg-default);
+  display: inline-flex;
+  gap: var(--space-2);
+  height: 36px;
+  padding: 0 var(--space-2) 0 10px;
+  white-space: nowrap;
+}
+
+.compact {
+  gap: 6px;
+  height: var(--size-control);
+}
+
+// Mobile top bar: the compact switch.
+@include mobile {
+  .trigger {
+    gap: 6px;
+    height: var(--size-control);
+  }
+
+  .deviceIcon,
+  .firmware {
+    display: none;
+  }
+
+  .panel {
+    left: auto;
+    position: fixed;
+    right: var(--space-2);
+    top: 60px;
+    width: min(364px, calc(100vw - var(--space-4)));
+  }
+}
+
+@media (hover: hover) {
+  .trigger:hover {
+    background: var(--color-bg-subtle-hover);
+  }
+}
+
+.deviceIcon {
+  color: var(--color-fg-accent);
+  height: 18px;
+  width: 18px;
+}
+
+.device {
+  @include type('label-strong');
+}
+
+.firmware {
+  @include type('mono-small');
+
+  color: var(--color-fg-subtle);
+
+  // Narrower desktops keep the device name; the firmware shows in the menu.
+  @media (min-width: 1280px) and (max-width: 1499.98px) {
+    display: none;
+  }
+}
+
+.chevron {
+  color: var(--color-fg-muted);
+  height: 16px;
+  width: 16px;
+}
+
+.panel {
+  @include popover-panel;
+
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  left: 0;
+  padding: var(--space-2);
+  width: 364px;
+}
+
+.heading {
+  @include type('overline');
+
+  color: var(--color-fg-subtle);
+  padding: var(--space-2) var(--space-3) var(--space-1);
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.option {
+  @include state-transition;
+
+  align-items: center;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  display: flex;
+  gap: var(--space-3);
+  padding: var(--space-3);
+
+  &:focus-visible {
+    @include focus-ring(-2px);
+  }
+}
+
+.selected {
+  background: var(--color-bg-accent-subtle);
+
+  .iconTile {
+    background: var(--color-bg-surface);
+    color: var(--color-fg-accent);
+  }
+}
+
+.disabled {
+  cursor: not-allowed;
+
+  .title,
+  .subtitle {
+    color: var(--color-fg-subtle);
+  }
+}
+
+@media (hover: hover) {
+  .option:not(.selected, .disabled):hover {
+    background: var(--color-bg-subtle);
+  }
+}
+
+.iconTile {
+  align-items: center;
+  background: var(--color-bg-subtle);
+  border-radius: var(--radius-md);
+  color: var(--color-fg-subtle);
+  display: inline-flex;
+  flex: none;
+  height: var(--size-control);
+  justify-content: center;
+  width: var(--size-control);
+}
+
+.icon {
+  height: var(--size-icon);
+  width: var(--size-icon);
+}
+
+.text {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.title {
+  @include type('label-strong');
+}
+
+.subtitle {
+  @include type('body-small');
+
+  color: var(--color-fg-muted);
+}
+
+// "Experimental" after the RTL-SDR title. Text, never
+// colour alone; the old unused `.badge` rule gave way to it.
+.tag {
+  @include type('label-small');
+
+  background: var(--color-bg-subtle);
+  border-radius: var(--radius-full);
+  color: var(--color-fg-muted);
+  margin-inline-start: var(--space-1);
+  padding: 0 var(--space-2);
+  white-space: nowrap;
+}
+
+.check {
+  color: var(--color-fg-accent);
+  flex: none;
+  height: var(--size-icon);
+  width: var(--size-icon);
+}
+
+.note {
+  @include type('body-small');
+
+  border-top: 1px solid var(--color-border-default);
+  color: var(--color-fg-muted);
+  margin-top: var(--space-1);
+  padding: var(--space-3) var(--space-3) var(--space-2);
+}

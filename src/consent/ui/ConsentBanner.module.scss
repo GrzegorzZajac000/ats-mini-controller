@@ -1,0 +1,219 @@
+@use 'type' as *;
+@use 'mixins' as *;
+@use 'breakpoints' as *;
+
+// The cookie banner and the update banner:
+// fixed at the bottom, 1040 wide on desktop, a card above the
+// BottomBar on phones. Never a modal. WCAG:
+//  - 2.4.11 / 1.4.10: while it is fixed, ConsentRoot gives the page padding
+//    and scroll padding equal to its height (--consent-banner-height, set from
+//    a ResizeObserver). Under 480 px of height (a phone on its side, 400 %
+//    zoom) it is not fixed at all and sits at the top of the content, so it
+//    never covers what the person works on.
+//  - 2.5.8: 40 px buttons, 48 on touch; links are at least 28 px tall.
+.banner {
+  background: var(--color-bg-raised);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-lg);
+  bottom: calc(68px + var(--space-2) + env(safe-area-inset-bottom));
+  box-shadow: var(--elevation-3);
+  // Phones: the icon tile beside the title, everything else full width
+  // below (.text dissolves into this grid there).
+  display: grid;
+  gap: var(--space-3);
+  grid-template-columns: 40px 1fr;
+  left: var(--space-4);
+  max-height: calc(100dvh - 2 * var(--space-4));
+  overflow-y: auto;
+  padding: var(--space-4);
+  position: fixed;
+  right: var(--space-4);
+  z-index: 60;
+
+  // The motion is the banner rising in (200 ms, emphasized); reduced
+  // motion keeps the fade and drops the travel.
+  opacity: 1;
+  transform: none;
+  transition:
+    opacity var(--dur-base) var(--ease-emphasized),
+    transform var(--dur-base) var(--ease-emphasized);
+
+  @starting-style {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    @starting-style {
+      transform: none;
+    }
+  }
+
+  // The radio dock's mini bar sits on the BottomBar: 64 px more.
+  :global(html[data-radio-dock='bar']) & {
+    bottom: calc(68px + var(--radio-dock-bar-height, 64px) + var(--space-2) + env(safe-area-inset-bottom));
+  }
+
+  @include tablet-up {
+    align-items: center;
+    bottom: var(--space-6);
+    display: flex;
+    flex-flow: row wrap;
+    gap: var(--space-5);
+    left: 0;
+    margin-inline: auto;
+    padding: var(--space-6);
+    right: 0;
+    width: min(1040px, calc(100% - 2 * var(--space-6)));
+  }
+
+  // Desktop with the radio panel docked on the left: centred in the space
+  // beside it.
+  @include desktop {
+    :global(html[data-radio-dock='docked']) & {
+      left: $radio-dock-width;
+    }
+  }
+
+  @media (max-height: 479.98px) {
+    bottom: auto;
+    left: auto;
+    margin: var(--space-3) auto;
+    max-height: none;
+    position: static;
+    right: auto;
+    width: calc(100% - 2 * var(--space-4));
+
+    @include tablet-up {
+      max-width: 1040px;
+    }
+  }
+}
+
+.icon {
+  align-items: center;
+  background: var(--color-bg-accent-subtle);
+  border-radius: var(--radius-md);
+  color: var(--color-fg-accent);
+  display: flex;
+  flex: none;
+  grid-column: 1;
+  grid-row: 1;
+  height: 48px;
+  justify-content: center;
+  width: 48px;
+
+  svg {
+    height: var(--size-icon-lg);
+    width: var(--size-icon-lg);
+  }
+
+  // Phones: the tile sits beside the title, not in a column of its own.
+  @include mobile {
+    height: 40px;
+    width: 40px;
+  }
+}
+
+.text {
+  display: contents;
+
+  @include tablet-up {
+    display: flex;
+    flex: 1 1 320px;
+    flex-direction: column;
+    gap: var(--space-2);
+    min-width: 0;
+  }
+}
+
+.title {
+  @include type('heading-h4');
+
+  align-self: center;
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.body {
+  @include type('body-small');
+
+  color: var(--color-fg-muted);
+  grid-column: 1 / -1;
+}
+
+.links {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-4);
+}
+
+// A button and a link that look the same: accent, underlined, 28 px tall.
+.link {
+  @include type('label-default');
+
+  background: none;
+  border: 0;
+  border-radius: var(--radius-sm);
+  color: var(--color-fg-accent);
+  cursor: pointer;
+  padding: 4px 2px;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+
+  &:hover {
+    text-decoration-thickness: 2px;
+  }
+}
+
+// Two identical buttons. Only these have a set width: the width of the longer
+// label (a grid of equal columns), so a long translation cannot make one of
+// them look like the preferred answer.
+.actions {
+  display: grid;
+  flex: none;
+  gap: var(--space-3);
+  grid-auto-columns: 1fr;
+  grid-auto-flow: row;
+  grid-column: 1 / -1;
+  width: 100%;
+
+  @include tablet-up {
+    grid-auto-flow: column;
+    width: auto;
+  }
+}
+
+.choice {
+  min-width: 132px;
+  white-space: nowrap;
+
+  @include mobile {
+    min-width: 0;
+    white-space: normal;
+  }
+}
+
+.provider {
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  grid-column: 1 / -1;
+  padding: var(--space-3);
+}
+
+.providerName {
+  @include type('label-strong');
+}
+
+.providerFacts {
+  @include type('body-small');
+
+  color: var(--color-fg-muted);
+  list-style: none;
+}

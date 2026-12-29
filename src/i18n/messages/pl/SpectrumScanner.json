@@ -1,0 +1,68 @@
+{
+  "chart": {
+    "ariaLabel": "Wykres skanu widma: RSSI w zakresie częstotliwości"
+  },
+  "fields": {
+    "band": "Pasmo",
+    "selectBand": "Wybierz pasmo...",
+    "start": "Początek",
+    "startPlaceholder": "np. 7.000",
+    "end": "Koniec",
+    "endPlaceholder": "np. 7.300",
+    "mode": "Tryb",
+    "step": "Krok",
+    "selectStep": "Wybierz krok...",
+    "bandwidth": "Szerokość pasma"
+  },
+  "info": {
+    "dataPoints": "{count, plural, one {# punkt pomiarowy} few {# punkty pomiarowe} many {# punktów pomiarowych} other {# punktu pomiarowego}} na przebieg",
+    "modeInfo": "· Tryb: {mode}",
+    "sweepProgress": "Przebieg nr {sweep} · Punkt {point}/{total}",
+    "atFrequency": "· {freq}"
+  },
+  "export": {
+    "pngTitle": "Eksportuj wykres jako PNG",
+    "pngLabel": "PNG",
+    "csvTitle": "Eksportuj dane jako CSV",
+    "csvLabel": "CSV"
+  },
+  "buttons": {
+    "startScan": "Rozpocznij skanowanie",
+    "stopScan": "Zatrzymaj skanowanie"
+  },
+  "toast": {
+    "selectBandRequired": "Wybierz pasmo",
+    "invalidBand": "Nieprawidłowe pasmo",
+    "invalidFrequencies": "Podaj prawidłowe częstotliwości",
+    "endMustExceedStart": "Częstotliwość końcowa musi być większa niż początkowa",
+    "startBelowMinimum": "Początek poniżej dolnej granicy pasma ({min})",
+    "endAboveMaximum": "Koniec powyżej górnej granicy pasma ({max})",
+    "selectStepRequired": "Wybierz wielkość kroku",
+    "rangeTooNarrow": "Zakres zbyt wąski dla wybranego kroku",
+    "deviceNotConnected": "Urządzenie nie jest połączone lub status jest niedostępny",
+    "scanError": "Błąd skanowania: {message}"
+  },
+  "status": {
+    "startingScan": "Rozpoczynanie skanowania...",
+    "sweepInProgress": "Przebieg nr {num} w toku...",
+    "stopping": "Zatrzymywanie...",
+    "scanStopped": "Skanowanie zatrzymane"
+  },
+  "markers": {
+    "showLabels": "Etykiety stacji",
+    "legend": {
+      "eibi": "Rozgłośnia EiBi",
+      "pota": "POTA",
+      "dxc": "Klaster DX",
+      "psk": "PSK Reporter"
+    },
+    "tooltip": {
+      "allDay": "24 h",
+      "time": "{time} UTC",
+      "more": "+{count, plural, one {# więcej} few {# więcej} many {# więcej} other {# więcej}}"
+    },
+    "stationsInRange": "Stacje w zakresie ({count})",
+    "listEmpty": "Brak znanych stacji w skanowanym zakresie w tej chwili",
+    "tuneTo": "Dostrój do {label}, {freq}, {mode}, {source}"
+  }
+}

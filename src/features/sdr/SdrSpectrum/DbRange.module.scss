@@ -1,0 +1,115 @@
+@use 'breakpoints' as *;
+
+// The dB range track (as drawn: a 4 px track, the active span filled,
+// two 12 px round handles). The track is inert; the handles do the work.
+.track {
+  background: var(--color-bg-subtle);
+  border-radius: var(--radius-full);
+  height: 100%;
+  margin: 0 auto;
+  position: relative;
+  touch-action: none;
+  user-select: none;
+  width: 4px;
+}
+
+.filled {
+  background: var(--color-fg-accent);
+  border-radius: var(--radius-full);
+  left: 0;
+  position: absolute;
+  right: 0;
+}
+
+.handle {
+  background: var(--color-bg-surface);
+  border: 2px solid var(--color-fg-accent);
+  border-radius: var(--radius-full);
+  // --at: the value's place on the track (DbRange.js), the circle's centre.
+  bottom: calc(var(--at) - 6px);
+  cursor: ns-resize;
+  display: block;
+  height: 12px;
+  left: 50%;
+  position: absolute;
+  transform: translateX(-50%);
+  width: 12px;
+}
+
+// A 24 × 24 hit area (WCAG 2.5.8; board: "the dB range handles have a 24
+// px hit area") round the 12 px handle, nothing drawn. The handle is 12 px
+// border-box with a 2 px border, so its padding box (what `inset` counts
+// from) is 8 px: 8 + 8 + 8 across. Each one grows away from the other
+// (the top handle upwards, the bottom one downwards) and stops at its own
+// circle's inner edge, so neither covers the other's drawn circle until the
+// circles themselves meet.
+.handle::before {
+  content: '';
+  position: absolute;
+}
+
+.handleTop::before {
+  inset: -14px -8px -2px;
+}
+
+.handleBottom::before {
+  inset: -2px -8px -14px;
+}
+
+// Coarse pointers. The handle's own box is a 24 × 24 target (what
+// axe's target-size measures: a pseudo-element's area does not count, and
+// on a phone's short track two 12 px handles sit closer than its 24 px
+// spacing allows), transparent, growing away from the other handle; the
+// 12 px circle is drawn at its end next to the other one, at the same
+// place as on a fine pointer. The press area is 44 × 44, the same rule
+// (10 + 24 + 10 across, 20 + 24 down the track, away from the other
+// handle). The rail is 44 px wide there (SpectrumScreen) and clips what
+// would reach past the row; a handle at either end keeps its 30 px reach
+// (the circle's 6 px past its centre, the rail's 16 px padding and 8 px
+// clip margin the other way).
+@include touch {
+  .handle {
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+    height: 24px;
+    width: 24px;
+  }
+
+  .handle::after {
+    background: var(--color-bg-surface);
+    border: 2px solid var(--color-fg-accent);
+    border-radius: var(--radius-full);
+    box-sizing: border-box;
+    content: '';
+    height: 12px;
+    left: 6px;
+    position: absolute;
+    width: 12px;
+  }
+
+  .handleTop::after {
+    bottom: 0;
+  }
+
+  .handleBottom {
+    bottom: calc(var(--at) - 18px);
+  }
+
+  .handleBottom::after {
+    top: 0;
+  }
+
+  .handleTop::before {
+    inset: -20px -10px 0;
+  }
+
+  .handleBottom::before {
+    inset: 0 -10px -20px;
+  }
+}
+
+.handle:focus-visible {
+  outline: 2px solid var(--color-fg-accent);
+  outline-offset: 2px;
+}

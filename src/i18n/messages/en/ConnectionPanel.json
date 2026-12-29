@@ -1,0 +1,12 @@
+{
+  "unsupportedBanner": "This browser cannot connect a radio. Use Chrome, Edge or Opera, or Firefox 151 or newer on a computer (USB only).",
+  "transport": "Transport",
+  "baudRate": "Baud Rate",
+  "connect": "Connect",
+  "disconnect": "Disconnect",
+  "connectFailed": "The radio did not connect.",
+  "firmwareLabel": "Firmware: {name}",
+  "notThisFirmware": "Not this firmware?",
+  "notThisFirmwareTitle": "Clear the detected firmware profile so the app re-detects it on your next connection",
+  "firmwareLabelUnconfirmed": "Firmware not identified yet — using the {name} profile"
+}

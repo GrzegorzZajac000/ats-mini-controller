@@ -1,0 +1,9 @@
+{
+  "title": "Theme Editor",
+  "close": "Close",
+  "previewWaitingTitle": "Waiting for the radio’s firmware version (needs a status frame) before a theme can be written",
+  "themeStringPlaceholder": "Paste theme string here (e.g., x0000xFFFFxD69A...)",
+  "requestingTheme": "Requesting theme from device. Check terminal for response.",
+  "loadedColors": "{count, plural, one {Loaded # color from theme string} other {Loaded # colors from theme string}}",
+  "invalidThemeString": "Error: Invalid theme string format"
+}

@@ -1,0 +1,153 @@
+{
+  "metaTitle": "Jetzt auf Sendung: Sender auf Kurzwelle und Mittelwelle",
+  "metaDescription": "Die Sendungen auf Kurz- und Mittelwelle, die für diese Minute geplant sind: Frequenz, Sprache und Zielgebiet. Kostenlos, in jedem Browser.",
+  "title": "Jetzt auf Sendung",
+  "lead": "Die Sendungen auf Kurz- und Mittelwelle, die für genau diese Minute geplant sind. Wähle ein Band, eine Sprache oder ein Zielgebiet und stimme dein Radio ab.",
+  "bandTitle": "{band}: jetzt auf Sendung",
+  "bandMeta": "{band} jetzt: Kurzwellensender auf Sendung ({from}–{to} kHz)",
+  "bandMetaMw": "Mittelwelle jetzt: AM-Sender auf Sendung ({from}–{to} kHz)",
+  "bandDescription": "{band} ({from}–{to} kHz) in dieser Minute: welche Sender laufen, in welcher Sprache, für welches Zielgebiet und bis wann.",
+  "range": "{from}–{to} kHz",
+  "aboutHeading": "Wann du hören solltest",
+  "bandsLabel": "Bänder",
+  "allBands": "Alle Bänder",
+  "noteHeading": "Zu dieser Liste",
+  "note": [
+    "Das ist der Sendeplan der Stationen, keine Empfangsbestätigung. Ob ein Signal bei dir ankommt, hängt von Tageszeit, Jahreszeit, Antenne und Sonnenaktivität ab.",
+    "Die Zeiten sind in UTC, der gemeinsamen Uhr der Kurzwellenhörer; das Ende jeder Sendung steht auch in deiner Ortszeit da.",
+    "Der Plan ist [EiBi](http://www.eibispace.de/) von Eike Bierwirth, frei nutzbar und während der Saison aktualisiert. So liest du ihn: [der EiBi-Sendeplan in der App](/guides/eibi-schedule-browser)."
+  ],
+  "ui": {
+    "search": "Sender, Sprache oder Gebiet suchen",
+    "language": "Sprache",
+    "area": "Zielgebiet",
+    "any": "Alle",
+    "soon": "Auch Sendungen, die in der nächsten Stunde beginnen",
+    "count": "Sendungen: {n}",
+    "local": "{time} bei dir",
+    "until": "bis {time} UTC",
+    "untilLocal": "({time} bei dir)",
+    "allDay": "ganztägig",
+    "starts": "in {n} Min.",
+    "tune": "Einstellen",
+    "tuneLabel": "{station} einstellen, {freq} kHz",
+    "opensController": "öffnet den Controller",
+    "more": "{n} weitere anzeigen",
+    "none": "Zu diesen Filtern läuft gerade nichts.",
+    "reset": "Filter löschen",
+    "loading": "Sendeplan wird geladen…",
+    "failed": "Der Sendeplan konnte nicht geladen werden. Prüfe deine Internetverbindung.",
+    "retry": "Erneut versuchen",
+    "stale": "Der neueste Sendeplan konnte nicht geladen werden; das ist die in deinem Browser gespeicherte Kopie.",
+    "updated": "Sendeplan geladen am {date}",
+    "listLabel": "Sendungen",
+    "noRadio": "Kein Radio verbunden: „Einstellen“ öffnet den Controller, dort verbindest du ein Radio oder probierst die Demo aus.",
+    "timeSignal": "Zeitzeichen"
+  },
+  "bands": {
+    "mw": {
+      "name": "Mittelwelle",
+      "chip": "MW",
+      "about": [
+        "Tagsüber läuft die Mittelwelle am Boden entlang, du hörst also Sender im Umkreis von einigen hundert Kilometern. Nach Sonnenuntergang wirft die Ionosphäre sie zurück, und zwischen den nahen Sendern tauchen welche vom ganzen Kontinent auf.",
+        "In Europa, Afrika und Asien liegen die Kanäle 9 kHz auseinander, in Amerika 10 kHz. Am besten sind Winternächte."
+      ]
+    },
+    "90m": {
+      "name": "90-m-Band",
+      "chip": "90 m",
+      "about": [
+        "Ein Tropenband: Es war für Inlandssender in Äquatornähe gedacht, wo die Mittelwelle im Knistern untergeht. Es trägt nur, wenn es auf dem Weg zwischen Sender und dir dunkel ist.",
+        "Hier senden nur noch wenige, jeder Empfang ist also ein Fang. Versuche es rund um Sonnenuntergang und Sonnenaufgang."
+      ]
+    },
+    "75m": {
+      "name": "75-m-Band",
+      "chip": "75 m",
+      "about": [
+        "Ein Band für Winternächte. Sender aus Europa und Asien teilen sich den Bereich mit Funkamateuren in Amerika, zwischen den AM-Sendern hörst du also auch SSB.",
+        "Am besten von der Dämmerung bis zum Morgen, über Entfernungen bis zu einigen tausend Kilometern."
+      ]
+    },
+    "60m": {
+      "name": "60-m-Band",
+      "chip": "60 m",
+      "about": [
+        "Noch ein Tropenband, mit Regionalsendern und den Zeitzeichen auf 5000 kHz, die dir sofort zeigen, ob das Band offen ist.",
+        "Höre von der Dämmerung bis zum Morgen; mitten im Winter trägt es manchmal zwischen Kontinenten."
+      ]
+    },
+    "49m": {
+      "name": "49-m-Band",
+      "chip": "49 m",
+      "about": [
+        "Das Abendband der Kurzwelle, das ganze Jahr über gut belegt. Tagsüber deckt es eine Region von einigen hundert Kilometern ab, nach Einbruch der Dunkelheit ganze Kontinente.",
+        "Wenn Kurzwelle neu für dich ist, fang hier am Abend an: Die Signale sind stark und die Auswahl ist groß."
+      ]
+    },
+    "41m": {
+      "name": "41-m-Band",
+      "chip": "41 m",
+      "about": [
+        "Ein Nachtband direkt neben dem 40-m-Amateurband, deshalb eng: Starke Sender liegen nur wenige Kilohertz auseinander. Eine schmalere Bandbreite hilft.",
+        "Gut vom späten Nachmittag bis zum Morgen, im Winter auch über weite Teile des Tages."
+      ]
+    },
+    "31m": {
+      "name": "31-m-Band",
+      "chip": "31 m",
+      "about": [
+        "Das vollste Kurzwellenband. Hier sendet rund um die Uhr jemand, und die Signale tragen bei Tag und bei Nacht. Wenn du nur ein Band erkunden willst, nimm dieses.",
+        "Tagsüber kommen Sender aus bis zu einigen tausend Kilometern an; abends drängt sich die ganze Welt auf denselben Kanälen."
+      ]
+    },
+    "25m": {
+      "name": "25-m-Band",
+      "chip": "25 m",
+      "about": [
+        "Ein Band zwischen Tag und Nacht: tagsüber große Entfernungen, bei aktiver Sonne bis weit in den Abend.",
+        "Versuche es am späten Nachmittag, wenn Tag- und Nachtwege zugleich offen sind."
+      ]
+    },
+    "22m": {
+      "name": "22-m-Band",
+      "chip": "22 m",
+      "about": [
+        "Ein Tagband mit Platz zwischen den Sendern. Schwache Signale findest du hier leichter als auf 31 m.",
+        "Am besten vom Vormittag bis zum frühen Abend, im Sommer länger."
+      ]
+    },
+    "19m": {
+      "name": "19-m-Band",
+      "chip": "19 m",
+      "about": [
+        "Das klassische Tagband für große Entfernungen. Ab dem Morgen füllen es Sendungen nach Asien, Afrika und in den Nahen Osten.",
+        "Es schließt einige Zeit nach Sonnenuntergang, im Winter am frühesten."
+      ]
+    },
+    "16m": {
+      "name": "16-m-Band",
+      "chip": "16 m",
+      "about": [
+        "Ein Tagband für die weitesten Wege. Die Signale sind klar und fast ohne Knistern, brauchen aber Tageslicht auf dem größten Teil der Strecke.",
+        "Höre vom Morgen bis zum späten Nachmittag; bei ruhiger Sonne ist es kürzer offen."
+      ]
+    },
+    "15m": {
+      "name": "15-m-Band",
+      "chip": "15 m",
+      "about": [
+        "Das kleinste Rundfunkband, im Sendeplan steht nur eine Handvoll Sender. Ein ruhiger Ort, um einen davon ohne Nachbarn zu hören.",
+        "Nur bei Tageslicht. Nicht zu verwechseln mit dem 15-m-Amateurband bei 21 MHz."
+      ]
+    },
+    "13m": {
+      "name": "13-m-Band",
+      "chip": "13 m",
+      "about": [
+        "Das höchste Kurzwellenband, das noch regelmäßig genutzt wird. Es hängt von der Sonne ab: In aktiven Jahren trägt es um die Welt, in ruhigen kann es still bleiben.",
+        "Höre um die Mittagszeit."
+      ]
+    }
+  }
+}

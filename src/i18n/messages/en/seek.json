@@ -1,0 +1,7 @@
+{
+  "deviceStatusUnavailable": "Device status not available",
+  "ssbNotSupported": "Seek is not supported in SSB modes (matches firmware)",
+  "timeoutWaitingForFrequencyChange": "Timeout waiting for frequency change",
+  "noStationAboveThreshold": "No station above threshold found in this band",
+  "stepLimitReached": "Step limit ({limit}) reached"
+}

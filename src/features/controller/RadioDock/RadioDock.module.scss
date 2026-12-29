@@ -1,0 +1,644 @@
+@use 'type' as *;
+@use 'mixins' as *;
+@use 'breakpoints' as *;
+
+// Radio dock: a 400 px panel or a 56 px rail at the start edge, under
+// the 64 px site header (content pages never condense it), as tall as the
+// window and sticky while the page scrolls; it ends with the page column, so
+// the footer keeps the full width.
+$header: 64px;
+
+.srOnly {
+  @include visually-hidden;
+}
+
+.dock {
+  align-self: flex-start;
+  display: flex;
+  flex: none;
+  height: calc(100dvh - #{$header});
+  position: sticky;
+  top: $header;
+  z-index: 40;
+
+  // A skip-link target, not a control.
+  &:focus {
+    outline: none;
+  }
+}
+
+// ── The panel ──
+.panel {
+  background: var(--color-bg-surface);
+  border-right: 1px solid var(--color-border-default);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: $radio-dock-width;
+  // Slides in from the start edge (reduced motion: base.css skips
+  // [data-motion], and opacity alone is left, see below).
+  transition:
+    transform var(--dur-base) var(--ease-standard),
+    opacity var(--dur-base) var(--ease-standard);
+
+  @starting-style {
+    opacity: 0;
+    transform: translateX(-24px);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    transition: opacity var(--dur-base) var(--ease-standard);
+
+    @starting-style {
+      transform: none;
+    }
+  }
+
+  &[hidden] {
+    display: none;
+  }
+}
+
+// Tablet: the panel covers the page (and the rail) instead of pushing it.
+.overlay {
+  bottom: 0;
+  box-shadow: var(--elevation-3);
+  // From the header to the window's bottom edge: the panel's height: 100%
+  // (of the window, for a fixed box) beat top + bottom and ran 64 px past
+  // the window, so the focused footer link sat off screen
+  // (twin: src/features/sdr/SdrDock/SdrDock.module.scss).
+  height: auto;
+  left: 0;
+  max-width: calc(100vw - var(--space-8));
+  position: fixed;
+  top: $header;
+  transition-timing-function: var(--ease-emphasized);
+  z-index: 45;
+
+  @starting-style {
+    transform: translateX(-100%);
+  }
+}
+
+.header {
+  align-items: center;
+  border-bottom: 1px solid var(--color-border-default);
+  display: flex;
+  flex: none;
+  gap: var(--space-2);
+  height: 56px;
+  padding: 0 var(--space-2) 0 var(--space-4);
+}
+
+.headerIcon {
+  color: var(--color-fg-accent);
+  flex: none;
+  height: var(--size-icon);
+  width: var(--size-icon);
+}
+
+.headerIconLost {
+  color: var(--color-fg-muted);
+}
+
+.title {
+  @include type('heading-h4');
+
+  flex: none;
+
+  &:focus {
+    outline: none;
+  }
+
+  &:focus-visible {
+    @include focus-ring;
+  }
+}
+
+.chip {
+  min-width: 0;
+}
+
+.headerToggle {
+  flex: none;
+  margin-left: auto;
+}
+
+.body {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: var(--space-5);
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: var(--space-4) var(--space-4) var(--space-6);
+}
+
+.footer {
+  align-items: center;
+  border-top: 1px solid var(--color-border-default);
+  display: flex;
+  flex: none;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-4);
+}
+
+// In the sheet the Dialog draws the rule and the padding.
+.footerTouch {
+  border-top: 0;
+  flex: 1 1 auto;
+  padding: 0;
+}
+
+.footerButton {
+  flex: 1 1 auto;
+}
+
+.rule {
+  border: 0;
+  border-top: 1px solid var(--color-border-default);
+  margin: 0;
+}
+
+.overline {
+  @include type('overline');
+
+  color: var(--color-fg-subtle);
+}
+
+.notice {
+  @include type('body-small');
+
+  color: var(--color-fg-muted);
+}
+
+.pacedStatus {
+  @include type('label-small-strong');
+
+  color: var(--color-fg-warning);
+}
+
+// ── Now playing: the radio's own colours (LCD green on black, both themes) ──
+.lcd {
+  background: var(--color-bg-lcd);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-lg);
+  color: var(--color-fg-lcd);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: var(--space-3) var(--space-4) 14px;
+}
+
+.lcdLast {
+  opacity: 0.6;
+}
+
+.lcdStation {
+  @include type('label-strong');
+
+  align-items: center;
+  display: flex;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.lcdDot {
+  background: currentColor;
+  border-radius: var(--radius-full);
+  flex: none;
+  height: 8px;
+  width: 8px;
+}
+
+.lcdName {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.lcdSource {
+  @include type('label-small');
+
+  flex: none;
+  opacity: 0.8;
+}
+
+.lcdFrequency {
+  align-items: baseline;
+  display: flex;
+  gap: 6px;
+}
+
+.lcdValue {
+  @include type('display-frequency-l');
+
+  font-variant-numeric: tabular-nums;
+}
+
+.lcdUnit {
+  @include type('label-default');
+
+  opacity: 0.8;
+}
+
+.lcdFacts {
+  @include type('mono-small');
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px var(--space-3);
+}
+
+.lcdFact {
+  display: flex;
+  gap: 4px;
+
+  dt {
+    text-transform: uppercase;
+  }
+}
+
+.lcdSignal {
+  align-items: center;
+  display: flex;
+  gap: var(--space-2);
+  opacity: 0.85;
+
+  .lcdFacts {
+    flex: 1 1 auto;
+  }
+}
+
+.lcdVolume {
+  margin-left: auto;
+}
+
+.lcdMeter {
+  flex: none;
+}
+
+.lcdWaiting {
+  @include type('body-small');
+}
+
+// ── Controls ──
+.controls {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.controlGrid {
+  display: grid;
+  gap: var(--space-3);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.control {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+// ── Memory and On air now ──
+.list {
+  display: flex;
+  flex-direction: column;
+}
+
+.count {
+  margin-left: var(--space-1);
+}
+
+.listPanel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding-top: var(--space-1);
+
+  &[hidden] {
+    display: none;
+  }
+}
+
+.rows {
+  display: flex;
+  flex-direction: column;
+  list-style: none;
+}
+
+.station {
+  align-items: center;
+  border-bottom: 1px solid var(--color-border-default);
+  display: flex;
+  gap: var(--space-3);
+  min-height: 56px;
+  padding: var(--space-1) var(--space-1) var(--space-1) 0;
+
+  &:last-child {
+    border-bottom: 0;
+  }
+}
+
+.stationFreq {
+  @include type('mono-small');
+
+  color: var(--color-fg-accent);
+  flex: none;
+  width: 92px;
+}
+
+.stationText {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.stationName {
+  @include type('label-strong');
+
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.stationMeta {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.moreLink {
+  @include type('label-default');
+
+  align-items: center;
+  align-self: flex-start;
+  border-radius: var(--radius-sm);
+  color: var(--color-fg-accent);
+  display: inline-flex;
+  gap: 4px;
+  min-height: 32px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.moreIcon {
+  flex: none;
+  height: 16px;
+  width: 16px;
+}
+
+// ── Connection lost ──
+.lost {
+  background: var(--color-bg-danger-subtle);
+  border: 1px solid var(--color-fg-danger);
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: var(--space-4);
+}
+
+.lostTitle {
+  @include type('label-strong');
+
+  align-items: center;
+  display: flex;
+  gap: 10px;
+}
+
+.lostIcon {
+  color: var(--color-fg-danger);
+  flex: none;
+  height: var(--size-icon);
+  width: var(--size-icon);
+}
+
+.lostBody {
+  @include type('body-small');
+}
+
+.lostActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+// ── The rail (collapsed on desktop, resting on tablets) ──
+.rail {
+  align-items: center;
+  background: var(--color-bg-surface);
+  border-right: 1px solid var(--color-border-default);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  height: 100%;
+  padding: var(--space-2) var(--space-2) var(--space-3);
+  width: 56px;
+}
+
+.railRule {
+  background: var(--color-border-default);
+  flex: none;
+  height: 1px;
+  width: 32px;
+}
+
+.railNow {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 4px 0;
+  text-align: center;
+}
+
+.railLost {
+  color: var(--color-fg-muted);
+}
+
+.railFreq {
+  @include type('mono-small');
+}
+
+.railUnit {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+}
+
+.railMode {
+  margin-top: 2px;
+}
+
+.railVolume {
+  align-items: center;
+  border-top: 1px solid var(--color-border-default);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding-top: var(--space-2);
+}
+
+.railValue {
+  @include type('mono-small');
+
+  color: var(--color-fg-muted);
+}
+
+.railLostIcon {
+  color: var(--color-fg-danger);
+  height: 16px;
+  width: 16px;
+}
+
+.railLink {
+  @include state-transition;
+
+  align-items: center;
+  border-radius: var(--radius-md);
+  color: var(--color-fg-default);
+  display: inline-flex;
+  flex: none;
+  height: var(--size-control);
+  justify-content: center;
+  margin-top: auto;
+  width: var(--size-control);
+
+  &:hover {
+    background: var(--color-bg-subtle-hover);
+  }
+}
+
+.railLinkIcon {
+  height: var(--size-icon);
+  width: var(--size-icon);
+}
+
+.dot {
+  background: var(--color-fg-accent);
+  border-radius: var(--radius-full);
+  flex: none;
+  height: 8px;
+  width: 8px;
+}
+
+// A ring, not only red: the shape says "lost" too (WCAG 1.4.1).
+.dotLost {
+  background: transparent;
+  border: 2px solid var(--color-fg-danger);
+}
+
+// ── Phones: the mini bar above the BottomBar, and the sheet ──
+.bar {
+  align-items: center;
+  background: var(--color-bg-raised);
+  border-top: 1px solid var(--color-border-default);
+  bottom: calc(68px + env(safe-area-inset-bottom));
+  box-shadow: var(--elevation-2);
+  display: flex;
+  gap: var(--space-1);
+  height: 64px;
+  left: 0;
+  padding: 0 var(--space-1) 0 0;
+  position: fixed;
+  right: 0;
+  z-index: 49;
+
+  &:focus {
+    outline: none;
+  }
+}
+
+.barLost {
+  padding-left: var(--space-4);
+}
+
+.barOpen {
+  align-items: center;
+  align-self: stretch;
+  background: transparent;
+  border-radius: 0;
+  display: flex;
+  flex: 1 1 auto;
+  gap: var(--space-3);
+  min-width: 0;
+  padding: 0 var(--space-2) 0 var(--space-4);
+  text-align: start;
+}
+
+.barStatus {
+  align-items: center;
+  display: flex;
+  flex: 1 1 auto;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+.barText {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.barFrequency {
+  align-items: baseline;
+  display: flex;
+  gap: 4px;
+}
+
+.barValue {
+  @include type('display-frequency-m');
+
+  font-variant-numeric: tabular-nums;
+}
+
+.barUnit,
+.barMeta {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+}
+
+.barMeta {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.barTitle {
+  @include type('label-strong');
+}
+
+.barChevron {
+  color: var(--color-fg-muted);
+  flex: none;
+  height: var(--size-icon);
+  width: var(--size-icon);
+}
+
+.barRule {
+  background: var(--color-border-default);
+  flex: none;
+  height: 32px;
+  width: 1px;
+}
+
+.barButton {
+  flex: none;
+}
+
+.sheetBody {
+  gap: var(--space-5);
+  padding: var(--space-2) var(--space-4) var(--space-4);
+}

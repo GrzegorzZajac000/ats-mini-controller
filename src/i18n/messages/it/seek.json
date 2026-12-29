@@ -1,0 +1,7 @@
+{
+  "deviceStatusUnavailable": "Stato del dispositivo non disponibile",
+  "ssbNotSupported": "La ricerca non è supportata nelle modalità SSB (come nel firmware)",
+  "timeoutWaitingForFrequencyChange": "Timeout in attesa del cambio di frequenza",
+  "noStationAboveThreshold": "Nessuna stazione sopra la soglia trovata in questa banda",
+  "stepLimitReached": "Limite di passi ({limit}) raggiunto"
+}

@@ -1,0 +1,8 @@
+{
+  "title": "Firmware {latest} ist verfügbar",
+  "description": "Auf diesem Radio läuft {current}. Du kannst es per USB mit dem Firmware-Installer dieser Website aktualisieren, in Chrome, Edge, Opera oder Firefox ab Version 151 auf einem Computer.",
+  "forkNote": "Nutzt du eine abgewandelte Version der Firmware, zum Beispiel RESONIK? Dieses Update würde sie ersetzen.",
+  "openInstaller": "Firmware-Installer öffnen",
+  "releaseNotes": "Neu in {latest}",
+  "dismiss": "Hinweis zum Firmware-Update ausblenden"
+}

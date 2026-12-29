@@ -1,0 +1,62 @@
+{
+  "title": "Connetti il tuo ATS Mini",
+  "lead": "Scegli come è collegata la radio. La connessione con la radio funziona nel browser e non passa mai da un server.",
+  "transport": "Connessione",
+  "usbTitle": "USB (seriale)",
+  "usbBadge": "Consigliata",
+  "usbDescription": "Screenshot veloci e modifica del tema. Serve un cavo USB-C per dati; dal firmware 2.34 anche Settings → USB Port → Ad hoc sulla radio.",
+  "bleTitle": "Bluetooth LE",
+  "bleBadge": "Firmware 2.34+",
+  "bleDescription": "Nessun cavo, quindi l’uscita audio della radio resta libera dai disturbi USB. Serve Settings → Bluetooth → Ad hoc sulla radio.",
+  "unsupportedUsb": "Non disponibile in questo browser",
+  "unsupportedBle": "Non disponibile in questo browser",
+  "baudRate": "Velocità (baud)",
+  "connect": "Connetti",
+  "connecting": "Connessione…",
+  "tryDemo": "Prova senza radio",
+  "demoFailed": "Impossibile caricare la demo. Controlla la connessione a internet e riprova.",
+  "cableLink": "Che cavo mi serve?",
+  "guideLink": "Guida per iniziare",
+  "browserNote": "Funziona in Chrome, Edge e Opera e, su computer, in Firefox 151 (maggio 2026) o successivo, solo via USB. Safari non supporta né USB né Bluetooth.",
+  "menuLabel": "Connessione",
+  "connectedVia": "Connessa tramite {transport}",
+  "offline": "Offline",
+  "baudValue": "{rate} Bd",
+  "intro": {
+    "title": "Che cos’è ATS Mini Controller?",
+    "body": "Un’app web gratuita che controlla a distanza l’ATS Mini, un ricevitore tascabile per FM, onde lunghe, medie e corte con SSB, direttamente dal browser. Niente da installare, nessun account, e il traffico radio non lascia mai il tuo computer.",
+    "featuresHeading": "Cosa puoi fare",
+    "features": {
+      "tune": {
+        "title": "Sintonizza a distanza",
+        "text": "Digita una frequenza: banda, modo e passo si adeguano."
+      },
+      "screen": {
+        "title": "Vedi lo schermo della radio",
+        "text": "Catture del display, su richiesta o dopo ogni modifica."
+      },
+      "memory": {
+        "title": "99 slot di memoria",
+        "text": "Leggili, modificali e inviali, con verifica dopo ogni invio."
+      },
+      "stations": {
+        "title": "Cosa è in onda",
+        "text": "Palinsesti EiBi, più spot POTA, DX Cluster e PSK."
+      },
+      "scan": {
+        "title": "Scansione e decodifica",
+        "text": "Uno scanner di spettro e decoder CW, RTTY, FT8 e SSTV."
+      },
+      "logbook": {
+        "title": "Diario di ascolto",
+        "text": "Annota ciò che ascolti ed esportalo in CSV o ADIF."
+      }
+    },
+    "moreHeading": "Per saperne di più"
+  },
+  "preview": {
+    "heading": "Guardala in azione",
+    "desktopAlt": "Il controller in un browser desktop: schermo della radio, sintonia, comandi ed elenco delle memorie affiancati.",
+    "phoneAlt": "Il controller sul telefono: lo schermo della radio e, in basso, Sintonia, Memoria, Stazioni e Altro."
+  }
+}

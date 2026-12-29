@@ -1,0 +1,6 @@
+{
+  "solarFetchFailed": "Failed to fetch solar data",
+  "weatherFetchFailed": "Failed to fetch weather data",
+  "geolocationNotSupported": "Geolocation not supported",
+  "invalidCoordinates": "Invalid coordinates"
+}

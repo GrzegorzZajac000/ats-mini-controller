@@ -1,0 +1,119 @@
+// Clean-room implementation of the R8xx IF-filter control, written from a
+// specification built on the Rafael Micro R820T2 Register Description, the
+// R820T datasheet and the Realtek RTL2832U datasheet. No GPL/LGPL driver
+// source was consulted.
+@use 'type' as *;
+
+.dialog.dialog {
+  max-width: calc(100vw - var(--space-8));
+}
+
+.spacer {
+  flex: 1 1 auto;
+}
+
+.text {
+  @include type('body-default');
+
+  color: var(--color-fg-default);
+  margin: 0;
+}
+
+.note {
+  @include type('body-small');
+
+  color: var(--color-fg-muted);
+  margin: 0;
+}
+
+.error {
+  @include type('body-default');
+
+  color: var(--color-fg-danger);
+  margin: 0;
+}
+
+.progress {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.phase {
+  @include type('label-strong');
+
+  color: var(--color-fg-default);
+  margin: 0;
+}
+
+.bar {
+  background: var(--color-bg-subtle);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-full);
+  height: 8px;
+  overflow: hidden;
+
+  span {
+    background: var(--color-bg-accent);
+    border-radius: inherit;
+    display: block;
+    height: 100%;
+  }
+}
+
+.eta {
+  @include type('mono-small');
+
+  color: var(--color-fg-muted);
+  margin: 0;
+}
+
+.result {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.resultTitle {
+  @include type('label-strong');
+
+  color: var(--color-fg-default);
+  margin: 0;
+}
+
+.tableWrap {
+  overflow-x: auto;
+}
+
+.table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.caption {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+  padding-bottom: var(--space-1);
+  text-align: left;
+}
+
+.table th,
+.table td {
+  padding: var(--space-1) var(--space-2);
+  text-align: left;
+}
+
+.table thead th {
+  @include type('overline');
+
+  color: var(--color-fg-subtle);
+  text-transform: none;
+}
+
+.mono {
+  @include type('mono-small');
+
+  color: var(--color-fg-default);
+  white-space: nowrap;
+}

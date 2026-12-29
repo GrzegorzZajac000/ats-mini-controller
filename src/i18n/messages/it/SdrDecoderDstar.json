@@ -1,0 +1,23 @@
+{
+  "hfNote": "Legge chi chiama chi su un canale D-STAR — mai la voce. I nominativi si vedono come ricevuti e non vengono mai cercati. I byte slow-data sono trasportati, mai interpretati. Ascolta un canale da 6 kHz.",
+  "columns": {
+    "kind": "Tipo",
+    "from": "Da (nominativo)",
+    "to": "A (nominativo)",
+    "lastAtMs": "Ultimo ascolto (UTC)",
+    "count": "Messaggi"
+  },
+  "kinds": {
+    "call": "Chiamata",
+    "data": "Pacchetto dati",
+    "end": "Fine trasmissione"
+  },
+  "rows": {
+    "call": "Chiamata {from} → {to} via {via}",
+    "dataHeader": "Intestazione pacchetto dati (non letta)",
+    "ended": "Fine trasmissione",
+    "timedOut": "Chiamata scaduta (nessun frame da 1 s)",
+    "replaced": "Sostituita da una nuova chiamata (nessun frame di fine)",
+    "slowData": "slow-data #{frame}: {bytes}"
+  }
+}

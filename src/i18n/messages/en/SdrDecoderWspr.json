@@ -1,0 +1,12 @@
+{
+  "columns": {
+    "time": "Slot (UTC)",
+    "snr": "SNR (dB)",
+    "dt": "Δt (s)",
+    "freq": "Frequency",
+    "drift": "Drift (Hz)",
+    "call": "Call sign",
+    "grid": "Locator",
+    "dBm": "Power (dBm)"
+  }
+}

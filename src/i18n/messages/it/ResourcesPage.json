@@ -1,0 +1,9 @@
+{
+  "title": "Risorse",
+  "description": "Risorse selezionate e con link verificati per gli ascoltatori di onde corte, dell’ATS Mini e di RTL-SDR: elenchi di frequenze e database di stazioni, propagazione e meteo spaziale, segnali orari e stazioni utility, SDR online, guide a RTL-SDR e strumenti per imparare.",
+  "ogTitle": "Risorse | {siteName}",
+  "backToController": "← Torna al controller",
+  "heading": "Risorse per gli ascoltatori di onde corte, dell’ATS Mini e di RTL-SDR",
+  "intro": "Una raccolta selezionata a mano, con link verificati, delle migliori risorse gratuite (e qualche freemium) per ottenere di più da un ATS Mini o da una chiavetta RTL-SDR: dove scoprire chi sta trasmettendo, come leggere la propagazione, cosa sono quei segnali misteriosi, come preparare la chiavetta e dove si ritrova la community. Alcune di queste (palinsesti EiBi, dati solari e meteo) sono già integrate nell’app e sono elencate qui come fonti originali.",
+  "disclaimer": "Si tratta di siti esterni indipendenti, non affiliati ad ATS Mini Controller. I link sono stati verificati al momento della compilazione di questa pagina; se uno è cambiato o non esiste più, <contactLink>faccelo sapere</contactLink>."
+}

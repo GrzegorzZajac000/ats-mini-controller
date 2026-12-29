@@ -1,0 +1,628 @@
+@use 'type' as *;
+@use 'mixins' as *;
+@use 'breakpoints' as *;
+
+// Cockpit: the whole viewport, bg/sunken, 64 px top bar, cards on
+// surface. A modal <dialog>, so it sits in the top layer above everything.
+.cockpit {
+  background: var(--color-bg-sunken);
+  border: 0;
+  color: var(--color-fg-default);
+  height: 100dvh;
+  margin: 0;
+  max-height: none;
+  max-width: none;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 0;
+  width: 100vw;
+
+  @include overlay-motion($from: scale(0.99));
+
+  &[open] {
+    display: flex;
+    flex-direction: column;
+  }
+
+  &::backdrop {
+    background: var(--color-bg-sunken);
+  }
+}
+
+// ── Top bar ──
+.topBar {
+  align-items: center;
+  display: flex;
+  flex: none;
+  gap: var(--space-4);
+  min-height: 64px;
+  padding: var(--space-2) var(--space-6);
+
+  @include mobile {
+    gap: 10px;
+    min-height: 56px;
+    padding: var(--space-1) var(--space-2) var(--space-1) var(--space-4);
+  }
+}
+
+.chip {
+  flex: none;
+}
+
+.chipShort {
+  display: none;
+}
+
+.battery {
+  @include type('mono-default');
+
+  align-items: center;
+  color: var(--color-fg-muted);
+  display: inline-flex;
+  flex: none;
+  gap: 6px;
+}
+
+.batteryIcon {
+  height: 18px;
+  width: 18px;
+}
+
+.title {
+  @include type('label-strong');
+
+  color: var(--color-fg-muted);
+  flex: 1 1 auto;
+  text-align: center;
+}
+
+.topActions {
+  align-items: center;
+  display: flex;
+  flex: none;
+  gap: var(--space-2);
+}
+
+.keys {
+  @include type('label-small');
+
+  align-items: center;
+  color: var(--color-fg-subtle);
+  display: inline-flex;
+  gap: 6px;
+  margin: 0 var(--space-2);
+}
+
+.exit {
+  flex: none;
+}
+
+.exitCompact {
+  display: none;
+}
+
+@include below-desktop {
+  .keys {
+    display: none;
+  }
+}
+
+@include mobile {
+  .chipLong,
+  .title {
+    @include visually-hidden;
+  }
+
+  .chipShort {
+    display: inline;
+  }
+
+  .battery {
+    @include type('mono-small');
+
+    margin-right: auto;
+  }
+
+  .topActions,
+  .exit {
+    display: none;
+  }
+
+  .exitCompact {
+    display: inline-flex;
+  }
+}
+
+// ── Body: display, controls and memory on the left, tuning on the right ──
+.body {
+  display: grid;
+  flex: 1 1 auto;
+  gap: var(--space-6);
+  grid-template-areas:
+    'display tuning'
+    'controls tuning'
+    'memory tuning';
+  grid-template-columns: minmax(0, 1fr) 480px;
+  grid-template-rows: auto auto 1fr;
+  padding: var(--space-6);
+
+  @include below-desktop {
+    grid-template-areas: 'display' 'tuning' 'controls' 'memory';
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: none;
+  }
+
+  @include mobile {
+    gap: var(--space-3);
+    padding: var(--space-2) var(--space-3) var(--space-6);
+  }
+}
+
+.card {
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-lg);
+  min-width: 0;
+}
+
+.heading {
+  @include type('heading-h4');
+}
+
+.overline {
+  @include type('overline');
+
+  color: var(--color-fg-subtle);
+}
+
+.hint {
+  @include type('body-small');
+
+  align-items: center;
+  color: var(--color-fg-subtle);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: center;
+}
+
+.inlineIcon {
+  flex: none;
+  height: 16px;
+  width: 16px;
+}
+
+// ── Radio display ──
+.display {
+  container-type: inline-size;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  grid-area: display;
+  padding: var(--space-8);
+
+  @include mobile {
+    gap: 14px;
+    padding: var(--space-4);
+  }
+}
+
+.badges {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.volumeReadout {
+  @include type('mono-default');
+
+  align-items: center;
+  color: var(--color-fg-muted);
+  display: inline-flex;
+  gap: 6px;
+  margin-left: auto;
+}
+
+.frequency {
+  align-items: baseline;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+// Capped by the display's own width (container query units) and the value's
+// length (--chars, set on the element; 0.612em is one mono character): a short
+// value keeps the full size. The unit may wrap below the digits, the digits
+// never leave the card.
+.freqValue {
+  @include type('display-frequency-hero');
+
+  color: var(--color-fg-accent);
+  font-size: min(96px, calc(100cqi / (var(--chars, 9) * 0.612)));
+  font-variant-numeric: tabular-nums;
+  line-height: 1.1;
+  white-space: nowrap;
+
+  @include below-desktop {
+    @include type('display-frequency-xl');
+
+    font-size: min(44px, calc(100cqi / (var(--chars, 9) * 0.612)));
+    line-height: 1.2;
+  }
+}
+
+.freqUnit {
+  @include type('heading-h2');
+
+  color: var(--color-fg-muted);
+}
+
+.meter {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.segments {
+  align-items: flex-end;
+  display: flex;
+  gap: 3px;
+  height: 28px;
+
+  @include mobile {
+    height: 20px;
+  }
+}
+
+.segment {
+  background: var(--color-bg-subtle);
+  border-radius: 2px;
+  flex: 1 1 0;
+  height: 100%;
+}
+
+.segmentOn {
+  background: var(--color-bg-accent);
+}
+
+.segmentHigh {
+  background: var(--color-bg-support);
+}
+
+.scale {
+  @include type('mono-small');
+
+  color: var(--color-fg-subtle);
+  display: flex;
+  justify-content: space-between;
+}
+
+.readout {
+  @include type('mono-default');
+
+  color: var(--color-fg-muted);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}
+
+// ── Controls: Band / Mode / Step / Volume cards ──
+.controls {
+  display: grid;
+  gap: var(--space-4);
+  grid-area: controls;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+
+  @include below-desktop {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  @include mobile {
+    gap: var(--space-3);
+  }
+}
+
+.control {
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+  padding: var(--space-4);
+}
+
+.stepper {
+  min-height: var(--size-target);
+}
+
+.volumeRow {
+  align-items: center;
+  display: flex;
+  gap: var(--space-2);
+}
+
+.mute {
+  @include type('label-strong');
+  @include state-transition;
+
+  align-items: center;
+  background: var(--color-bg-subtle);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+  color: var(--color-fg-default);
+  display: inline-flex;
+  flex: 1 1 auto;
+  gap: var(--space-2);
+  justify-content: center;
+  min-height: var(--size-target);
+  min-width: 0;
+  padding: 0 var(--space-2);
+
+  &[aria-pressed='true'] {
+    background: var(--color-bg-accent-subtle);
+    border-color: var(--color-fg-accent);
+  }
+
+  &:disabled,
+  &[aria-disabled='true'] {
+    cursor: not-allowed;
+    opacity: 0.5;
+  }
+}
+
+// The desktop's four narrow cards show the icon only (the level is
+// in the display's badges); the wider cards below desktop show "35 / 63".
+.muteValue {
+  white-space: nowrap;
+
+  @include desktop {
+    display: none;
+  }
+}
+
+// ── Tuning ──
+.tuning {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  grid-area: tuning;
+  justify-content: center;
+  padding: var(--space-8);
+
+  @include mobile {
+    gap: var(--space-3);
+    padding: var(--space-4);
+  }
+}
+
+.knob {
+  aspect-ratio: 1;
+  border-radius: 50%;
+  cursor: grab;
+  flex: none;
+  position: relative;
+  touch-action: none;
+  user-select: none;
+  width: min(360px, 100%);
+
+  @include below-desktop {
+    width: min(280px, 70vw);
+  }
+
+  &:active {
+    cursor: grabbing;
+  }
+}
+
+// The step knob: same parts, scaled down; the marker and dots shrink with it.
+.knobSmall {
+  width: 96px;
+
+  @include below-desktop {
+    width: 88px;
+  }
+
+  .tick::before {
+    height: 3px;
+    margin-left: -1.5px;
+    width: 3px;
+  }
+
+  .tickMajor::before {
+    height: 4px;
+    margin-left: -2px;
+    width: 4px;
+  }
+
+  .marker {
+    height: 8px;
+    margin-left: -4px;
+    width: 8px;
+  }
+}
+
+.knobDisabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.ring {
+  background: var(--color-bg-raised);
+  border: 2px solid var(--color-border-strong);
+  border-radius: 50%;
+  inset: 0;
+  position: absolute;
+}
+
+.tick {
+  inset: 0;
+  position: absolute;
+
+  &::before {
+    background: var(--color-fg-subtle);
+    border-radius: 50%;
+    content: '';
+    height: 5px;
+    left: 50%;
+    margin-left: -2.5px;
+    position: absolute;
+    top: 3.5%;
+    width: 5px;
+  }
+}
+
+.tickMajor::before {
+  background: var(--color-fg-muted);
+  height: 8px;
+  margin-left: -4px;
+  width: 8px;
+}
+
+// The dial turns with the pointer, exactly: never transitioned.
+.dial {
+  background: var(--color-bg-subtle);
+  border: 1px solid var(--color-border-default);
+  border-radius: 50%;
+  box-shadow: var(--elevation-2);
+  inset: 13.5%;
+  position: absolute;
+}
+
+.marker {
+  background: var(--color-bg-accent);
+  border-radius: 50%;
+  height: 18px;
+  left: 50%;
+  margin-left: -9px;
+  position: absolute;
+  top: 7%;
+  width: 18px;
+}
+
+.cap {
+  background: var(--color-bg-raised);
+  border: 1px solid var(--color-border-default);
+  border-radius: 50%;
+  inset: 40%;
+  position: absolute;
+}
+
+.stepRow {
+  align-items: center;
+  display: flex;
+  gap: var(--space-4);
+}
+
+.stepText {
+  @include type('mono-default');
+
+  min-width: 84px;
+  text-align: center;
+}
+
+.seekRow {
+  display: flex;
+  gap: var(--space-3);
+  width: 100%;
+}
+
+.seekButton {
+  flex: 1 1 0;
+  min-height: var(--size-target);
+}
+
+// The seek outcome's live region: always mounted, collapses while empty.
+.seekStatus {
+  @include type('label-default');
+
+  color: var(--color-fg-muted);
+  text-align: center;
+
+  &:empty {
+    margin-top: calc(-1 * var(--space-5));
+  }
+}
+
+// ── Memory quick recall ──
+.memory {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  grid-area: memory;
+  padding: var(--space-5);
+
+  @include mobile {
+    padding: var(--space-4);
+  }
+}
+
+.memoryHeader {
+  align-items: center;
+  display: flex;
+  gap: 10px;
+}
+
+.allSlots {
+  margin-left: auto;
+}
+
+.slots {
+  display: grid;
+  gap: var(--space-3);
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  list-style: none;
+}
+
+.slot {
+  @include state-transition;
+
+  background: var(--color-bg-sunken);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-md);
+  color: var(--color-fg-default);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 14px;
+  text-align: left;
+  width: 100%;
+
+  &:hover:not(:disabled) {
+    border-color: var(--color-border-strong);
+  }
+
+  &:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+  }
+}
+
+.slotCurrent {
+  background: var(--color-bg-accent-subtle);
+  border-color: var(--color-fg-accent);
+}
+
+.slotMeta {
+  @include type('label-small');
+
+  align-items: center;
+  color: var(--color-fg-muted);
+  display: flex;
+  gap: var(--space-2);
+}
+
+.slotFreq {
+  @include type('mono-default');
+}
+
+.slotName {
+  @include type('label-strong');
+
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

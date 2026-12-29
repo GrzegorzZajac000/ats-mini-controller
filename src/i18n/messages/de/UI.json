@@ -1,0 +1,12 @@
+{
+  "close": "Schließen",
+  "dismiss": "Ausblenden",
+  "opensInNewTab": "(öffnet in einem neuen Tab)",
+  "loading": "Wird geladen …",
+  "previousValue": "{label}: vorheriger Wert",
+  "nextValue": "{label}: nächster Wert",
+  "decrease": "{label} verringern",
+  "increase": "{label} erhöhen",
+  "breadcrumb": "Pfadnavigation",
+  "valueOf": "{value} von {max}"
+}

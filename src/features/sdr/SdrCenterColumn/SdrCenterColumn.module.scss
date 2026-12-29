@@ -1,0 +1,207 @@
+@use 'type' as *;
+
+.column {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  min-width: 0;
+}
+
+.section {
+  min-width: 0;
+
+  &:empty {
+    display: none;
+  }
+}
+
+.frozen {
+  opacity: 0.5;
+}
+
+.output {
+  // Its own width decides how the collapsed row packs (below).
+  container: sdr-output / inline-size;
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--elevation-1);
+  display: flex;
+  flex-direction: column;
+  min-height: 48px;
+  min-width: 0;
+}
+
+// The one row of the bar, collapsed or expanded: the
+// main cell (label and tabs, or the tablist) shrinks and wraps inside
+// itself; the end cell (the pop-out and the chevron) keeps its place at the
+// end of the first line. Top-aligned, so a second line of tabs grows the row
+// downwards and the chevron stays level with the first tabs.
+.tabRow {
+  align-items: flex-start;
+  display: flex;
+  gap: var(--space-2);
+  min-height: 46px;
+  min-width: 0;
+  padding: 3px var(--space-1) 3px var(--space-3);
+}
+
+.rowMain {
+  align-items: center;
+  display: flex;
+  flex: 1 1 auto;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.rowEnd {
+  align-items: center;
+  display: flex;
+  flex: none;
+  gap: var(--space-1);
+  margin-inline-start: auto;
+}
+
+.outputHead {
+  align-items: center;
+  display: inline-flex;
+  flex: none;
+  gap: var(--space-2);
+  min-height: var(--size-control);
+}
+
+.outputIcon {
+  color: var(--color-fg-muted);
+  flex: none;
+  height: 16px;
+  width: 16px;
+}
+
+.outputLabel {
+  @include type('label-default');
+
+  flex: none;
+}
+
+.outputDivider {
+  background: var(--color-border-default);
+  flex: none;
+  height: 20px;
+  width: 1px;
+}
+
+// A ghost tab button may be wider than the room a 320 px phone leaves it
+// ("Signals in view · 12" in Polish): its words wrap inside the button
+// rather than push the bar sideways (WCAG 1.4.10). Two classes: the
+// primitive's own nowrap comes later in some chunk orders.
+.rowMain > .outputTab {
+  flex: 0 1 auto;
+  min-width: 0;
+  white-space: normal;
+}
+
+// The tab strip may be wider than its cell (three tabs, Polish and German
+// names, the side panel open at 1280 px): its tabs wrap onto a second line
+// instead of scrolling sideways and cutting "Recordings" off.
+.tabRow .outputTabs {
+  flex: 0 1 auto;
+  flex-wrap: wrap;
+  min-width: 0;
+  overflow: visible;
+
+  > button {
+    padding: 0 var(--space-2);
+
+    // The live count (0, 9, 10, 100) keeps one box: a count that gained a
+    // digit would widen the tab, flip "Recordings" to the other row and move
+    // the spectrum under the pointer.
+    > span {
+      display: inline-block;
+      font-variant-numeric: tabular-nums;
+      min-width: 3ch;
+      text-align: center;
+    }
+  }
+}
+
+.panel {
+  min-width: 0;
+  padding: var(--space-3) var(--space-4);
+}
+
+.panel[hidden] {
+  display: none;
+}
+
+.pipBody {
+  padding: var(--space-3) var(--space-4);
+}
+
+// --- desktop: a scrolling page ------
+//
+// A window-height frame left the spectrum far too low. The workspace is a page that
+// scrolls: the VFO bar at its own height, then the spectrum card filling
+// the rest of the first screen, then the Output section below. With the
+// page at the top the card ends 16 px above the window's bottom edge (the
+// gutter it has on every other side) and is never under 560 px:
+//   100dvh − the chrome (`--sdr-chrome`: header 64 + 1, status strip 56 + 1)
+//   − the page's 16 px above the grid − the VFO bar (`--sdr-tune-h`,
+//   measured by SdrCenterColumn) − the column's 16 px gap − the 16 px gutter.
+// 1440 × 900 with one VFO row: about 600 px; 1920 × 1080 about 780.
+// A fixed height, not a minimum: the card fits itself into any height from
+// 320 px (SdrSpectrum's styles), so nothing inside can grow it.
+.column[data-sdr-fill] {
+  --sdr-chrome: 122px;
+
+  > .section {
+    flex: none;
+  }
+
+  > .fill {
+    display: flex;
+    flex: none;
+    flex-direction: column;
+    height: max(560px, calc(100dvh - var(--sdr-chrome) - var(--sdr-tune-h, 0px) - var(--space-4) * 3));
+
+    // The spectrum card itself (SdrSpectrum's root): as tall as the section.
+    > * {
+      flex: 1 1 auto;
+      min-height: 0;
+    }
+  }
+}
+
+// From tablet up the Output section is open for good, its
+// body at least 500 px tall. The Signals and Events grids take most of it
+// and scroll inside (`[data-sdr-output-always]`, their own stylesheets);
+// the other tabs keep the same room, so switching tabs does not move the
+// page. The phone keeps its collapsed bar.
+.output.always > .panel {
+  min-height: 500px;
+}
+
+// The phone's rows under the spectrum: Mode · Bandwidth · Step, the
+// VFO's actions, the volume row. On the page itself, no card: the room a
+// 320 px screen has goes to the controls.
+.phoneRows {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+// Four tabs (Events is the fourth) in a narrow column (1280 px with both
+// rails open: 580 px; Polish and German words) must stay one row:
+// the "Output" word gives way to its icon (the region keeps the name)
+// and the tab buttons take less padding.
+@container sdr-output (max-width: 720px) {
+  .outputLabel,
+  .outputDivider {
+    display: none;
+  }
+
+  .rowMain > .outputTab {
+    padding-inline: var(--space-2);
+  }
+}

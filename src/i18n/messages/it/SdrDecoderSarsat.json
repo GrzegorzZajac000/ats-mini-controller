@@ -1,0 +1,51 @@
+{
+  "hfNote": "Sono radiofari di emergenza veri, e il sistema Cospas-Sarsat riceve già ogni allarme. Se uno sembra sconosciuto ai soccorsi, avvisa il centro di soccorso nazionale o il numero di emergenza locale. Questa app non segnala, non invia e non inoltra nulla.",
+  "columns": {
+    "hexId": "ID del radiofaro",
+    "type": "Tipo",
+    "country": "Paese",
+    "protocol": "Protocollo",
+    "lat": "Latitudine",
+    "lon": "Longitudine",
+    "freq": "Frequenza",
+    "count": "Ricevuto",
+    "last": "Ultima volta (UTC)",
+    "flags": "Modo"
+  },
+  "types": {
+    "epirb": "EPIRB (nave)",
+    "elt": "ELT (aeromobile)",
+    "plb": "PLB (persona)",
+    "other": "Altro o sconosciuto"
+  },
+  "flags": {
+    "none": "Normale",
+    "test": "Prova",
+    "selfTest": "Autotest"
+  },
+  "protocols": {
+    "user-orbitography": "Orbitografia (protocollo utente)",
+    "user-aviation": "Aviazione (protocollo utente)",
+    "user-maritime": "Marittimo (protocollo utente)",
+    "user-serial": "Numero di serie (protocollo utente)",
+    "user-national": "Nazionale (protocollo utente)",
+    "user-reserved": "Riservato (protocollo utente)",
+    "user-radio-callsign": "Nominativo radio (protocollo utente)",
+    "user-test": "Prova (protocollo utente)",
+    "loc-spare": "Riserva (protocollo di localizzazione)",
+    "loc-epirb-mmsi": "EPIRB con MMSI (protocollo di localizzazione)",
+    "loc-elt-24bit": "ELT con indirizzo a 24 bit (protocollo di localizzazione)",
+    "loc-elt-serial": "ELT con numero di serie (protocollo di localizzazione)",
+    "loc-elt-operator": "ELT con codice operatore (protocollo di localizzazione)",
+    "loc-epirb-serial": "EPIRB con numero di serie (protocollo di localizzazione)",
+    "loc-plb-serial": "PLB con numero di serie (protocollo di localizzazione)",
+    "loc-national-elt": "ELT nazionale (protocollo di localizzazione)",
+    "loc-elt-dt": "ELT per il tracciamento in emergenza (protocollo di localizzazione)",
+    "loc-national-epirb": "EPIRB nazionale (protocollo di localizzazione)",
+    "loc-national-plb": "PLB nazionale (protocollo di localizzazione)",
+    "loc-ship-security": "Sicurezza della nave (protocollo di localizzazione)",
+    "loc-rls": "Servizio di conferma (protocollo di localizzazione)",
+    "loc-test": "Prova (protocollo di localizzazione)",
+    "loc-national-test": "Prova nazionale (protocollo di localizzazione)"
+  }
+}

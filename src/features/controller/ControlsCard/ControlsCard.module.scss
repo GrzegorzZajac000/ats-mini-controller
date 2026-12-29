@@ -1,0 +1,114 @@
+@use 'type' as *;
+@use 'mixins' as *;
+@use 'breakpoints' as *;
+
+.srOnly {
+  @include visually-hidden;
+}
+
+.headerButton {
+  // LogEntryButton is the current UI's; give it the ghost-button footprint.
+  @include type('label-strong');
+
+  align-items: center;
+  background: transparent;
+  border-radius: var(--radius-md);
+  color: var(--color-fg-default);
+  display: inline-flex;
+  gap: var(--space-2);
+  min-height: var(--size-control);
+  padding: 0 var(--space-4);
+
+  &:hover:not(:disabled, [aria-disabled='true']) {
+    background: var(--color-bg-subtle);
+  }
+
+  &:disabled,
+  &[aria-disabled='true'] {
+    color: var(--color-fg-subtle);
+    cursor: not-allowed;
+  }
+}
+
+.notice {
+  @include type('body-small');
+
+  color: var(--color-fg-muted);
+}
+
+// Reserves its line whether or not a countdown runs, so the grid below
+// never jumps under the pointer.
+.pacedStatus {
+  @include type('mono-small');
+
+  color: var(--color-fg-warning);
+  min-height: 20px;
+}
+
+// Groups: four columns, 24 px apart; 12 px between groups.
+.columns {
+  display: grid;
+  gap: var(--space-3) var(--space-6);
+  // The first column holds the volume slider, which needs the room.
+  grid-template-columns: minmax(240px, 1.3fr) repeat(3, minmax(0, 1fr));
+
+  @include below-desktop {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  @include mobile {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+.group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.overline {
+  @include type('overline');
+
+  color: var(--color-fg-subtle);
+}
+
+.dpad {
+  display: flex;
+  gap: var(--space-2);
+}
+
+.ok {
+  flex: 1 1 auto;
+}
+
+.volumeRow {
+  align-items: center;
+  display: flex;
+  gap: var(--space-2);
+}
+
+.slider {
+  flex: 1 1 auto;
+}
+
+.extra {
+  border-top: 1px solid var(--color-border-default);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding-top: var(--space-4);
+}
+
+.extraButtons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}

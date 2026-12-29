@@ -1,0 +1,73 @@
+@use 'type' as *;
+@use 'mixins' as *;
+@use 'breakpoints' as *;
+
+// 56 px on phones (12/8 sides), 64 px on desktop (24 sides).
+.bar {
+  align-items: center;
+  background: var(--color-bg-surface);
+  border-bottom: 1px solid var(--color-border-default);
+  display: flex;
+  gap: 10px;
+  min-height: 56px;
+  padding: 0 var(--space-2) 0 var(--space-3);
+
+  @include tablet-up {
+    gap: var(--space-3);
+    min-height: 64px;
+    padding: 0 var(--space-6);
+  }
+}
+
+.skip {
+  @include visually-hidden;
+
+  &:focus {
+    background: var(--color-bg-raised);
+    clip-path: none;
+    height: auto;
+    left: var(--space-2);
+    margin: 0;
+    padding: var(--space-2) var(--space-3);
+    top: var(--space-2);
+    width: auto;
+    z-index: 80;
+  }
+}
+
+.logo {
+  flex: none;
+}
+
+.title {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.name {
+  @include type('label-strong');
+
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.subtitle {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.chip {
+  flex: none;
+}
+
+// Desktop only (from 1280 px); phones and tablets have it under the content
+// (ListenerView's footer).
+.disconnect {
+  @include below-desktop {
+    display: none;
+  }
+}

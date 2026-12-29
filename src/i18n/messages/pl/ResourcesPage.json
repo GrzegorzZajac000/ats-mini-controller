@@ -1,0 +1,9 @@
+{
+  "title": "Zasoby",
+  "description": "Wyselekcjonowane, sprawdzone zasoby dla słuchaczy fal krótkich oraz użytkowników ATS Mini i RTL-SDR: wykazy częstotliwości i bazy stacji, propagacja i pogoda kosmiczna, sygnały czasu i stacje użytkowe, internetowe odbiorniki SDR, instrukcje do RTL-SDR oraz narzędzia do nauki.",
+  "ogTitle": "Zasoby | {siteName}",
+  "backToController": "← Powrót do kontrolera",
+  "heading": "Zasoby dla słuchaczy fal krótkich oraz użytkowników ATS Mini i RTL-SDR",
+  "intro": "Ręcznie dobrany katalog najlepszych darmowych (i kilku freemium) zasobów — wszystkie linki sprawdziliśmy — które pozwolą wycisnąć więcej z ATS Mini albo odbiornika RTL-SDR: gdzie sprawdzić, co aktualnie nadaje, jak czytać propagację, czym są te tajemnicze sygnały, jak przygotować odbiornik i gdzie spotkasz społeczność. Kilka z nich (rozkłady EiBi, dane słoneczne i pogoda) jest już wbudowanych w aplikację — tutaj znajdziesz ich oryginalne źródła.",
+  "disclaimer": "To niezależne serwisy zewnętrzne, niepowiązane z ATS Mini Controller. Linki były sprawdzane w momencie tworzenia tej strony; jeśli któryś przestał działać lub się przeniósł, <contactLink>daj nam znać</contactLink>."
+}

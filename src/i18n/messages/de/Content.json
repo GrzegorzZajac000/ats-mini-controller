@@ -1,0 +1,66 @@
+{
+  "onThisPage": "Auf dieser Seite",
+  "onThisPageCount": "Auf dieser Seite · {count, plural, one {# Abschnitt} other {# Abschnitte}}",
+  "contentsCount": "Inhalt · {count, plural, one {# Abschnitt} other {# Abschnitte}}",
+  "readTime": "{minutes} Min. Lesezeit",
+  "updated": "Aktualisiert am {date}",
+  "readGuide": "Anleitung lesen",
+  "pager": {
+    "label": "Weitere Anleitungen",
+    "previous": "Zurück",
+    "next": "Weiter",
+    "nextInSection": "Weiter in {section}"
+  },
+  "guides": {
+    "lead": "{count} Schritt-für-Schritt-Anleitungen für den ATS Mini, RTL-SDR-Empfänger und diese App, von der ersten USB-Verbindung bis zur Firmware-Wiederherstellung und zu den Decodern. Für Einsteiger geschrieben, auch für erfahrene DXer nützlich.",
+    "topic": "Thema",
+    "all": "Alle",
+    "searchLabel": "Anleitungen durchsuchen",
+    "searchPlaceholder": "{count} Anleitungen durchsuchen …",
+    "allInSection": "Alle {count} Anleitungen",
+    "moreTopics": "Weitere Themen",
+    "guideCount": "{count, plural, one {# Anleitung} other {# Anleitungen}}",
+    "noMatch": "Keine Anleitung passt zu „{query}“.",
+    "shown": "{count, plural, =0 {Keine Anleitungen} one {# Anleitung} other {# Anleitungen}} angezeigt",
+    "device": "Gerät",
+    "allDevices": "Alle Geräte"
+  },
+  "tools": {
+    "firmwareTitle": "Firmware-Installer",
+    "firmwareBody": "Erkennt OSPI oder QSPI und schreibt die passende Version aus dem Browser.",
+    "firmwareCta": "Installer öffnen",
+    "controllerTitle": "Am eigenen Radio ausprobieren",
+    "controllerBody": "Über USB oder Bluetooth verbinden und im Controller mitverfolgen.",
+    "controllerCta": "Controller öffnen"
+  },
+  "gear": {
+    "browseAll": "Alles Zubehör"
+  },
+  "resources": {
+    "jumpTo": "Springe zu",
+    "linkCount": "{count, plural, one {# Link} other {# Links}}",
+    "showAll": "Alle {count} anzeigen",
+    "showFewer": "Weniger anzeigen",
+    "builtIn": "In die App eingebaut"
+  },
+  "document": {
+    "print": "Drucken oder als PDF speichern"
+  },
+  "sponsors": {
+    "anonymous": "Anonym",
+    "payments": "Zahlungen",
+    "chartLabel": "Unterstützung pro Tag in den letzten {days} Tagen",
+    "daysAgo": "vor {days} Tagen",
+    "today": "Heute"
+  },
+  "notFound": {
+    "home": "Controller öffnen",
+    "guides": "Anleitungen ansehen",
+    "search": "Website durchsuchen",
+    "popular": "Beliebte Seiten",
+    "gettingStarted": "Erste Schritte"
+  },
+  "devices": {
+    "label": "Geräte"
+  }
+}

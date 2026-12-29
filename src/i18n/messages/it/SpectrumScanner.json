@@ -1,0 +1,68 @@
+{
+  "chart": {
+    "ariaLabel": "Grafico scansione spettro: RSSI nell'intervallo di frequenze"
+  },
+  "fields": {
+    "band": "Banda",
+    "selectBand": "Seleziona banda...",
+    "start": "Inizio",
+    "startPlaceholder": "es. 7.000",
+    "end": "Fine",
+    "endPlaceholder": "es. 7.300",
+    "mode": "Modo",
+    "step": "Passo",
+    "selectStep": "Seleziona passo...",
+    "bandwidth": "Larghezza di banda"
+  },
+  "info": {
+    "dataPoints": "{count, plural, one {# punto dati} other {# punti dati}} per sweep",
+    "modeInfo": "· Modo: {mode}",
+    "sweepProgress": "Sweep #{sweep} · Punto {point}/{total}",
+    "atFrequency": "· {freq}"
+  },
+  "export": {
+    "pngTitle": "Esporta il grafico come PNG",
+    "pngLabel": "PNG",
+    "csvTitle": "Esporta i dati come CSV",
+    "csvLabel": "CSV"
+  },
+  "buttons": {
+    "startScan": "Avvia scansione",
+    "stopScan": "Ferma scansione"
+  },
+  "toast": {
+    "selectBandRequired": "Seleziona una banda",
+    "invalidBand": "Banda non valida",
+    "invalidFrequencies": "Inserisci frequenze valide",
+    "endMustExceedStart": "La frequenza finale deve essere maggiore di quella iniziale",
+    "startBelowMinimum": "Inizio sotto il minimo della banda ({min})",
+    "endAboveMaximum": "Fine sopra il massimo della banda ({max})",
+    "selectStepRequired": "Seleziona un passo",
+    "rangeTooNarrow": "Intervallo troppo stretto per il passo selezionato",
+    "deviceNotConnected": "Dispositivo non connesso o stato non disponibile",
+    "scanError": "Errore di scansione: {message}"
+  },
+  "status": {
+    "startingScan": "Avvio scansione...",
+    "sweepInProgress": "Sweep #{num} in corso...",
+    "stopping": "Arresto...",
+    "scanStopped": "Scansione interrotta"
+  },
+  "markers": {
+    "showLabels": "Etichette stazioni",
+    "legend": {
+      "eibi": "Emittente EiBi",
+      "pota": "POTA",
+      "dxc": "Cluster DX",
+      "psk": "PSK Reporter"
+    },
+    "tooltip": {
+      "allDay": "24 h",
+      "time": "{time} UTC",
+      "more": "+{count, plural, one {# altra} other {# altre}}"
+    },
+    "stationsInRange": "Stazioni nell'intervallo ({count})",
+    "listEmpty": "Al momento nessuna stazione nota nell'intervallo scansionato",
+    "tuneTo": "Sintonizza su {label}, {freq}, {mode}, {source}"
+  }
+}

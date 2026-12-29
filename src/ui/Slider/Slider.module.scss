@@ -1,0 +1,122 @@
+@use 'type' as *;
+@use 'mixins' as *;
+
+.slider {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.label {
+  @include type('label-strong');
+}
+
+.hidden {
+  @include visually-hidden;
+}
+
+.row {
+  align-items: center;
+  display: flex;
+  gap: var(--space-2);
+}
+
+.button {
+  @include state-transition;
+
+  align-items: center;
+  background: var(--color-bg-subtle);
+  border-radius: var(--radius-md);
+  color: var(--color-fg-default);
+  display: inline-flex;
+  flex: none;
+  height: var(--size-control);
+  justify-content: center;
+  width: var(--size-control);
+
+  @media (pointer: coarse) {
+    height: var(--size-target);
+    width: var(--size-target);
+  }
+
+  &:disabled,
+  &[aria-disabled='true'] {
+    color: var(--color-fg-subtle);
+    cursor: not-allowed;
+  }
+}
+
+@media (hover: hover) {
+  .button:hover:not(:disabled, [aria-disabled='true']) {
+    background: var(--color-bg-subtle-hover);
+  }
+}
+
+.icon {
+  height: var(--size-icon);
+  width: var(--size-icon);
+}
+
+// A 24 px tall control (WCAG 2.5.8) drawing a 6 px track: accent fill up to
+// the value, border/strong after it (the filled part carries meaning, ≥3:1 —
+// WCAG 1.4.11).
+.range {
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+  flex: 1 1 auto;
+  height: 24px;
+  min-width: 0;
+
+  &::-webkit-slider-runnable-track {
+    background: linear-gradient(to right, var(--color-bg-accent) var(--fill), var(--color-border-strong) var(--fill));
+    border-radius: var(--radius-full);
+    height: 6px;
+  }
+
+  &::-moz-range-track {
+    background: var(--color-border-strong);
+    border-radius: var(--radius-full);
+    height: 6px;
+  }
+
+  &::-moz-range-progress {
+    background: var(--color-bg-accent);
+    border-radius: var(--radius-full);
+    height: 6px;
+  }
+
+  &::-webkit-slider-thumb {
+    appearance: none;
+    background: var(--color-fg-default);
+    border: 2px solid var(--color-bg-accent);
+    border-radius: 50%;
+    height: 20px;
+    margin-top: -7px;
+    width: 20px;
+  }
+
+  &::-moz-range-thumb {
+    background: var(--color-fg-default);
+    border: 2px solid var(--color-bg-accent);
+    border-radius: 50%;
+    height: 16px;
+    width: 16px;
+  }
+
+  &:disabled,
+  &[aria-disabled='true'] {
+    cursor: not-allowed;
+    opacity: 0.5;
+  }
+}
+
+.value {
+  @include type('mono-default');
+
+  flex: none;
+  font-variant-numeric: tabular-nums;
+  min-width: 2ch;
+  text-align: right;
+}

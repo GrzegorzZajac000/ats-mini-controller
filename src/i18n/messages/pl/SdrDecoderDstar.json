@@ -1,0 +1,23 @@
+{
+  "hfNote": "Odczytuje, kto do kogo dzwoni na kanale D-STAR — nigdy głos. Znaki wywoławcze widać wprost, nigdy nie są wyszukiwane. Bajty slow-data są przenoszone, nigdy interpretowane. Nasłuchuje jednego kanału 6 kHz.",
+  "columns": {
+    "kind": "Typ",
+    "from": "Od (znak)",
+    "to": "Do (znak)",
+    "lastAtMs": "Ostatnio słyszano (UTC)",
+    "count": "Wiadomości"
+  },
+  "kinds": {
+    "call": "Połączenie",
+    "data": "Pakiet danych",
+    "end": "Koniec transmisji"
+  },
+  "rows": {
+    "call": "Połączenie {from} → {to} przez {via}",
+    "dataHeader": "Nagłówek pakietu danych (nie analizowany)",
+    "ended": "Koniec transmisji",
+    "timedOut": "Połączenie wygasło (brak ramek przez 1 s)",
+    "replaced": "Zastąpione nowym połączeniem (bez ramki końcowej)",
+    "slowData": "slow-data #{frame}: {bytes}"
+  }
+}

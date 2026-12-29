@@ -1,0 +1,47 @@
+{
+  "cancelled": {
+    "usb": "No port chosen. Switch the radio on and use a data cable, then choose it again.",
+    "ble": "No radio chosen. Set Bluetooth to Ad hoc on the radio and disconnect other devices, then try again."
+  },
+  "notListed": "Radio not in the list?",
+  "usbSteps": {
+    "power": "Switch the radio on. A radio that is off, also through its Off Timer, is not listed.",
+    "cable": "Use a data cable. With a charge-only cable the list stays empty.",
+    "name": "Look for “USB JTAG/serial debug unit”, or a COM, ttyACM or cu.usbmodem port. The radio rarely shows up as ATS Mini."
+  },
+  "bleSteps": {
+    "adHoc": "On the radio, set Settings → Bluetooth → Ad hoc (firmware 2.34 or newer). Off and HID hide it.",
+    "other": "Disconnect any other phone, computer, tab or app. While one is connected, the radio is not listed.",
+    "name": "Keep the radio on and close. Look for ATS-Mini, or the name you gave it."
+  },
+  "cableLink": "Which cable works",
+  "usbGuideLink": "More USB checks",
+  "bleGuideLink": "More Bluetooth checks",
+  "usb": {
+    "busyTab": "This app is connected to a radio in another tab. Disconnect it there or close that tab, then try again.",
+    "busyInstaller": "The firmware installer in another tab is using the radio. Finish or close it there, then try again.",
+    "busy": "The radio is listed, but its port would not open. Another program is probably using it: this app in another browser, a CAT, logging or FM-DX program, Arduino IDE or a serial monitor. Close it, then try again. If that does not help, unplug the radio and plug it back in.",
+    "linux": "On Linux, your user also needs access to serial ports: add it to the dialout group (uucp on Arch), then log out and in again. A Snap or Flatpak browser may need the serial port permission too.",
+    "picker": "The browser did not open the list of ports. Reload the page, then press Connect again.",
+    "api": "This browser cannot use USB serial ports. Choose Bluetooth LE, or use Chrome, Edge, Opera or Firefox 151 or newer on a computer.",
+    "noUsbId": "The port you chose is not a USB device, so it is probably not the radio. Press Connect again and choose “USB JTAG/serial debug unit”, or the COM, ttyACM or cu.usbmodem port that appears when you plug the radio in."
+  },
+  "ble": {
+    "noAdapter": "Your browser finds no Bluetooth on this device. Turn Bluetooth on or plug in an adapter, or connect with a USB cable.",
+    "permission": "The browser is not allowed to look for Bluetooth devices. Allow it in your system settings (on Android: Nearby devices), then try again.",
+    "disabled": "This browser does not let sites use Bluetooth. Open the browser's settings, go to Privacy and security → Site settings → Bluetooth devices, let sites ask to connect, then reload this page. If your organisation manages the browser, connect with a USB cable instead.",
+    "unsupported": "This browser cannot use Bluetooth LE on this device. Connect with a USB cable, or use Chrome or Edge.",
+    "vanished": "The radio left the list as you chose it. Keep it on and close, then press Connect and choose it again.",
+    "picker": "The browser did not open the list of Bluetooth devices. Reload the page, then press Connect again.",
+    "outOfRange": "The browser lost the radio while connecting. If another phone or app is connected to the radio, disconnect it; otherwise switch the radio’s Bluetooth off and on. Then press Connect again.",
+    "timeout": "The radio did not answer in time. Check that its Bluetooth is set to Ad hoc and that nothing else is connected to it, then try again.",
+    "serviceMissing": "The radio answered, but your computer lists no remote control on it. If the radio appears in your system’s Bluetooth settings, remove it there. Switch the radio off and on, then connect again from here.",
+    "notify": "The radio connected, but its updates could not be switched on. Switch the radio off and on, then try again. If this started after a firmware change, remove the radio in your system’s Bluetooth settings.",
+    "link": "The radio was found, but the Bluetooth link did not hold. Keep the radio close and its Bluetooth set to Ad hoc, then try again. The radio takes one Bluetooth connection at a time: disconnect any other phone, computer or app first. On Windows, if it keeps failing, remove the radio in Settings → Bluetooth & devices and connect again from here."
+  },
+  "otherTab": {
+    "controller": "This app is connected to a radio in another tab.",
+    "installer": "The firmware installer in another tab is using a radio."
+  },
+  "silentNoUsbId": "The port you chose is not a USB device, so it is probably not the radio. Disconnect, press Connect again and choose “USB JTAG/serial debug unit”, or the COM, ttyACM or cu.usbmodem port that appears when you plug the radio in."
+}

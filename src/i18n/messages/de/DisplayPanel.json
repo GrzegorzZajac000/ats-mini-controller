@@ -1,0 +1,21 @@
+{
+  "screenAlt": "ATS-Mini-Display",
+  "progressKB": "{value} KB",
+  "connected": "Verbunden",
+  "notConnected": "Nicht verbunden",
+  "gallery": "Galerie ({count})",
+  "autoScreenshot": "Auto-Screenshot",
+  "view": {
+    "cockpit": "Cockpit",
+    "pip": "Mini-Fenster"
+  },
+  "binaryTransfer": {
+    "warning": "Bildschirmaufnahmen sind bei dieser Firmware langsam — das ganze Bild kommt als Rohdaten an.",
+    "progress": "{received} von {total} Byte",
+    "progressUnknownTotal": "{received} Byte empfangen",
+    "cancel": "Abbrechen",
+    "cancelAriaLabel": "Screenshot-Erfassung abbrechen",
+    "cancelled": "Screenshot-Erfassung abgebrochen",
+    "autoUnavailable": "Auto-Screenshot ist bei dieser Firmware nicht verfügbar — schon eine einzelne Aufnahme ist langsam."
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "title": "Ascoltati di recente",
+  "description": "Un feed comunitario di ricezioni in onde corte e FM registrate con l'ATS Mini: frequenza, modo, lettura del segnale e un localizzatore approssimativo, pubblicati da ascoltatori che hanno scelto di condividerli.",
+  "ogTitle": "Ascoltati di recente | {siteName}",
+  "backToController": "← Torna al controller",
+  "heading": "Ascoltati di recente",
+  "intro": "Ogni voce qui sotto è stata registrata sull'ATS Mini di qualcuno e pubblicata di proposito: la condivisione resta disattivata finché un ascoltatore non la attiva nel registro del controller. Non ci sono account né profili — una voce è un orario, una frequenza, un modo, una lettura del segnale e una posizione approssimativa, e nulla che dica chi l'ha registrata.",
+  "privacyNote": "Le posizioni sono quadrati Maidenhead di quattro caratteri, ciascuno esteso per un grado di latitudine — circa 110 km da nord a sud — quindi un localizzatore indica una regione, non un luogo. Il nome della stazione compare solo quando il server riesce ad abbinare la frequenza alla propria copia del palinsesto EiBi; le voci senza nome sono normali, non difettose. Le voci pubblicate vengono rimosse automaticamente dopo {days} giorni e non possono essere ritirate prima, perché non esiste un account con cui farlo.",
+  "filter": {
+    "legend": "Distanza dal tuo localizzatore",
+    "all": "Tutte le voci",
+    "within": "Entro {km} km",
+    "originNote": "Le distanze sono misurate dal tuo localizzatore, {grid4}, al centro del quadrato di ogni voce. Il filtro viene applicato nel tuo browser — il tuo localizzatore non finisce mai in una richiesta.",
+    "noLocation": "Imposta una posizione nelle <controller>impostazioni di condivisione del registro</controller> del controller per filtrare per distanza."
+  },
+  "status": {
+    "loading": "Caricamento del feed…",
+    "count": "{count, plural, =0 {Nessuna ricezione da mostrare} one {# ricezione mostrata} other {# ricezioni mostrate}}",
+    "error": "Non è stato possibile caricare il feed. Potrebbe essere irraggiungibile o occupato.",
+    "retry": "Riprova"
+  },
+  "empty": {
+    "title": "Qui non ci sono ancora ricezioni.",
+    "body": "Le voci arrivano dagli ascoltatori che hanno attivato la condivisione nel registro del controller, quindi l'elenco si riempie man mano che altri scelgono di farlo. Nel frattempo le <guides>guide</guides> spiegano come ottenere un segnale che valga la pena registrare, e le <gear>pagine dell'attrezzatura</gear> mostrano le antenne che aiutano.",
+    "noneNearby": "Nessuna ricezione entro {km} km dal tuo localizzatore. Prova un raggio più ampio, o torna a tutte le voci.",
+    "windowFull": "Il feed contiene al massimo {limit} voci, dalla più recente, e quel limite è stato raggiunto — ricezioni più vecchie vicino a te possono esistere al di fuori."
+  },
+  "relative": {
+    "now": "proprio ora",
+    "minutes": "{count, plural, one {# minuto fa} other {# minuti fa}}",
+    "hours": "{count, plural, one {# ora fa} other {# ore fa}}",
+    "days": "{count, plural, one {# giorno fa} other {# giorni fa}}"
+  },
+  "row": {
+    "noStation": "non identificata",
+    "unknownTime": "orario sconosciuto",
+    "gridTitle": "Localizzatore approssimativo (quadrato Maidenhead)",
+    "distance": "≈ {km} km di distanza",
+    "signalValue": "RSSI {rssi} dBμV · SNR {snr} dB",
+    "tune": "Sintonizza",
+    "tuneNowAria": "Sintonizza — sintonizza la radio su {freq} {mode}",
+    "tuneNeedsRadio": "Collega la radio per sintonizzare",
+    "tuneAria": "Sintonizza — apri il controller con {freq} {mode} pronto da applicare"
+  },
+  "gear": {
+    "sponsored": "Sponsorizzato"
+  }
+}

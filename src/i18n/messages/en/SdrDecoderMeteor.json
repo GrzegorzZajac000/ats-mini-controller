@@ -1,0 +1,74 @@
+{
+  "settings": {
+    "mode": "Modulation",
+    "modeValues": {
+      "auto": "Automatic",
+      "qpsk72": "QPSK 72k",
+      "oqpsk72": "OQPSK 72k"
+    }
+  },
+  "modes": {
+    "qpsk72": "QPSK 72k",
+    "oqpsk72": "OQPSK 72k"
+  },
+  "status": {
+    "searching": "Searching for the signal",
+    "locked": "Signal locked",
+    "decoding": "Decoding pictures",
+    "lost": "Signal lost"
+  },
+  "offset": "Offset {value} kHz",
+  "frames": "{ok, plural, one {# frame} other {# frames}} good, {bad} bad",
+  "truncated": "Image memory is full: new lines are no longer added.",
+  "composite": {
+    "label": "Picture",
+    "channel": "Channel {apid}",
+    "rgb": "Colour (RGB)",
+    "rgbSwap": "Colour, swapped (BGR)"
+  },
+  "columns": {
+    "aos_utc": "Rises (UTC)",
+    "satellite": "Satellite",
+    "max_el_deg": "Highest elevation",
+    "aos_az_deg": "Rises at (azimuth)",
+    "los_az_deg": "Sets at (azimuth)",
+    "duration_s": "Duration (s)",
+    "los_utc": "Sets (UTC)",
+    "state": "When"
+  },
+  "passState": {
+    "now": "Now",
+    "next": "Next",
+    "later": "Later"
+  },
+  "passes": {
+    "needGrid": "Set your locator to see when satellites pass over you. It stays on this device.",
+    "needTle": "Paste orbital elements (TLEs) to see passes.",
+    "none": "No pass reaches 10° in the next 24 hours.",
+    "minEl": "Passes that reach 10° or more (an engineering limit) in the next 24 hours of the stream's time.",
+    "noTle": "No orbital elements yet.",
+    "tleCount": "{count, plural, one {# satellite.} other {# satellites.}}",
+    "tleAge": "{count, plural, one {# satellite} other {# satellites}}, oldest elements {days, plural, one {# day} other {# days}} old.",
+    "tleStale": "Some elements are more than {days} days old (an engineering limit): predictions drift. Paste fresh ones.",
+    "tleLabel": "Orbital elements (TLE)",
+    "tleHint": "Two-line element sets, each with an optional name line before it, up to 8 satellites. Kept on this device.",
+    "save": "Save elements",
+    "saved": "{count, plural, =0 {Elements removed.} one {# satellite saved.} other {# satellites saved.}}",
+    "fetch": "Fetch from CelesTrak",
+    "fetchNote": "Asks celestrak.org for the Meteor-M elements, at most once every 2 hours. CelesTrak sees your IP address; your locator is not sent.",
+    "fetchWait": "CelesTrak is asked at most once every 2 hours: fetch again after {time} UTC.",
+    "fetched": "{count, plural, one {# satellite fetched.} other {# satellites fetched.}}",
+    "errors": {
+      "shape": "These lines are not TLEs: each set is two 69-character lines starting with 1 and 2.",
+      "checksum": "A line's checksum does not match: copy the elements again.",
+      "tooLong": "That is more than 8 KB of text.",
+      "tooMany": "That is more than 8 satellites.",
+      "network": "CelesTrak could not be reached.",
+      "status": "CelesTrak answered {status}. It is not asked again for 2 hours.",
+      "recent": "Already fetched: CelesTrak updates its elements every 2 hours. Fetch again after {time} UTC.",
+      "catalogue": "CelesTrak cannot be asked for these satellites: paste their elements instead.",
+      "answerTooLong": "CelesTrak's answer was too long.",
+      "failed": "The elements could not be saved."
+    }
+  }
+}

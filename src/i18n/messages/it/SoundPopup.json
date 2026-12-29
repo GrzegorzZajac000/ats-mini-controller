@@ -1,0 +1,11 @@
+{
+  "title": "Collega l’audio",
+  "instructions": "Collega un cavo jack da 3,5 mm dall’uscita cuffie dell’ATS Mini a un ingresso audio del computer, poi seleziona quell’ingresso dopo aver continuato.",
+  "desktopLabel": "PC desktop, ingresso microfono separato:",
+  "desktopNote": "collega l’uscita della radio direttamente all’ingresso microfono (di solito rosa). Appare come ingresso selezionabile.",
+  "comboLabel": "Laptop o Mac, unico jack combo:",
+  "comboNote": "quel jack da 3,5 mm è solo di uscita, quindi la radio non comparirà come ingresso. Usa un adattatore audio USB — una scheda audio USB economica (livello microfonico, quindi tieni basso il volume della radio) o, ideale per registrare, un’interfaccia USB con un vero ingresso di linea.",
+  "gearLink": "Adattatori USB per acquisizione audio →",
+  "continueInstructions": "Poi fai clic su <b>Continua</b>.",
+  "soundCardLink": "Guida allo streaming audio →"
+}

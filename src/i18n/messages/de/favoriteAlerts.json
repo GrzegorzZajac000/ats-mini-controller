@@ -1,0 +1,7 @@
+{
+  "upcoming": "In {min} Min: {station} auf {freq} kHz",
+  "started": "Jetzt auf Sendung: {station} auf {freq} kHz",
+  "spot": "Favorit gemeldet: {label} auf {freq} kHz",
+  "spotAged": "Favorit gemeldet: {label} auf {freq} kHz · {age}",
+  "tune": "Abstimmen"
+}

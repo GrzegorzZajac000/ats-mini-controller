@@ -1,0 +1,28 @@
+{
+  "settings": {
+    "baud": "Velocità (bit/s)",
+    "baudValues": {
+      "auto": "Automatica"
+    },
+    "invert": "Polarità",
+    "invertValues": {
+      "auto": "Automatica",
+      "normal": "Normale",
+      "inverted": "Invertita"
+    },
+    "content": "Tipo di messaggio",
+    "contentValues": {
+      "auto": "Automatico",
+      "numeric": "Numerico",
+      "alpha": "Testo"
+    }
+  },
+  "kinds": {
+    "numeric": "Numerico",
+    "alpha": "Testo",
+    "tone": "Solo tono"
+  },
+  "ric": "RIC {ric}",
+  "func": "Funzione {func}",
+  "truncated": "Messaggio troncato"
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Kalibruj korekcję częstotliwości",
+  "step1": "1. Wybierz sygnał, którego częstotliwość znasz",
+  "reference": "Odniesienie",
+  "unit": "MHz",
+  "hint": "Najlepsza jest silna, stabilna nośna: pager, krawędź bloku DAB albo pilot nadawczy. Daj odbiornikowi rozgrzać się 5 minut.",
+  "step2": "2. Pomiar",
+  "expected": "oczekiwana",
+  "peakTag": "pik",
+  "peak": "PIK",
+  "offset": "ODCHYŁKA",
+  "correction": "KOREKCJA",
+  "measure": "Zmierz",
+  "measureAgain": "Zmierz ponownie",
+  "cancel": "Anuluj",
+  "apply": "Zastosuj {value} ppm",
+  "applyNone": "Zastosuj korekcję",
+  "noFrame": "Oczekiwanie na pierwszą ramkę widma…",
+  "outside": "Odniesienie jest poza przechwytywaniem — najpierw je tu dostrój."
+}

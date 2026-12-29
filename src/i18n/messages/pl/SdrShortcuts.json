@@ -1,0 +1,247 @@
+{
+  "title": "Skróty klawiaturowe",
+  "groups": [
+    {
+      "id": "tuning",
+      "label": "Strojenie",
+      "rows": [
+        {
+          "keys": [
+            "↑ ↓"
+          ],
+          "label": "Krok w górę / w dół"
+        },
+        {
+          "keys": [
+            "← →"
+          ],
+          "label": "Wybierz cyfrę"
+        },
+        {
+          "keys": [
+            "[ ]"
+          ],
+          "label": "Mniejszy / większy krok"
+        },
+        {
+          "keys": [
+            "C"
+          ],
+          "label": "Wyśrodkuj na VFO"
+        },
+        {
+          "keys": [
+            "PgUp PgDn"
+          ],
+          "label": "Poprzednie / następne VFO"
+        },
+        {
+          "keys": [
+            "Enter"
+          ],
+          "label": "Wpisz częstotliwość (145,5M, 7074k, 162,4/12,5k)"
+        },
+        {
+          "keys": [
+            "Delete",
+            "Backspace"
+          ],
+          "label": "Usuń VFO (na jego karcie)"
+        }
+      ]
+    },
+    {
+      "id": "modes",
+      "label": "Tryby",
+      "rows": [
+        {
+          "keys": [
+            "N"
+          ],
+          "label": "NFM"
+        },
+        {
+          "keys": [
+            "W"
+          ],
+          "label": "WFM"
+        },
+        {
+          "keys": [
+            "A"
+          ],
+          "label": "AM"
+        },
+        {
+          "keys": [
+            "U",
+            "L"
+          ],
+          "label": "USB / LSB",
+          "fileKeys": [
+            "U"
+          ],
+          "fileLabel": "USB"
+        },
+        {
+          "keys": [
+            "K"
+          ],
+          "label": "CW",
+          "fileHidden": true
+        },
+        {
+          "keys": [
+            "X"
+          ],
+          "label": "RAW"
+        }
+      ]
+    },
+    {
+      "id": "spectrum",
+      "label": "Widmo",
+      "rows": [
+        {
+          "keys": [
+            "+ −"
+          ],
+          "label": "Zoom"
+        },
+        {
+          "keys": [
+            "0"
+          ],
+          "label": "Całe przechwytywanie"
+        },
+        {
+          "keys": [
+            "P"
+          ],
+          "label": "Trzymaj piki"
+        },
+        {
+          "keys": [
+            "Z"
+          ],
+          "label": "Zamroź"
+        },
+        {
+          "keys": [
+            "M"
+          ],
+          "label": "Dodaj marker"
+        },
+        {
+          "keys": [
+            "F"
+          ],
+          "label": "Pełny ekran"
+        },
+        {
+          "keys": [
+            "← →"
+          ],
+          "label": "Strój o krok"
+        },
+        {
+          "keys": [
+            "↑ ↓"
+          ],
+          "label": "Węższe / szersze pasmo"
+        },
+        {
+          "keys": [
+            "Shift ← →"
+          ],
+          "label": "Przesuń widok"
+        },
+        {
+          "keys": [
+            "Enter"
+          ],
+          "label": "Nastrój na sygnał (Sygnały w widoku)"
+        },
+        {
+          "keys": [
+            "B"
+          ],
+          "label": "Zapisz sygnał jako zakładkę (Sygnały w widoku)"
+        }
+      ]
+    },
+    {
+      "id": "audio",
+      "label": "Audio i narzędzia",
+      "rows": [
+        {
+          "keys": [
+            "Space"
+          ],
+          "label": "Wycisz"
+        },
+        {
+          "keys": [
+            "R"
+          ],
+          "label": "Nagrywaj / zatrzymaj"
+        },
+        {
+          "keys": [
+            "B"
+          ],
+          "label": "Dodaj tę częstotliwość do zakładek"
+        },
+        {
+          "keys": [
+            "S"
+          ],
+          "label": "Skaner"
+        },
+        {
+          "keys": [
+            "D"
+          ],
+          "label": "Dekodery",
+          "decoders": true
+        },
+        {
+          "keys": [
+            "⌘K"
+          ],
+          "label": "Szukaj",
+          "otherKeys": [
+            "Ctrl K"
+          ]
+        },
+        {
+          "keys": [
+            "?"
+          ],
+          "label": "Ta lista"
+        }
+      ]
+    }
+  ],
+  "note": "Skróty działają tylko, gdy fokus nie jest w polu tekstowym. Klawisze widma działają przy skupionym widmie. Nad widmem kółko stroi (Ctrl: pasmo, Shift: przesunięcie pasma), a nad osią częstotliwości przybliża.",
+  "fileGroup": {
+    "id": "playback",
+    "label": "Odtwarzanie pliku",
+    "rows": [
+      {
+        "keys": [
+          "K"
+        ],
+        "label": "Odtwórz / wstrzymaj"
+      },
+      {
+        "keys": [
+          "J",
+          "L"
+        ],
+        "label": "10 s wstecz / naprzód"
+      }
+    ]
+  },
+  "fileNote": "Gdy gra plik, K i L sterują odtwarzaniem: CW i LSB wybierz z listy trybów."
+}

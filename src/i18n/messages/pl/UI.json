@@ -1,0 +1,12 @@
+{
+  "close": "Zamknij",
+  "dismiss": "Ukryj",
+  "opensInNewTab": "(otwiera się w nowej karcie)",
+  "loading": "Wczytywanie…",
+  "previousValue": "{label}: poprzednia wartość",
+  "nextValue": "{label}: następna wartość",
+  "decrease": "Zmniejsz: {label}",
+  "increase": "Zwiększ: {label}",
+  "breadcrumb": "Ścieżka nawigacji",
+  "valueOf": "{value} z {max}"
+}

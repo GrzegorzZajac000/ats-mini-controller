@@ -1,0 +1,66 @@
+{
+  "title": "In onda ora",
+  "source": {
+    "label": "Fonte",
+    "eibi": "EiBi",
+    "spots": "Spot",
+    "aviation": "Aviazione"
+  },
+  "spots": {
+    "source": "Fonte degli spot",
+    "tune": "Sintonizza {call}, {khz} kHz",
+    "refreshFailed": "Aggiornamento non riuscito. Questi spot sono delle {time} UTC.",
+    "psk": {
+      "prompt": "Scrivi il tuo locatore per vedere cosa si riceve vicino a te.",
+      "locator": "Locatore",
+      "locatorHint": "Quattro o sei caratteri, come JO91 o JO91ab. A PSK Reporter vanno solo i primi quattro.",
+      "invalid": "Un locatore è fatto di due lettere A–R e due cifre, come JO91.",
+      "use": "Mostra gli spot",
+      "change": "Cambia locatore",
+      "grid": "Ricevuti nel quadrato {grid}",
+      "listening": "In ascolto… qui compaiono gli spot ricevuti in {grid}.",
+      "report": "{db} dB",
+      "retry": "Riprova",
+      "failed": "Impossibile connettersi a PSK Reporter.",
+      "reconnecting": "Connessione a PSK Reporter persa. Nuovo tentativo…",
+      "back": "Di nuovo connesso a PSK Reporter.",
+      "status": {
+        "idle": "Spento",
+        "connecting": "Connessione…",
+        "live": "In diretta",
+        "error": "Non connesso"
+      }
+    }
+  },
+  "search": "Stazione, lingua, frequenza",
+  "filter": {
+    "label": "Mostra",
+    "inView": "In vista",
+    "band": "Questa banda",
+    "all": "Tutte",
+    "bandNone": "«Questa banda» richiede un VFO su una banda broadcast."
+  },
+  "row": {
+    "tune": "Sintonizza {station}, {khz} kHz",
+    "meta": "{itu} · {language} · {from}–{to}"
+  },
+  "badge": {
+    "onAir": "In onda",
+    "soon": "tra {min} min"
+  },
+  "empty": {
+    "noCache": "Ancora nessun palinsesto EiBi in questo browser."
+  },
+  "download": {
+    "label": "Scarica il palinsesto",
+    "note": "Circa 1 MB da EiBi (eibispace.de) tramite questo sito, conservato in questo browser."
+  },
+  "downloading": "Download del palinsesto…",
+  "loaded": "Palinsesto scaricato: {count, plural, one {# voce} other {# voci}}.",
+  "failed": "Il palinsesto non è stato scaricato: {error}",
+  "retry": "Riprova",
+  "footer": "Palinsesto EiBi, salvato offline. Aggiornato {ago}.",
+  "footerNoDate": "Palinsesto EiBi, salvato offline.",
+  "update": "Aggiorna",
+  "none": "Nessuna stazione in onda qui ora."
+}

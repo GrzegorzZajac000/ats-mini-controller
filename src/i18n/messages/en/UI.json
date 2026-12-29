@@ -1,0 +1,12 @@
+{
+  "close": "Close",
+  "dismiss": "Dismiss",
+  "opensInNewTab": "(opens in a new tab)",
+  "loading": "Loading…",
+  "previousValue": "{label}: previous",
+  "nextValue": "{label}: next",
+  "decrease": "Decrease {label}",
+  "increase": "Increase {label}",
+  "breadcrumb": "Breadcrumb",
+  "valueOf": "{value} of {max}"
+}

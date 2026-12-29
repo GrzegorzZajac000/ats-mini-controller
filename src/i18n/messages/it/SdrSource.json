@@ -1,0 +1,168 @@
+{
+  "mode": {
+    "label": "Collegamento",
+    "usb": "USB",
+    "file": "File"
+  },
+  "group": {
+    "device": "Dispositivo",
+    "capture": "Campionamento",
+    "tuner": "Sintonizzatore",
+    "signal": "Segnale IQ"
+  },
+  "device": {
+    "unknownTuner": "Sintonizzatore sconosciuto",
+    "infoAction": "Info dispositivo e test USB",
+    "needsStick": "Collega la chiavetta per leggerne i dati, provare il collegamento USB o misurarne il filtro."
+  },
+  "sampleRate": {
+    "label": "Frequenza di campionamento",
+    "note": "Stabile su questa chiavetta. Sopra {max} potrebbe perdere campioni.",
+    "testUsb": "Prova USB",
+    "tip": "Quanto è ampia la fetta di spettro che il ricevitore cattura alla volta. Valori più alti mostrano di più, ma costano più CPU e banda USB."
+  },
+  "decimation": {
+    "label": "Decimazione",
+    "off": "Disattivata",
+    "tip": "Divide la frequenza di campionamento nell’app: una vista più stretta, con più dettaglio e meno lavoro per ogni VFO. Se è disattivata, resta tutta la banda catturata."
+  },
+  "gain": {
+    "label": "Guadagno",
+    "auto": "Auto",
+    "manual": "Manuale",
+    "tip": "Auto lascia che il tuner scelga da solo l’amplificazione. Manuale la fissa: alzala per i segnali deboli, abbassala quando quelli forti saturano il ricevitore."
+  },
+  "advanced": {
+    "title": "Guadagno avanzato",
+    "lna": "LNA",
+    "mixer": "Mixer",
+    "vga": "VGA",
+    "lnaTip": "Il primo amplificatore, subito dopo l’antenna. Conta di più per i segnali deboli e per il rumore che senti.",
+    "mixerTip": "L’amplificatore nello stadio mixer del tuner, tra l’amplificatore d’antenna e l’ultimo.",
+    "vgaTip": "L’ultimo amplificatore, dopo il mixer e prima del chip RTL. Regola prima gli altri due.",
+    "open": "Stadi di guadagno…",
+    "stages": "Stadi di guadagno"
+  },
+  "rtlAgc": {
+    "label": "RTL digital AGC",
+    "hint": "Guadagno digitale dentro l'RTL2832U. Lascialo spento, tranne con il campionamento diretto."
+  },
+  "correction": {
+    "label": "Correzione",
+    "unit": "ppm",
+    "tcxoNote": "Chiavetta TCXO: di solito entro 1 ppm.",
+    "calibrate": "Calibra",
+    "tip": "Corregge l’errore del quarzo del ricevitore in parti per milione, così le frequenze che vedi sono esatte. Il pulsante Calibra lo misura su un segnale noto."
+  },
+  "tunerBw": {
+    "label": "Banda del tuner",
+    "auto": "Auto",
+    "measure": "Misura il filtro del tuner…",
+    "notMeasured": "Non ancora misurato.",
+    "needsMeasure": "Le larghezze manuali richiedono una misura una tantum del filtro del tuner di questa chiavetta.",
+    "autoDefault": "Auto usa il filtro predefinito del tuner.",
+    "autoMeasured": "Auto: banda passante di {width} a questa frequenza di campionamento.",
+    "manualMeasured": "Banda passante misurata: {width} (−3 dB).",
+    "clamped": "Non disponibile a questa frequenza di campionamento. Uso la banda passante misurata più larga: {width}.",
+    "noFit": "Non disponibile a questa frequenza di campionamento. Uso il filtro predefinito del tuner.",
+    "loLimit": "Vicino al limite superiore della sintonia la banda passante non è centrata.",
+    "notAccepted": {
+      "tuner": "La misura salvata riguarda un altro tuner.",
+      "fingerprint": "La misura salvata viene da un'altra chiavetta con lo stesso numero di serie.",
+      "calibration": "La calibrazione del filtro del tuner è cambiata dopo la misura.",
+      "version": "La misura salvata viene da un'altra versione dell'app.",
+      "invalid": "La misura salvata è danneggiata."
+    },
+    "measuringNote": "Misura del filtro del tuner in corso. Queste impostazioni si applicano quando finisce.",
+    "optionEffective": "{nominal} (≈{effective})",
+    "optionMeasureFirst": "{width} · prima misura il filtro del tuner",
+    "optionUnavailable": "{width} · non disponibile su questa chiavetta",
+    "optionRateUnavailable": "{width} · non disponibile a questa frequenza di campionamento",
+    "someUnavailable": "Le larghezze che il filtro di questa chiavetta non può dare a questa frequenza di campionamento non sono disponibili."
+  },
+  "hf": {
+    "label": "HF (0–28,8 MHz)",
+    "autoV4": "Auto · upconverter V4",
+    "auto": "Auto",
+    "directI": "Campionamento diretto I",
+    "directQ": "Campionamento diretto Q",
+    "converter": "Convertitore esterno",
+    "off": "Spento",
+    "hint": "Altre chiavette: campionamento diretto I o Q, oppure un convertitore esterno.",
+    "recentred": "Con questa impostazione HF il sintonizzatore non scende così in basso, quindi la cattura si è spostata a {freq}.",
+    "autoSwitch": "{band, select, hf {Sotto i 30 MHz: ricezione HF attiva} other {Di nuovo sopra i 30 MHz: impostazioni VHF ripristinate}}{mode, select, none {.} other {, {mode}.}}",
+    "error": "Impossibile commutare il percorso HF.",
+    "unavailable": {
+      "notYet": "L'HF sul V4L non è ancora supportato."
+    }
+  },
+  "offset": {
+    "label": "Sintonia con offset"
+  },
+  "biasT": {
+    "label": "Bias-T",
+    "note": "4,5 V sull'ingresso d'antenna per un LNA o un'antenna attiva. Chiede prima di accendersi.",
+    "confirm": {
+      "title": "Attivare il bias-T?",
+      "body": "Mette 4,5 V sul connettore d’antenna per alimentare un LNA o un’antenna attiva.",
+      "warning": "Se l’antenna cortocircuita la continua (un loop, un dipolo ripiegato, una verticale a massa in continua), la chiavetta può danneggiarsi. Attivalo solo con qualcosa che si aspetta alimentazione.",
+      "dontAsk": "Non chiedere più per questa chiavetta",
+      "cancel": "Annulla",
+      "confirm": "Attiva il bias-T"
+    },
+    "error": "Impossibile commutare il bias-T.",
+    "hardwired": "Questo {product} ha il bias-T sempre attivo; non può essere spento.",
+    "hardwiredBadge": "Cablato"
+  },
+  "converter": {
+    "label": "Offset del convertitore",
+    "unit": "MHz",
+    "hint": "Per i convertitori esterni, es. −125 MHz per un Ham It Up."
+  },
+  "dc": "Rimuovi il picco DC",
+  "iq": "Correggi lo sbilanciamento IQ",
+  "swap": "Scambia I e Q",
+  "notch": {
+    "label": "Filtro notch (FM + DAB)",
+    "note": "Commutato dal V4 stesso: attivo fuori 85–112 e 172–242 MHz.",
+    "state": "Sola lettura: lo commuta il V4."
+  },
+  "failed": {
+    "sampleRate": "Impossibile cambiare la frequenza di campionamento.",
+    "decimation": "Impossibile cambiare la decimazione.",
+    "gain": "Impossibile cambiare il guadagno.",
+    "rtlAgc": "Impossibile commutare l'RTL digital AGC.",
+    "correction": "Impossibile cambiare la correzione PPM.",
+    "tunerBw": "Impossibile cambiare la banda del tuner.",
+    "converter": "Impossibile applicare l'offset del convertitore."
+  },
+  "dcTip": "Rimuove il picco al centro dello spettro causato dall’offset DC del ricevitore stesso.",
+  "iqTip": "Bilancia i canali I e Q del ricevitore, così le immagini speculari dei segnali forti si attenuano.",
+  "swapTip": "Specchia lo spettro. Usalo solo se i segnali compaiono dal lato sbagliato del centro.",
+  "file": {
+    "group": "Registrazione",
+    "format": "Formato",
+    "rate": "Frequenza di campionamento",
+    "length": "Durata",
+    "start": "Inizio",
+    "size": "Dimensione",
+    "startUnknown": "Non indicato nel file",
+    "formatValue": "{container} · {datatype}",
+    "container": {
+      "wav": "WAV",
+      "rf64": "RF64",
+      "sigmf": "SigMF",
+      "raw": "IQ grezzo"
+    },
+    "centre": {
+      "label": "Frequenza centrale",
+      "unit": "MHz",
+      "tipName": "Frequenza centrale",
+      "tip": "La frequenza attorno a cui è stata fatta la registrazione. Se la correggi, ogni VFO resta sul suo segnale.",
+      "approx": "Stimata dal nome del file: controllala."
+    },
+    "notSaved": "Le modifiche fatte mentre riproduci un file non vengono salvate.",
+    "close": "Chiudi il file",
+    "summary": "{rate} · file"
+  }
+}

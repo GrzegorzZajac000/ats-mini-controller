@@ -1,0 +1,47 @@
+{
+  "settings": {
+    "fixOneBit": "Poprawiaj błędy jednego bitu",
+    "modeAC": "Odpowiedzi Mode A/C"
+  },
+  "columns": {
+    "icao": "Adres ICAO",
+    "call": "Znak wywoławczy",
+    "country": "Kraj",
+    "squawk": "Squawk",
+    "altFt": "Wysokość (ft)",
+    "gsKn": "Prędkość nad ziemią (kn)",
+    "trackDeg": "Kurs",
+    "vrFpm": "Prędkość pionowa (ft/min)",
+    "selAltFt": "Wybrana wysokość (ft)",
+    "ias": "IAS (kn)",
+    "mach": "Mach",
+    "km": "Odległość",
+    "airport": "Pobliskie lotnisko",
+    "msgs": "Wiadomości",
+    "lastMs": "Ostatnio słyszany (UTC)"
+  },
+  "alerts": {
+    "sq7500": "Squawk 7500: bezprawna ingerencja",
+    "sq7600": "Squawk 7600: awaria łączności",
+    "sq7700": "Squawk 7700: niebezpieczeństwo",
+    "ss1": "Alarm w meldunku o pozycji",
+    "em1": "Niebezpieczeństwo",
+    "em2": "Lot ratowniczy / medyczny",
+    "em3": "Minimalny zapas paliwa",
+    "em4": "Brak łączności",
+    "em5": "Bezprawna ingerencja",
+    "em6": "Rozbity statek powietrzny"
+  },
+  "modeAc": {
+    "code": "Squawk {code}",
+    "ifModeC": "{altitude} ft jako Mode C",
+    "matched": "Ten sam kod co statek {icao}",
+    "spi": "Identyfikacja (SPI)",
+    "count": "{count, plural, one {# odpowiedź} few {# odpowiedzi} many {# odpowiedzi} other {# odpowiedzi}}",
+    "special": {
+      "2000": "2000: brak instrukcji ATC",
+      "0000": "0000: kod ogólnego przeznaczenia"
+    },
+    "note": "Odpowiedzi na radar słyszane między komunikatami ADS-B. Nie niosą adresu ani pozycji, więc są tylko na liście, nigdy na mapie. Kod może być identyfikatorem albo wysokością; pokazana wysokość to znaczenie kodu jako Mode C. Najlepiej działa przy 2,4 MS/s."
+  }
+}

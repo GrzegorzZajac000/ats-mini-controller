@@ -1,0 +1,11 @@
+{
+  "playbackBlocked": "Przeglądarka zablokowała odtwarzanie dźwięku — kliknij gdziekolwiek na stronie i spróbuj ponownie.",
+  "micPermissionDenied": "Brak zgody na dostęp do mikrofonu lub mikrofon niedostępny.",
+  "recordingNoAudio": "Brak strumienia audio do nagrania — najpierw użyj „Podłącz dźwięk”.",
+  "recordingStartFailed": "Nie udało się rozpocząć nagrywania.",
+  "recordingAutoStopped": "Strumień audio został przerwany — trwa kończenie nagrania.",
+  "recordingSaved": "Nagranie zapisano jako {filename}.",
+  "recordingSaveCancelled": "Anulowano zapis — nagranie zostało odrzucone.",
+  "recordingSaveFailed": "Nie udało się zapisać nagrania.",
+  "outputFailed": "Nie udało się przełączyć wyjścia — wybierz inne lub sprawdź, czy jest podłączone."
+}

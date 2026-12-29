@@ -1,0 +1,20 @@
+{
+  "title": "Bericht senden",
+  "intro": "Es wird nichts gesendet, bis du auf „Bericht senden“ klickst. Unten siehst du genau, was gesendet würde.",
+  "descriptionLabel": "Was ist schiefgelaufen? (optional)",
+  "descriptionHint": "Gib keine persönlichen Daten wie Name, E-Mail oder Adresse ein. Höchstens {max} Zeichen.",
+  "includeLog": "Verbindungslog anhängen",
+  "includeLogDescription": "Bis zu {count} der letzten Logzeilen, so wie du sie in der App siehst. Text vom Empfänger bleibt; Freigabelinks und Passwörter werden entfernt.",
+  "previewTitle": "Das wird gesendet",
+  "previewLabel": "Inhalt des Berichts",
+  "contact": "Ein Bericht enthält keine Kontaktdaten, deshalb können wir nicht antworten. Du möchtest eine Antwort? Schreib an <link>contact@atsminiradio.com</link>.",
+  "send": "Bericht senden",
+  "cancel": "Abbrechen",
+  "done": "Fertig",
+  "statusSending": "Bericht wird gesendet…",
+  "statusSent": "Bericht gesendet. Danke.",
+  "statusFailed": "Der Bericht konnte nicht gesendet werden. Dein Text ist noch da: Versuche es erneut oder schreib an contact@atsminiradio.com.",
+  "action": "Bericht senden",
+  "footerLink": "Problem melden",
+  "toolsDescription": "Einen Bericht mit dem Verbindungslog senden"
+}

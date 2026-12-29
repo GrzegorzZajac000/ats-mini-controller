@@ -1,0 +1,10 @@
+{
+  "title": "Guide",
+  "description": "Guide al ricevitore ATS Mini e a questo telecomando da browser: connessione via USB o Bluetooth, sintonia, lettura del pannello di stato, memorie e il browser dei palinsesti EiBi.",
+  "ogTitle": "Guide | {siteName}",
+  "backToController": "← Torna al controller",
+  "intro": "Guide pratiche al ricevitore ATS Mini e a questo telecomando da browser, dalla prima connessione alla creazione di un banco di memorie e alla lettura dei palinsesti delle onde corte. Cerchi invece elenchi di frequenze esterni, strumenti di propagazione e SDR? Vedi <resourcesLink>Risorse</resourcesLink>.",
+  "backToGuides": "← Torna alle guide",
+  "recommendedGear": "Accessori consigliati",
+  "faqHeading": "Domande frequenti"
+}

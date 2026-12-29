@@ -1,0 +1,6 @@
+{
+  "hfNote": "Legge le intestazioni di allerta da NOAA Weather Radio o dall'audio delle emittenti. I nomi degli eventi restano quelli trasmessi dal servizio.",
+  "rows": {
+    "eom": "Fine del messaggio"
+  }
+}

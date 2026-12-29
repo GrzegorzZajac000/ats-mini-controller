@@ -1,0 +1,681 @@
+@use '../../styles/variables' as *;
+
+.countRow {
+  flex-shrink: 0;
+  padding: 10px 16px 0;
+}
+
+// Visually-hidden live region (publish outcomes) — standard sr-only recipe;
+// `position: absolute` keeps it out of the panel's flex flow entirely.
+.srOnly {
+  border: 0;
+  clip-path: inset(50%);
+  height: 1px;
+  margin: 0;
+  overflow: hidden;
+  padding: 0;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+}
+
+.count {
+  color: $text-muted;
+  font-size: 0.78rem;
+}
+
+// Community-feed opt-in block (SharingSettings). `flex-shrink: 0` so the
+// text can never be compressed by siblings; opening the <details> disclosure
+// simply lengthens .panelScroll's content.
+.sharing {
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  gap: 6px;
+  margin: 0 16px 10px;
+  padding-top: 10px;
+}
+
+.sharingHeading {
+  align-items: center;
+  color: $text;
+  display: flex;
+  font-size: 0.8rem;
+  font-weight: 600;
+  gap: 6px;
+  margin: 0;
+}
+
+.sharingToggle {
+  align-items: center;
+  color: $text;
+  cursor: pointer;
+  display: flex;
+  font-size: 0.8rem;
+  gap: 8px;
+  line-height: 1.35;
+
+  // 24×24 minimum hit area (WCAG 2.2 SC 2.5.8); the label text extends it
+  // further since the <label> wraps the control.
+  input {
+    cursor: pointer;
+    flex-shrink: 0;
+    height: 18px;
+    margin: 3px;
+    width: 18px;
+  }
+
+  // The disabled state must read as disabled without relying on the browser's
+  // default dimming alone; `cursor: default` plus the muted label pairs with
+  // the native `disabled` attribute that assistive technology announces.
+  input:disabled {
+    cursor: default;
+  }
+
+  &:has(input:disabled) {
+    color: $text-muted;
+    cursor: default;
+  }
+}
+
+.sharingHint {
+  color: $text-muted;
+  font-size: 0.72rem;
+  line-height: 1.45;
+  margin: 0;
+}
+
+.sharingLocation {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.sharingCoords {
+  color: $text-muted;
+  font-size: 0.72rem;
+}
+
+// Text button: underlined so it is identifiable as a control without relying
+// on colour (WCAG 1.4.1), and padded to a 24px-tall hit area (SC 2.5.8).
+.sharingLinkBtn {
+  align-items: center;
+  background: none;
+  border: none;
+  color: $text-green;
+  cursor: pointer;
+  display: flex;
+  font-size: 0.72rem;
+  gap: 4px;
+  min-height: 24px;
+  padding: 0;
+  text-decoration: underline;
+
+  &:disabled {
+    color: $text-muted;
+    cursor: default;
+    text-decoration: none;
+  }
+}
+
+.sharingManual {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.sharingCoordInput {
+  background-color: $mainBg;
+  border: 1px solid $border-input;
+  border-radius: 4px;
+  color: $text;
+  flex: 1;
+  font-size: 0.75rem;
+  min-width: 70px;
+  padding: 4px 6px;
+
+  &:focus-visible {
+    outline: 2px solid $primary;
+    outline-offset: 1px;
+  }
+}
+
+.sharingError {
+  color: $text;
+  font-size: 0.72rem;
+  line-height: 1.45;
+  margin: 0;
+}
+
+.sharingDetails {
+  color: $text-muted;
+  font-size: 0.72rem;
+  line-height: 1.45;
+
+  summary {
+    color: $text-green;
+    cursor: pointer;
+    // Native <summary> is focusable; give the focus ring somewhere to sit and
+    // the pointer target a 24px height (SC 2.5.8).
+    min-height: 24px;
+    padding: 3px 0;
+  }
+
+  p {
+    margin: 6px 0 0;
+  }
+
+  ul {
+    margin: 6px 0 0;
+    padding-left: 18px;
+  }
+}
+
+// Toggle buttons, not an ARIA tablist — see MemorySidebar's Slots/Spots tabs.
+.tabBar {
+  background-color: $mainBg;
+  border-radius: 6px;
+  display: flex;
+  flex-shrink: 0;
+  gap: 2px;
+  margin: 0 16px 10px;
+  padding: 2px;
+}
+
+.tabBtn {
+  align-items: center;
+  background-color: transparent;
+  border-radius: 4px;
+  color: $text-muted;
+  cursor: pointer;
+  display: flex;
+  flex: 1;
+  font-size: 0.85rem;
+  font-weight: 500;
+  gap: 6px;
+  justify-content: center;
+  padding: 7px 10px;
+  transition: background-color 0.15s ease, color 0.15s ease;
+
+  &:hover:not(.tabActive) {
+    background-color: rgba(255, 255, 255, 0.05);
+    color: $text;
+  }
+}
+
+.tabActive {
+  background-color: $button-bg-active;
+  color: $text;
+}
+
+// Grows naturally inside .panelScroll — the feed tab's list rides the panel
+// scroll at full height; only the "My log" VirtualList below keeps an inner
+// viewport of its own.
+.panelContent {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  padding: 0 12px 12px;
+}
+
+// VirtualList's scroller: windowing needs a measurable, scrollable viewport,
+// so this one list keeps an inner scroll inside .panelScroll. The height is
+// an explicit viewport-derived value, NOT flex-grown (inside an overflow
+// container flex:1 would collapse to content height and the window would be
+// zero rows tall): roughly the viewport minus the header/count/actions
+// chrome, so once the reader scrolls that chrome away the list fills the
+// screen.
+.list {
+  height: calc(100vh - 210px);
+  min-height: 260px;
+  // Keep the rows clear of the scrollbar, matching the memory-slots/EiBi lists.
+  padding-right: 4px;
+
+  &::-webkit-scrollbar { width: 8px; }
+  &::-webkit-scrollbar-track { background: rgba(255, 255, 255, 0.05); border-radius: 4px; }
+  &::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 4px;
+    &:hover { background: rgba(255, 255, 255, 0.3); }
+  }
+}
+
+.empty {
+  color: $text-muted;
+  font-size: 0.82rem;
+  line-height: 1.5;
+  padding: 24px 4px;
+  text-align: center;
+}
+
+// The one link inside .empty. Underlined ALWAYS, not on hover only: it sits
+// mid-sentence in muted body text, so colour is the only other thing marking
+// it and colour alone cannot carry meaning (SC 1.4.1). $primary on $boxBg is
+// 6.97:1, well past the 4.5:1 SC 1.4.3 needs at this size. Keyboard focus is
+// the global :focus-visible outline in globals.css.
+.feedLink {
+  color: $primary;
+  text-decoration: underline;
+
+  &:hover {
+    color: $text;
+  }
+}
+
+// Community feed tab (FeedTab.js): the /recently-heard rows and radius
+// filter compacted for the drawer. The rows themselves are HeardRow,
+// styled by RecentlyHeard.module.scss — only the tab's own chrome lives
+// here.
+.feedTab {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.feedFilter {
+  border: none;
+  margin: 0;
+  padding: 0;
+}
+
+.feedFilterLegend {
+  color: $text;
+  font-size: 0.78rem;
+  font-weight: 600;
+  margin-bottom: 4px;
+  padding: 0;
+}
+
+.feedFilterOptions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+}
+
+// 24px minimum row height (SC 2.5.8); the label extends the hit area past
+// the radio itself.
+.feedFilterOption {
+  align-items: center;
+  color: $text;
+  cursor: pointer;
+  display: flex;
+  font-size: 0.75rem;
+  gap: 6px;
+  min-height: 24px;
+
+  input {
+    cursor: pointer;
+    margin: 0;
+  }
+
+  input:disabled {
+    cursor: default;
+  }
+
+  &:has(input:disabled) {
+    color: $text-muted;
+    cursor: default;
+  }
+}
+
+.feedFilterNote {
+  color: $text-muted;
+  font-size: 0.7rem;
+  line-height: 1.4;
+  margin: 4px 0 0;
+}
+
+.feedStatus {
+  color: $text-muted;
+  font-size: 0.75rem;
+  margin: 0;
+}
+
+// The error state must not read as the small grey progress line it is the
+// rest of the time (same reasoning as the page's .statusError).
+.feedStatusError {
+  color: $text;
+}
+
+.feedPageLink {
+  font-size: 0.75rem;
+  margin: 0;
+}
+
+// No inner scroll: the whole feed list renders at natural height and rides
+// .panelScroll — that IS the "scroll the whole logbook" behaviour, and the
+// feed is capped server-side at a couple hundred rows, so no windowing is
+// needed.
+.feedList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+// Log rows — height comes from VirtualList's itemHeight (computed in
+// LogbookPanel.js from the root font size, not a fixed px value; see
+// computeRowHeight there), two compact lines.
+.row {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  height: 100%;
+  justify-content: center;
+  overflow: hidden;
+  padding: 3px 6px;
+}
+
+.rowMeta {
+  align-items: baseline;
+  color: $text-muted;
+  display: flex;
+  font-size: 0.68rem;
+  gap: 6px;
+}
+
+.rowTime {
+  font-family: 'Fira Mono', 'Consolas', 'Menlo', monospace;
+  flex-shrink: 0;
+  // The stamp is "YYYY-MM-DD HH:MMZ" — one value with a space in it. Without
+  // this the space is a legal break, and a squeezed row would fold the time
+  // onto a second line inside a `.row` whose height is fixed by
+  // computeRowHeight and which clips (`overflow: hidden`).
+  white-space: nowrap;
+}
+
+.rowFreq {
+  color: $text;
+  flex-shrink: 0;
+  font-weight: 600;
+}
+
+.rowBand {
+  background-color: $button-bg;
+  // Explicit (not inherited $text-muted from .rowMeta): $text-muted (#a8a8a8)
+  // on $button-bg (#3f3f3f) measures 4.43:1, just under the 4.5:1 SC 1.4.3
+  // needs for normal-size text (this badge is 0.68rem, no large-text
+  // exemption applies). $text (#fff) on the same background is ~10.5:1.
+  // The same background+inherited-muted-text pairing exists in
+  // EibiGroupCard.module.scss's `.band`, EibiStationItem.module.scss's
+  // `.band`, and SpotsTab.module.scss's `.bandChip`/`.band` — left alone
+  // here (out of scope for this fix) but sharing the same defect.
+  color: $text;
+  border-radius: 3px;
+  // The ONE element on this line allowed to give way, and the only one that
+  // can be lost without harm: the band is derivable from the frequency
+  // sitting immediately to its left, and it is repeated verbatim in
+  // `.rowStation`'s fallback label. Everything else here is fixed —
+  // `.row` clips (`overflow: hidden`) and the mode is last, so without an
+  // absorber the mode is what disappears.
+  //
+  // It exists because the timestamp gained a date (LogRow's utcStamp): 17
+  // monospace characters instead of 9. Measured in Chromium against both real
+  // widths — the 360px desktop drawer (311px of line) and the 100vw panel on a
+  // 320px phone (272px) — with the widest content the row can hold, an SSB
+  // frequency at three decimals ("15770.000 kHz") beside a band badge and
+  // "USB":
+  //   - Desktop: nothing clips at 16px, 18px or 20px root. At 22px the badge
+  //     gives back 29px on that one row; at 24px ("Very large") it is
+  //     exhausted and the line still runs 26px long, so the mode — last, and
+  //     `.row` clips — loses its tail there. Every other row fits at 24px on
+  //     8-18px of badge.
+  //   - 320px phone: clean at the 16px default. At 20px the same widest row
+  //     runs 13px long after the badge is spent.
+  // So the residual is one frequency format at a non-default browser font
+  // size. The alternative was wrapping this line and paying a third line of
+  // row height at EVERY font size (computeRowHeight in LogbookPanel.js has to
+  // return one number for every row) — a permanent cost for everyone to fix a
+  // corner.
+  flex-shrink: 1;
+  min-width: 0;
+  overflow: hidden;
+  padding: 0 4px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.rowMode {
+  flex-shrink: 0;
+}
+
+.rowMain {
+  align-items: center;
+  display: flex;
+  gap: 6px;
+}
+
+.rowStation {
+  color: $text;
+  flex: 1;
+  font-size: 0.82rem;
+  font-weight: 500;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.rowSignal {
+  color: $text-muted;
+  flex-shrink: 0;
+  font-size: 0.7rem;
+}
+
+// "Not published, because…" badge. Explicit $text on $button-bg (10.5:1)
+// rather than the muted grey, for the same 4.43:1 reason spelled out on
+// `.rowBand` above — this badge is 0.68rem, so no large-text exemption
+// applies. Carries words, never colour alone (WCAG 1.4.1).
+.rowSkip {
+  background-color: $button-bg;
+  border-radius: 3px;
+  color: $text;
+  // Gives way last, after the station name, so the row's buttons never clip
+  // on a 320 px phone; the full words are in its title.
+  flex-shrink: 1;
+  font-size: 0.68rem;
+  min-width: 0;
+  overflow: hidden;
+  padding: 0 4px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+// "Published to the feed" badge — same box as .rowSkip (and the same 10.5:1
+// $text-on-$button-bg contrast reasoning), separate class so the two states
+// can diverge visually later without a rename.
+.rowShared {
+  background-color: $button-bg;
+  border-radius: 3px;
+  color: $text;
+  flex-shrink: 1;
+  font-size: 0.68rem;
+  min-width: 0;
+  overflow: hidden;
+  padding: 0 4px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+// Per-row icon actions (tune / note / publish): same 24×24 hit-area box as
+// .delete below (WCAG 2.2 SC 2.5.8), same hover treatment.
+.rowAction {
+  align-items: center;
+  background: none;
+  border: none;
+  border-radius: 4px;
+  color: $text-muted;
+  cursor: pointer;
+  display: flex;
+  flex-shrink: 0;
+  height: 24px;
+  justify-content: center;
+  width: 24px;
+
+  &:hover:not(:disabled) {
+    background: rgba(255, 255, 255, 0.08);
+    color: $text;
+  }
+
+  // 0.5 matches the app's other disabled controls (ControlButtons); 1.4.3
+  // exempts inactive controls, so this is consistency, not conformance.
+  &:disabled {
+    cursor: default;
+    opacity: 0.5;
+  }
+}
+
+// The note button once a note exists. Colour is a secondary cue only: the
+// note's presence is also carried by the button's title (the note text
+// itself), so this does not rely on colour alone (WCAG 1.4.1).
+.rowActionActive {
+  color: $text-green;
+}
+
+// 24×24 minimum hit area (WCAG 2.2 SC 2.5.8) even though the icon is 16px.
+.delete {
+  align-items: center;
+  background: none;
+  border: none;
+  border-radius: 4px;
+  color: $text-muted;
+  cursor: pointer;
+  display: flex;
+  flex-shrink: 0;
+  height: 24px;
+  justify-content: center;
+  width: 24px;
+
+  &:hover {
+    background: rgba(255, 255, 255, 0.08);
+    color: $text;
+  }
+}
+
+// Clear-log confirmation dialog (native <dialog>, DeleteSlotModal's pattern).
+.overlay {
+  @include overlay;
+  // The dialog is rendered inside .wrapper (see LogbookPanel.js) so that
+  // useOutsideClose's containment check treats it as "inside" the drawer;
+  // .wrapper sets pointer-events: none (only .panel/.toggle opt back in), an
+  // inherited property, so without this override every click here — Cancel,
+  // Clear log, the backdrop — would fall through to whatever's underneath.
+  pointer-events: auto;
+}
+
+.modal {
+  @include modal(450px);
+
+  h2 {
+    color: $text-green;
+    font-size: 20px;
+    font-weight: 600;
+    margin: 0 0 12px;
+  }
+
+  p {
+    color: $text;
+    font-size: 15px;
+    line-height: 1.5;
+    margin: 0 0 20px;
+  }
+}
+
+.modalActions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+
+  button {
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 10px 24px;
+    transition: background-color 0.2s ease;
+  }
+}
+
+.cancelBtn {
+  background-color: $button-bg;
+  color: $text;
+
+  &:hover {
+    background-color: $button-bg-active;
+  }
+}
+
+// Note editor (NoteModal). The label is a visible element above the input —
+// not a placeholder, which disappears on input (WCAG 3.3.2).
+.noteLabel {
+  color: $text;
+  display: block;
+  font-size: 0.85rem;
+  line-height: 1.4;
+  margin-bottom: 8px;
+}
+
+.noteHelp {
+  color: $text-muted;
+  font-size: 0.78rem;
+  line-height: 1.45;
+  margin: 0 0 10px;
+}
+
+.noteInput {
+  background-color: $mainBg;
+  border: 1px solid $border-input;
+  border-radius: 4px;
+  box-sizing: border-box;
+  color: $text;
+  font-family: inherit;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  margin-bottom: 20px;
+  padding: 8px 10px;
+  // Vertical only: horizontal resize would poke out of the modal box.
+  resize: vertical;
+  width: 100%;
+
+  &:focus-visible {
+    outline: 2px solid $primary;
+    outline-offset: 1px;
+  }
+}
+
+// Primary action: $primary fill with the dark label the palette pairs it
+// with ($text-on-primary, 7.11:1 — white on this green is only 2.39:1).
+.saveBtn {
+  background-color: $primary;
+  color: $text-on-primary;
+
+  &:hover {
+    background-color: $primary-dark;
+  }
+}
+
+.dangerBtn {
+  background-color: $danger;
+  color: #fff;
+
+  &:hover {
+    background-color: #8a2020;
+  }
+}
+
+// The "Log Reception" button (LogEntryButton.js) now renders inside
+// ControlButtons' header, styled by that module's .shareBtn — the former
+// .logButtonRow/.logButton pair this module carried is gone with it.
+
+// Hosted in the redesign's side panel, which scrolls: the column flows at its
+// natural height (the list keeps its own fixed-height viewport).
+.hosted {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}

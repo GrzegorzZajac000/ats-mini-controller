@@ -1,0 +1,11 @@
+{
+  "playbackBlocked": "Die Audiowiedergabe wurde vom Browser blockiert — interagiere mit der Seite und versuche es erneut.",
+  "micPermissionDenied": "Mikrofonberechtigung verweigert oder nicht verfügbar.",
+  "recordingNoAudio": "Kein Audiostream zum Aufnehmen — verwende zuerst „Audio verbinden“.",
+  "recordingStartFailed": "Aufnahme konnte nicht gestartet werden.",
+  "recordingAutoStopped": "Audiostream beendet — die Aufnahme wird abgeschlossen.",
+  "recordingSaved": "Aufnahme gespeichert als {filename}.",
+  "recordingSaveCancelled": "Speichern abgebrochen — die Aufnahme wurde verworfen.",
+  "recordingSaveFailed": "Aufnahme konnte nicht gespeichert werden.",
+  "outputFailed": "Ausgabegerät konnte nicht gewechselt werden — ein anderes wählen oder prüfen, ob es verbunden ist."
+}

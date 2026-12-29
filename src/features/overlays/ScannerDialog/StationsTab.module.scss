@@ -1,0 +1,244 @@
+@use 'type' as *;
+@use 'mixins' as *;
+@use 'breakpoints' as *;
+
+// The scanner's Stations tab (ready and found).
+.tab {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 0;
+}
+
+.description {
+  @include type('body-small');
+
+  color: var(--color-fg-muted);
+}
+
+.sourceRow {
+  align-items: flex-end;
+  display: grid;
+  gap: var(--space-3);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+
+  @include mobile {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.source {
+  min-width: 0;
+}
+
+.rules {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding-bottom: 10px;
+}
+
+.rulesLabel {
+  @include type('label-default');
+
+  color: var(--color-fg-muted);
+  margin-bottom: 4px;
+}
+
+.rulesValue {
+  @include type('mono-small');
+}
+
+.srOnly {
+  @include visually-hidden;
+}
+
+// The list the scan walks through; the row being checked is marked.
+.queue {
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: var(--space-2);
+}
+
+.queueHead {
+  align-items: center;
+  display: flex;
+  gap: var(--space-2);
+  padding: 4px var(--space-2) 6px;
+}
+
+.queueTitle {
+  @include type('overline');
+
+  color: var(--color-fg-subtle);
+  flex: 1 1 auto;
+}
+
+.queueCount,
+.queueMore {
+  @include type('label-small');
+
+  color: var(--color-fg-subtle);
+}
+
+.queueMore {
+  padding: 4px var(--space-2);
+}
+
+.queueEmpty {
+  @include type('body-small');
+
+  color: var(--color-fg-muted);
+  padding: var(--space-2);
+}
+
+.queueList {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.queueRow {
+  align-items: center;
+  border-radius: var(--radius-md);
+  display: flex;
+  gap: var(--space-3);
+  min-height: 36px;
+  padding: 0 var(--space-2);
+}
+
+.current {
+  background: var(--color-bg-subtle);
+  box-shadow: inset 0 0 0 1px var(--color-border-strong);
+
+  .queueLabel {
+    font-weight: 600;
+  }
+}
+
+.queueLabel {
+  @include type('label-default');
+
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.queueFreq,
+.queueMode {
+  @include type('mono-small');
+
+  flex: none;
+}
+
+.queueFreq {
+  color: var(--color-fg-muted);
+}
+
+.queueMode {
+  color: var(--color-fg-subtle);
+  min-width: 3ch;
+}
+
+// The station the scan is holding on.
+.found {
+  background: var(--color-bg-accent-subtle);
+  border: 1px solid var(--color-fg-accent);
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: var(--space-4);
+}
+
+.foundHead {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.foundIcon {
+  color: var(--color-fg-accent);
+  flex: none;
+  height: 20px;
+  width: 20px;
+}
+
+.foundName {
+  @include type('heading-h4');
+
+  min-width: 0;
+}
+
+.foundFreq {
+  @include type('mono-default');
+
+  margin-left: auto;
+}
+
+.foundMeta,
+.countdownText {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+}
+
+.countdown {
+  align-items: center;
+  display: flex;
+  gap: var(--space-3);
+}
+
+.bar {
+  background: var(--color-bg-subtle);
+  border-radius: var(--radius-full);
+  flex: 1 1 auto;
+  height: 6px;
+  overflow: hidden;
+
+  span {
+    background: var(--color-bg-accent);
+    border-radius: inherit;
+    display: block;
+    height: 100%;
+    transition: width 1s linear;
+
+    @media (prefers-reduced-motion: reduce) {
+      transition: none;
+    }
+  }
+}
+
+.foundActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+dl.readouts {
+  display: grid;
+  gap: var(--space-3);
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+
+  @include below-desktop {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.footerText {
+  @include type('body-small');
+
+  color: var(--color-fg-subtle);
+  flex: 1 1 auto;
+  min-width: 0;
+}

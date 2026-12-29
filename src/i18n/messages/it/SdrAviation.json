@@ -1,0 +1,62 @@
+{
+  "notice": "Non per la navigazione",
+  "noticeText": "Solo per l’ascolto. Le frequenze cambiano: la fonte sono le pubblicazioni ufficiali.",
+  "attribution": "Dati: OurAirports (pubblico dominio), {date}",
+  "attributionNoDate": "Dati: OurAirports (pubblico dominio)",
+  "search": {
+    "label": "Aeroporto, codice, locatore o lat, lon",
+    "placeholder": "EPWA o JO91",
+    "submit": "Cerca"
+  },
+  "hint": "Un codice ICAO o IATA, un locatore (JO91), “lat, lon” o il nome di un aeroporto vicino a un luogo trovato.",
+  "noMatch": "Nessun risultato per “{query}”. Prova un codice ICAO (EPWA), un locatore (JO91) o “52,2; 21,0”.",
+  "unknownCode": "Nei dati non c’è un aeroporto con il codice {code}.",
+  "useLocation": "Usa la mia posizione",
+  "useSaved": "Usa la posizione salvata ({grid})",
+  "locationNote": "La tua posizione resta in questo browser e non viene salvata né inviata. Si scarica solo l’elenco degli aeroporti di un’area approssimativa di 20° × 30°.",
+  "geo": {
+    "denied": "L’accesso alla posizione è stato negato.",
+    "unavailable": "Non è stato possibile trovare la tua posizione.",
+    "unsupported": "Questo browser non può condividere la posizione."
+  },
+  "loading": "Caricamento dei dati degli aeroporti…",
+  "loadFailed": "I dati degli aeroporti non si sono caricati. Controlla la connessione e riprova.",
+  "results": "{count, plural, =0 {Nessun aeroporto} one {# aeroporto} other {# aeroporti}} vicino a {place}",
+  "place": {
+    "location": "te",
+    "saved": "te (posizione salvata)"
+  },
+  "showLabels": "Mostra sullo spettro",
+  "airports": "Aeroporti",
+  "airport": {
+    "distance": "{km} km · {deg}°",
+    "frequencies": "Frequenze di {ident}"
+  },
+  "freq": {
+    "tune": "Sintonizza {ident} {type}, canale {channel}, {spacing}",
+    "spacing833": "canalizzazione 8,33 kHz",
+    "spacing25": "canalizzazione 25 kHz",
+    "spacingNone": "fuori canalizzazione",
+    "uhf": "UHF"
+  },
+  "navaids": {
+    "title": "Radioassistenze vicine",
+    "none": "Nessuna radioassistenza entro 150 km.",
+    "tune": "Sintonizza {ident} {type}, {freq}"
+  },
+  "monitor": {
+    "label": "Ascolta",
+    "scan": "Scansiona queste frequenze",
+    "scanDescription": "{count, plural, one {# frequenza} other {# frequenze}} nell’elenco dello scanner",
+    "scanNone": "Nessuna di queste frequenze si può sintonizzare con questo ricevitore",
+    "vfos": "Ascolta sui VFO",
+    "vfosAll": "{count, plural, one {Aggiunge # VFO AM} other {Aggiunge # VFO AM}}",
+    "vfosPartial": "Ne entrano {k} su {n}; le altre non vengono aggiunte",
+    "vfosRoom": "Ne entrano {fits} su {n}, c’è posto per {add}; le altre non vengono aggiunte",
+    "vfosNone": "Queste frequenze coprono {span} MHz; l’intervallo catturato è largo {width} MHz",
+    "vfosFull": "Hai già {max} VFO",
+    "scanning": "Scansione di {count, plural, one {# frequenza} other {# frequenze}} di {ident}",
+    "added": "{count, plural, one {# VFO aggiunto} other {# VFO aggiunti}} per {ident}",
+    "undo": "Annulla"
+  }
+}

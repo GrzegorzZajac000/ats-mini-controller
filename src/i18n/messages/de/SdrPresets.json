@@ -1,0 +1,61 @@
+{
+  "button": "Preset",
+  "custom": "Angepasst",
+  "builtIn": "Eingebaut",
+  "saved": "Gespeichert",
+  "triggerShort": "Preset · {name}",
+  "save": "Aktuelle Einstellungen als Preset speichern…",
+  "manage": "Presets verwalten…",
+  "rename": "Umbenennen",
+  "delete": "Löschen",
+  "applied": "{name} auf VFO {id} angewendet",
+  "failed": "{name} ließ sich nicht auf VFO {id} anwenden.",
+  "full": "Mehr als 50 Presets sind nicht möglich. Lösche zuerst eines.",
+  "names": {
+    "fm": "UKW-Rundfunk",
+    "air": "Flugfunk",
+    "voice": "Sprache 2 m / 70 cm",
+    "pmr": "PMR446",
+    "ssb": "SSB-Sprache",
+    "cw": "CW schmal"
+  },
+  "parts": {
+    "demod": "Demodulator (Betriebsart, Bandbreite, Rauschsperre, AGC…)",
+    "audio": "Audio",
+    "display": "Anzeige"
+  },
+  "summary": {
+    "step": "Schritt {step}",
+    "squelchAuto": "Rauschsperre Auto",
+    "squelchOff": "Rauschsperre aus",
+    "squelchDbfs": "Rauschsperre {v} dBFS",
+    "squelchSnr": "Rauschsperre +{v} dB SNR",
+    "stereo": "Stereo",
+    "pitch": "Tonhöhe {pitch}",
+    "audio": "Audio",
+    "display": "Anzeige"
+  },
+  "dialog": {
+    "saveTitle": "Preset speichern",
+    "name": "Name",
+    "parts": "Was es enthält",
+    "manageTitle": "Presets",
+    "from": "Übernommen von VFO {id}. Ein Preset enthält nie eine Frequenz und nie die Empfängereinstellungen (Abtastrate, Verstärkung).",
+    "nameRequired": "Gib dem Preset einen Namen.",
+    "partRequired": "Wähle mindestens einen Teil aus.",
+    "saveFailed": "Das Preset ließ sich nicht speichern.",
+    "cancel": "Abbrechen",
+    "saveButton": "Speichern",
+    "close": "Schließen",
+    "savedToast": "Preset {name} gespeichert",
+    "deleted": "{name} gelöscht",
+    "renameNamed": "{name} umbenennen",
+    "deleteNamed": "{name} löschen",
+    "renameField": "Neuer Name für {name}",
+    "renameSave": "Namen speichern",
+    "renameCancel": "Alten Namen behalten",
+    "noneSaved": "Noch keine gespeicherten Presets. Nutze „Aktuelle Einstellungen als Preset speichern…“ im Preset-Menü.",
+    "stored": "In diesem Browser gespeichert. {count} von {max} belegt.",
+    "duplicate": "Ein Preset mit diesem Namen gibt es schon."
+  }
+}

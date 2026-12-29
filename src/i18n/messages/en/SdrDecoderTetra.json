@@ -1,0 +1,39 @@
+{
+  "hfNote": "Reads the signalling of a TETRA cell — who calls whom and the control messages — never the voice. Encrypted calls are only flagged as such. Listens to one 25 kHz carrier.",
+  "columns": {
+    "mcc": "MCC",
+    "mnc": "MNC",
+    "la": "Location area",
+    "downlink": "Downlink",
+    "uplink": "Uplink",
+    "encClass": "Encryption",
+    "lastAtMs": "Last heard (UTC)",
+    "count": "Messages"
+  },
+  "encClasses": {
+    "none": "None",
+    "available": "Available",
+    "unknown": "Unknown"
+  },
+  "kinds": {
+    "aach": "Slot access",
+    "sync": "Cell sync",
+    "sysinfo": "Cell info",
+    "call": "Call",
+    "control": "Control message",
+    "neighbour": "Neighbour cell"
+  },
+  "rows": {
+    "callFromTo": "Call {id} from {src} to {dst}",
+    "callSetup": "Call {id} from {src}",
+    "callTo": "Call {id} to {dst}",
+    "callNoIds": "Call {id}, IDs not heard yet",
+    "callEnded": "Call {id} ended",
+    "callEnd": "Call {id} ended ({cause, select, user {user requested} encryption {called party requires encryption} other {cause {code}}})",
+    "cell": "Network {mcc} {mnc}, area {la}, carrier {carrier}",
+    "neighbour": "Neighbour carrier {carrier}",
+    "neighbourArea": "Neighbour carrier {carrier}, area {la}",
+    "locationAccepted": "Location update accepted",
+    "locationAcceptedArea": "Location update accepted, area {la}"
+  }
+}

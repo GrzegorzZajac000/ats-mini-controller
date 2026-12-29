@@ -1,0 +1,101 @@
+{
+  "metaTitle": "RTL-SDR w przeglądarce: odbiornik, skaner i dekodery",
+  "metaDescription": "Używaj odbiornika RTL-SDR w Chrome, Edge lub Operze bez instalacji: widmo, wodospad, sześć VFO, nagrywanie, skaner oraz dekodery FT8, ADS-B, AIS i inne.",
+  "eyebrow": "Tryb eksperymentalny",
+  "heading": "RTL-SDR w przeglądarce",
+  "lead": "Darmowy odbiornik programowy działający w karcie przeglądarki. Podłącz odbiornik USB z układem RTL2832U i słuchaj, bez instalowania programu.",
+  "cta": "Otwórz aplikację",
+  "faqHeading": "Pytania",
+  "body": [
+    {
+      "type": "p",
+      "text": "ATS Mini Controller ma drugi tryb, dla odbiorników RTL-SDR. Przeglądarka komunikuje się z odbiornikiem przez **WebUSB**, a próbki są demodulowane w karcie, więc nic z sygnału nie opuszcza twojego komputera. Tryb jest oznaczony jako eksperymentalny."
+    },
+    {
+      "type": "image",
+      "src": "/images/app/rtl-sdr-pl.webp",
+      "alt": "Ekran RTL-SDR w ciemnym motywie: ustawienia odbiornika po lewej, częstotliwość i emisja na górze, widmo z trzema sygnałami i wodospad pod nim.",
+      "caption": "Ekran RTL-SDR, tutaj z sygnałami testowymi.",
+      "width": 1360,
+      "height": 850
+    },
+    {
+      "type": "h2",
+      "text": "Co możesz robić"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Oglądać **widmo i wodospad** oraz słuchać do **sześciu VFO** naraz w przechwytywanym paśmie.",
+        "Demodulować **AM, SAM, DSB, USB, LSB, CW, NFM i WFM**, z **RDS** na radiofonii FM.",
+        "**Skanować** zakres częstotliwości, listę kanałów lub zakładki.",
+        "**Nagrywać** dźwięk i IQ oraz otwierać pliki IQ (WAV, RF64, SigMF) jako źródło.",
+        "Przeglądać rozkład krótkofalowy **EiBi**, spoty na żywo i częstotliwości lotnicze w pobliżu."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Dekodery"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Krótkofalarstwo:** CW, RTTY, SSTV, FT8, FT4, PSK31, WSPR, APRS, packet 9600 bodów, beacony NCDXF.",
+        "**Lotnictwo:** ADS-B, Mode A/C, ACARS, VDL2, VOR, SELCAL, ELT.",
+        "**Morze:** AIS, NAVTEX, DSC, WEFAX.",
+        "**Radiofonia i satelity:** DAB, Meteor LRPT, nadajniki SARSAT.",
+        "**Cyfrowe i sygnalizacja:** DMR, dPMR, D-STAR, TETRA, POCSAG, DTMF, tony CTCSS i DCS, czujniki ISM."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Ruch szyfrowany jest tylko oznaczany, nigdy odszyfrowywany, a aplikacja nie zawiera kodeków głosu. To ty decydujesz, co możesz odbierać tam, gdzie jesteś. [Poradnik o dekoderach](/guides/rtl-sdr-decoders) wyjaśnia, co odczytuje każdy z nich."
+    },
+    {
+      "type": "h2",
+      "text": "Czego potrzebujesz"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Odbiornika RTL2832U z tunerem **R820T, R820T2 lub R828D**, na przykład RTL-SDR Blog V3 lub V4 albo Nooelec NESDR. Pomoc w wyborze znajdziesz w [odbiornikach RTL-SDR](/gear/rtl-sdr-receivers).",
+        "**Chrome, Edge lub Opery** na komputerze albo **Chrome na Androidzie**. Safari, Firefox i przeglądarki na iPhonie nie mają WebUSB.",
+        "W Windows sterownika **WinUSB** zainstalowanego przez Zadig. W Linuksie zablokowanego sterownika DVB. macOS nie wymaga sterownika."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Jak zacząć"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Otwórz [aplikację](/) i wybierz **RTL-SDR** w menu **Urządzenie** w nagłówku.",
+        "Podłącz odbiornik i wykonaj kroki z karty połączenia.",
+        "Nastrój stację. [Pierwsze kroki z RTL-SDR](/guides/rtl-sdr-getting-started) prowadzą przez całość, a [rozwiązywanie problemów](/guides/rtl-sdr-troubleshooting) opisuje typowe kłopoty."
+      ]
+    },
+    {
+      "type": "note",
+      "text": "To wyłącznie odbiór: bez nadawania i bez źródła rtl_tcp ani sieciowego."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Czy muszę coś instalować?",
+      "a": "Żadnego programu. W Windows i Linuksie system wymaga jednorazowego kroku ze sterownikiem, żeby przeglądarka mogła otworzyć odbiornik. W macOS wystarczy go podłączyć."
+    },
+    {
+      "q": "Które odbiorniki RTL-SDR działają?",
+      "a": "Odbiorniki RTL2832U z tunerem R820T, R820T2 lub R828D mają wszystkie funkcje. Inne tunery otwierają się w trybie podstawowym: widać widmo i można nagrywać, ale nie można stroić."
+    },
+    {
+      "q": "Czy dane sygnału opuszczają komputer?",
+      "a": "Nie. Próbki są przetwarzane w karcie przeglądarki."
+    },
+    {
+      "q": "Czy to działa na telefonie?",
+      "a": "W Chrome na Androidzie, z adapterem USB OTG. Przeglądarki na iPhonie i iPadzie nie mają WebUSB, ale można tam otworzyć plik IQ."
+    }
+  ]
+}

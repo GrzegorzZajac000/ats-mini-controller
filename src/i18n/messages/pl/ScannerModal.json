@@ -1,0 +1,24 @@
+{
+  "title": "Skaner",
+  "close": "Zamknij",
+  "connectDeviceFirst": "Najpierw połącz urządzenie",
+  "noMemorySlots": "Brak zapisanych komórek pamięci do skanowania",
+  "openEibiFilter": "Otwórz zakładkę Spoty w panelu bocznym, wybierz EiBi i przefiltruj listę",
+  "filterEibiUnder100": "Najpierw zawęź listę EiBi do mniej niż 100 stacji",
+  "loadingSpots": "Wczytywanie spotów…",
+  "noSpots": "Brak spotów w tej chwili",
+  "pskNeedsLocation": "Najpierw ustaw lokalizację (zakładka Spoty → PSK Live)",
+  "pskWaiting": "Oczekiwanie na spoty na żywo…",
+  "sourceLabel": "Źródło skanowania",
+  "tabs": {
+    "spectrum": "Widmo",
+    "stations": "Stacje"
+  },
+  "sources": {
+    "memory": "{count, plural, =0 {Komórki pamięci} other {Komórki pamięci · #}}",
+    "eibi": "{count, plural, =0 {EiBi} other {EiBi · #}}",
+    "pota": "{count, plural, =0 {POTA} other {POTA · #}}",
+    "dxc": "{count, plural, =0 {DX cluster} other {DX cluster · #}}",
+    "psk": "{count, plural, =0 {PSK Live} other {PSK Live · #}}"
+  }
+}

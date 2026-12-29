@@ -1,0 +1,8 @@
+{
+  "columns": {
+    "kind": "Type",
+    "value": "Tone or code",
+    "level": "Level (dB)",
+    "since": "Since (UTC)"
+  }
+}

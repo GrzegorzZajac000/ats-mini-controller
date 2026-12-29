@@ -1,0 +1,51 @@
+{
+  "connected": "Connesso",
+  "manufacturer": "Produttore",
+  "product": "Prodotto",
+  "serial": "Numero di serie",
+  "usbId": "ID USB",
+  "tuner": "Sintonizzatore",
+  "crystal": "Quarzo",
+  "crystalPlain": "28,8 MHz",
+  "crystalTcxo": "28,8 MHz · TCXO",
+  "capsTitle": "Cosa può fare questa chiavetta",
+  "caps": {
+    "range": "{min} – {max}",
+    "hfUpconverter": "HF via upconverter (0,5–28,8 MHz)",
+    "hfDirect": "HF in campionamento diretto",
+    "biasT": "Bias-T (4,5 V, GPIO0)",
+    "notch": "Filtri notch automatici",
+    "gainSteps": "29 passi di guadagno, 0–49,6 dB",
+    "noOffset": "Nessun offset tuning (low-IF)"
+  },
+  "test": {
+    "title": "Test throughput USB",
+    "ran": "Testato {time} UTC · {secs} s per velocità",
+    "notRun": "{secs} s per velocità · mai eseguito",
+    "rate": "Sample rate",
+    "received": "Campioni ricevuti",
+    "time": "Tempo trasferimento",
+    "result": "Risultato",
+    "excellent": "Eccellente",
+    "good": "Buono",
+    "marginal": "Marginale",
+    "notRecommended": "Sconsigliato",
+    "selected": "selezionato",
+    "progress": "Test {rate} MS/s ({done} di {total})…",
+    "failed": "Il test si è interrotto — la chiavetta non risponde più.",
+    "runAgain": "Ripeti il test",
+    "busy": "La misura del filtro del tuner è in corso. Riprova quando finisce."
+  },
+  "eeprom": {
+    "save": "Salva dump EEPROM",
+    "failed": "Impossibile leggere la EEPROM."
+  },
+  "done": "Fatto",
+  "needsStick": "La chiavetta non è connessa: ricollegala per salvare la EEPROM o eseguire il test.",
+  "file": {
+    "capsTitle": "In questa registrazione",
+    "band": "{from}–{to} MHz",
+    "approx": "Centro stimato dal nome del file",
+    "centre": "Centro"
+  }
+}

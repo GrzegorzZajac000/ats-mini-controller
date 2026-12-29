@@ -1,0 +1,6 @@
+{
+  "hfNote": "Misura due toni consecutivi nell'audio NFM o AM. Riporta ciò che sente: non c'è una tabella di sistemi.",
+  "rows": {
+    "page": "{toneA} Hz ({durA} ms), poi {toneB} Hz ({durB} ms)"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "hfNote": "Serve il percorso HF del ricevitore e un VFO in CW. I radiofari si alternano su ogni frequenza ogni 3 minuti, quindi ascolta almeno per quel tempo. Lo stato dei radiofari non è verificato.",
+  "columns": {
+    "slot": "Intervallo (UTC)",
+    "call": "Radiofaro",
+    "freq": "Frequenza",
+    "steps": "Livelli di potenza uditi",
+    "snr": "Segnale (dB)",
+    "state": "Esito",
+    "confirmed": "Nominativo letto",
+    "offset": "Scarto orologio (s)"
+  },
+  "state": {
+    "heard": "Udito",
+    "notHeard": "Non udito",
+    "offSchedule": "Fuori programma"
+  },
+  "steps": "{list} W",
+  "clockOffset": "Scarto dell'orologio {seconds} s",
+  "power": "Livelli di potenza: 100 W, 10 W, 1 W, 0,1 W",
+  "confirmedValues": {
+    "yes": "Sì",
+    "no": "No"
+  }
+}

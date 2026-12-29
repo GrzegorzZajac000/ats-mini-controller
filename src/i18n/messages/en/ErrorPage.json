@@ -1,0 +1,7 @@
+{
+  "heading": "Something went wrong",
+  "defaultMessage": "An unexpected error occurred.",
+  "tryAgain": "Try again",
+  "reload": "Reload the page",
+  "resetDidNotHelp": "Retrying did not help. This usually means the error happened while the page's code was loading, which only a reload can clear."
+}

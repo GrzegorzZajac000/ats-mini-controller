@@ -1,0 +1,135 @@
+@use 'type' as *;
+@use 'mixins' as *;
+@use 'breakpoints' as *;
+
+.srOnly {
+  @include visually-hidden;
+}
+
+// Phone: the column itself. Tablet and desktop: a 440 px card in the
+// middle of the page.
+.screen {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  margin: 0 auto;
+  max-width: 440px;
+  padding-top: var(--space-6);
+  width: 100%;
+
+  @include tablet-up {
+    background: var(--color-bg-surface);
+    border: 1px solid var(--color-border-default);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--elevation-1);
+    margin-top: var(--space-12);
+    padding: var(--space-8);
+  }
+}
+
+.intro {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  text-align: center;
+}
+
+.badge {
+  align-items: center;
+  background: var(--color-bg-subtle);
+  border-radius: var(--radius-full);
+  display: flex;
+  height: 64px;
+  justify-content: center;
+  width: 64px;
+}
+
+.badgeIcon {
+  color: var(--color-fg-accent);
+  height: 28px;
+  width: 28px;
+}
+
+.title {
+  @include type('heading-h2');
+}
+
+.text,
+.fine {
+  @include type('body-small');
+
+  color: var(--color-fg-muted);
+}
+
+.fine {
+  text-align: center;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.steps {
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-lg);
+  padding: var(--space-4);
+}
+
+.stepList {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  li {
+    @include type('label-default');
+
+    align-items: center;
+    display: flex;
+    gap: 10px;
+  }
+}
+
+.stepIcon {
+  flex: none;
+  height: var(--size-icon);
+  width: var(--size-icon);
+}
+
+.done .stepIcon { color: var(--color-fg-accent); }
+
+.busy {
+  @include type('label-strong');
+
+  .stepIcon {
+    animation: spin 1.2s linear infinite;
+    color: var(--color-fg-info);
+  }
+}
+
+.todo {
+  color: var(--color-fg-subtle);
+}
+
+.retry {
+  @include type('body-small');
+
+  color: var(--color-fg-muted);
+  margin-top: var(--space-3);
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .busy .stepIcon {
+    animation: none;
+  }
+}

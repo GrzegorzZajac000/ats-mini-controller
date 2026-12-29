@@ -1,0 +1,148 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	// Worker name → also reachable at https://ats-mini-controller.<subdomain>.workers.dev.
+	// The custom domain (atsminiradio.com) is attached in the Cloudflare dashboard.
+	"name": "ats-mini-controller",
+	// Custom worker entry (worker.ts) that wraps the OpenNext-generated
+	// `.open-next/worker.js` and adds a `scheduled()` cron handler for the /gear
+	// price sync. The OpenNext build still emits `.open-next/worker.js` first.
+	"main": "worker.ts",
+	// >= 2024-09-23 (OpenNext minimum). Convention: track the workerd build date
+	// shipped by the pinned wrangler (4.129.0 -> workerd 1.20260903.1 = 2026-09-03)
+	// and bump this alongside wrangler upgrades.
+	//
+	// The hard limit on the deploy path is TODAY's UTC date, NOT the installed
+	// workerd's build date — workerd's CURRENT_DATE_FOR_CLOUDFLARE validation
+	// compares against CompatDate::today() (compatibility-date.c++:131-137). The
+	// build-date ceiling (MAXIMUM_COMPATIBILITY_DATE) applies only to a standalone
+	// workerd binary in CODE_VERSION mode, and is deliberately set a little past
+	// the build date. Tracking workerd is a conservative convention, not a rule.
+	//
+	// Raising this enables every flag carrying a $compatEnableDate in the crossed
+	// window — check compatibility-date.capnp before moving it. 2026-06-11 ->
+	// 2026-09-03 flipped exactly two: throw_on_not_implemented_tls_options
+	// (2026-06-16; gates only tls.connect()'s checkServerIdentity, and nothing here
+	// touches node:tls) and workflows_enable_fast_engine_creation (2026-08-11;
+	// needs a Workflows binding this Worker does not have). Verified byte-identical
+	// bundle + identical workerd responses at both dates. Next flip to watch:
+	// spec_compliant_dispatch_exceptions (2026-09-15).
+	"compatibility_date": "2026-09-03",
+	// nodejs_compat: Next's server runtime needs Node built-ins in workerd. As of
+	// compatibility_date 2026-08-04 this is a date default, so listing it is now
+	// REDUNDANT — expect one non-fatal "does not need to be specified anymore"
+	// warning on deploy. Kept deliberately: it is harmless (workerd computes
+	// enableByFlag || enableByDate, an identical flag set either way) and keeps the
+	// config correct if the date is ever rolled back. Cloudflare's docs say
+	// existing projects need not remove it.
+	// global_fetch_strictly_public: makes in-Worker fetch() to our own URLs hit
+	// the public internet (so /api/* proxying behaves like it does on the edge).
+	// This one has NO $compatEnableDate at all — it never becomes a date default,
+	// so it must stay explicit forever. Do not "clean it up".
+	"compatibility_flags": [
+		"nodejs_compat",
+		"global_fetch_strictly_public"
+	],
+	// Static assets (JS/CSS/fonts/icons + the prerendered HTML) are served for
+	// free and don't count against Worker invocations.
+	"assets": {
+		"directory": ".open-next/assets",
+		"binding": "ASSETS"
+	},
+	// Two schedules on purpose. The 50-subrequest cap is per invocation, and the
+	// gear sync already spends most of it — folding the EiBi channel rebuild
+	// (one fetch plus a batch per 2000 rows) into the same run would truncate
+	// both. scheduled() branches on controller.cron; keep these expressions
+	// character-identical to the constants at the top of worker.ts.
+	//   0 */6 * * *  refreshes the /gear price/coupon snapshot (every 6 h keeps
+	//                data fresh while staying inside the affiliate API rate
+	//                limit) and purges `heard` rows past 30-day retention.
+	//   17 3 * * *   rebuilds `eibi_channel`, the allowlist that decides whether
+	//                a submitted station name may reach the public feed. Daily is
+	//                enough: EiBi publishes per season and edits between
+	//                releases, so a day's lag costs a handful of names. Off the
+	//                hour to avoid the crowded top-of-hour cron window.
+	"triggers": {
+		"crons": [
+			"0 */6 * * *",
+			"17 3 * * *"
+		]
+	},
+	// KV namespace holding the normalized /gear snapshots written by the cron and
+	// read by the /gear pages + /api/aliexpress?action=gear. Create it once with
+	//   wrangler kv namespace create GEAR_SNAPSHOT
+	// then paste the returned id here (add `preview_id` too for `wrangler dev`).
+	"kv_namespaces": [
+		{
+			"binding": "GEAR_SNAPSHOT",
+			"id": "77d2e421480b4815ad9bcf07d29b9465"
+		}
+	],
+	// D1 database holding the community "recently heard" feed plus the server's
+	// copy of the EiBi channel list used to validate submitted station names.
+	// Create it once with `wrangler d1 create ats-mini-heard`, apply
+	// migrations/0001_heard.sql, then paste the returned id here.
+	"d1_databases": [
+		{
+			"binding": "HEARD_DB",
+			"database_name": "ats-mini-heard",
+			"database_id": "6983f97e-9416-41af-80a3-19d5a10b2208"
+		},
+		// The consent log (proof of consent, POST /api/consent), in its own
+		// database in the EU jurisdiction. That separates data and storage, not
+		// the daily row quotas, which are per account: the code's daily cap
+		// protects those. `yarn deploy` refuses this placeholder. Create it once with
+		//   wrangler d1 create ats-mini-consent --jurisdiction=eu
+		// replace the placeholder below with the returned id, then apply
+		// migrations/consent/0001_consent_log.sql (--remote and --local). Until
+		// then /api/consent answers 503, and the daily purge fails (the run is
+		// marked FAILED after the EiBi rebuild has been attempted).
+		{
+			"binding": "CONSENT_DB",
+			"database_name": "ats-mini-consent",
+			"database_id": "b13a14a3-c0ad-4e2d-b90c-2e4acefbb3cf"
+		},
+		// Manual problem reports ("Send report", POST /api/report), also in an
+		// EU-jurisdiction database of their own, with their own daily cap in
+		// code, for the same reason. Create it once with
+		//   wrangler d1 create ats-mini-reports --jurisdiction=eu
+		// replace the placeholder below with the returned id, then apply
+		// migrations/reports/0001_reports.sql (--remote and --local). Until then
+		// /api/report answers 503 (the dialog says it could not send) and the
+		// daily purge fails (the run is marked FAILED after the EiBi rebuild has
+		// been attempted).
+		{
+			"binding": "REPORTS_DB",
+			"database_name": "ats-mini-reports",
+			"database_id": "9a8f87ae-59dd-476c-8c2b-8a69ce9514e9"
+		}
+	],
+	// Remote bridge signaling: one SQLite-backed Durable Object per shared room
+	// (src/bridge/server/BridgeRoom.js, exported from worker.ts). The Free plan
+	// only allows SQLite-backed classes, hence new_sqlite_classes.
+	"durable_objects": {
+		"bindings": [{ "name": "BRIDGE_ROOM", "class_name": "BridgeRoom" }]
+	},
+	"migrations": [{ "tag": "bridge-v1", "new_sqlite_classes": ["BridgeRoom"] }],
+	// Lets the room tell a host that the server was redeployed (spec section 2).
+	"version_metadata": { "binding": "CF_VERSION_METADATA" },
+	// Smart Placement: let Cloudflare run the Worker close to back-end services it
+	// talks to (the AliExpress API gateway, solar/EiBi upstreams) instead of always
+	// at the edge nearest the visitor, reducing round-trips for our fetch-heavy routes.
+	"placement": {
+		"mode": "smart"
+	},
+	// Observability: Workers Logs stay on so cron failures (console.error) are
+	// visible, but the automatic per-request invocation logs are off: they record
+	// request URLs and headers, and the app's server logs must never hold
+	// anything about a visitor (decision 2026-11-04, cookie consent design).
+	"observability": {
+		"enabled": true,
+		"logs": {
+			"invocation_logs": false
+		}
+	},
+	// Source maps go to Cloudflare only (never served), so the Worker's error
+	// stack traces are readable. On by default since wrangler 4.150; stated
+	// here so a later default cannot switch them off unnoticed.
+	"upload_source_maps": true
+}

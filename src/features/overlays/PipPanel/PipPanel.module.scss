@@ -1,0 +1,126 @@
+@use 'type' as *;
+@use 'mixins' as *;
+
+// 380 × 280 content, 12 px padding, bg/canvas.
+.pip {
+  background: var(--color-bg-canvas);
+  color: var(--color-fg-default);
+  display: flex;
+  flex-direction: column;
+  font: var(--text-body-default);
+  gap: 10px;
+  min-height: 100vh;
+  padding: var(--space-3);
+}
+
+.status {
+  align-items: center;
+  display: flex;
+  gap: var(--space-2);
+  justify-content: center;
+}
+
+.dotOn,
+.dotOff {
+  border-radius: 50%;
+  flex: none;
+  height: 8px;
+  width: 8px;
+}
+
+.dotOn {
+  background: var(--color-bg-accent);
+}
+
+// Off is a ring, not only another colour.
+.dotOff {
+  border: 2px solid var(--color-fg-subtle);
+}
+
+.freq {
+  @include type('display-frequency-l');
+
+  color: var(--color-fg-accent);
+  font-variant-numeric: tabular-nums;
+}
+
+.unit {
+  @include type('label-default');
+
+  color: var(--color-fg-muted);
+}
+
+.note {
+  @include type('body-small');
+
+  color: var(--color-fg-muted);
+}
+
+.grid {
+  display: grid;
+  gap: 10px var(--space-3);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+.overline {
+  @include type('overline');
+
+  color: var(--color-fg-subtle);
+}
+
+.buttons {
+  display: flex;
+  gap: 6px;
+}
+
+// Element + class: outranks the IconButton size class in any order.
+button.button {
+  flex: 1 1 0;
+  height: 36px;
+  width: auto;
+}
+
+button.volumeStep {
+  flex: none;
+  height: 36px;
+  width: 60px;
+}
+
+.mute {
+  @include type('label-strong');
+  @include state-transition;
+
+  align-items: center;
+  background: var(--color-bg-subtle);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+  color: var(--color-fg-default);
+  display: inline-flex;
+  flex: 1 1 auto;
+  gap: var(--space-2);
+  height: 36px;
+  justify-content: center;
+
+  &[aria-pressed='true'] {
+    background: var(--color-bg-accent-subtle);
+    border-color: var(--color-fg-accent);
+  }
+
+  &:disabled,
+  &[aria-disabled='true'] {
+    cursor: not-allowed;
+    opacity: 0.5;
+  }
+}
+
+.icon {
+  height: 16px;
+  width: 16px;
+}

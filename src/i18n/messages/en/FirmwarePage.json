@@ -1,0 +1,182 @@
+{
+  "title": "Firmware installer",
+  "metaTitle": "ATS Mini firmware: latest version, download and update",
+  "description": "Download and install the latest official ATS Mini firmware over USB from your browser: detect your V3 or V4 board, verify the release and back up first.",
+  "latestRelease": "Latest official firmware when this page was published: {version} ({date}). The installer below always lists the current releases.",
+  "ogTitle": "Firmware installer | {siteName}",
+  "backToController": "← Back to the controller",
+  "intro": "This page writes a new firmware image to an ATS Mini over its USB cable, without installing anything. It checks the archive you supply against the hardware variant the chip reports, because the two builds are not interchangeable and nothing inside the images themselves says which is which.",
+  "attribution": {
+    "heading": "Credits and licences",
+    "esptool": "The flashing itself is done by <link>esptool-js</link>, Espressif Systems' own browser flasher, used here under the Apache-2.0 licence.",
+    "firmware": "The firmware images come from the <link>ATS Mini firmware project</link> and are published under the MIT licence.",
+    "noEndorsement": "Neither Espressif Systems nor the ATS Mini firmware project is affiliated with this site, and neither endorses it."
+  },
+  "warranty": {
+    "heading": "No warranty",
+    "body": "Flashing writes directly to the radio's flash memory. An interrupted write, or an image built for different hardware, can leave the receiver unable to start, and getting it back may need a serial console and a manual recovery flash. You do this entirely at your own risk. This site gives no warranty of any kind and takes no responsibility for a damaged or unusable device.",
+    "gateReminder": "Once more, before you start: this can leave the receiver unusable, and you are doing it at your own risk."
+  },
+  "wizard": {
+    "loading": "Loading the installer…",
+    "stepsLabel": "Firmware installation steps"
+  },
+  "writeLock": {
+    "banner": {
+      "write": "Writing firmware. Do not close this tab, unplug the radio or leave this page until it finishes — an interrupted write can leave the receiver unable to start.",
+      "backup": "Reading the radio's current firmware. Do not close this tab, unplug the radio or leave this page until it finishes — an interrupted read leaves no backup, and a backup can only be taken while the radio still works."
+    },
+    "blocked": {
+      "write": "That link is blocked while the firmware is being written. Leaving this page now would cut the write off partway, and the radio might not start again.",
+      "backup": "That link is blocked while the backup is being read. Leaving this page now would abandon the read, and you would have to start it again from the beginning."
+    }
+  },
+  "variants": {
+    "ospi": "OSPI (8 MB PSRAM)",
+    "qspi": "QSPI (2 MB PSRAM)",
+    "lilygo-t-embed": "LilyGO T-Embed"
+  },
+  "steps": {
+    "connect": {
+      "title": "Connect over USB",
+      "intro": "The installer needs the radio's USB port to itself. If this app is already connected over USB, that connection is closed and the port handed over; otherwise the browser asks you to pick it.",
+      "action": "Select the radio's USB port",
+      "retry": "Select a different port",
+      "busy": "Waiting for the port…",
+      "handedOver": "The controller's own USB connection was closed and its port handed to the installer.",
+      "picked": "A USB port has been selected.",
+      "cancelled": "No port was selected.",
+      "bleNotice": "The radio is connected over Bluetooth. Bluetooth cannot flash firmware — the ESP32-S3's bootloader is only reachable over the USB serial link. Disconnect Bluetooth and plug the radio in with a USB data cable.",
+      "manualRoutes": "You can still flash the radio from a desktop tool instead — <guideLink>Installing firmware</guideLink> covers the manual routes."
+    },
+    "detect": {
+      "title": "Identify the hardware",
+      "intro": "The two ATS Mini builds differ only in how much PSRAM the module carries, and nothing in the firmware images records which one they are for. The capacity read off the chip's eFuse is the only signal there is.",
+      "action": "Read the chip",
+      "busy": "Reading the chip…",
+      "chipLabel": "Chip",
+      "psramLabel": "PSRAM",
+      "psramUnknown": "not detected",
+      "psramRaw": "capacity code {cap}, vendor {vendor}",
+      "vendorUnknown": "unreported",
+      "featuresLabel": "Chip features",
+      "variantLabel": "Firmware build this hardware needs",
+      "variantUnknown": "Could not be determined",
+      "notRecognised": "The eFuse did not return a PSRAM capacity this app recognises, so it cannot tell an 8 MB OSPI board from a 2 MB QSPI one. Check which version you have by hand before going any further — <guideLink>Installing firmware</guideLink> explains how.",
+      "locked": "Select the radio's USB port in step 1 first."
+    },
+    "download": {
+      "title": "Download the matching release",
+      "intro": "These are the most recent published releases from the firmware project on GitHub, read live — nothing here is baked into this page.",
+      "loading": "Loading the release list…",
+      "error": "The release list could not be loaded: {message}",
+      "empty": "No published releases came back. Open the firmware project's releases page directly.",
+      "releasesLink": "Open the releases page on GitHub",
+      "publishedAt": "Published {date}",
+      "recommended": "Matches this radio",
+      "mismatchWarning": "Built for {variant} — not this radio",
+      "unknownAssetVariant": "The variant cannot be read from this file name",
+      "unknownVariantWarning": "The hardware variant is unknown, so no asset can be recommended. Every archive below is shown without a recommendation.",
+      "otaNote": "Only the .zip archives are offered. The -ota.bin asset published alongside them is the application partition on its own, which belongs at a different flash address and is not a drop-in replacement for a complete image.",
+      "deadLinkNote": "Builds published between tagged releases are deleted once a newer one replaces them, so a link listed here can stop working minutes later. If a download 404s, reload this page for the current list.",
+      "locked": "Identify the hardware in step 2 first.",
+      "customSummary": "Other firmwares for this radio",
+      "customIntro": "The list above is the official project's releases only. Two other firmwares exist and are in use; neither can be downloaded through this page, and both have to come in through the raw-image route below.",
+      "customMonsterName": "Monster fork",
+      "customMonsterNote": "— a fork of the official firmware. It publishes no releases at all; its images sit in a folder in the repository, and only an octal-PSRAM build exists.",
+      "customBerndtName": "H. J. Berndt's firmware",
+      "customBerndtNote": "— a separate project, not a fork. One merged image on the author's own site, covering both memory types.",
+      "customGuideLink": "How to install it",
+      "customWarning": "Neither carries the folder name this page reads a variant from, so nothing here can check either one against your hardware. You are on your own for the match — read the guide first.",
+      "fetch": "Download and load firmware {version}",
+      "fetching": "Downloading and checking…",
+      "fetchNote": "The {variant} build, from the firmware project on GitHub, checked against its published SHA-256 checksum. Nothing is written to the radio yet.",
+      "fetchOther": "Download and load {version}",
+      "manualSummary": "Other versions, or download the file by hand"
+    },
+    "load": {
+      "title": "Load and verify the image",
+      "intro": "Drop in the archive you just downloaded. Nothing leaves your computer — the file is read in the browser.",
+      "fileLabel": "Firmware archive (.zip)",
+      "rawFileLabel": "Raw image (.bin)",
+      "dropHint": "You can also drag a file onto this box.",
+      "dropActive": "Release to load this file",
+      "rawToggle": "I have a raw .bin image rather than a release archive",
+      "rawExplain": "A bare .bin carries no variant marker of any kind, so it can never be checked against the hardware. The app reads the image's own header to work out where it belongs rather than assuming an address.",
+      "reading": "Reading the file…",
+      "archiveHeading": "Archive contents",
+      "versionLabel": "Version",
+      "variantLabel": "Variant",
+      "changelogHeading": "Changelog from the archive",
+      "bandResetNote": "Coming from firmware 2.42 or older? On its first start, 2.43 and newer reset every band’s saved frequency, mode, step, bandwidth and SSB calibration to the defaults. Memory slots are kept.",
+      "rawHeading": "Raw image",
+      "rawKindMerged": "This is a complete merged image. It will be written at 0x0 and covers the whole flash, so everything the radio has stored is replaced.",
+      "rawKindApp": "This is an application partition on its own — the same thing the project publishes as its -ota.bin asset. It will be written at 0x10000, not at 0x0. Writing it at 0x0 would land it on top of the bootloader and the radio would not start at all.",
+      "rawKindUnknown": "This file is not a recognisable ESP32 image. No flash address can be read out of it, so it will not be written anywhere.",
+      "rawAddress": "Flash address: {address}",
+      "rawNoVariant": "A raw image carries no variant marker, so it cannot be checked against this hardware at all.",
+      "override": "I understand the image could not be confirmed as correct for this radio, and I want to write it anyway",
+      "overrideHint": "Ticking this unlocks the write. It does not make the image correct for this board.",
+      "clear": "Remove this file",
+      "locked": "Identify the hardware in step 2 first.",
+      "fetched": "The file is downloaded, checked and loaded. Go on to step 5."
+    },
+    "write": {
+      "title": "Back up, then write",
+      "intro": "A backup is a copy of everything currently on the radio's flash. It is the only way back if the new firmware turns out to be wrong for this hardware.",
+      "backupToggle": "Read a backup of the current firmware first (recommended)",
+      "backupAction": "Read the current firmware",
+      "backupBusy": "Reading…",
+      "backupProgressLabel": "Backup progress",
+      "backupDone": "Backup complete — {size}. Your browser is saving it as {name}.",
+      "backupDownload": "Download it again",
+      "backupHint": "Reading the full 8 MB takes a few minutes. When it ends, your browser downloads the file by itself: keep it somewhere you will be able to find it again.",
+      "modeLabel": "What to write",
+      "modeThreeFile": "Three files (about 1.7 MB)",
+      "modeThreeFileHint": "Bootloader, partition table, boot selector and application, written separately. The radio’s settings and memory slots live outside those regions and usually survive.",
+      "modeMerged": "Merged image (8 MB)",
+      "modeMergedHint": "One image across the whole flash. Slower, and it always erases the radio’s settings and memory slots.",
+      "modeRawNote": "A raw image is written exactly as supplied, at the address above. There is no choice of mode.",
+      "risk": "I accept that flashing can leave this radio unusable, and that I am doing it at my own risk.",
+      "riskGuide": "Before you tick that box, read <guideLink>Firmware backup and recovery</guideLink> — it covers what to do if the radio stops starting.",
+      "action": "Write the firmware",
+      "busy": "Writing…",
+      "progressLabel": "Write progress",
+      "fileProgress": "File {index} of {count}",
+      "percent": "{percent}%",
+      "done": "Written. The new firmware is on the radio.",
+      "logHeading": "Flasher output",
+      "logLabel": "Live output from the flasher",
+      "failureHeading": "Flashing failed",
+      "locked": "Load and verify a firmware image in step 4 first.",
+      "afterHeading": "Firmware installed. Two steps on the radio, then connect",
+      "afterPowerCycle": "<b>Switch the radio off and on.</b> The installer asks the chip to restart itself, but that only works on boards that wire the reset line, so a dark screen does not mean the write failed.",
+      "afterAdHoc": "<b>Turn the remote interface back on.</b> On the radio, set <b>USB Port → Ad hoc</b> for a cable connection or <b>Bluetooth → Ad hoc</b> for Bluetooth. From firmware 2.34 both are off by default: a merged write always clears them and a three-file write can. Until one is back on, this app cannot talk to the radio at all.",
+      "connectApp": "Connect the radio to the app"
+    }
+  },
+  "reasons": {
+    "unsupported": "This browser has no Web Serial support, so nothing on this page can run. Use Chrome, Edge, Opera or Firefox 151 or newer on a computer.",
+    "noPort": "No USB port has been handed over to the installer yet.",
+    "noChip": "The hardware has not been identified yet.",
+    "noImage": "No firmware image has been loaded.",
+    "imageRefused": "The loaded file is not a usable firmware image.",
+    "overrideRequired": "The image could not be confirmed as correct for this radio — tick the override in step 4 to continue.",
+    "riskRequired": "Tick the acknowledgement above to continue.",
+    "backupRequired": "Read the backup first, or turn the backup off.",
+    "backupAlreadyRead": "A backup has already been read in this session.",
+    "alreadyWritten": "The firmware has already been written in this session. Reload the page to flash again."
+  },
+  "verdict": {
+    "MATCH": "The chip reports {detected} hardware and this image is the {archive} build. They match.",
+    "MISMATCH": "The chip reports {detected} hardware, but this image is the {archive} build. Writing it will almost certainly leave the radio unable to start.",
+    "NOT_DETECTED": "The hardware variant could not be read from the chip, so this {archive} image cannot be checked against it.",
+    "TEMBED_NEEDS_CONFIRMATION": "This is the LilyGO T-Embed build, which is a different board rather than a PSRAM variant of the ATS Mini. No eFuse reading can ever confirm it, so the app cannot tell whether it belongs on this device."
+  },
+  "errors": {
+    "UNKNOWN": "Something went wrong that this page has no specific advice for: {message}"
+  },
+  "handheld": {
+    "title": "You need a computer for this"
+  }
+}

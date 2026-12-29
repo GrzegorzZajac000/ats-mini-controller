@@ -1,0 +1,155 @@
+{
+  "metaTitle": "Co teraz nadaje: stacje na falach krótkich i średnich",
+  "metaDescription": "Lista audycji na falach krótkich i średnich zaplanowanych na tę minutę: częstotliwość, język i obszar odbioru. Za darmo, w każdej przeglądarce.",
+  "title": "Co teraz nadaje",
+  "lead": "Audycje na falach krótkich i średnich zaplanowane dokładnie na tę minutę. Wybierz pasmo, język albo obszar i nastrój radio.",
+  "bandTitle": "Pasmo {band}: co teraz nadaje",
+  "bandMeta": "Pasmo {band} teraz: stacje na falach krótkich ({from}–{to} kHz)",
+  "bandMetaMw": "Fale średnie teraz: jakie stacje AM nadają ({from}–{to} kHz)",
+  "bandDescription": "Co w tej minucie nadaje w paśmie {band} ({from}–{to} kHz): stacje, języki, obszary odbioru i godziny zakończenia.",
+  "range": "{from}–{to} kHz",
+  "aboutHeading": "Kiedy słuchać",
+  "bandsLabel": "Pasma",
+  "allBands": "Wszystkie pasma",
+  "noteHeading": "O tej liście",
+  "note": [
+    "To rozkład podany przez nadawców, a nie potwierdzenie odbioru. Czy sygnał do ciebie dotrze, zależy od pory dnia, pory roku, anteny i aktywności Słońca.",
+    "Godziny są w UTC, wspólnym czasie słuchaczy fal krótkich; koniec każdej audycji podajemy też w twoim czasie.",
+    "Rozkład to [EiBi](http://www.eibispace.de/) Eikego Bierwirtha, darmowy i aktualizowany w trakcie sezonu. Jak go czytać: [przeglądarka rozkładów EiBi](/guides/eibi-schedule-browser)."
+  ],
+  "ui": {
+    "search": "Szukaj stacji, języka, obszaru",
+    "language": "Język",
+    "area": "Obszar odbioru",
+    "any": "Dowolny",
+    "soon": "Także te, które zaczną się w ciągu godziny",
+    "count": "Audycje: {n}",
+    "local": "{time} u ciebie",
+    "until": "do {time} UTC",
+    "untilLocal": "({time} u ciebie)",
+    "allDay": "cały dzień",
+    "starts": "za {n} min",
+    "tune": "Nastrój",
+    "tuneLabel": "Nastrój: {station}, {freq} kHz",
+    "opensController": "otwiera kontroler",
+    "more": "Pokaż kolejne: {n}",
+    "none": "Teraz nic nie pasuje do tych filtrów.",
+    "reset": "Wyczyść filtry",
+    "loading": "Wczytuję rozkład…",
+    "failed": "Nie udało się wczytać rozkładu. Sprawdź połączenie z internetem.",
+    "retry": "Spróbuj ponownie",
+    "stale": "Nie udało się pobrać najnowszego rozkładu, więc to kopia zapisana w twojej przeglądarce.",
+    "updated": "Rozkład pobrany {date}",
+    "listLabel": "Audycje",
+    "noRadio": "Brak połączonego radia: „Nastrój” otworzy kontroler, w którym połączysz radio albo wypróbujesz demo.",
+    "timeSignal": "sygnał czasu"
+  },
+  "bands": {
+    "mw": {
+      "name": "Fale średnie",
+      "chip": "Średnie",
+      "about": [
+        "W dzień fale średnie biegną przy ziemi, więc słychać stacje w promieniu kilkuset kilometrów. Po zachodzie słońca odbijają się od jonosfery i między lokalnymi pojawiają się stacje z całego kontynentu.",
+        "W Europie, Afryce i Azji stacje są co 9 kHz, w obu Amerykach co 10 kHz. Najlepsze są zimowe noce."
+      ]
+    },
+    "90m": {
+      "name": "90 m",
+      "chip": "90 m",
+      "about": [
+        "Pasmo tropikalne: przeznaczono je dla krajowych stacji w okolicach równika, gdzie fale średnie toną w trzaskach. Niesie tylko wtedy, gdy na trasie między stacją a tobą jest ciemno.",
+        "Stacji zostało tu niewiele, więc każdy odbiór jest zdobyczą. Próbuj w godzinach wokół zachodu i wschodu słońca."
+      ]
+    },
+    "75m": {
+      "name": "75 m",
+      "chip": "75 m",
+      "about": [
+        "Pasmo zimowych nocy. Nadawcy z Europy i Azji dzielą ten zakres z krótkofalowcami z obu Ameryk, więc między stacjami AM usłyszysz też rozmowy w SSB.",
+        "Najlepiej od zmierzchu do świtu, na odległość do kilku tysięcy kilometrów."
+      ]
+    },
+    "60m": {
+      "name": "60 m",
+      "chip": "60 m",
+      "about": [
+        "Drugie pasmo tropikalne: stacje regionalne oraz sygnały czasu na 5000 kHz, które od razu mówią, czy pasmo jest otwarte.",
+        "Słuchaj od zmierzchu do świtu; w środku zimy potrafi nieść między kontynentami."
+      ]
+    },
+    "49m": {
+      "name": "49 m",
+      "chip": "49 m",
+      "about": [
+        "Wieczorne pasmo fal krótkich, pełne przez cały rok. W dzień obejmuje region kilkuset kilometrów, po zmroku całe kontynenty.",
+        "Jeśli zaczynasz z falami krótkimi, zacznij tutaj wieczorem: sygnały są silne, a wybór duży."
+      ]
+    },
+    "41m": {
+      "name": "41 m",
+      "chip": "41 m",
+      "about": [
+        "Nocne pasmo tuż obok krótkofalarskiego 40 m, więc jest tłoczno, a silne stacje dzieli kilka kiloherców. Pomaga węższy filtr.",
+        "Dobre od późnego popołudnia do rana, a zimą przez dużą część dnia."
+      ]
+    },
+    "31m": {
+      "name": "31 m",
+      "chip": "31 m",
+      "about": [
+        "Najbardziej zajęte pasmo fal krótkich. Coś nadaje przez całą dobę, a sygnały niosą i w dzień, i w nocy, więc jeśli masz wybrać jedno pasmo, wybierz to.",
+        "W dzień spodziewaj się stacji z odległości do kilku tysięcy kilometrów; wieczorem o te same kanały walczy cały świat."
+      ]
+    },
+    "25m": {
+      "name": "25 m",
+      "chip": "25 m",
+      "about": [
+        "Pasmo między dniem a nocą: dalekie odległości w dzień, a przy aktywnym Słońcu także do późnego wieczora.",
+        "Spróbuj późnym popołudniem, gdy otwarte są i dzienne, i nocne trasy."
+      ]
+    },
+    "22m": {
+      "name": "22 m",
+      "chip": "22 m",
+      "about": [
+        "Pasmo dzienne z odstępami między stacjami, dlatego słaby sygnał łatwiej tu wyłowić niż na 31 m.",
+        "Najlepiej od przedpołudnia do wczesnego wieczora, latem dłużej."
+      ]
+    },
+    "19m": {
+      "name": "19 m",
+      "chip": "19 m",
+      "about": [
+        "Klasyczne pasmo dzienne na duże odległości. Od rana wypełniają je audycje do Azji, Afryki i na Bliski Wschód.",
+        "Zamyka się jakiś czas po zachodzie słońca, najwcześniej zimą."
+      ]
+    },
+    "16m": {
+      "name": "16 m",
+      "chip": "16 m",
+      "about": [
+        "Pasmo dzienne na najdłuższe trasy. Sygnały są czyste, prawie bez trzasków, ale potrzebują dnia na większości drogi.",
+        "Słuchaj od rana do późnego popołudnia; gdy Słońce jest spokojne, otwiera się na krócej."
+      ]
+    },
+    "15m": {
+      "name": "15 m",
+      "chip": "15 m",
+      "about": [
+        "Najmniejsze pasmo radiofoniczne, w rozkładzie jest tylko garstka stacji. Spokojne miejsce, by usłyszeć jedną bez sąsiadów.",
+        "Tylko w dzień. To nie to samo co krótkofalarskie 15 m w okolicy 21 MHz."
+      ]
+    },
+    "13m": {
+      "name": "13 m",
+      "chip": "13 m",
+      "about": [
+        "Najwyższe pasmo fal krótkich, które wciąż jest w regularnym użyciu. Zależy od Słońca: w latach aktywnych niesie przez cały świat, w spokojnych potrafi milczeć.",
+        "Słuchaj w okolicy południa."
+      ]
+    }
+  },
+  "bandTitleMw": "Fale średnie: co teraz nadaje",
+  "bandDescriptionMw": "Co w tej minucie nadaje na falach średnich ({from}–{to} kHz): stacje, języki, obszary odbioru i godziny zakończenia."
+}

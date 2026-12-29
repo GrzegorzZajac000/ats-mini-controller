@@ -1,0 +1,74 @@
+{
+  "settings": {
+    "mode": "Modulazione",
+    "modeValues": {
+      "auto": "Automatica",
+      "qpsk72": "QPSK 72k",
+      "oqpsk72": "OQPSK 72k"
+    }
+  },
+  "modes": {
+    "qpsk72": "QPSK 72k",
+    "oqpsk72": "OQPSK 72k"
+  },
+  "status": {
+    "searching": "Ricerca del segnale",
+    "locked": "Segnale agganciato",
+    "decoding": "Decodifica delle immagini",
+    "lost": "Segnale perso"
+  },
+  "offset": "Scostamento {value} kHz",
+  "frames": "{ok, plural, one {# frame buono} other {# frame buoni}}, {bad} scartati",
+  "truncated": "La memoria per l'immagine è piena: le nuove righe non vengono più aggiunte.",
+  "composite": {
+    "label": "Immagine",
+    "channel": "Canale {apid}",
+    "rgb": "Colore (RGB)",
+    "rgbSwap": "Colore, invertito (BGR)"
+  },
+  "columns": {
+    "aos_utc": "Sorge (UTC)",
+    "satellite": "Satellite",
+    "max_el_deg": "Elevazione massima",
+    "aos_az_deg": "Sorge a (azimut)",
+    "los_az_deg": "Tramonta a (azimut)",
+    "duration_s": "Durata (s)",
+    "los_utc": "Tramonta (UTC)",
+    "state": "Quando"
+  },
+  "passState": {
+    "now": "Adesso",
+    "next": "Prossimo",
+    "later": "Più tardi"
+  },
+  "passes": {
+    "needGrid": "Imposta il tuo locatore per vedere quando i satelliti ti passano sopra. Resta su questo dispositivo.",
+    "needTle": "Incolla gli elementi orbitali (TLE) per vedere i passaggi.",
+    "none": "Nessun passaggio raggiunge 10° nelle prossime 24 ore.",
+    "minEl": "Passaggi che raggiungono 10° o più (un limite tecnico) nelle prossime 24 ore del tempo del flusso.",
+    "noTle": "Ancora nessun elemento orbitale.",
+    "tleCount": "{count, plural, one {# satellite.} other {# satelliti.}}",
+    "tleAge": "{count, plural, one {# satellite} other {# satelliti}}, gli elementi più vecchi hanno {days, plural, one {# giorno} other {# giorni}}.",
+    "tleStale": "Alcuni elementi hanno più di {days} giorni (un limite tecnico): le previsioni si discostano. Incollane di nuovi.",
+    "tleLabel": "Elementi orbitali (TLE)",
+    "tleHint": "Set a due righe, ciascuno con una riga del nome facoltativa prima, fino a 8 satelliti. Restano su questo dispositivo.",
+    "save": "Salva gli elementi",
+    "saved": "{count, plural, =0 {Elementi rimossi.} one {# satellite salvato.} other {# satelliti salvati.}}",
+    "fetch": "Scarica da CelesTrak",
+    "fetchNote": "Chiede a celestrak.org gli elementi dei Meteor-M, al massimo una volta ogni 2 ore. CelesTrak vede il tuo indirizzo IP; il locatore non viene inviato.",
+    "fetchWait": "CelesTrak viene interrogato al massimo una volta ogni 2 ore: scarica di nuovo dopo le {time} UTC.",
+    "fetched": "{count, plural, one {# satellite scaricato.} other {# satelliti scaricati.}}",
+    "errors": {
+      "shape": "Queste righe non sono TLE: ogni set è di due righe da 69 caratteri che iniziano con 1 e 2.",
+      "checksum": "Il checksum di una riga non torna: copia di nuovo gli elementi.",
+      "tooLong": "Sono più di 8 KB di testo.",
+      "tooMany": "Sono più di 8 satelliti.",
+      "network": "Non è stato possibile raggiungere CelesTrak.",
+      "status": "CelesTrak ha risposto {status}. Non verrà chiesto di nuovo per 2 ore.",
+      "recent": "Già scaricati: CelesTrak aggiorna gli elementi ogni 2 ore. Scarica di nuovo dopo le {time} UTC.",
+      "catalogue": "Per questi satelliti non si può chiedere a CelesTrak: incolla i loro elementi.",
+      "answerTooLong": "La risposta di CelesTrak era troppo lunga.",
+      "failed": "Non è stato possibile salvare gli elementi."
+    }
+  }
+}

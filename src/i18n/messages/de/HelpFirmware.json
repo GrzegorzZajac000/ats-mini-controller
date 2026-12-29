@@ -1,0 +1,44 @@
+{
+  "errors": {
+    "PORT_BUSY": "Der Port des Radios ließ sich nicht öffnen, also kam beim Radio nichts an. Wahrscheinlich nutzt ihn ein anderes Programm: diese App in einem anderen Browser, ein CAT-, Logbuch- oder FM-DX-Programm, die Arduino IDE oder ein serieller Monitor. Schließe es und drücke dann erneut „Chip auslesen“. Hilft das nicht, zieh das Radio ab und steck es wieder ein.",
+    "NOT_CONNECTED": "Dem Installer wurde kein USB-Port übergeben. Gehe zurück zu Schritt 1 und wähle den Port des Radios – am Radio selbst ist nichts kaputt.",
+    "WRONG_CHIP": "Die Platine an diesem Port ist kein ESP32-S3, also kein ATS Mini. Prüfe, ob du den Port des Radios gewählt hast und nicht den eines anderen seriellen USB-Geräts.",
+    "CONNECT_FAILED": "Das Radio hat auf die erste Kontaktaufnahme nie geantwortet. Prüfe, ob das USB-Kabel Daten und nicht nur Strom führt, probiere einen anderen Port und stelle sicher, dass das Radio eingeschaltet und nicht im Schlafmodus ist.",
+    "BAUD_CHANGE_FAILED": "Das Radio hat bei der niedrigen Rate einwandfrei geantwortet, die Verbindung ließ sich aber nicht auf 921600 Baud hochsetzen. Das deutet auf den USB-Seriell-Adapter oder das Kabel hin, nicht auf das Radio – probiere ein anderes Kabel oder einen Port direkt am Rechner statt über einen Hub.",
+    "FLASH_VERIFY_FAILED": "Der ESP32-S3 hat geantwortet, sein Flash-Speicherbaustein aber nicht. Das ist kein Kabelproblem, und ein Kabeltausch hilft nicht; es deutet auf einen Defekt auf der Platine des Radios selbst hin.",
+    "CHIP_READ_FAILED": "Die Verbindung brach ab, während die eFuse-Daten des Chips gelesen wurden. Der Port ist bereits freigegeben, führe also einfach Schritt 1 und 2 erneut aus.",
+    "INVALID_PSRAM_READING": "Die PSRAM-Kapazität kam als etwas anderes als eine Zahl zurück, und die App rät nicht, um welche Hardware es sich handelt. Versuche es erneut; tritt es immer wieder auf, ist es eher als Fehler zu melden denn als Hardwaredefekt zu behandeln.",
+    "BACKUP_FAILED": "Das Auslesen der aktuellen Firmware ist fehlgeschlagen. Es wurde nichts geschrieben – das Radio ist genau so wie zuvor. Drücke in Schritt 2 noch einmal „Chip auslesen“ und lies danach die Sicherung erneut. Schlägt es wieder fehl, nimm ein anderes USB-Kabel oder einen Port direkt am Computer statt eines Hubs.",
+    "WRITE_FAILED": "Der Schreibvorgang wurde nicht zu Ende geführt, und das Radio startet möglicherweise nicht, bis die Firmware erfolgreich geschrieben ist. Es ist noch verbunden, du kannst also erneut schreiben – oder stattdessen die angelegte Sicherung zurückschreiben.",
+    "RESET_FAILED": "Die Firmware wurde erfolgreich geschrieben. Nur der automatische Neustart ist fehlgeschlagen – schalte das Radio von Hand aus und wieder ein. Schreibe sie kein zweites Mal: Die neue Firmware liegt bereits an Ort und Stelle.",
+    "NOT_A_ZIP": "Diese Datei ist kein ZIP-Archiv. Lade die .zip-Datei eines Releases herunter, nicht die losen Einzeldateien.",
+    "NOT_A_ZIP_RAW": "Das ist ein einzelnes Firmware-Abbild (.bin), kein Release-Archiv. Setze oben das Häkchen bei „Ich habe ein rohes .bin-Abbild statt eines Release-Archivs“ und lade es erneut, oder hol dir die .zip-Datei unter „Passende Version herunterladen“.",
+    "TRUNCATED": "Das Archiv ist unvollständig oder beschädigt – es endet früher, als sein eigenes Verzeichnis angibt. Lade es erneut herunter.",
+    "UNSUPPORTED_COMPRESSION": "Das Archiv nutzt ein Kompressionsverfahren, das diese App nicht lesen kann. Verwende die Originaldatei des Releases statt einer neu gepackten Kopie.",
+    "NO_ROOT_DIR": "Das Archiv enthält lose Dateien ohne umgebenden Ordner. Ein Release-Archiv hält alles in einem Ordner mit einem Namen wie ats-mini-v2.38-ospi, und nur dort stehen Version und Variante, also rät die App nicht. Lade die .zip unter „Passende Version herunterladen“ erneut herunter und zieh sie so herein, wie sie heruntergeladen wurde, ohne sie zu entpacken. Für eine einzelne .bin aus einer anderen Quelle setze stattdessen den Haken bei „Ich habe ein rohes .bin-Abbild statt eines Release-Archivs“.",
+    "UNRECOGNISED_ROOT": "Der oberste Ordner dieses Archivs heißt nicht so wie der eines Release-Archivs (zum Beispiel ats-mini-v2.38-ospi), daher lässt sich die Variante nicht ablesen, und die App rät nicht. „Source code (zip)“ auf GitHub und ein als ZIP heruntergeladenes Repository enthalten den Quellcode, keine Firmware-Abbilder. Nimm die .zip für dein Radio unter „Passende Version herunterladen“ und zieh sie so herein, wie sie heruntergeladen wurde, ohne sie umzubenennen oder neu zu packen. Für eine einzelne .bin aus einer anderen Quelle setze stattdessen den Haken bei „Ich habe ein rohes .bin-Abbild statt eines Release-Archivs“.",
+    "MULTIPLE_ROOTS": "Das Archiv hat mehr als einen Eintrag auf oberster Ebene. Ein Release-Archiv enthält einen einzigen Ordner mit einem Namen wie ats-mini-v2.38-ospi, und nur dort stehen Version und Variante, also rät die App nicht. Lade die .zip unter „Passende Version herunterladen“ erneut herunter und zieh sie so herein, wie sie heruntergeladen wurde, ohne sie neu zu packen oder Dateien hinzuzufügen.",
+    "MISSING_FILE": "Dem Archiv fehlt eines der Abbilder, die ein Release enthält. Verwende die Originaldatei des Releases statt einer unvollständigen oder bearbeiteten Kopie.",
+    "DUPLICATE_FILE": "Das Archiv enthält dieselbe Datei zweimal, und die App rät nicht, welche Kopie die richtige ist – der in der ZIP-Auflistung sichtbare Eintrag ist nicht zwangsläufig der, der geschrieben würde. Verwende die Originaldatei des Releases statt einer neu gepackten Kopie.",
+    "FILE_UNREADABLE": "Der Browser konnte diese Datei nicht lesen. Wahrscheinlich wurde sie nach der Auswahl verschoben, ersetzt oder gelöscht, oder sie liegt in einem Cloud-Ordner und wurde nie heruntergeladen. Speichere sie erneut in einem lokalen Ordner wie Downloads und wähle sie dann noch einmal aus.",
+    "DOWNLOAD_FAILED": "Die Firmware konnte nicht heruntergeladen werden. Prüfe deine Internetverbindung und versuche es erneut, oder öffne in Schritt 3 „Andere Versionen oder Datei von Hand herunterladen“, lade dort die .zip herunter und lade sie in Schritt 4. Auf das Radio wurde nichts geschrieben.",
+    "CHECKSUM_MISMATCH": "Die heruntergeladene Datei passt nicht zur Prüfsumme des Firmware-Projekts und wurde verworfen. Versuche es erneut. Passiert es wieder, lade die .zip in Schritt 3 von Hand herunter. Auf das Radio wurde nichts geschrieben."
+  },
+  "portBusy": {
+    "controller": "Diese App ist in einem anderen Tab mit einem Radio verbunden. Trenne es dort oder schließ den Tab, dann drücke erneut „Chip auslesen“.",
+    "installer": "Der Firmware-Installer in einem anderen Tab nutzt das Radio. Schließ ihn dort ab oder schließ den Tab, dann drücke erneut „Chip auslesen“."
+  },
+  "detectNote": "Beim Auslesen startet das Radio im Programmiermodus neu. Sein Bildschirm bleibt dunkel, bis die neue Firmware geschrieben ist oder du das Radio aus- und wieder einschaltest.",
+  "notInstalling": "Doch nicht installieren? Schalte das Radio aus und wieder ein, dann läuft es wieder.",
+  "connectFailedForce": "Immer noch keine Antwort? Versetze das Radio von Hand in den Programmiermodus und drücke dann erneut „Chip auslesen“. Die Anleitung zeigt, wie das geht, auch auf einer Platine ohne BOOT-Taste: <guideLink>Wiederherstellungsmodus von Hand erzwingen</guideLink>.",
+  "connectError": "Der Browser hat keinen USB-Port übergeben. Der technische Grund steht darunter – meist ist es eine Richtlinie, die Web Serial auf dieser Seite blockiert.",
+  "noUsbId": "Der gewählte Port ist kein USB-Gerät, also wahrscheinlich nicht das Radio. Wähle in Schritt 1 einen anderen Port: „USB JTAG/serial debug unit“ oder den COM-, ttyACM- oder cu.usbmodem-Port, der beim Anstecken des Radios erscheint.",
+  "linuxPort": "Unter Linux braucht dein Benutzer außerdem Zugriff auf serielle Ports: Füge ihn der Gruppe dialout hinzu (unter Arch uucp), dann melde dich ab und wieder an. Ein Browser aus Snap oder Flatpak braucht eventuell auch die Berechtigung für serielle Ports.",
+  "handheld": {
+    "body": "Die Firmware kommt per USB-Kabel von einem Computer auf das Radio, in Chrome, Edge, Opera oder Firefox ab Version 151 (Mai 2026). Mit einem Handy oder Tablet geht das nicht. Schick dir diese Seite und öffne sie am Computer.",
+    "send": "Seite an mich schicken",
+    "demo": "Demo-Radio testen",
+    "copied": "Link kopiert. Füg ihn in eine Nachricht oder Notiz ein, die du am Computer öffnen kannst.",
+    "copyFailed": "Kopieren nicht möglich. Die Adresse lautet {url}"
+  }
+}

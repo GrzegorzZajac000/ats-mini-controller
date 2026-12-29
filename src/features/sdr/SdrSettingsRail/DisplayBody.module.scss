@@ -1,0 +1,121 @@
+@use 'type' as *;
+
+// The Display body on the rail's grid (RailRow.module.scss): groups 24 px
+// apart, rows 16 px apart inside a group.
+
+.body {
+  display: flex;
+  flex-direction: column;
+  // 20 px between groups (was 24).
+  gap: var(--space-5);
+  min-width: 0;
+}
+
+.unit {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+}
+
+// The dB range choice and its top/bottom pair (as drawn: two fields side by
+// side), one row of the grid.
+.range {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.rangeFields {
+  display: flex;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.rangeField {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+// The colour-map radiogroup: native radios (free arrow-key support),
+// the tile carries the selected ring and the focus ring.
+.maps {
+  border: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  margin: 0;
+  min-width: 0;
+  padding: 0;
+}
+
+// Styled as the grid's labels (RailRow .label).
+.legend {
+  @include type('label-default');
+
+  // As a row's label (RailRow .label).
+  font-size: 13px;
+  line-height: 18px;
+
+  color: var(--color-fg-default);
+  overflow-wrap: anywhere;
+  padding: 0;
+}
+
+.mapGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+// Positioned: the hidden radio inside is absolute, and without a positioned
+// tile it was placed against a far ancestor, so focusing it scrolled to a
+// 1 px input away from the tile and left the tile and its ring off screen.
+.mapTile {
+  align-items: flex-start;
+  position: relative;
+  border: 1px solid transparent;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  padding: var(--space-1);
+}
+
+.mapChecked {
+  border-color: var(--color-fg-accent);
+}
+
+.mapTile:has(.mapRadio:focus-visible) {
+  outline: 2px solid var(--color-fg-accent);
+  outline-offset: 2px;
+}
+
+.mapRadio {
+  height: 1px;
+  opacity: 0;
+  position: absolute;
+  width: 1px;
+}
+
+.swatch {
+  border-radius: var(--radius-sm);
+  display: block;
+  height: 12px;
+  width: 64px;
+}
+
+.mapName {
+  @include type('label-small');
+
+  color: var(--color-fg-default);
+  overflow-wrap: anywhere;
+}
+
+.markers {
+  align-items: flex-start;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}

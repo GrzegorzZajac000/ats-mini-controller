@@ -1,0 +1,103 @@
+{
+  "group": {
+    "capture": "Registrazione",
+    "file": "File",
+    "when": "Quando"
+  },
+  "mode": {
+    "label": "Registra",
+    "audio": "Audio",
+    "iq": "IQ",
+    "both": "Entrambi",
+    "tip": "Audio salva ciò che senti. IQ salva i campioni grezzi, da riprodurre o decodificare in seguito. Entrambi salva audio e IQ insieme."
+  },
+  "audio": {
+    "label": "Formato audio",
+    "wav16": "WAV 16-bit",
+    "wav32f": "WAV 32-bit float",
+    "tip": "I file a 16 bit sono più piccoli e si riproducono ovunque; 32-bit float conserva tutta la dinamica per l’editing."
+  },
+  "iq": {
+    "label": "Formato IQ",
+    "wav-u8": "WAV · u8",
+    "wav-s16": "WAV · 16-bit",
+    "rf64": "RF64",
+    "sigmf": "SigMF",
+    "tip": "WAV · u8 salva i campioni così come li invia il ricevitore. RF64 e SigMF non hanno il limite di 4 GiB; un file WAV si ferma lì.",
+    "rate": "Circa {mb} MB/s a {rate}."
+  },
+  "name": {
+    "label": "Nome file",
+    "tip": "Dà il nome a ogni nuovo file. Frequenza, modo e ora UTC vengono inseriti quando la registrazione parte."
+  },
+  "folder": {
+    "label": "Salva in",
+    "choose": "Scegli cartella",
+    "downloads": "Senza cartella, i file vanno in Download.",
+    "saving": "Salvataggio in {name}.",
+    "unsupported": "La scelta della cartella richiede Chromium.",
+    "tip": "Scegli una cartella una volta e ogni registrazione viene scritta direttamente lì. Le registrazioni IQ ne hanno bisogno."
+  },
+  "gate": {
+    "label": "Solo con squelch aperto",
+    "note": "Salta il silenzio; un file per trasmissione."
+  },
+  "stop": {
+    "label": "Ferma dopo",
+    "never": "Mai",
+    "min": "{n} min",
+    "hour": "{n} h",
+    "tip": "Ferma automaticamente ogni registrazione dopo questo tempo."
+  },
+  "sched": {
+    "label": "Programma",
+    "none": "Niente in programma",
+    "next": "{n, plural, one {# in programma} other {# in programma}} · {time}",
+    "empty": "Nessuna registrazione in programma.",
+    "add": "Programma una registrazione",
+    "when": "Inizio",
+    "duration": "Durata",
+    "vfo": "Registra VFO {id} · {freq} {mode}.",
+    "confirm": "Aggiungi",
+    "cancel": "Annulla",
+    "delete": "Elimina questa registrazione"
+  },
+  "start": "Avvia registrazione",
+  "stopRec": "Interrompi la registrazione",
+  "startError": {
+    "notRunning": "Collega prima il ricevitore — non c’è nulla da registrare.",
+    "busy": "Una registrazione è già in corso.",
+    "iqNeedsFolder": "Le registrazioni IQ richiedono una cartella — scegline una qui sopra.",
+    "folderDenied": "La cartella ha rifiutato la scrittura — scegli di nuovo.",
+    "writeError": "Impossibile scrivere il file.",
+    "rateChanged": "La frequenza di campionamento è cambiata durante l’avvio della registrazione — avviala di nuovo.",
+    "scanning": "Ferma prima la scansione: risintonizza il ricevitore, e un file IQ ha un solo centro.",
+    "speed": "Imposta prima la velocità di riproduzione a 1×: le registrazioni restano in tempo reale."
+  },
+  "auto": {
+    "time": "Registrazione interrotta — limite di tempo raggiunto.",
+    "size": "Registrazione interrotta — limite di memoria di 200 MB. Scegli una cartella per registrazioni più lunghe.",
+    "interrupted": "Registrazione interrotta — il test USB aveva bisogno della chiavetta.",
+    "measuring": "Registrazione interrotta — la misura del filtro del tuner aveva bisogno della chiavetta.",
+    "writeError": "Registrazione interrotta — scrittura non riuscita.",
+    "notRunning": "Registrazione programmata persa — il ricevitore non era in funzione.",
+    "busy": "Registrazione programmata persa — un’altra registrazione era in corso.",
+    "iqNeedsFolder": "Registrazione IQ programmata persa — nessuna cartella scelta.",
+    "folderDenied": "Registrazione programmata persa — la cartella ha rifiutato la scrittura.",
+    "sizeLimit": "Registrazione interrotta — il file WAV ha raggiunto il limite di 4 GiB. Per registrazioni IQ più lunghe scegli RF64 o SigMF.",
+    "rateChanged": "Registrazione interrotta — la frequenza di campionamento è cambiata. Avvia una nuova registrazione alla nuova frequenza.",
+    "tuneFailed": "Registrazione programmata persa — il ricevitore non è riuscito a sintonizzarsi sulla sua frequenza.",
+    "fileEnded": "Registrazione interrotta — il file è finito. Riproducilo di nuovo per registrare altro."
+  },
+  "playError": {
+    "audio": "Impossibile riprodurre questa registrazione.",
+    "busy": "La misura del filtro del tuner è in corso. Riproduci il file quando finisce."
+  },
+  "live": {
+    "title": "Registrazione · {time}",
+    "paused": "In pausa mentre lo squelch è chiuso.",
+    "saving": "Salvataggio…"
+  },
+  "stillSaving": "Sto ancora salvando la registrazione…",
+  "openIq": "Apri un file IQ…"
+}

@@ -1,0 +1,26 @@
+{
+  "label": "Riproduzione",
+  "length": "Durata {time}",
+  "play": "Riproduci",
+  "pause": "Pausa",
+  "position": "Posizione",
+  "valueOf": "{at} di {length}",
+  "loop": "Ripeti",
+  "speed": {
+    "label": "Velocità {speed}",
+    "current": "Velocità attuale",
+    "audioNote": "L'audio si sente solo a 1×."
+  },
+  "reason": {
+    "seekRecording": "Durante la registrazione non puoi spostarti nel file.",
+    "speedRecording": "Ferma la registrazione per cambiare la velocità.",
+    "speedScanning": "Ferma la scansione per cambiare la velocità."
+  },
+  "refused": {
+    "notFile": "Nessun file in riproduzione.",
+    "seekRecording": "Ferma la registrazione per spostarti nel file.",
+    "speedRecording": "Ferma la registrazione per cambiare la velocità.",
+    "speedScanning": "Ferma la scansione per cambiare la velocità.",
+    "other": "Il file non l'ha accettato. Riprova."
+  }
+}

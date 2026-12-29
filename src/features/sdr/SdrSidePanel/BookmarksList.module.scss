@@ -1,0 +1,111 @@
+@use 'type' as *;
+
+.empty {
+  @include type('body-small');
+
+  color: var(--color-fg-muted);
+  margin: 0;
+  padding: var(--space-3) var(--space-2);
+}
+
+.groups {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.groupLabel {
+  align-items: baseline;
+  display: inline-flex;
+  gap: var(--space-2);
+}
+
+.count {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+}
+
+.rows {
+  display: flex;
+  flex-direction: column;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.row {
+  align-items: center;
+  display: flex;
+  gap: var(--space-2);
+  min-height: 52px;
+  padding: var(--space-1) 0;
+}
+
+.dot {
+  border-radius: var(--radius-full);
+  flex: none;
+  height: 8px;
+  width: 8px;
+}
+
+.text {
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: 0;
+  min-width: 0;
+  padding: 0;
+  text-align: start;
+}
+
+.text:focus-visible {
+  outline: 2px solid var(--color-fg-accent);
+  outline-offset: 2px;
+}
+
+.name {
+  @include type('label-default');
+
+  color: var(--color-fg-default);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.sub {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+  font-variant-numeric: tabular-nums;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+// A scene's mark in place of the colour dot: the layers glyph says "the
+// whole receiver", and the subline says it in words.
+.sceneIcon {
+  color: var(--color-fg-muted);
+  flex: none;
+  height: 16px;
+  width: 16px;
+}
+
+// Why Apply is unavailable (no streaming receiver), above the scene rows.
+.reason {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+  margin: 0;
+  padding: var(--space-1) 0 0;
+}
+
+// An unavailable Apply keeps its focus ring and its name; only its look dims.
+.unavailable {
+  color: var(--color-fg-subtle);
+  cursor: default;
+}

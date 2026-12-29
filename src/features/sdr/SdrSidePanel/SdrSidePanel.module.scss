@@ -1,0 +1,206 @@
+@use 'type' as *;
+@use 'mixins' as *;
+@use 'breakpoints' as *;
+
+// Right rail (340 px): same sticky card treatment as
+// the settings rail; the bookmarks list scrolls inside it.
+.panel {
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--elevation-1);
+  display: flex;
+  flex-direction: column;
+  max-height: calc(100dvh - 128px - var(--space-4));
+  min-height: 0;
+  min-width: 0;
+  position: sticky;
+  top: 128px;
+  width: 340px;
+
+  @include desktop {
+    :global(html[data-condensed]) & {
+      max-height: calc(100dvh - 120px - var(--space-4));
+      top: 120px;
+    }
+  }
+
+  // Closed or collapsed it stays mounted (`hidden`); the bookmark editor or
+  // the import dialog still open inside keeps it drawn (a modal <dialog>
+  // under a display: none ancestor shows nothing and still blocks the page).
+  // `display: flex` above would defeat the attribute.
+  &[hidden] {
+    display: none;
+  }
+
+  &[hidden]:has(dialog[open]) {
+    display: flex;
+  }
+}
+
+// Tablet: a 340 px non-modal drawer from the end edge, over the
+// page, from the bottom of the status strip (`--sdr-drawer-top`, measured by
+// SdrSidePanel) to the bottom of the window. Under the status strip and the
+// header (z 45, 50), over the workspace and its settings overlay (30).
+.drawer {
+  border-end-end-radius: 0;
+  border-inline-end: 0;
+  border-start-end-radius: 0;
+  bottom: 0;
+  box-shadow: var(--elevation-3);
+  inset-inline-end: 0;
+  max-height: none;
+  max-width: calc(100vw - var(--space-8));
+  position: fixed;
+  top: var(--sdr-drawer-top, 117px);
+  width: 340px;
+  z-index: 40;
+
+  @media (prefers-reduced-motion: no-preference) {
+    transition:
+      opacity var(--dur-base) var(--ease-emphasized),
+      transform var(--dur-base) var(--ease-emphasized);
+
+    @starting-style {
+      opacity: 0;
+      transform: translateX(24px);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    transition: opacity var(--dur-base) var(--ease-standard);
+
+    @starting-style {
+      opacity: 0;
+    }
+  }
+}
+
+.tabs {
+  align-items: center;
+  border-bottom: 1px solid var(--color-border-default);
+  display: flex;
+  flex: none;
+  gap: var(--space-1);
+  min-height: 45px;
+  padding: 0 var(--space-1);
+}
+
+// In the phone's sheet the row is hidden (`hidden`): the BottomBar and the
+// More sheet switch the tabs there. `display: flex` above would defeat the
+// attribute.
+.tabs[hidden] {
+  display: none;
+}
+
+// The row would not fit (useTightTabs): only the selected tab shows its
+// count; the others keep theirs in the accessible name.
+.tabs[data-tight] .tablist button[aria-selected='false'] span {
+  @include visually-hidden;
+}
+
+.tablist {
+  border-bottom: 0;
+  min-width: 0;
+
+  // The tabs' own padding separates them (8 px between two labels). Two
+  // classes: the primitive's own `.list` gap comes later in some chunk
+  // orders and wins a tie.
+  .tabs > & {
+    gap: 0;
+  }
+
+  // The 340 px rail holds three labels and three counts only with the
+  // primitive's padding, its label-to-count gap and the list's gap trimmed,
+  // the collapse button at its small size and the counts capped at "999+":
+  // "Lesezeichen 999+ · Sender 999+ · Scanner 500" (sidepanel.spec.mjs).
+  // 3 px between label and count: 2 read as one word ("Bookmarks0"), 4 did
+  // not fit the widest case (German, "999+" twice and "Scanner 500": 289 of
+  // 294 px with 2).
+  button {
+    gap: 3px;
+    padding: 0 calc(var(--space-1) - 1px);
+  }
+
+  // The counts in the label face with tabular figures: narrower than the
+  // primitive's mono digits, still aligned. Three counts share this row.
+  button span {
+    @include type('label-small');
+
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+// The three tabs share the panel's width (they sat
+// crammed into 213 of 340 px). The row's spare room is shared out evenly,
+// each tab centring its label; a tab never shrinks below its words, so the
+// German worst case still trips `data-tight` (useTightTabs) instead of
+// overflowing.
+.shareWidth {
+  flex: 1 1 auto;
+
+  > button {
+    flex: 1 1 auto;
+    justify-content: center;
+  }
+}
+
+// Pushed to the end without a spacer element: a spacer costs a second
+// flex gap.
+.collapse {
+  margin-inline-start: auto;
+}
+
+.body {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  min-height: 0;
+  // A body taller than the room it has scrolls itself (the tablet
+  // drawer at 844 × 390 held 371 px of Spots in 224 px, the lower rows and
+  // the POTA credit link out of reach). The lists inside keep their own
+  // scroll first; this one takes over only when the tab's chrome alone does
+  // not fit. The phone sheet scrolls as a whole (`.inSheet` below).
+  overflow-y: auto;
+  overscroll-behavior: contain;
+
+  // The tab panel is focusable (tabIndex 0, the Tabs primitive): its ring
+  // stays inside the card.
+  &:focus-visible {
+    outline: 2px solid var(--color-fg-accent);
+    outline-offset: -2px;
+  }
+
+  &[hidden] {
+    display: none;
+  }
+}
+
+// Phone: the panel is the content of the sheets Bookmarks, Stations
+// and Scanner (MobileSheet), which have the surface, the corners, the title
+// and the one scroll.
+.panel.inSheet {
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  flex: none;
+  max-height: none;
+  position: static;
+  width: 100%;
+
+  .body {
+    flex: none;
+    overflow: visible;
+  }
+}
+
+// The sheet's own element (MobileSheet; `display: contents` above 640 px).
+// Closed while the bookmark editor or the import dialog is still open inside
+// (Back, a tune, the stick lost), it stays drawn, without its scrim and no
+// longer modal, under that dialog: a modal <dialog> under a display: none
+// ancestor shows nothing and still blocks the page. MobileSheet's
+// `[hidden]` rule has one class less.
+.sheetFrame[hidden]:has(dialog[open]) {
+  display: flex;
+}

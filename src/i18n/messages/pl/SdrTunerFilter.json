@@ -1,0 +1,53 @@
+{
+  "title": "Pomiar filtra tunera",
+  "intro": "Funkcja eksperymentalna. Mierzy pasmo przepustowe każdego ustawienia filtra w tym odbiorniku, dzięki czemu wybierzesz pasmo tunera. Przy 2,4 MS/s trwa około 6 minut. Dźwięk, nagrywanie i odtwarzanie zatrzymują się na ten czas.",
+  "antenna": "Najpierw odłącz antenę albo załóż terminator przy wyłączonym bias-T: sygnały z anteny dostają się do pomiaru i go przerywają.",
+  "antennaForced": "Najpierw odłącz antenę. Nie zakładaj terminatora: ten odbiornik zawsze zasila swoje wejście antenowe. Sygnały z anteny dostają się do pomiaru i go przerywają.",
+  "start": "Start",
+  "cancel": "Anuluj",
+  "again": "Zmierz ponownie",
+  "forget": "Usuń pomiar",
+  "busyNote": "Czeka, aż bieżący pomiar się skończy.",
+  "progressLabel": "Postęp pomiaru",
+  "progress": "{percent} %, zostało około {eta}",
+  "progressNoEta": "{percent} %",
+  "phase": {
+    "prepare": "Przygotowuję odbiornik",
+    "level": "Ustawiam wzmocnienie",
+    "check": "Sprawdzam zakłócenia",
+    "floor": "Mierzę poziom szumów",
+    "lpf": "Mierzę ustawienia dolnoprzepustowe",
+    "hpf": "Mierzę ustawienia górnoprzepustowe",
+    "verify": "Weryfikuję pasma",
+    "alias": "Sprawdzam filtrowanie samego odbiornika",
+    "repeat": "Sprawdzam powtarzalność",
+    "restore": "Przywracam twoje ustawienia"
+  },
+  "resultTitle": "Wynik",
+  "done": "{count, plural, one {Zmierzono # pasmo} few {Zmierzono # pasma} many {Zmierzono # pasm} other {Zmierzono # pasma}}, od {narrowest} do {widest}.",
+  "measuredOn": "Zmierzono {date}.",
+  "cancelled": "Pomiar anulowany. Nic nie zapisano.",
+  "table": {
+    "caption": "Zmierzone pasma",
+    "width": "Pasmo (−3 dB)",
+    "from": "Od",
+    "to": "Do"
+  },
+  "error": {
+    "noRadio": "Najpierw podłącz odbiornik.",
+    "unsupportedTuner": "Tunera w tym odbiorniku nie da się zmierzyć.",
+    "directSampling": "Najpierw dostrój do 24 MHz lub wyżej.",
+    "biasT": "Najpierw wyłącz bias-T.",
+    "busy": "Trwa inny test.",
+    "schedule": "Wkrótce zaczyna się zaplanowane nagranie. Zmierz po nim.",
+    "level": "Nie udało się ustawić używalnego wzmocnienia. Odłącz antenę i spróbuj ponownie.",
+    "interference": "Do pomiaru dostały się sygnały. Odłącz antenę i spróbuj ponownie.",
+    "notMeasurable": "Nie udało się zmierzyć krawędzi filtra w tym odbiorniku.",
+    "inconsistent": "Wyniki były niespójne. Spróbuj ponownie; jeśli to się powtórzy, zostań przy Auto.",
+    "alias": "Filtrowanie samego odbiornika przepuściło sygnały, więc zostaw w nim Auto.",
+    "unstable": "Wyniki zmieniały się w trakcie pomiaru. Daj odbiornikowi kilka minut na rozgrzanie i spróbuj ponownie.",
+    "usb": "Połączenie USB zawiodło w trakcie pomiaru.",
+    "restore": "Nie udało się przywrócić twoich ustawień. Odłącz odbiornik i podłącz go ponownie.",
+    "internal": "Coś poszło nie tak. Nic nie zapisano."
+  }
+}

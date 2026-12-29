@@ -1,0 +1,162 @@
+{
+  "section": {
+    "label": "Tuning",
+    "vfo": "VFO {id}"
+  },
+  "vfo": {
+    "list": "VFOs",
+    "tabPlain": "VFO {id}, {freq} MHz, {mode}",
+    "tabNamed": "{tab}, {name}",
+    "outOfView": "Out of view",
+    "muted": "Muted",
+    "add": "Add VFO",
+    "addHint": "Shift+click adds a VFO",
+    "maxReached": "Already at {max} VFOs",
+    "stereo": "Stereo",
+    "decoding": "Decoding",
+    "removeButton": "Remove VFO {id}",
+    "removeLast": "The receiver keeps at least one VFO.",
+    "removed": "VFO {id} removed",
+    "undo": "Undo",
+    "soloButton": "Solo VFO {id}",
+    "solo": "Solo",
+    "silent": "Silent",
+    "outside": "Outside the {capture} capture: VFO {id} is silent.",
+    "recentreHere": "Re-centre here",
+    "hintMulti": "All {count} play at once; mute or solo each one.",
+    "hintWfm": "One VFO fits a 200 kHz broadcast; add more for other stations.",
+    "hintScan": "The scanner moves VFO {id}; the centre follows. Pause to stay on a station.",
+    "hintScanPaused": "Scan paused: VFO {id} stays here until you resume.",
+    "scanning": "Scanning",
+    "scanPaused": "Scan paused",
+    "undoFailed": {
+      "taken": "VFO {id} could not come back: the receiver already has a VFO {id}.",
+      "cap": "VFO {id} could not come back: {max} VFOs is the limit.",
+      "other": "VFO {id} could not come back: it belongs to another receiver."
+    },
+    "recenterFailed": "Could not re-centre the capture on {freq} MHz.",
+    "added": {
+      "signal": "VFO {id} added at {freq} MHz: the strongest signal in view",
+      "centre": "VFO {id} added at {freq} MHz: the middle of the view",
+      "next": "VFO {id} added at {freq} MHz: next to VFO {from}"
+    }
+  },
+  "freq": {
+    "label": "VFO {id} frequency",
+    "valuetext": "{freq} MHz, {mode}",
+    "valuetextBw": "{freq} MHz, {mode}, bandwidth {bw}",
+    "places": [
+      "1 GHz",
+      "100 MHz",
+      "10 MHz",
+      "1 MHz",
+      "100 kHz",
+      "10 kHz",
+      "1 kHz",
+      "100 Hz",
+      "10 Hz",
+      "1 Hz"
+    ],
+    "digit": "{digit}, {place} digit",
+    "zeroBelow": "Zero the digits below",
+    "invalid": "Not a frequency — type digits with k, M or G, e.g. 145.5M or 162.4/12.5k.",
+    "tuneFailed": "Could not tune VFO {id} to {freq} MHz.",
+    "entryTipLabel": "About typing a frequency",
+    "entryTip": "Type a frequency and press Enter: 145.5M, 7074k or 1.09G; bare digits are MHz. Add a width after a slash: 162.4/12.5k. Escape cancels.",
+    "outsideRecording": "This recording covers {from}–{to} MHz."
+  },
+  "unit": "MHz",
+  "signal": {
+    "label": "Signal",
+    "valuetext": "{s}, {db} dBFS, SNR {snr} dB",
+    "outside": "No signal: outside the capture",
+    "noStream": "No signal: the receiver is not streaming",
+    "short": "{db} · SNR {snr}"
+  },
+  "mode": {
+    "label": "Mode",
+    "moreGroup": "More"
+  },
+  "bandwidth": {
+    "label": "Bandwidth",
+    "short": "BW",
+    "labelShort": "Bandwidth (BW)",
+    "value": "{v} kHz",
+    "valueShort": "{v}k",
+    "down": "Narrower bandwidth",
+    "up": "Wider bandwidth",
+    "invalid": "Type a width from {min} to {max} kHz.",
+    "failed": "Could not set the bandwidth of VFO {id} to {bw}."
+  },
+  "step": {
+    "label": "Step",
+    "short": "Step {step}"
+  },
+  "squelch": {
+    "off": "Squelch off",
+    "noStream": "No stream",
+    "outside": "Not captured",
+    "scanHold": "Scanner holding"
+  },
+  "sql": {
+    "label": "Squelch",
+    "short": "SQL",
+    "toggle": "SQL: squelch on",
+    "dbfs": "{v} dBFS",
+    "snr": "+{v} dB SNR",
+    "down": "Squelch 1 dB lower",
+    "up": "Squelch 1 dB higher",
+    "auto": "Auto",
+    "autoSet": "Squelch set to {v}",
+    "autoIdle": "Connect a receiver to measure the noise floor.",
+    "autoOutside": "VFO {id} is outside the capture: re-centre on it to measure the noise floor.",
+    "autoSweeping": "Auto squelch waits until the scan stops sweeping.",
+    "open": "Open",
+    "closed": "Closed",
+    "invalid": "Type a whole number from {min} to {max}.",
+    "failed": "VFO {id} could not take that squelch level."
+  },
+  "record": {
+    "label": "Record"
+  },
+  "recordSettings": {
+    "label": "Recording settings",
+    "title": "Recording settings"
+  },
+  "bookmarkAdd": {
+    "label": "Add bookmark"
+  },
+  "mute": {
+    "label": "Mute",
+    "vfo": "Mute VFO {id}"
+  },
+  "volume": {
+    "label": "Volume",
+    "value": "{v}"
+  },
+  "settings": {
+    "open": "Receiver settings",
+    "needsStream": "Available while the receiver streams."
+  },
+  "actions": {
+    "label": "VFO {id} actions"
+  },
+  "recapture": {
+    "title": "Leave the other VFOs behind?",
+    "bodyOne": "VFO {id} → {freq} MHz is outside the {capture} the receiver is capturing. {other} can’t follow.",
+    "bodyMany": "VFO {id} → {freq} MHz is outside the {capture} the receiver is capturing. {others} can’t follow.",
+    "recentre": "Re-centre on {freq} MHz",
+    "recentreDescOne": "VFO {id} plays; VFO {other} goes quiet until you tune back.",
+    "recentreDescMany": "VFO {id} plays; {count} VFOs go quiet until you tune back.",
+    "cancel": "Cancel",
+    "cancelDesc": "Stay where you are.",
+    "always": "Always re-centre without asking"
+  },
+  "rds": {
+    "line": "{ps} · {pty}"
+  },
+  "eibi": {
+    "line": "{station} · EiBi",
+    "more": "{station} · EiBi · +{count}"
+  }
+}

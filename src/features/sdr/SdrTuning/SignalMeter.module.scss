@@ -1,0 +1,146 @@
+@use 'type' as *;
+
+.meter {
+  display: flex;
+  flex-direction: column;
+  // 2 px: the meter is the tuning row's tallest part, and the row's height
+  // is budgeted; at 52 px it matches the 44 px digits' line.
+  gap: 2px;
+}
+
+// S units, the squelch word, then the reading (the design: "S9+10
+// Open −63 dBFS · SNR 31 dB", the units moved to the valuetext). Each part
+// is a slot as wide as its widest text (Slot), so the line changes with
+// neither a tick nor a state; where the meter is narrow for the locale's
+// words (1280 px), the reading wraps onto a second line, whole, never cut.
+.values {
+  align-items: baseline;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 var(--space-2);
+  min-width: 0;
+}
+
+.slot {
+  display: inline-grid;
+  flex: none;
+
+  > * {
+    grid-area: 1 / 1;
+  }
+}
+
+.reserve {
+  visibility: hidden;
+
+  &::before {
+    content: attr(data-w);
+  }
+}
+
+.sUnits {
+  @include type('heading-h3');
+}
+
+.wordSlot {
+  @include type('label-strong');
+
+  white-space: nowrap;
+}
+
+.word {
+  color: var(--color-fg-muted);
+}
+
+.wordOpen {
+  color: var(--color-fg-accent);
+}
+
+.reading {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+  font-variant-numeric: tabular-nums;
+  justify-items: end;
+  margin-inline-start: auto;
+  white-space: nowrap;
+}
+
+// The VFO card when narrow (VfoBar's container query, 1280 px): the reading
+// always takes a line of its own, so the meter is two lines tall whatever
+// the words, and the bookmark / EiBi name under the digits fits beside it.
+@container (max-width: 639px) {
+  .card .reading {
+    flex-basis: 100%;
+  }
+}
+
+.gauge {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+// The bar plus its two marks. The threshold reaches 3 px past the bar
+// above and below, drawn over the gaps (no padding: the meter's height is
+// the tuning row's, and the bar's height is budgeted).
+.track {
+  position: relative;
+}
+
+.bar {
+  background: var(--color-bg-subtle);
+  border-radius: var(--radius-full);
+  height: 6px;
+  overflow: hidden;
+}
+
+.level {
+  background: var(--color-fg-accent);
+  display: block;
+  height: 100%;
+}
+
+// The squelch threshold: a 2 px post across the bar in the default
+// text colour, so it shows on the fill and on the empty track alike.
+.threshold {
+  background: var(--color-fg-default);
+  border-radius: 1px;
+  inset-block: -3px;
+  position: absolute;
+  transform: translateX(-1px);
+  width: 2px;
+}
+
+// The noise floor: a quieter 1 px tick over the bar only.
+.noise {
+  background: var(--color-fg-muted);
+  inset-block: 0;
+  position: absolute;
+  width: 1px;
+}
+
+.scale {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+  height: 16px;
+  position: relative;
+}
+
+// Placed and shifted inline (SignalMeter.js): never past the box's edges.
+.tick {
+  position: absolute;
+  white-space: nowrap;
+}
+
+// The VFO card's compact meter: the S units in the strong
+// label size instead of a heading, and every other scale mark only (eight
+// marks do not fit a 140 px bar; the gauge's value is in its valuetext).
+.card .sUnits {
+  @include type('label-strong');
+}
+
+.card .tick:nth-child(even) {
+  display: none;
+}

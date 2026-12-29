@@ -1,0 +1,22 @@
+{
+  "unverifiedControls": "Nessun comando mostrato: non è stato verificato che questa build del firmware li accetti. Usa i tasti della radio.",
+  "connected": "Radio connessa",
+  "disconnected": "Radio disconnessa",
+  "tune": "Sintonia",
+  "tuneDown": "Sintonia giù",
+  "tuneUp": "Sintonia su",
+  "band": "Banda",
+  "bandDown": "Banda precedente",
+  "bandUp": "Banda successiva",
+  "mode": "Modo",
+  "modePrev": "Modo precedente",
+  "modeNext": "Modo successivo",
+  "step": "Passo",
+  "stepDown": "Passo precedente",
+  "stepUp": "Passo successivo",
+  "volumeGroup": "Volume",
+  "volumeDown": "Abbassa il volume",
+  "volumeUp": "Alza il volume",
+  "mute": "Silenzia",
+  "unmute": "Riattiva l'audio"
+}

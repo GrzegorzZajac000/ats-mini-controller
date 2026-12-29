@@ -1,0 +1,65 @@
+@use 'type' as *;
+@use 'mixins' as *;
+
+.list {
+  border-bottom: 1px solid var(--color-border-default);
+  display: flex;
+  gap: var(--space-1);
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.tab {
+  @include type('label-default');
+  @include state-transition((color, box-shadow));
+
+  align-items: center;
+  background: transparent;
+  color: var(--color-fg-muted);
+  display: inline-flex;
+  flex: none;
+  gap: var(--space-2);
+  min-height: 44px;
+  padding: 0 var(--space-3);
+  white-space: nowrap;
+
+  // Keep the ring inside the scroll box so it is not clipped.
+  &:focus-visible {
+    @include focus-ring(-2px);
+  }
+}
+
+@media (hover: hover) {
+  .tab:hover:not(.selected) {
+    color: var(--color-fg-default);
+  }
+}
+
+// Selected = underline + weight (never colour alone).
+.selected {
+  @include type('label-strong');
+
+  box-shadow: inset 0 -2px 0 var(--color-bg-accent);
+  color: var(--color-fg-default);
+}
+
+.disabled {
+  color: var(--color-fg-subtle);
+  cursor: default;
+}
+
+@media (hover: hover) {
+  .tab.disabled:hover {
+    color: var(--color-fg-subtle);
+  }
+}
+
+.count {
+  @include type('mono-small');
+
+  color: var(--color-fg-subtle);
+}
+
+.selected .count {
+  color: var(--color-fg-muted);
+}

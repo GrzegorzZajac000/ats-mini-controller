@@ -1,0 +1,7 @@
+{
+  "scanStopped": "Skanowanie zatrzymane — radio przestało wysyłać ramki statusu (uśpione lub wyłączone zdalne logowanie). Obudź je / naciśnij T, a potem skanuj ponownie.",
+  "noStatusFrames": "Skanowanie zakończone, ale nie dotarły żadne ramki statusu urządzenia — włącz zdalne logowanie (naciśnij T), aby skaner mógł odczytać siłę sygnału.",
+  "scanComplete": "Skanowanie zakończone · {count, plural, one {# silna stacja} few {# silne stacje} many {# silnych stacji} other {# silnej stacji}}",
+  "nothingToScan": "Nie ma czego skanować",
+  "noStations": "Nie ma stacji do skanowania — najpierw wybierz źródło z wpisami"
+}

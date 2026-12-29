@@ -1,0 +1,108 @@
+@use 'mixins' as *;
+@use 'type' as *;
+
+// The spectrum's actions: a raised list like MenuButton's panel,
+// placed by SpectrumActions.js inside the spectrum + waterfall box. Above
+// every layer of the screen (markers z 4, the tooltip z 6) but low enough
+// that the page's sticky header and strip still cover it when the page
+// scrolls under them. It appears without motion: it opens where the finger
+// or the pointer is, and nothing travels.
+.menu {
+  background: var(--color-bg-raised);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--elevation-3);
+  left: 0;
+  max-width: min(320px, calc(100vw - 2 * var(--space-4)));
+  min-width: 220px;
+  // As wide as its content wherever it opens: an absolutely placed box
+  // shrinks to the room left of its `left`, so the width measured for the
+  // flip (at left 0) would not be the one it then has near the right edge.
+  width: max-content;
+  padding: var(--space-2);
+  position: absolute;
+  top: 0;
+  // The screen's rows take no touch action; the list scrolls nothing either.
+  touch-action: manipulation;
+  user-select: none;
+  z-index: 7;
+}
+
+.title {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+  padding: var(--space-1) var(--space-3) var(--space-2);
+  white-space: nowrap;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  list-style: none;
+}
+
+.item {
+  @include state-transition;
+  @include control-height;
+
+  align-items: center;
+  background: transparent;
+  border-radius: var(--radius-md);
+  color: var(--color-fg-default);
+  display: flex;
+  gap: var(--space-3);
+  padding: 6px var(--space-3);
+  text-align: start;
+  width: 100%;
+
+  &:focus-visible {
+    @include focus-ring;
+  }
+}
+
+@media (hover: hover) {
+  .item:hover:not(.unavailable) {
+    background: var(--color-bg-subtle);
+  }
+}
+
+// Unavailable but focusable (aria-disabled + its reason on its own line).
+.unavailable {
+  color: var(--color-fg-subtle);
+  cursor: not-allowed;
+
+  .icon,
+  .reasonLine {
+    color: var(--color-fg-subtle);
+  }
+}
+
+.icon {
+  color: var(--color-fg-muted);
+  flex: none;
+  height: var(--size-icon);
+  width: var(--size-icon);
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.label {
+  @include type('label-default');
+}
+
+.reasonLine {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+  font-style: italic;
+}
+
+.reason {
+  @include visually-hidden;
+}

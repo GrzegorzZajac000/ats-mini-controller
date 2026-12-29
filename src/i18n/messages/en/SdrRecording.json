@@ -1,0 +1,103 @@
+{
+  "group": {
+    "capture": "Capture",
+    "file": "File",
+    "when": "When"
+  },
+  "mode": {
+    "label": "Record",
+    "audio": "Audio",
+    "iq": "IQ",
+    "both": "Both",
+    "tip": "Audio saves what you hear. IQ saves the raw capture, to play back or decode later. Both saves audio and IQ at once."
+  },
+  "audio": {
+    "label": "Audio format",
+    "wav16": "WAV 16-bit",
+    "wav32f": "WAV 32-bit float",
+    "tip": "16-bit files are smaller and play anywhere; 32-bit float keeps the full dynamic range for editing."
+  },
+  "iq": {
+    "label": "IQ format",
+    "wav-u8": "WAV · u8",
+    "wav-s16": "WAV · 16-bit",
+    "rf64": "RF64",
+    "sigmf": "SigMF",
+    "tip": "WAV · u8 keeps the samples as the receiver sends them. RF64 and SigMF have no 4 GiB limit; a WAV file stops there.",
+    "rate": "About {mb} MB/s at {rate}."
+  },
+  "name": {
+    "label": "File name",
+    "tip": "Names each new file. The frequency, the mode and the UTC time are filled in when the recording starts."
+  },
+  "folder": {
+    "label": "Save to",
+    "choose": "Choose folder",
+    "downloads": "Without a folder, files go to Downloads.",
+    "saving": "Saving to {name}.",
+    "unsupported": "Folder picking needs a Chromium browser.",
+    "tip": "Pick a folder once and every recording is written straight into it. IQ captures need one."
+  },
+  "gate": {
+    "label": "Only while squelch is open",
+    "note": "Skips silence; one file per transmission."
+  },
+  "stop": {
+    "label": "Stop after",
+    "never": "Never",
+    "min": "{n} min",
+    "hour": "{n} h",
+    "tip": "Ends each recording by itself after this time."
+  },
+  "sched": {
+    "label": "Schedule",
+    "none": "None planned",
+    "next": "{n, plural, one {# planned} other {# planned}} · {time}",
+    "empty": "No recordings planned yet.",
+    "add": "Plan a recording",
+    "when": "Start",
+    "duration": "Duration",
+    "vfo": "Records VFO {id} · {freq} {mode}.",
+    "confirm": "Add",
+    "cancel": "Cancel",
+    "delete": "Delete this planned recording"
+  },
+  "start": "Start recording",
+  "stopRec": "Stop recording",
+  "startError": {
+    "notRunning": "Connect the receiver first — there is nothing to record.",
+    "busy": "A capture is already running.",
+    "iqNeedsFolder": "IQ captures need a folder — pick one above first.",
+    "folderDenied": "The folder refused the write — pick it again.",
+    "writeError": "Could not write the file.",
+    "rateChanged": "The sample rate changed while the capture was starting — start it again.",
+    "scanning": "Stop the scan first: it retunes the receiver, and an IQ file keeps one centre.",
+    "speed": "Set the playback speed to 1× first: recordings keep real time."
+  },
+  "auto": {
+    "time": "Recording stopped — time limit reached.",
+    "size": "Recording stopped — the 200 MB memory limit. Pick a folder for longer captures.",
+    "interrupted": "Recording stopped — the USB test needed the stick.",
+    "measuring": "Recording stopped — the tuner filter measurement needed the stick.",
+    "writeError": "Recording stopped — the write failed.",
+    "notRunning": "Scheduled capture missed — the receiver was not running.",
+    "busy": "Scheduled capture missed — a capture was already running.",
+    "iqNeedsFolder": "Scheduled IQ capture missed — no folder picked.",
+    "folderDenied": "Scheduled capture missed — the folder refused the write.",
+    "sizeLimit": "Recording stopped — the WAV file reached its 4 GiB limit. For longer IQ captures, choose RF64 or SigMF.",
+    "rateChanged": "Recording stopped — the sample rate changed. Start a new capture at the new rate.",
+    "tuneFailed": "Scheduled capture missed — the receiver could not tune to its frequency.",
+    "fileEnded": "Recording stopped — the file ended. Play it again to record more."
+  },
+  "playError": {
+    "audio": "Could not play that recording.",
+    "busy": "The tuner filter measurement is running. Play the file when it finishes."
+  },
+  "live": {
+    "title": "Recording · {time}",
+    "paused": "Paused while the squelch is closed.",
+    "saving": "Saving…"
+  },
+  "stillSaving": "Still saving the recording…",
+  "openIq": "Open an IQ file…"
+}

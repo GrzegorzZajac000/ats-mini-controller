@@ -1,0 +1,15 @@
+{
+  "title": "Udostępnij w ostatnio słyszanych",
+  "public": "Wszyscy zobaczą czas, częstotliwość, tryb, siłę sygnału, nazwę stacji (jeśli potwierdzi ją rozkład EiBi) i Twoją przybliżoną okolicę.",
+  "permanent": "Udostępnionego odbioru nie możesz zmienić ani wycofać. Zniknie sam po {days} dniach.",
+  "location": "Twoja lokalizacja",
+  "why": "Kanał pokazuje, gdzie mniej więcej słychać było stację, dlatego potrzebuje lokalizacji.",
+  "locator": "Wysyłane i przechowywane: {grid6}. Inni widzą tylko {grid4}, czyli obszar około 150 × 110 km.",
+  "detect": "Wykryj moją lokalizację",
+  "latitude": "Szerokość geograficzna",
+  "longitude": "Długość geograficzna",
+  "needsLocation": "Wykryj lokalizację albo wpisz obie współrzędne.",
+  "change": "Zmień lokalizację",
+  "cancel": "Anuluj",
+  "share": "Udostępnij"
+}

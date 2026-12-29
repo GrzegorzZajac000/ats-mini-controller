@@ -1,0 +1,51 @@
+{
+  "connected": "Verbunden",
+  "manufacturer": "Hersteller",
+  "product": "Produkt",
+  "serial": "Seriennummer",
+  "usbId": "USB-ID",
+  "tuner": "Tuner",
+  "crystal": "Quarz",
+  "crystalPlain": "28,8 MHz",
+  "crystalTcxo": "28,8 MHz · TCXO",
+  "capsTitle": "Was dieser Empfänger kann",
+  "caps": {
+    "range": "{min} – {max}",
+    "hfUpconverter": "KW über Upconverter (0,5–28,8 MHz)",
+    "hfDirect": "KW über Direktsampling",
+    "biasT": "Bias-T (4,5 V, GPIO0)",
+    "notch": "Automatische Notch-Filter",
+    "gainSteps": "29 Verstärkungsstufen, 0–49,6 dB",
+    "noOffset": "Kein Offset-Tuning (Low-IF)"
+  },
+  "test": {
+    "title": "USB-Durchsatztest",
+    "ran": "Getestet um {time} UTC · {secs} s pro Rate",
+    "notRun": "{secs} s pro Rate · noch nicht ausgeführt",
+    "rate": "Abtastrate",
+    "received": "Empfangene Samples",
+    "time": "Transferzeit",
+    "result": "Ergebnis",
+    "excellent": "Ausgezeichnet",
+    "good": "Gut",
+    "marginal": "Grenzwertig",
+    "notRecommended": "Nicht empfohlen",
+    "selected": "ausgewählt",
+    "progress": "Test läuft: {rate} MS/s ({done} von {total})…",
+    "failed": "Der Test wurde abgebrochen – der Empfänger antwortet nicht mehr.",
+    "runAgain": "Test wiederholen",
+    "busy": "Die Messung des Tuner-Filters läuft. Versuche es noch einmal, wenn sie fertig ist."
+  },
+  "eeprom": {
+    "save": "EEPROM-Dump speichern",
+    "failed": "Das EEPROM konnte nicht gelesen werden."
+  },
+  "done": "Fertig",
+  "needsStick": "Der Empfänger ist nicht verbunden: Verbinde ihn wieder, um das EEPROM zu speichern oder den Test zu starten.",
+  "file": {
+    "capsTitle": "In dieser Aufnahme",
+    "band": "{from}–{to} MHz",
+    "approx": "Mittenfrequenz aus dem Dateinamen geschätzt",
+    "centre": "Mittenfrequenz"
+  }
+}

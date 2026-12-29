@@ -1,0 +1,71 @@
+{
+  "hfNote": "Odczytuje, kto do kogo dzwoni oraz komunikaty sterujące kanału dPMR — nigdy głos ani treść wiadomości. Dane dołączone i treści producenta nie są odczytywane. Nasłuchuje jednego kanału 6,25 kHz.",
+  "columns": {
+    "kind": "Typ",
+    "src": "Od (ID)",
+    "dst": "Do (ID)",
+    "group": "Połączenie",
+    "lastAtMs": "Ostatnio słyszano (UTC)",
+    "count": "Wiadomości"
+  },
+  "kinds": {
+    "call": "Połączenie",
+    "control": "Komunikat sterujący",
+    "status": "Status",
+    "data": "Dane",
+    "end": "Koniec transmisji",
+    "beacon": "Radiolatarnia"
+  },
+  "callTypes": {
+    "group": "Grupowe",
+    "individual": "Indywidualne"
+  },
+  "yesNo": {
+    "yes": "Tak",
+    "no": "Nie"
+  },
+  "rows": {
+    "callGroup": "Połączenie grupowe {dst} od {src}",
+    "callIndividual": "Połączenie do {dst} od {src}",
+    "stoppedContent": "Treść producenta: nie odczytywana poza nagłówek",
+    "counted": "{count, plural, one {# wiadomość jest liczona, nie pokazywana.} few {# wiadomości są liczone, nie pokazywane.} other {# wiadomości jest liczonych, nie pokazywanych.}}",
+    "ended": "Koniec transmisji ({seconds, number} s)",
+    "timedOut": "Połączenie wygasło (brak ramek przez 1 s)",
+    "fromTo": "{src} → {dst}",
+    "mtUnknown": "Typ komunikatu {mt}",
+    "modeUnknown": "Tryb {mode}",
+    "ackNack": "ACK/NACK, typ {type}, powód {reason}",
+    "dataHeader": "Nagłówek danych",
+    "appendedData": "Dane dołączone (treść nie jest odczytywana)",
+    "packetHeader": "Nagłówek danych pakietowych",
+    "beacon": "Radiolatarnia",
+    "endStatus": "Koniec (status {status})",
+    "endPlain": "Koniec transmisji",
+    "mt": {
+      "0": "Początek łączności",
+      "1": "Żądanie połączenia",
+      "2": "Żądanie rozłączenia",
+      "3": "ACK/NACK",
+      "4": "Serwis / żądanie systemowe",
+      "5": "Potwierdzenie żądania systemowego",
+      "6": "Dostarczenie systemowe",
+      "7": "Odpowiedź na odpytanie o status",
+      "8": "Odpytanie o status",
+      "9": "Polecenie stacji bazowej",
+      "10": "Dostęp do stacji bazowej",
+      "11": "Rozgłaszanie",
+      "12": "Dostęp losowy",
+      "14": "Nagłówek UDT",
+      "15": "Dane dołączone UDT"
+    },
+    "mode": {
+      "0": "mowa",
+      "1": "mowa i wolne dane",
+      "2": "dane typu 1",
+      "3": "dane typu 2",
+      "4": "dane pakietowe typu 3",
+      "5": "mowa z danymi dołączonymi",
+      "6": "usługa"
+    }
+  }
+}

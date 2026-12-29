@@ -1,0 +1,21 @@
+{
+  "hfNote": "Funziona con audio NFM o AM. Scegli uno standard oppure lascia Automatico per provarli tutti.",
+  "settings": {
+    "standard": "Standard",
+    "standardValues": {
+      "auto": "Automatico",
+      "zvei1": "ZVEI 1",
+      "zvei2": "ZVEI 2",
+      "zvei3": "ZVEI 3",
+      "ccir1": "CCIR 1",
+      "ccir2": "CCIR 2",
+      "eea": "EEA",
+      "eia": "EIA",
+      "natel": "NATEL",
+      "euro": "EuroSignal",
+      "modat": "MODAT"
+    }
+  },
+  "sequence": "{standard}: {digits}",
+  "duration": "{ms} ms"
+}

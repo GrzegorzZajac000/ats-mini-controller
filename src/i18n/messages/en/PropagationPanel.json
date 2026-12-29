@@ -1,0 +1,95 @@
+{
+  "title": "Propagation & Weather",
+  "close": "Close",
+  "loadingPropagation": "Loading propagation data...",
+  "loadFailed": "Failed to load propagation data",
+  "retry": "Retry",
+  "refreshTitle": "Refresh data",
+  "updated": "Updated: {updated}",
+  "sources": {
+    "solarLabel": "Solar:",
+    "scalesLabel": "Scales:",
+    "weatherLabel": "Weather:",
+    "weatherChanges": ", feels-like calculated"
+  },
+  "location": {
+    "title": "Location",
+    "clear": "Clear",
+    "detecting": "Detecting...",
+    "autoDetect": "Auto-detect",
+    "enterManually": "Enter manually",
+    "latitudePlaceholder": "Latitude",
+    "latitudeTitle": "Latitude",
+    "longitudePlaceholder": "Longitude",
+    "longitudeTitle": "Longitude",
+    "set": "Set"
+  },
+  "solar": {
+    "title": "Solar Data",
+    "sfi": "SFI",
+    "sn": "SN",
+    "aIndex": "A-Index",
+    "kIndex": "K-Index",
+    "xray": "X-Ray",
+    "geomag": "Geomag",
+    "solarWind": "Solar Wind",
+    "solarWindValue": "{speed} km/s",
+    "sigNoise": "Sig Noise"
+  },
+  "weather": {
+    "title": "Local Weather",
+    "loading": "Loading weather...",
+    "temperature": "Temperature",
+    "temperatureValue": "{temp}°C",
+    "temperatureFeelsLikeValue": "{temp}°C (feels {feels}°C)",
+    "humidity": "Humidity",
+    "humidityValue": "{value}%",
+    "pressure": "Pressure",
+    "pressureValue": "{value} hPa",
+    "cloudCover": "Cloud Cover",
+    "cloudCoverValue": "{value}%",
+    "wind": "Wind",
+    "windValue": "{value} km/h"
+  },
+  "bandConditions": {
+    "title": "HF Band Conditions",
+    "band": "Band",
+    "day": "Day",
+    "night": "Night"
+  },
+  "vhfConditions": {
+    "title": "VHF Conditions",
+    "locationLabels": {
+      "northernHemi": "N. Hemisphere",
+      "europe": "Europe",
+      "northAmerica": "N. America",
+      "europe6m": "Europe 6m",
+      "europe4m": "Europe 4m"
+    },
+    "locationTitles": {
+      "northernHemi": "Northern Hemisphere",
+      "europe": "Europe",
+      "northAmerica": "North America",
+      "europe6m": "Europe 6m",
+      "europe4m": "Europe 4m"
+    },
+    "nameLabels": {
+      "vhfAurora": "Aurora",
+      "eSkip": "E-Skip"
+    }
+  },
+  "noaaScales": {
+    "title": "NOAA Space Weather Scales",
+    "day": "Day",
+    "rLabel": "R",
+    "sLabel": "S",
+    "gLabel": "G",
+    "rTitle": "Radio blackouts (current)",
+    "sTitle": "Solar radiation storms (current)",
+    "gTitle": "Geomagnetic storms (current)",
+    "rForecastTitle": "Radio blackout probability (R1 or greater)",
+    "sForecastTitle": "Solar radiation storm probability (S1 or greater)",
+    "gForecastTitle": "Predicted geomagnetic storm scale",
+    "rProbTitle": "Minor (R1–R2): {minor}% · Major (R3+): {major}%"
+  }
+}

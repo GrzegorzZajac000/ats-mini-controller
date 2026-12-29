@@ -1,0 +1,14 @@
+{
+  "deviceAsleep": "Nie można wykonać zrzutu ekranu, gdy urządzenie jest uśpione — najpierw je obudź (Sleep Off / P).",
+  "remoteLoggingRestored": "Ponowne włączanie strumienia statusu po zrzucie ekranu",
+  "autoEnabledByDefault": "Włączono auto-zrzut: firmware 2.41 lub nowszy przez USB",
+  "aborted": "Zrzut ekranu przerwany: brak danych z urządzenia (czy jest uśpione?).",
+  "notConnected": "Brak połączenia z urządzeniem",
+  "captureStarted": "Rozpoczęto przechwytywanie ekranu.",
+  "captureComplete": "Zakończono przechwytywanie ekranu.",
+  "captureFailed": "Przechwytywanie ekranu nie dało obrazu.",
+  "commandNotSent": "Polecenie zrzutu ekranu nie zostało wysłane — urządzenie jest zajęte albo zapis został odrzucony.",
+  "saved": "Zrzut ekranu zapisany",
+  "failedTooShort": "Zrzut ekranu nie powiódł się: dane za krótkie na prawidłowy BMP",
+  "processingError": "Błąd przetwarzania danych zrzutu ekranu: {error}"
+}

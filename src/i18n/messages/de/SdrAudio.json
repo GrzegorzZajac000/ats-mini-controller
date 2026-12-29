@@ -1,0 +1,55 @@
+{
+  "group": {
+    "output": "Ausgabe",
+    "tone": "Klang",
+    "playback": "Wiedergabe"
+  },
+  "vol": {
+    "label": "Lautstärke",
+    "value": "{v} von 100"
+  },
+  "out": {
+    "label": "Ausgang",
+    "default": "Systemstandard",
+    "unsupported": "Dieser Browser kann den Ausgang nicht wählen.",
+    "numbered": "Ausgang {n}",
+    "tip": "Wo der Ton des Empfängers ausgegeben wird: über den Systemstandard oder ein Gerät, das dieser Browser nutzen darf."
+  },
+  "filter": {
+    "label": "Filter",
+    "voice": "Stimme · 200–3400 Hz",
+    "narrow": "Schmal · 300–2700 Hz",
+    "broadcast": "Rundfunk · 50–15000 Hz",
+    "notch50": "Notch 50 Hz",
+    "notch60": "Notch 60 Hz",
+    "none": "Kein Filter",
+    "tip": "Formt den Ton aller VFOs: Stimme lässt 200–3400 Hz durch, Schmal 300–2700 Hz, Rundfunk 50–15000 Hz; die Notch-Filter entfernen 50- oder 60-Hz-Brummen."
+  },
+  "bass": {
+    "label": "Bässe",
+    "tip": "Hebt oder senkt die tiefen Töne aller VFOs, in dB."
+  },
+  "treble": {
+    "label": "Höhen",
+    "tip": "Hebt oder senkt die hohen Töne aller VFOs, in dB."
+  },
+  "db": "dB",
+  "bg": {
+    "label": "Im Hintergrund weiterspielen",
+    "note": "Der Ton spielt weiter, wenn der Handybildschirm aus ist.",
+    "unsupported": "Dieser Browser kann nicht im Hintergrund weiterspielen."
+  },
+  "awake": {
+    "label": "Bildschirm wach halten",
+    "note": "Der Bildschirm bleibt an, solange der Ton läuft.",
+    "unsupported": "Dieser Browser kann den Bildschirm nicht wach halten."
+  },
+  "perVfo": {
+    "label": "Pro VFO",
+    "mute": "VFO {id} stummschalten",
+    "solo": "VFO {id} solo hören"
+  },
+  "prefs": {
+    "title": "Allgemeine Einstellungen"
+  }
+}

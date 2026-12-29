@@ -1,0 +1,8 @@
+{
+  "toggle": "Terminal {state, select, open {▲} other {▼}}",
+  "emptyState": "No logs yet. Connect to the device to begin.",
+  "clear": "Clear",
+  "clearTitle": "Clear the terminal",
+  "export": "Export",
+  "exportTitle": "Export the log to a text file"
+}

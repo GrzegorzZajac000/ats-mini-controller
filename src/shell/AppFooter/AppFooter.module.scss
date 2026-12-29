@@ -1,0 +1,154 @@
+@use 'type' as *;
+@use 'breakpoints' as *;
+
+.footer {
+  background: var(--color-bg-surface);
+  border-top: 1px solid var(--color-border-default);
+  margin-top: var(--space-10);
+}
+
+// 40 top / 24 sides / 24 bottom, 32 px between rows.
+.inner {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+  margin: 0 auto;
+  max-width: 1600px;
+  padding: var(--space-10) var(--space-6) var(--space-6);
+
+  @include mobile {
+    padding: var(--space-8) var(--space-4) var(--space-6);
+  }
+}
+
+.columns {
+  display: grid;
+  gap: var(--space-8) var(--space-12);
+  grid-template-columns: minmax(240px, 340px) repeat(4, minmax(0, 1fr));
+
+  @include below-desktop {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.about {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+
+  @include below-desktop {
+    grid-column: 1 / -1;
+  }
+}
+
+.brand {
+  @include type('heading-h4');
+
+  align-items: center;
+  display: flex;
+  gap: 10px;
+}
+
+.aboutText {
+  @include type('body-small');
+
+  color: var(--color-fg-muted);
+  max-width: 44ch;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.columnTitle {
+  @include type('overline');
+
+  color: var(--color-fg-subtle);
+}
+
+.links {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  list-style: none;
+}
+
+// 20 px text + 2×2 px padding + 2 px list gap: ≥24 px per target row.
+// A word longer than its column breaks instead of widening the page: at
+// 320 px a column is 120 px and DE "Datenschutzerklärung" is 149 (WCAG 1.4.10;
+// it made /de pages 333 px wide). Only a word that cannot fit breaks, so
+// nothing moves where the words fit; below 360 px the break may hyphenate.
+.link {
+  @include type('label-default');
+
+  color: var(--color-fg-muted);
+  display: inline-block;
+  overflow-wrap: anywhere;
+  padding: 2px 0;
+
+  @media (max-width: 359.98px) {
+    hyphens: auto;
+  }
+
+  &:hover {
+    color: var(--color-fg-default);
+    text-decoration: underline;
+  }
+
+  // "Cookie settings" is a button (it opens a dialog) that looks like its neighbours.
+  &:is(button) {
+    background: none;
+    border: 0;
+    cursor: pointer;
+    text-align: start;
+  }
+
+  &[data-tone='support'] {
+    color: var(--color-fg-support);
+  }
+}
+
+// A short "About" paragraph, kept for crawlers and readers alike (the
+// feature list lives on /about).
+.siteAbout {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.siteAboutHeading {
+  @include type('heading-h4');
+}
+
+.siteAboutText {
+  @include type('body-small');
+
+  color: var(--color-fg-muted);
+  margin: 0;
+  max-width: 72ch;
+}
+
+.bottom {
+  align-items: center;
+  border-top: 1px solid var(--color-border-default);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+  justify-content: space-between;
+  padding-top: var(--space-4);
+}
+
+.copyright {
+  @include type('body-small');
+
+  color: var(--color-fg-subtle);
+}
+
+.settings {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}

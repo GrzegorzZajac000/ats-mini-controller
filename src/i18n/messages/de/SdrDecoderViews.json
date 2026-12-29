@@ -1,0 +1,162 @@
+{
+  "pause": "Aktualisierung anhalten",
+  "paused": "Aktualisierung pausiert.",
+  "pausedFocus": "Die Aktualisierung pausiert, solange du in der Liste bist.",
+  "none": "–",
+  "units": {
+    "mhz": "{value} MHz",
+    "km": "{value} km",
+    "deg": "{value}°",
+    "hz": "{value} Hz"
+  },
+  "columns": {
+    "time": "Zeit (UTC)",
+    "frequency": "Frequenz",
+    "text": "Meldung",
+    "label": "Name",
+    "call": "Rufzeichen",
+    "count": "Anzahl",
+    "level": "Pegel",
+    "lat": "Breite",
+    "lon": "Länge",
+    "distance": "Entfernung",
+    "heading": "Kurs",
+    "probe": {
+      "tone": "Ton",
+      "count": "Tastungen",
+      "last": "Zuletzt (UTC)"
+    },
+    "grid": "Locator"
+  },
+  "list": {
+    "caption": "Dekodierte Meldungen",
+    "empty": "Noch keine Meldungen.",
+    "encrypted": "verschlüsselt",
+    "keys": "Pfeil nach oben und unten wechselt zwischen Meldungen, Bild↑ und Bild↓ um eine Seite, Pos1 und Ende zur ersten und letzten.",
+    "dropped": "{count, plural, one {# ältere Meldung wird nicht mehr angezeigt.} other {# ältere Meldungen werden nicht mehr angezeigt.}}"
+  },
+  "table": {
+    "caption": "Dekodierte Tabelle",
+    "empty": "Noch nichts dekodiert.",
+    "sortHint": "Wähle eine Spaltenüberschrift, um danach zu sortieren.",
+    "action": "Aktion",
+    "rowAction": "{action}: {row}"
+  },
+  "image": {
+    "alt": "{mode}-Bild, {width} × {height} Pixel, {lines} von {height} Zeilen empfangen, Beginn {time} UTC auf {freq} MHz.",
+    "altNoStart": "{mode}-Bild, {width} × {height} Pixel, {lines} von {height} Zeilen empfangen.",
+    "progress": "{lines} von {height} Zeilen",
+    "empty": "Noch kein Bild.",
+    "save": "PNG speichern",
+    "saveFailed": "Das Bild konnte nicht gespeichert werden."
+  },
+  "map": {
+    "keys": "Die Pfeiltasten verschieben die Karte, + und − zoomen, 0 setzt die Ansicht zurück.",
+    "zoomIn": "Vergrößern",
+    "zoomOut": "Verkleinern",
+    "reset": "Ansicht zurücksetzen",
+    "useMyLocation": "Meinen Standort verwenden",
+    "locating": "Dein Standort wird ermittelt …",
+    "locationFailed": "Dein Standort konnte nicht ermittelt werden.",
+    "locationDenied": "Der Zugriff auf den Standort wurde verweigert.",
+    "locationSet": "Empfänger auf {grid} gesetzt.",
+    "ringLabel": "{km} km",
+    "receiver": "Dein Empfänger",
+    "label": "Karte der dekodierten Positionen",
+    "tableCaption": "Positionen auf der Karte",
+    "summary": "{count, plural, =0 {Noch nichts auf der Karte.} one {# Position.} other {# Positionen.}}",
+    "summaryNearest": "{count, plural, one {# Position} other {# Positionen}}, die nächste {km} km entfernt.",
+    "setLocator": "Gib deinen Locator an, um Entfernungen und Entfernungsringe zu sehen.",
+    "locatorLabel": "Locator",
+    "locatorHint": "4 oder 6 Zeichen, zum Beispiel JO62 oder JO62qm.",
+    "locatorInvalid": "Das ist kein Locator. Gib 4 oder 6 Zeichen ein, zum Beispiel JO62qm.",
+    "locatorSave": "Locator setzen",
+    "locatorCurrent": "Locator des Empfängers: {grid}",
+    "locatorChange": "Locator ändern",
+    "locatorClear": "Locator entfernen",
+    "loading": "Karte wird geladen …",
+    "loadFailed": "Die Karte konnte nicht geladen werden. Die Tabelle darunter listet jede Position.",
+    "retry": "Erneut versuchen"
+  },
+  "export": {
+    "label": "Exportieren",
+    "formats": {
+      "csv": "CSV",
+      "kml": "KML (Google Earth)",
+      "gpx": "GPX (Tracks)",
+      "adif": "ADIF (Logbuch)",
+      "json": "JSON (alles)",
+      "png": "PNG-Bild"
+    },
+    "descriptions": {
+      "csv": "Die Tabelle oder die Meldungen, für eine Tabellenkalkulation.",
+      "kml": "Die Tracks, für Google Earth und andere Karten-Apps.",
+      "gpx": "Die Tracks mit ihren Zeiten, für GPS-Werkzeuge.",
+      "adif": "Gehörte Rufzeichen, für ein Logbuch.",
+      "json": "Alles, was dieser Decoder zeigt, als Daten.",
+      "png": "Das Bild, wie es gerade ist."
+    }
+  },
+  "spot": {
+    "add": "Ins Logbuch",
+    "addName": "Ins Logbuch: {call}",
+    "inLog": "Im Logbuch",
+    "inLogName": "{call}: im Logbuch",
+    "added": "{call} ist jetzt im Logbuch.",
+    "duplicate": "{call} ist schon im Logbuch.",
+    "failed": "{call} konnte nicht ins Logbuch eingetragen werden."
+  },
+  "pulses": {
+    "caption": "Letzte Impulsfolge",
+    "summary": "{modulation} · {coding} · kurz {short}, lang {long}, Pause {gap} · {count, plural, one {# Impuls} other {# Impulse}}",
+    "us": "{value} µs",
+    "at": "{time} UTC",
+    "empty": "Noch keine Impulsfolge.",
+    "modulation": {
+      "ook": "OOK",
+      "fsk": "FSK"
+    },
+    "coding": {
+      "pwm": "PWM",
+      "ppm": "PPM",
+      "manchester": "Manchester",
+      "unknown": "Kodierung unbekannt"
+    }
+  },
+  "audio": {
+    "title": "Läuft gerade",
+    "service": "Programm",
+    "ensemble": "Ensemble",
+    "pty": "Programmart",
+    "bitrate": "Bitrate",
+    "codec": "Codec",
+    "status": "Ton",
+    "text": "Text",
+    "noText": "Noch kein Text.",
+    "listen": "Anhören",
+    "listenName": "{name} anhören",
+    "none": "Wähle ein Programm in der Tabelle und drücke Anhören.",
+    "readText": "Text lesen",
+    "textCopy": "Der Text beim Drücken von Text lesen:",
+    "slideshow": "Diashow von {name}",
+    "statusValues": {
+      "idle": "Spielt nicht",
+      "buffering": "Puffert",
+      "playing": "Spielt",
+      "codec": "Dieser Browser unterstützt den Codec nicht",
+      "encrypted": "Verschlüsselt: nicht abspielbar"
+    },
+    "codecLine": "{codec} · {rate}",
+    "codecNames": {
+      "lc": "AAC-LC",
+      "he": "HE-AAC",
+      "hev2": "HE-AAC v2",
+      "mp2": "MPEG Layer II",
+      "data": "Daten"
+    },
+    "kbps": "{value} kbit/s",
+    "loading": "Wird geladen …",
+    "loadFailed": "Dieser Bereich konnte nicht geladen werden.",
+    "retry": "Erneut versuchen"
+  }
+}

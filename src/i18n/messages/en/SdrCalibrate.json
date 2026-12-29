@@ -1,0 +1,20 @@
+{
+  "title": "Calibrate frequency correction",
+  "step1": "1. Pick a signal whose frequency you trust",
+  "reference": "Reference",
+  "unit": "MHz",
+  "hint": "A strong, steady carrier works best: a pager, a DAB block edge or a broadcast pilot. Let the stick warm up for 5 minutes first.",
+  "step2": "2. Measured",
+  "expected": "expected",
+  "peakTag": "peak",
+  "peak": "PEAK",
+  "offset": "OFFSET",
+  "correction": "CORRECTION",
+  "measure": "Measure",
+  "measureAgain": "Measure again",
+  "cancel": "Cancel",
+  "apply": "Apply {value} ppm",
+  "applyNone": "Apply correction",
+  "noFrame": "Waiting for the first spectrum frame…",
+  "outside": "The reference is outside the capture — tune it into view first."
+}

@@ -1,0 +1,54 @@
+{
+  "heading": "Protocol Probe",
+  "intro": "Diagnostic tool for capturing the wire protocol of alternative/custom firmware. Taps raw bytes straight from the connection, ahead of the app's own decoder, and sends fixed probe commands one at a time so responses stay unambiguous. Visible only because this page was loaded with ?probe=1.",
+  "connectHint": "Connect a device above to enable the send controls below.",
+  "commands": {
+    "heading": "Probe commands",
+    "description": "Sends the literal character(s) shown, with no added terminator — any framing the firmware expects is exactly what this capture is meant to discover, not assume.",
+    "sendLabel": "Send \"{command}\"",
+    "lastSentOk": "Sent \"{command}\".",
+    "lastSentError": "Failed to send \"{command}\": {error}"
+  },
+  "charDispatch": {
+    "note": "Not sent to this firmware: it dispatches one character at a time, so each letter would arrive as its own command — on the official firmware \"user\" is u, s, e, r, where e is the encoder click and r and s are real controls. Only a firmware whose console reads a whole line can be sent these: {commands}",
+    "refused": "Refused \"{command}\": this firmware dispatches one character at a time, so a multi-character payload would reach it as several separate commands and could retune or re-configure the radio."
+  },
+  "forbidden": {
+    "note": "Never sent to this firmware, because they overwrite or erase what the radio has stored: {tokens}",
+    "refused": "Refused \"{command}\": it matches the blocked token \"{token}\" for this firmware."
+  },
+  "pacing": {
+    "optOutLabel": "Send without the firmware’s command gate",
+    "optOutWarning": "Writes go out as fast as this panel sends them. On a firmware that accepts one command per gate window, most of them are ignored with no reply at all.",
+    "pacedNote": "Probe writes are spaced out to match the gap the active firmware declares."
+  },
+  "sweep": {
+    "heading": "Delay measurement",
+    "description": "For each gap (1000 ms down to 30 ms): sends \"?\" and captures the reply byte-for-byte, sends \"?\" N times spaced by the gap, waits briefly, then sends \"?\" again and captures that reply too. The burst is up to a hundred status-line requests, not a hundred encoder steps: where a firmware maps \"?\" it answers with a status or options line and changes no setting, and the Berndt SSTV build, which has no default branch, does nothing with it at all. Nothing here parses either reply or judges pass/fail — their exact shape is one of the unknowns this panel exists to discover, so read the before/after readings yourself to see whether the radio kept up. \"Raw lines observed\" is a secondary, addLog-based count of any other lines received meanwhile (useful only on firmware that streams status on its own); the readings and \"bytes in between\" below come from the same pre-decoder tap as the raw capture, not from addLog.",
+    "repeatsLabel": "Sends per gap (N)",
+    "start": "Start sweep",
+    "stop": "Stop",
+    "statusRunning": "Testing gap: {gapMs} ms…",
+    "statusDone": "Sweep finished.",
+    "resultSummary": "Gap {gapMs} ms — sent {sent} of {n}, raw lines observed (addLog, secondary): {rawLinesObserved}",
+    "resultSummaryAborted": "Gap {gapMs} ms — stopped early, sent {sent} of {n}, raw lines observed (addLog, secondary): {rawLinesObserved}",
+    "beforeReading": "Before reading (reply to \"?\", tapped bytes, verbatim)",
+    "bytesInBetween": "Bytes received in between (tapped, verbatim)",
+    "afterReading": "After reading (reply to \"?\", tapped bytes, verbatim)",
+    "noReply": "(no reply captured)",
+    "noneObserved": "(none observed)",
+    "gateRefused": "{refused} write(s) were refused by the firmware’s command gate and never reached the radio."
+  },
+  "rawView": {
+    "heading": "Raw capture (tapped bytes)",
+    "description": "Every chunk exactly as it arrived from the transport, tapped ahead of the app's WireDecoder, shown as offset / hex / ASCII — independent of the app's line assembly, hex-only filtering, or decoding. This is the primary record of what was actually received.",
+    "empty": "No data received yet.",
+    "offsetColumn": "Offset",
+    "hexColumn": "Hex",
+    "asciiColumn": "ASCII",
+    "decoderViewHeading": "Decoder view (addLog, secondary — for comparison only)",
+    "decoderViewDescription": "What the app's own WireDecoder surfaced as log lines, shown only so you can compare it against the raw capture above. It can silently drop hex-only replies, merge unterminated data with whatever follows, and prefix ordinary lines with \"Received: \" — it is not a verbatim record.",
+    "decoderViewEmpty": "No decoded lines yet."
+  },
+  "export": "Export capture (.txt)"
+}

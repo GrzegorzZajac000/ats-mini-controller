@@ -1,0 +1,71 @@
+{
+  "hfNote": "Legge chi chiama chi e i messaggi di controllo di un canale dPMR — mai la voce né il contenuto dei messaggi. I dati aggiuntivi e i contenuti del produttore non vengono mai letti. Ascolta un canale da 6,25 kHz.",
+  "columns": {
+    "kind": "Tipo",
+    "src": "Da (ID)",
+    "dst": "A (ID)",
+    "group": "Chiamata",
+    "lastAtMs": "Ultimo ascolto (UTC)",
+    "count": "Messaggi"
+  },
+  "kinds": {
+    "call": "Chiamata",
+    "control": "Messaggio di controllo",
+    "status": "Stato",
+    "data": "Dati",
+    "end": "Fine trasmissione",
+    "beacon": "Beacon"
+  },
+  "callTypes": {
+    "group": "Gruppo",
+    "individual": "Individuale"
+  },
+  "yesNo": {
+    "yes": "Sì",
+    "no": "No"
+  },
+  "rows": {
+    "callGroup": "Chiamata di gruppo {dst} da {src}",
+    "callIndividual": "Chiamata a {dst} da {src}",
+    "stoppedContent": "Contenuto del produttore: non letto oltre l'intestazione",
+    "counted": "{count, plural, one {# messaggio contato, non mostrato.} other {# messaggi contati, non mostrati.}}",
+    "ended": "Fine trasmissione ({seconds, number} s)",
+    "timedOut": "Chiamata scaduta (nessun frame da 1 s)",
+    "fromTo": "{src} → {dst}",
+    "mtUnknown": "Tipo di messaggio {mt}",
+    "modeUnknown": "Modo {mode}",
+    "ackNack": "ACK/NACK, tipo {type}, motivo {reason}",
+    "dataHeader": "Intestazione dati",
+    "appendedData": "Dati aggiuntivi (contenuto non letto)",
+    "packetHeader": "Intestazione dati a pacchetto",
+    "beacon": "Beacon",
+    "endStatus": "Fine (stato {status})",
+    "endPlain": "Fine trasmissione",
+    "mt": {
+      "0": "Inizio comunicazione",
+      "1": "Richiesta di connessione",
+      "2": "Richiesta di disconnessione",
+      "3": "ACK/NACK",
+      "4": "Manutenzione / richiesta di sistema",
+      "5": "Conferma della richiesta di sistema",
+      "6": "Consegna di sistema",
+      "7": "Risposta al polling di stato",
+      "8": "Polling di stato",
+      "9": "Comando della stazione base",
+      "10": "Accesso alla stazione base",
+      "11": "Broadcast",
+      "12": "Accesso casuale",
+      "14": "Intestazione UDT",
+      "15": "Dati aggiuntivi UDT"
+    },
+    "mode": {
+      "0": "voce",
+      "1": "voce e dati lenti",
+      "2": "dati di tipo 1",
+      "3": "dati di tipo 2",
+      "4": "dati a pacchetto di tipo 3",
+      "5": "voce con dati allegati",
+      "6": "servizio"
+    }
+  }
+}

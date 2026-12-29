@@ -1,0 +1,68 @@
+{
+  "chart": {
+    "ariaLabel": "Spektrum-Scan-Diagramm: RSSI über den Frequenzbereich"
+  },
+  "fields": {
+    "band": "Band",
+    "selectBand": "Band wählen...",
+    "start": "Start",
+    "startPlaceholder": "z. B. 7.000",
+    "end": "Ende",
+    "endPlaceholder": "z. B. 7.300",
+    "mode": "Modus",
+    "step": "Schritt",
+    "selectStep": "Schritt wählen...",
+    "bandwidth": "Bandbreite"
+  },
+  "info": {
+    "dataPoints": "{count, plural, one {# Datenpunkt} other {# Datenpunkte}} pro Durchlauf",
+    "modeInfo": "· Modus: {mode}",
+    "sweepProgress": "Durchlauf #{sweep} · Punkt {point}/{total}",
+    "atFrequency": "· {freq}"
+  },
+  "export": {
+    "pngTitle": "Diagramm als PNG exportieren",
+    "pngLabel": "PNG",
+    "csvTitle": "Daten als CSV exportieren",
+    "csvLabel": "CSV"
+  },
+  "buttons": {
+    "startScan": "Scan starten",
+    "stopScan": "Scan stoppen"
+  },
+  "toast": {
+    "selectBandRequired": "Bitte wähle ein Band",
+    "invalidBand": "Ungültiges Band",
+    "invalidFrequencies": "Gib gültige Frequenzen ein",
+    "endMustExceedStart": "Die Endfrequenz muss größer als die Startfrequenz sein",
+    "startBelowMinimum": "Start unter dem Bandminimum ({min})",
+    "endAboveMaximum": "Ende über dem Bandmaximum ({max})",
+    "selectStepRequired": "Wähle eine Schrittweite",
+    "rangeTooNarrow": "Bereich zu schmal für die gewählte Schrittweite",
+    "deviceNotConnected": "Gerät nicht verbunden oder Status nicht verfügbar",
+    "scanError": "Scan-Fehler: {message}"
+  },
+  "status": {
+    "startingScan": "Starte Scan...",
+    "sweepInProgress": "Durchlauf #{num} läuft...",
+    "stopping": "Stoppe...",
+    "scanStopped": "Scan gestoppt"
+  },
+  "markers": {
+    "showLabels": "Senderbeschriftungen",
+    "legend": {
+      "eibi": "EiBi-Rundfunk",
+      "pota": "POTA",
+      "dxc": "DX-Cluster",
+      "psk": "PSK Reporter"
+    },
+    "tooltip": {
+      "allDay": "24 h",
+      "time": "{time} UTC",
+      "more": "+{count, plural, one {# weitere} other {# weitere}}"
+    },
+    "stationsInRange": "Sender im Bereich ({count})",
+    "listEmpty": "Derzeit keine bekannten Sender im gescannten Bereich",
+    "tuneTo": "Abstimmen auf {label}, {freq}, {mode}, {source}"
+  }
+}

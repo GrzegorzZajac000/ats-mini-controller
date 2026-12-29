@@ -1,0 +1,6 @@
+{
+  "solarFetchFailed": "Solardaten konnten nicht abgerufen werden",
+  "weatherFetchFailed": "Wetterdaten konnten nicht abgerufen werden",
+  "geolocationNotSupported": "Geolokalisierung nicht unterstützt",
+  "invalidCoordinates": "Ungültige Koordinaten"
+}

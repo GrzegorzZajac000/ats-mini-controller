@@ -1,0 +1,10 @@
+{
+  "ariaLabel": "Udostępniona konfiguracja",
+  "title": "Udostępniona konfiguracja",
+  "hint": "Połącz radio, aby ją zastosować.",
+  "cancel": "Anuluj",
+  "apply": "Zastosuj",
+  "applyTitleConnected": "Zastosuj tę konfigurację w radiu",
+  "applyTitleDisconnected": "Najpierw połącz radio",
+  "dismiss": "Zamknij"
+}

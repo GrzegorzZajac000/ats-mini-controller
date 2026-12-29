@@ -1,0 +1,122 @@
+{
+  "heading": "Controlli",
+  "shareConfig": "Condividi configurazione",
+  "shareConfigTitle": "Copia un link per condividere questa configurazione",
+  "navigation": {
+    "heading": "Navigazione",
+    "left": "Sinistra",
+    "leftTitle": "Freccia sinistra",
+    "ok": "OK",
+    "okTitle": "Invio",
+    "right": "Destra",
+    "rightTitle": "Freccia destra"
+  },
+  "volume": {
+    "heading": "Volume",
+    "headingWithValue": "Volume - {volume} / {max}",
+    "mute": "Silenzia",
+    "unmute": "Riattiva audio",
+    "downTitle": "Freccia giù",
+    "upTitle": "Freccia su",
+    "sliderTitle": "Volume"
+  },
+  "band": {
+    "heading": "Banda",
+    "previousTitle": "Tasto N",
+    "nextTitle": "Tasto B",
+    "none": "--"
+  },
+  "mode": {
+    "heading": "Modo",
+    "previousTitle": "Tasto V",
+    "nextTitle": "Tasto M"
+  },
+  "step": {
+    "heading": "Passo",
+    "previousTitle": "Tasto A",
+    "nextTitle": "Tasto S"
+  },
+  "bandwidth": {
+    "heading": "Larghezza di banda",
+    "headingWithValue": "Larghezza di banda - {value}",
+    "previousTitle": "Larghezza di banda precedente (tasto Q)",
+    "previous": "Prec.",
+    "nextTitle": "Larghezza di banda successiva (tasto W)",
+    "next": "Succ."
+  },
+  "agc": {
+    "heading": "AGC / Att",
+    "headingWithValue": "AGC / Att - {value}",
+    "headingTitle": "Controllo automatico del guadagno / Attenuatore",
+    "downTitle": "Tasto F",
+    "down": "Giù",
+    "upTitle": "Tasto G",
+    "up": "Su"
+  },
+  "backlight": {
+    "heading": "Retroilluminazione",
+    "downTitle": "Tasto K",
+    "down": "Giù",
+    "upTitle": "Tasto L",
+    "up": "Su"
+  },
+  "calibration": {
+    "heading": "Calibrazione",
+    "headingWithValue": "Calibrazione - {value}",
+    "downTitle": "Tasto U",
+    "down": "Giù",
+    "upTitle": "Tasto I",
+    "up": "Su"
+  },
+  "sleep": {
+    "heading": "Sospensione",
+    "onTitle": "Attiva sospensione (tasto O)",
+    "on": "On",
+    "offTitle": "Disattiva sospensione (tasto P)",
+    "off": "Off"
+  },
+  "tools": {
+    "heading": "Strumenti",
+    "screenshotTitle": "Tasto C",
+    "screenshot": "Screenshot"
+  },
+  "theme": {
+    "heading": "Tema",
+    "editorTitle": "Apri l’editor dei temi",
+    "editor": "Editor"
+  },
+  "extraControls": {
+    "heading": "Funzioni extra",
+    "seekUp": "Cerca su",
+    "seekDown": "Cerca giù",
+    "etm": "Scansione ETM",
+    "bfo": "Regolazione BFO",
+    "autoMuteUp": "Auto-mute su",
+    "autoMuteDown": "Auto-mute giù",
+    "batteryToggle": "Indicatore batteria",
+    "showMemorySlots": "Mostra le memorie",
+    "showStationList": "Mostra l’elenco delle stazioni",
+    "outputToggle": "Attiva/disattiva l’uscita dati",
+    "terminalResult": "{controls}: la radio risponde con testo grezzo nel pannello Terminale qui sotto, che all’inizio è chiuso: aprilo per leggere la risposta. L’elenco delle stazioni è mostrato esattamente come arriva e nulla lo decodifica. Il dump delle memorie l’app sa leggerlo riga per riga, ma questo firmware non ha un pannello delle memorie, quindi anche quella risposta resta testo."
+  },
+  "paced": {
+    "note": "Questo firmware accetta circa un comando ogni {seconds} s.",
+    "countdown": "Prossimo comando tra {seconds} s…",
+    "waiting": "Comando in coda. Il prossimo potrà partire tra circa {seconds} s.",
+    "ready": "Pronto per il comando successivo.",
+    "queueFull": "Ci sono già due comandi in attesa — aspetta che vengano inviati prima di mandarne un altro.",
+    "burstRefused": "Questa modifica richiede {count} comandi e questo firmware ne accetta circa uno ogni {seconds} s: troppo lento. Usa i comandi della radio."
+  },
+  "unverified": {
+    "note": "Alcuni comandi sono nascosti: non è stato verificato che questa build del firmware li accetti.",
+    "docsLink": "Documentazione di {firmware}"
+  },
+  "outputState": {
+    "on": "Uscita dati: attiva",
+    "off": "Uscita dati: disattivata",
+    "unknown": "Uscita dati: sconosciuta"
+  },
+  "omittedSections": {
+    "memory": "Nessun pannello delle memorie con questo firmware. L’app sa leggere e decodificare il dump delle memorie della radio, ma non ha un modo comprovato per scriverne una, e questo pannello è proprio la superficie di modifica: perciò viene omesso invece di essere mostrato in sola lettura. Le memorie della radio continuano a funzionare dai suoi tasti."
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "hfNote": "Liest mit, wer wen anruft, und die Steuernachrichten eines DMR-Kanals, niemals die Sprache. Als privat markierte Gespräche werden nur gekennzeichnet. Braucht einen Kanal in NFM-Breite.",
+  "settings": {
+    "colourCode": "Farbcode",
+    "colourCodeValues": {
+      "any": "Beliebig"
+    },
+    "slot": "Zeitschlitz",
+    "slotValues": {
+      "both": "Beide"
+    }
+  },
+  "columns": {
+    "slot": "Slot",
+    "cc": "Farbcode",
+    "kind": "Art",
+    "src": "Von (ID)",
+    "dst": "An (ID)",
+    "group": "Gespräch",
+    "encrypted": "Privat",
+    "lastAtMs": "Zuletzt gehört (UTC)",
+    "count": "Meldungen"
+  },
+  "kinds": {
+    "call": "Gespräch",
+    "csbk": "Steuernachricht",
+    "dataHeader": "Daten-Header",
+    "system": "System",
+    "data": "Daten"
+  },
+  "callTypes": {
+    "group": "Gruppe",
+    "individual": "Einzel"
+  },
+  "yesNo": {
+    "yes": "Ja",
+    "no": "Nein"
+  },
+  "direct": "Direktbetrieb",
+  "rows": {
+    "callGroup": "Gruppengespräch {dst} von {src}",
+    "callIndividual": "Gespräch an {dst} von {src}",
+    "callUnknown": "Gespräch, IDs noch nicht gehört",
+    "emergency": "Notfall",
+    "privateCall": "Privat: Sprache und Daten werden nicht gelesen",
+    "system": "System {model}, Netz {net}, Standort {site}",
+    "counted": "{count, plural, one {# Meldung wird gezählt, nicht angezeigt.} other {# Meldungen werden gezählt, nicht angezeigt.}}",
+    "tier1Mode": "Tier-I-Direktmodus",
+    "dataSummary": "Daten {coding}: {blocks} Blöcke, {octets} Oktette",
+    "tailDst": "{dst}",
+    "tailDstSrc": "{dst} von {src}",
+    "fromId": "von {src}",
+    "answerProceed": "einverstanden",
+    "answerRefused": "abgelehnt",
+    "announceOther": "Systemmeldung Typ {type}",
+    "channelNo": "Kanal {pcn}",
+    "controlMessage": "Steuernachricht",
+    "confirmedData": "Bestätigte {coding}-Daten: {blocks, plural, one {# Block} other {# Blöcke}}, {octets, plural, one {# Oktett} other {# Oktette}}",
+    "confirmedDataSerial": "Bestätigte {coding}-Daten: {blocks, plural, one {# Block} other {# Blöcke}}, {octets, plural, one {# Oktett} other {# Oktette}}, Nummer {serial}",
+    "header": {
+      "proprietary": "Datenkopf des Herstellers",
+      "udt": "UDT-Datenkopf",
+      "response": "Datenkopf: Antwort",
+      "unconfirmed": "Datenkopf ohne Bestätigung",
+      "confirmed": "Datenkopf mit Bestätigung",
+      "shortData": "Kurzdaten-Kopf",
+      "status": "Status-Datenkopf",
+      "other": "Datenkopf DPF {dpf}"
+    }
+  },
+  "models": {
+    "tiny": "Tiny",
+    "small": "Small",
+    "large": "Large",
+    "huge": "Huge"
+  },
+  "csbk": {
+    "bsDwnAct": "Relaisaktivierung",
+    "uuVReq": "Gesprächsanfrage",
+    "uuAnsRsp": "Gesprächsantwort",
+    "nack": "Gespräch abgelehnt",
+    "preCsbk": "Präambel",
+    "ct": "Kanaltakt",
+    "cAloha": "Steuerkanal-Ansage",
+    "cBcast": "Systemmeldung",
+    "cMove": "Wechsel auf Kanal",
+    "pvGrant": "Kanalzuteilung: Einzelgespräch",
+    "tvGrant": "Kanalzuteilung: Gruppensprache",
+    "btvGrant": "Kanalzuteilung: Rundsprache",
+    "pdGrant": "Kanalzuteilung: Einzeldaten",
+    "tdGrant": "Kanalzuteilung: Gruppendaten",
+    "pClear": "Kanal freigegeben",
+    "pProtect": "Kanal geschützt",
+    "pvGrantDx": "Kanalzuteilung: Einzelgespräch (Duplex)",
+    "pdGrantDx": "Kanalzuteilung: Einzeldaten (Duplex)"
+  },
+  "announce": {
+    "0": "Steuerkanal-Parameter",
+    "1": "Gesprächstimer",
+    "2": "Abstimmung",
+    "3": "Ortszeit",
+    "4": "Sammelanmeldung",
+    "5": "Kanalfrequenz",
+    "6": "Nachbarstandort",
+    "7": "Allgemeine Standortparameter"
+  },
+  "activity": {
+    "none": "Ruhe",
+    "groupCsbk": "Gruppensteuerung",
+    "individualCsbk": "Einzelsteuerung",
+    "groupVoice": "Gruppensprache",
+    "individualVoice": "Einzelgespräch",
+    "individualData": "Einzeldaten",
+    "groupData": "Gruppendaten",
+    "emergencyGroup": "Gruppensprache, Notfall",
+    "emergencyIndividual": "Einzelgespräch, Notfall"
+  }
+}

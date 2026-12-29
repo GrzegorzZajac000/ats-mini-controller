@@ -1,0 +1,103 @@
+{
+  "group": {
+    "capture": "Aufnahme",
+    "file": "Datei",
+    "when": "Wann"
+  },
+  "mode": {
+    "label": "Aufnehmen",
+    "audio": "Audio",
+    "iq": "IQ",
+    "both": "Beides",
+    "tip": "Audio speichert, was du hörst. IQ speichert die rohen Samples, um sie später abzuspielen oder zu dekodieren. „Beides“ speichert Audio und IQ zugleich."
+  },
+  "audio": {
+    "label": "Audioformat",
+    "wav16": "WAV 16 Bit",
+    "wav32f": "WAV 32 Bit Float",
+    "tip": "16-Bit-Dateien sind kleiner und lassen sich überall abspielen; 32 Bit Float behält den vollen Dynamikumfang für die Bearbeitung."
+  },
+  "iq": {
+    "label": "IQ-Format",
+    "wav-u8": "WAV · u8",
+    "wav-s16": "WAV · 16 Bit",
+    "rf64": "RF64",
+    "sigmf": "SigMF",
+    "tip": "WAV · u8 speichert die Samples so, wie der Empfänger sie sendet. RF64 und SigMF haben keine 4-GiB-Grenze; eine WAV-Datei endet dort.",
+    "rate": "Etwa {mb} MB/s bei {rate}."
+  },
+  "name": {
+    "label": "Dateiname",
+    "tip": "Benennt jede neue Datei. Frequenz, Betriebsart und UTC-Zeit werden beim Start der Aufnahme eingesetzt."
+  },
+  "folder": {
+    "label": "Speichern in",
+    "choose": "Ordner wählen",
+    "downloads": "Ohne Ordner landen die Dateien im Ordner „Downloads“.",
+    "saving": "Dateien werden in {name} gespeichert.",
+    "unsupported": "Die Ordnerwahl braucht einen Chromium-Browser.",
+    "tip": "Wähle einmal einen Ordner, dann wird jede Aufnahme direkt dort gespeichert. IQ-Aufnahmen brauchen einen."
+  },
+  "gate": {
+    "label": "Nur bei offener Rauschsperre",
+    "note": "Überspringt Stille; eine Datei pro Durchgang."
+  },
+  "stop": {
+    "label": "Stoppen nach",
+    "never": "Nie",
+    "min": "{n} min",
+    "hour": "{n} h",
+    "tip": "Beendet jede Aufnahme nach dieser Zeit von selbst."
+  },
+  "sched": {
+    "label": "Zeitplan",
+    "none": "Nichts geplant",
+    "next": "{n, plural, one {# geplant} other {# geplant}} · {time}",
+    "empty": "Noch keine Aufnahmen geplant.",
+    "add": "Aufnahme planen",
+    "when": "Start",
+    "duration": "Dauer",
+    "vfo": "Aufnahme von VFO {id} · {freq} {mode}.",
+    "confirm": "Hinzufügen",
+    "cancel": "Abbrechen",
+    "delete": "Geplante Aufnahme löschen"
+  },
+  "start": "Aufnahme starten",
+  "stopRec": "Aufnahme stoppen",
+  "startError": {
+    "notRunning": "Verbinde zuerst den Empfänger – es gibt nichts aufzunehmen.",
+    "busy": "Eine Aufnahme läuft bereits.",
+    "iqNeedsFolder": "IQ-Aufnahmen brauchen einen Ordner – wähle oben zuerst einen.",
+    "folderDenied": "Der Ordner hat den Schreibzugriff verweigert – wähle ihn erneut.",
+    "writeError": "Die Datei konnte nicht geschrieben werden.",
+    "rateChanged": "Die Abtastrate hat sich beim Start der Aufnahme geändert – starte sie erneut.",
+    "scanning": "Stoppe zuerst den Scan: Er stimmt den Empfänger um, und eine IQ-Datei hat nur eine Mittenfrequenz.",
+    "speed": "Stelle zuerst das Wiedergabetempo auf 1×: Aufnahmen laufen in Echtzeit."
+  },
+  "auto": {
+    "time": "Aufnahme gestoppt – Zeitlimit erreicht.",
+    "size": "Aufnahme gestoppt – Speichergrenze von 200 MB erreicht. Wähle einen Ordner für längere Aufnahmen.",
+    "interrupted": "Aufnahme gestoppt – der USB-Test brauchte den Empfänger.",
+    "measuring": "Aufnahme gestoppt – die Messung des Tuner-Filters brauchte den Empfänger.",
+    "writeError": "Aufnahme gestoppt – Schreiben fehlgeschlagen.",
+    "notRunning": "Geplante Aufnahme verpasst – der Empfänger lief nicht.",
+    "busy": "Geplante Aufnahme verpasst – eine Aufnahme lief bereits.",
+    "iqNeedsFolder": "Geplante IQ-Aufnahme verpasst – kein Ordner gewählt.",
+    "folderDenied": "Geplante Aufnahme verpasst – der Ordner hat den Schreibzugriff verweigert.",
+    "sizeLimit": "Aufnahme gestoppt – die WAV-Datei hat ihre Grenze von 4 GiB erreicht. Wähle für längere IQ-Aufnahmen RF64 oder SigMF.",
+    "rateChanged": "Aufnahme gestoppt – die Abtastrate hat sich geändert. Starte eine neue Aufnahme mit der neuen Rate.",
+    "tuneFailed": "Geplante Aufnahme verpasst – der Empfänger konnte nicht auf ihre Frequenz abstimmen.",
+    "fileEnded": "Aufnahme gestoppt – die Datei ist zu Ende. Spiele sie noch einmal ab, um mehr aufzunehmen."
+  },
+  "playError": {
+    "audio": "Diese Aufnahme konnte nicht abgespielt werden.",
+    "busy": "Die Messung des Tuner-Filters läuft. Spiele die Datei ab, wenn die Messung fertig ist."
+  },
+  "live": {
+    "title": "Aufnahme · {time}",
+    "paused": "Pausiert, solange die Rauschsperre geschlossen ist.",
+    "saving": "Wird gespeichert…"
+  },
+  "stillSaving": "Die Aufnahme wird noch gespeichert…",
+  "openIq": "IQ-Datei öffnen…"
+}

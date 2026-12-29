@@ -1,0 +1,13 @@
+{
+  "errors": {
+    "indexedDbUnavailable": "IndexedDB niedostępne",
+    "openFailed": "Nie udało się otworzyć IndexedDB",
+    "upgradeBlocked": "Aktualizacja bazy danych EiBi zablokowana — zamknij inne karty z tą aplikacją i odśwież stronę.",
+    "transactionFailed": "Transakcja nie powiodła się",
+    "transactionAborted": "Transakcja przerwana",
+    "proxyError": "Proxy zwróciło {status}",
+    "networkError": "Błąd sieci",
+    "noRecordsParsed": "Nie sparsowano żadnych rekordów z danych EiBi",
+    "refreshFailed": "Odświeżanie nie powiodło się"
+  }
+}

@@ -1,0 +1,3 @@
+{
+  "toolsRegistered": "WebMCP: registered {count, plural, one {# agent tool} other {# agent tools}} ({tools})"
+}

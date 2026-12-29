@@ -1,0 +1,54 @@
+@use 'type' as *;
+@use 'mixins' as *;
+
+.heading {
+  font: inherit;
+}
+
+.trigger {
+  @include type('label-strong');
+  @include state-transition;
+
+  align-items: center;
+  background: transparent;
+  border-radius: var(--radius-md);
+  color: var(--color-fg-default);
+  display: flex;
+  gap: var(--space-2);
+  min-height: var(--size-target);
+  padding: 0 var(--space-3);
+  text-align: left;
+  width: 100%;
+}
+
+@media (hover: hover) {
+  .trigger:hover {
+    background: var(--color-bg-subtle);
+  }
+}
+
+.label {
+  flex: 1 1 auto;
+}
+
+.chevron {
+  color: var(--color-fg-muted);
+  flex: none;
+  height: var(--size-icon);
+  transition: transform var(--dur-fast) var(--ease-standard);
+  width: var(--size-icon);
+}
+
+.open {
+  transform: rotate(180deg);
+}
+
+.panel {
+  padding: var(--space-1) 0 var(--space-2);
+
+  // A caller's panelClassName may set display (flex, grid); closed must
+  // still mean gone. Class + attribute outranks a single class.
+  &[hidden] {
+    display: none;
+  }
+}

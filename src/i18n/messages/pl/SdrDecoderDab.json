@@ -1,0 +1,27 @@
+{
+  "columns": {
+    "label": "Program",
+    "serviceId": "SId",
+    "block": "Blok",
+    "pty": "Rodzaj programu",
+    "language": "Język",
+    "bitrateKbps": "kbit/s",
+    "protection": "Ochrona",
+    "codec": "Kodek",
+    "status": "Stan",
+    "dls": "Tekst",
+    "atMs": "Widziany"
+  },
+  "codec": {
+    "aac": "DAB+ (AAC)",
+    "mp2": "DAB (MP2)",
+    "data": "Dane"
+  },
+  "status": {
+    "playable": "Można słuchać",
+    "notPlayable": "Tu nie do odtworzenia",
+    "encrypted": "Zaszyfrowany",
+    "data": "Usługa danych"
+  },
+  "listen": "Słuchaj"
+}

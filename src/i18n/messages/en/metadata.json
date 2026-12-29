@@ -1,0 +1,55 @@
+{
+  "siteTitle": "ATS Mini Controller: Browser Remote for ATS Mini Radio",
+  "siteDescription": "Free browser companion app for the ATS Mini radio: tune, scan the spectrum, manage memory slots and capture screenshots over USB or Bluetooth.",
+  "siteKeywords": [
+    "ATS Mini",
+    "ATS Mini remote control",
+    "SI4732 receiver",
+    "ESP32 radio",
+    "Web Serial radio control",
+    "Web Bluetooth radio",
+    "shortwave receiver",
+    "SSB receiver",
+    "EiBi schedule",
+    "spectrum scanner"
+  ],
+  "noscript": "ATS Mini Controller is a free, browser-based remote control for the ATS Mini (ESP32-S3 + SI4732) shortwave radio receiver. It requires JavaScript and a browser with Web Serial (USB) or Web Bluetooth support: Chrome, Edge, Opera, or Firefox 151 or newer on a computer (USB only).",
+  "jsonLd": {
+    "browserRequirements": "Requires a browser with Web Serial or Web Bluetooth: Chrome, Edge or Opera, or Firefox 151 or newer on a computer (USB only)",
+    "featureList": [
+      "Remote tuning, band, mode, bandwidth, step, AGC and volume control",
+      "USB (Web Serial) and Bluetooth LE (Web Bluetooth) connectivity",
+      "Tune to any frequency with automatic band and mode switching",
+      "99 memory slots with editing, upload and verification",
+      "EiBi shortwave broadcast schedule browser with offline cache",
+      "Spectrum scanner with RSSI/SNR charting",
+      "Radio display screenshots and session gallery",
+      "Firmware display theme editor",
+      "Audio streaming into the browser",
+      "Solar propagation and weather widgets"
+    ],
+    "aboutRadioName": "ATS Mini (ESP32-S3 + SI4732) portable radio receiver",
+    "aboutRtlSdrName": "RTL-SDR (RTL2832U) USB software-defined radio receiver",
+    "guidesCollectionName": "{siteName} Guides",
+    "guidesDescription": "Step-by-step guides to the ATS Mini receiver, RTL-SDR USB receivers and the ATS Mini Controller web app.",
+    "guidesPartOfName": "Guides",
+    "resourcesCollectionName": "Resources | {siteName}",
+    "resourcesDescription": "Curated external resources for shortwave and ATS Mini listeners.",
+    "gearCollectionName": "{siteName} Gear",
+    "gearDescription": "Hand-picked antennas, filters, adapters, accessories and receivers for the ATS Mini and RTL-SDR, with buying guides.",
+    "gearPartOfName": "Gear"
+  },
+  "breadcrumbs": {
+    "home": "Home",
+    "about": "About",
+    "gear": "Gear",
+    "guides": "Guides",
+    "resources": "Resources",
+    "recentlyHeard": "Recently heard",
+    "firmware": "Firmware installer",
+    "privacyPolicy": "Privacy policy",
+    "termsOfService": "Terms of service",
+    "support": "Support",
+    "sponsors": "Sponsors"
+  }
+}

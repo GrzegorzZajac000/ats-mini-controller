@@ -1,0 +1,8 @@
+{
+  "toggle": "Terminal {state, select, open {▲} other {▼}}",
+  "emptyState": "Brak logów. Połącz się z urządzeniem, aby je zobaczyć.",
+  "clear": "Wyczyść",
+  "clearTitle": "Wyczyść terminal",
+  "export": "Eksportuj",
+  "exportTitle": "Eksportuj log do pliku tekstowego"
+}

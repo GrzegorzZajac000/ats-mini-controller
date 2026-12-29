@@ -1,0 +1,195 @@
+@use '../../styles/variables' as *;
+
+// Same shell shape as ShareConfigBanner, in $danger rather than $primary —
+// this banner exists ONLY for the one switch that is dangerous to get
+// wrong (see FirmwareBanner.js's header comment), and the color should say
+// so at a glance, not just in the copy.
+.banner {
+  align-items: center;
+  background-color: $boxBg;
+  border: 2px solid $danger;
+  border-radius: 6px;
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+  padding: 12px 14px;
+
+  &:focus-visible {
+    outline: 2px solid $primary;
+    outline-offset: 2px;
+  }
+
+  @media all and (max-width: 600px) {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 12px;
+  }
+}
+
+.icon {
+  color: $danger;
+  flex-shrink: 0;
+
+  @media all and (max-width: 600px) {
+    display: none;
+  }
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  gap: 2px;
+  min-width: 0;
+}
+
+.title {
+  color: $text;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.description {
+  color: $text-muted;
+  font-size: 13px;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  margin-top: 2px;
+}
+
+.link {
+  align-items: center;
+  color: $primary;
+  display: inline-flex;
+  font-size: 12px;
+  gap: 4px;
+  text-decoration: underline;
+
+  &:hover {
+    color: $primary-dark;
+  }
+
+  &:focus-visible {
+    outline: 2px solid $primary;
+    outline-offset: 2px;
+  }
+}
+
+.actions {
+  align-items: center;
+  display: flex;
+  flex-shrink: 0;
+  gap: 8px;
+
+  @media all and (max-width: 600px) {
+    align-self: flex-end;
+    flex-wrap: wrap;
+  }
+}
+
+.primary {
+  background-color: $danger;
+  border-radius: 6px;
+  color: #fff;
+  font-weight: 600;
+  padding: 8px 18px;
+  white-space: nowrap;
+
+  &:hover {
+    opacity: 0.9;
+  }
+
+  // "Check again" while a check runs: still focusable, visibly inactive.
+  &[aria-disabled='true'] {
+    cursor: progress;
+    opacity: 0.7;
+  }
+
+  &:focus-visible {
+    outline: 2px solid $primary;
+    outline-offset: 2px;
+  }
+}
+
+.secondary {
+  background-color: transparent;
+  border: 1px solid $border-input;
+  border-radius: 6px;
+  color: $text-muted;
+  font-size: 12px;
+  padding: 6px 12px;
+  white-space: nowrap;
+
+  &:hover {
+    background-color: $button-bg;
+    color: $text;
+  }
+
+  &:focus-visible {
+    outline: 2px solid $primary;
+    outline-offset: 2px;
+  }
+}
+
+.dismiss {
+  align-items: center;
+  background-color: transparent;
+  border-radius: 6px;
+  color: $text-muted;
+  display: inline-flex;
+  justify-content: center;
+  padding: 6px;
+
+  &:hover {
+    background-color: $button-bg;
+    color: $text;
+  }
+
+  &:focus-visible {
+    outline: 2px solid $primary;
+    outline-offset: 2px;
+  }
+}
+
+.srOnly {
+  border: 0;
+  clip: rect(0, 0, 0, 0);
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  padding: 0;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+}
+
+// The unmatched lines the 'unidentified' verdict rests on. Monospace
+// because the shapes (column alignment, separators) are what a user
+// recognises a firmware by; scrollable rather than wrapped for the same
+// reason — a wrapped column-aligned row is unrecognisable.
+.sampleLabel {
+  color: $text-muted;
+  font-size: 12px;
+  font-weight: 600;
+  margin-top: 6px;
+}
+
+.sample {
+  color: $text;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 12px;
+  list-style: none;
+  margin: 2px 0 0;
+  max-width: 100%;
+  overflow-x: auto;
+  padding: 0;
+
+  li {
+    white-space: pre;
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "settings": {
+    "baud": "Geschwindigkeit (bit/s)",
+    "baudValues": {
+      "auto": "Automatisch"
+    },
+    "invert": "Polarität",
+    "invertValues": {
+      "auto": "Automatisch",
+      "normal": "Normal",
+      "inverted": "Invertiert"
+    },
+    "content": "Nachrichtenart",
+    "contentValues": {
+      "auto": "Automatisch",
+      "numeric": "Numerisch",
+      "alpha": "Text"
+    }
+  },
+  "kinds": {
+    "numeric": "Numerisch",
+    "alpha": "Text",
+    "tone": "Nur Ton"
+  },
+  "ric": "RIC {ric}",
+  "func": "Funktion {func}",
+  "truncated": "Nachricht abgeschnitten"
+}

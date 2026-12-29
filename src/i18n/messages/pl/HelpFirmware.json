@@ -1,0 +1,44 @@
+{
+  "errors": {
+    "PORT_BUSY": "Port radia się nie otworzył, więc nic do radia nie dotarło. Najpewniej używa go inny program: ta aplikacja w innej przeglądarce, program CAT, do logowania łączności lub FM-DX, Arduino IDE albo monitor portu szeregowego. Zamknij go i ponownie naciśnij „Odczytaj układ”. Jeśli to nie pomoże, odłącz radio i podłącz je jeszcze raz.",
+    "NOT_CONNECTED": "Instalator nie dostał żadnego portu USB. Wróć do kroku 1 i wskaż port radia — z samym radiem nic nie jest nie tak.",
+    "WRONG_CHIP": "Płytka na tym porcie to nie ESP32-S3, więc nie jest to ATS Mini. Sprawdź, czy wskazałeś port radia, a nie innego urządzenia szeregowego USB.",
+    "CONNECT_FAILED": "Radio w ogóle nie odpowiedziało na pierwsze nawiązanie łączności. Sprawdź, czy kabel USB przesyła dane, a nie tylko zasilanie, spróbuj innego portu i upewnij się, że radio jest włączone i nie śpi.",
+    "BAUD_CHANGE_FAILED": "Radio odpowiadało poprawnie przy niższej prędkości, ale łącze nie dało się przyspieszyć do 921600 bodów. To wskazuje na przejściówkę USB-szeregową albo kabel, a nie na radio — spróbuj innego kabla albo portu bezpośrednio w komputerze zamiast przez hub.",
+    "FLASH_VERIFY_FAILED": "ESP32-S3 odpowiedział, ale jego kość pamięci flash już nie. To nie jest problem z kablem i jego wymiana nic nie da; wskazuje to na usterkę na płytce samego radia.",
+    "CHIP_READ_FAILED": "Połączenie zerwało się w trakcie odczytu danych eFuse układu. Port został już zwolniony, więc po prostu wykonaj kroki 1 i 2 jeszcze raz.",
+    "INVALID_PSRAM_READING": "Pojemność PSRAM wróciła jako coś innego niż liczba, a aplikacja nie będzie zgadywać, jaki to sprzęt. Spróbuj ponownie; jeśli powtarza się to za każdym razem, warto zgłosić to jako błąd, a nie traktować jako usterkę sprzętu.",
+    "BACKUP_FAILED": "Odczyt obecnego firmware'u nie powiódł się. Nic nie zostało zapisane — radio jest dokładnie w takim stanie jak było. Naciśnij ponownie „Odczytaj układ” w kroku 2, a potem jeszcze raz odczytaj kopię. Jeśli znów się nie uda, użyj innego kabla USB albo portu bezpośrednio w komputerze zamiast huba.",
+    "WRITE_FAILED": "Zapis się nie dokończył i radio może się nie uruchomić, dopóki firmware nie zostanie wgrany poprawnie. Połączenie nadal działa, więc możesz spróbować zapisu ponownie — albo zapisać wykonaną wcześniej kopię zapasową.",
+    "RESET_FAILED": "Firmware został zapisany poprawnie. Nie powiódł się wyłącznie automatyczny restart, więc wyłącz i włącz radio ręcznie. Nie wgrywaj go drugi raz: nowy firmware już tam jest.",
+    "NOT_A_ZIP": "Ten plik nie jest archiwum ZIP. Pobierz z wydania plik .zip, a nie pojedyncze pliki.",
+    "NOT_A_ZIP_RAW": "To pojedynczy obraz firmware'u (.bin), a nie archiwum wydania. Zaznacz wyżej „Mam surowy obraz .bin zamiast archiwum wydania” i wczytaj go ponownie albo pobierz plik .zip w kroku „Pobierz pasujące wydanie”.",
+    "TRUNCATED": "Archiwum jest niekompletne albo uszkodzone — kończy się wcześniej, niż mówi jego własny spis treści. Pobierz je jeszcze raz.",
+    "UNSUPPORTED_COMPRESSION": "Archiwum używa metody kompresji, której ta aplikacja nie odczyta. Użyj oryginalnego pliku z wydania, a nie przepakowanej kopii.",
+    "NO_ROOT_DIR": "Archiwum zawiera luźne pliki bez otaczającego katalogu. Archiwum wydania trzyma wszystko w jednym katalogu o nazwie w rodzaju ats-mini-v2.38-ospi, a tylko z tej nazwy da się odczytać wersję i wariant, więc aplikacja nie zgaduje. Pobierz plik .zip jeszcze raz w kroku „Pobierz pasujące wydanie” i upuść go tak, jak się pobrał, bez rozpakowywania. Jeśli masz pojedynczy plik .bin z innego źródła, zaznacz zamiast tego „Mam surowy obraz .bin zamiast archiwum wydania”.",
+    "UNRECOGNISED_ROOT": "Katalog najwyższego poziomu w tym archiwum nie nazywa się tak jak w archiwum wydania (na przykład ats-mini-v2.38-ospi), więc nie da się z niego odczytać wariantu, a aplikacja nie będzie zgadywać. „Source code (zip)” z GitHuba i repozytorium pobrane jako ZIP zawierają kod źródłowy, nie obrazy firmware. Weź plik .zip dla swojego radia w kroku „Pobierz pasujące wydanie” i upuść go tak, jak się pobrał, bez zmiany nazwy i ponownego pakowania. Jeśli masz pojedynczy plik .bin z innego źródła, zaznacz zamiast tego „Mam surowy obraz .bin zamiast archiwum wydania”.",
+    "MULTIPLE_ROOTS": "Archiwum ma więcej niż jeden element na najwyższym poziomie. Archiwum wydania zawiera jeden katalog o nazwie w rodzaju ats-mini-v2.38-ospi, a tylko z tej nazwy da się odczytać wersję i wariant, więc aplikacja nie zgaduje. Pobierz plik .zip jeszcze raz w kroku „Pobierz pasujące wydanie” i upuść go tak, jak się pobrał, bez ponownego pakowania i dokładania plików.",
+    "MISSING_FILE": "W archiwum brakuje jednego z obrazów, które zawiera wydanie. Użyj oryginalnego pliku z wydania, a nie częściowej albo zmodyfikowanej kopii.",
+    "DUPLICATE_FILE": "Archiwum zawiera ten sam plik dwa razy, a aplikacja nie będzie zgadywać, która kopia jest właściwa — ta widoczna na liście zawartości ZIP-a nie musi być tą, która zostałaby zapisana. Użyj oryginalnego pliku z wydania, a nie przepakowanej kopii.",
+    "FILE_UNREADABLE": "Przeglądarka nie mogła odczytać tego pliku. Prawdopodobnie po wybraniu został przeniesiony, zastąpiony albo usunięty, albo leży w folderze w chmurze i nie został pobrany. Zapisz go jeszcze raz w folderze lokalnym, np. Pobrane, i wybierz ponownie.",
+    "DOWNLOAD_FAILED": "Nie udało się pobrać firmware'u. Sprawdź połączenie z internetem i spróbuj ponownie albo otwórz „Inne wersje albo ręczne pobranie pliku” w kroku 3, pobierz tam plik .zip i wczytaj go w kroku 4. W radiu nic nie zostało zapisane.",
+    "CHECKSUM_MISMATCH": "Pobrany plik nie zgadza się z sumą kontrolną opublikowaną przez projekt firmware, więc został odrzucony. Spróbuj ponownie. Jeśli to się powtórzy, pobierz plik .zip ręcznie w kroku 3. W radiu nic nie zostało zapisane."
+  },
+  "portBusy": {
+    "controller": "Ta aplikacja jest połączona z radiem w innej karcie. Rozłącz je tam albo zamknij tamtą kartę, a potem ponownie naciśnij „Odczytaj układ”.",
+    "installer": "Instalator firmware w innej karcie używa radia. Dokończ tam instalację albo zamknij tamtą kartę, a potem ponownie naciśnij „Odczytaj układ”."
+  },
+  "detectNote": "Odczyt układu uruchamia radio ponownie w trybie programowania. Jego ekran pozostaje ciemny, dopóki nie zapiszesz nowego firmware albo nie wyłączysz i włączysz radia.",
+  "notInstalling": "Jednak nie instalujesz? Wyłącz i włącz radio, żeby znów działało.",
+  "connectFailedForce": "Nadal brak odpowiedzi? Wprowadź radio ręcznie w tryb programowania i ponownie naciśnij „Odczytaj układ”. Poradnik pokazuje, jak to zrobić, także na płytce bez przycisku BOOT: <guideLink>Ręczne wymuszenie trybu odzyskiwania</guideLink>.",
+  "connectError": "Przeglądarka nie przekazała portu USB. Techniczny powód jest poniżej — zwykle jest nim polityka blokująca Web Serial na tej stronie.",
+  "noUsbId": "Wybrany port nie jest urządzeniem USB, więc to raczej nie radio. W kroku 1 wybierz inny port: „USB JTAG/serial debug unit” albo port COM, ttyACM lub cu.usbmodem, który pojawia się po podłączeniu radia.",
+  "linuxPort": "Na Linuksie twój użytkownik potrzebuje też dostępu do portów szeregowych: dodaj go do grupy dialout (na Archu uucp), a potem wyloguj się i zaloguj ponownie. Przeglądarka ze Snapa lub Flatpaka może też potrzebować uprawnienia do portów szeregowych.",
+  "handheld": {
+    "body": "Firmware trafia do radia kablem USB z komputera, w Chrome, Edge, Operze albo Firefoxie 151 (maj 2026) lub nowszym. Telefon ani tablet tego nie zrobi. Wyślij sobie tę stronę i otwórz ją na komputerze.",
+    "send": "Wyślij sobie tę stronę",
+    "demo": "Wypróbuj demo radia",
+    "copied": "Link skopiowany. Wklej go do wiadomości albo notatki, którą otworzysz na komputerze.",
+    "copyFailed": "Nie udało się skopiować. Adres: {url}"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "columns": {
+    "kind": "Rodzaj",
+    "value": "Ton lub kod",
+    "level": "Poziom (dB)",
+    "since": "Od (UTC)"
+  }
+}

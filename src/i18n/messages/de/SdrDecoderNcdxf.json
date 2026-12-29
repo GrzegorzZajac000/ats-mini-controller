@@ -1,0 +1,25 @@
+{
+  "hfNote": "Braucht den KW-Pfad des Empfängers und einen CW-VFO. Die Baken wechseln sich alle 3 Minuten auf jeder Frequenz ab, also hör mindestens so lange zu. Der Status der Baken ist nicht geprüft.",
+  "columns": {
+    "slot": "Zeitfenster (UTC)",
+    "call": "Bake",
+    "freq": "Frequenz",
+    "steps": "Gehörte Leistungsstufen",
+    "snr": "Signal (dB)",
+    "state": "Ergebnis",
+    "confirmed": "Rufzeichen gelesen",
+    "offset": "Uhrversatz (s)"
+  },
+  "state": {
+    "heard": "Gehört",
+    "notHeard": "Nicht gehört",
+    "offSchedule": "Außerhalb des Plans"
+  },
+  "steps": "{list} W",
+  "clockOffset": "Uhrversatz {seconds} s",
+  "power": "Leistungsstufen: 100 W, 10 W, 1 W, 0,1 W",
+  "confirmedValues": {
+    "yes": "Ja",
+    "no": "Nein"
+  }
+}

@@ -1,0 +1,39 @@
+@use 'type' as *;
+
+.warning {
+  @include type('body-small');
+
+  align-items: flex-start;
+  background: var(--color-bg-warning-subtle);
+  border: 1px solid var(--color-border-warning);
+  border-radius: var(--radius-md);
+  color: var(--color-fg-default);
+  display: flex;
+  gap: var(--space-2);
+  margin: 0;
+  padding: var(--space-3);
+}
+
+.warningIcon {
+  color: var(--color-fg-warning);
+  flex: none;
+  height: 20px;
+  width: 20px;
+}
+
+.checkbox {
+  align-items: center;
+  display: flex;
+  gap: var(--space-2);
+  margin: 0;
+}
+
+.checkbox input {
+  accent-color: var(--color-fg-accent);
+  height: 18px;
+  width: 18px;
+}
+
+.checkbox label {
+  @include type('label-default');
+}

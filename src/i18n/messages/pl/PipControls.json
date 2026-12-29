@@ -1,0 +1,22 @@
+{
+  "unverifiedControls": "Nie pokazano żadnych elementów sterowania: nie potwierdzono, że ta wersja firmware je przyjmuje. Użyj przycisków samego radia.",
+  "connected": "Radio połączone",
+  "disconnected": "Radio rozłączone",
+  "tune": "Strojenie",
+  "tuneDown": "Strojenie w dół",
+  "tuneUp": "Strojenie w górę",
+  "band": "Pasmo",
+  "bandDown": "Poprzednie pasmo",
+  "bandUp": "Następne pasmo",
+  "mode": "Tryb",
+  "modePrev": "Poprzedni tryb",
+  "modeNext": "Następny tryb",
+  "step": "Krok",
+  "stepDown": "Poprzedni krok",
+  "stepUp": "Następny krok",
+  "volumeGroup": "Głośność",
+  "volumeDown": "Ciszej",
+  "volumeUp": "Głośniej",
+  "mute": "Wycisz",
+  "unmute": "Wyłącz wyciszenie"
+}

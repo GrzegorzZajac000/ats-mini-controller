@@ -1,0 +1,12 @@
+{
+  "savedToSlot": "Zapisano \"{name}\" w komórce pamięci {slotNumber}. Użyj opcji Wgraj, aby zapisać ją w urządzeniu.",
+  "freqKHz": "{freq} kHz",
+  "connected": "Radio połączone.",
+  "connectionLost": "Utracono połączenie z radiem.",
+  "pipWindowTitle": "Sterowanie ATS Mini",
+  "logged": "Zapisano {freq} {mode} w dzienniku nasłuchu.",
+  "loggedDuplicate": "Ten odbiór został już zapisany w ciągu ostatniej minuty.",
+  "loggedNoFrame": "Status urządzenia niedostępny. Upewnij się, że zdalne logowanie jest włączone (przełącz klawiszem T).",
+  "loggedCleared": "Dziennik został właśnie wyczyszczony — ten odbiór nie został zapisany.",
+  "loggedSaveFailed": "Nie udało się zapisać tego odbioru w dzienniku."
+}

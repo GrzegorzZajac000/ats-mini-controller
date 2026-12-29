@@ -1,0 +1,14 @@
+{
+  "deviceAsleep": "Im Ruhemodus kann kein Screenshot aufgenommen werden — wecke das Gerät zuerst (Ruhemodus aus / P).",
+  "remoteLoggingRestored": "Status-Stream nach dem Screenshot wieder aktiviert",
+  "autoEnabledByDefault": "Auto-Aufnahme eingeschaltet: Firmware 2.41 oder neuer über USB",
+  "aborted": "Screenshot abgebrochen: keine Daten vom Gerät (ist es im Ruhemodus?).",
+  "notConnected": "Nicht mit dem Gerät verbunden",
+  "captureStarted": "Bildschirmaufnahme gestartet.",
+  "captureComplete": "Bildschirmaufnahme abgeschlossen.",
+  "captureFailed": "Die Bildschirmaufnahme hat kein Bild ergeben.",
+  "commandNotSent": "Der Screenshot-Befehl wurde nicht gesendet — das Gerät ist belegt oder der Schreibvorgang wurde abgelehnt.",
+  "saved": "Screenshot gespeichert",
+  "failedTooShort": "Screenshot fehlgeschlagen: Daten zu kurz für ein gültiges BMP",
+  "processingError": "Fehler beim Verarbeiten der Screenshot-Daten: {error}"
+}

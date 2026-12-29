@@ -1,0 +1,189 @@
+@use 'type' as *;
+@use 'mixins' as *;
+@use 'breakpoints' as *;
+
+// 960 wide; the lg size (880) plus the room the colour grid needs.
+// Element + class so it outranks the primitive's size class in any order.
+dialog.dialog {
+  width: 960px;
+}
+
+.columns {
+  align-items: flex-start;
+  display: grid;
+  gap: var(--space-6);
+  grid-template-columns: 340px minmax(0, 1fr);
+
+  @include below-desktop {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.side {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.overline {
+  @include type('overline');
+
+  color: var(--color-fg-subtle);
+}
+
+.preview {
+  align-items: center;
+  aspect-ratio: 340 / 180;
+  background: var(--color-bg-lcd);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-md);
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.previewImage {
+  height: 100%;
+  image-rendering: pixelated;
+  object-fit: contain;
+  width: 100%;
+}
+
+// On the black LCD in both themes: the LCD foreground token.
+.previewEmpty {
+  @include type('body-small');
+
+  color: var(--color-fg-lcd);
+  padding: var(--space-4);
+  text-align: center;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.label {
+  @include type('label-strong');
+
+  color: var(--color-fg-default);
+}
+
+.textarea {
+  @include type('mono-small');
+
+  background: var(--color-bg-sunken);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+  color: var(--color-fg-default);
+  padding: 10px;
+  resize: vertical;
+  width: 100%;
+
+  &::placeholder {
+    color: var(--color-fg-subtle);
+  }
+}
+
+.load {
+  align-self: flex-start;
+}
+
+.colours {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+.coloursHeader {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+
+  .note {
+    margin-left: auto;
+  }
+}
+
+.heading {
+  @include type('heading-h4');
+}
+
+.note,
+.footerNote {
+  @include type('label-small');
+
+  color: var(--color-fg-subtle);
+}
+
+.footerNote {
+  @include type('body-small');
+
+  flex: 1 1 240px;
+}
+
+.grid {
+  display: grid;
+  gap: var(--space-2);
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  list-style: none;
+}
+
+// ColorSlot: surface, hairline, radius md, 36 px swatch.
+.slot {
+  align-items: center;
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-md);
+  display: flex;
+  gap: 10px;
+  padding: var(--space-2);
+}
+
+.swatch {
+  appearance: none;
+  background: none;
+  border: 1px solid var(--color-border-strong);
+  border-radius: 6px;
+  cursor: pointer;
+  flex: none;
+  height: 36px;
+  padding: 0;
+  width: 36px;
+
+  &::-webkit-color-swatch-wrapper {
+    padding: 0;
+  }
+
+  &::-webkit-color-swatch {
+    border: 0;
+    border-radius: 5px;
+  }
+
+  &::-moz-color-swatch {
+    border: 0;
+    border-radius: 5px;
+  }
+}
+
+.slotText {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.slotName {
+  @include type('label-strong');
+
+  cursor: pointer;
+}
+
+.slotValue {
+  @include type('mono-small');
+
+  color: var(--color-fg-muted);
+  white-space: nowrap;
+}

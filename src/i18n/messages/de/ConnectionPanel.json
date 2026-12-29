@@ -1,0 +1,12 @@
+{
+  "unsupportedBanner": "Dieser Browser kann kein Radio verbinden. Nimm Chrome, Edge oder Opera oder auf dem Computer Firefox ab Version 151 (nur USB).",
+  "transport": "Verbindungsart",
+  "baudRate": "Baudrate",
+  "connect": "Verbinden",
+  "disconnect": "Trennen",
+  "connectFailed": "Das Radio hat sich nicht verbunden.",
+  "firmwareLabel": "Firmware: {name}",
+  "notThisFirmware": "Nicht diese Firmware?",
+  "notThisFirmwareTitle": "Erkanntes Firmware-Profil löschen, damit die App es bei der nächsten Verbindung neu erkennt",
+  "firmwareLabelUnconfirmed": "Firmware noch nicht erkannt — Profil {name} wird verwendet"
+}

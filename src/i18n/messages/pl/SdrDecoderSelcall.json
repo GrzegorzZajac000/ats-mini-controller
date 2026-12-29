@@ -1,0 +1,21 @@
+{
+  "hfNote": "Działa na dźwięku NFM lub AM. Wybierz jeden standard albo zostaw automatyczny, aby sprawdzić wszystkie.",
+  "settings": {
+    "standard": "Standard",
+    "standardValues": {
+      "auto": "Automatycznie",
+      "zvei1": "ZVEI 1",
+      "zvei2": "ZVEI 2",
+      "zvei3": "ZVEI 3",
+      "ccir1": "CCIR 1",
+      "ccir2": "CCIR 2",
+      "eea": "EEA",
+      "eia": "EIA",
+      "natel": "NATEL",
+      "euro": "EuroSignal",
+      "modat": "MODAT"
+    }
+  },
+  "sequence": "{standard}: {digits}",
+  "duration": "{ms} ms"
+}

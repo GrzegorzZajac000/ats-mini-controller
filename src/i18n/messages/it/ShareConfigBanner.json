@@ -1,0 +1,10 @@
+{
+  "ariaLabel": "Configurazione condivisa",
+  "title": "Configurazione condivisa",
+  "hint": "Connetti la radio per applicarla.",
+  "cancel": "Annulla",
+  "apply": "Applica",
+  "applyTitleConnected": "Applica questa configurazione alla radio",
+  "applyTitleDisconnected": "Connetti prima la radio",
+  "dismiss": "Ignora"
+}

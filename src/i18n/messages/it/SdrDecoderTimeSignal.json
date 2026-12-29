@@ -1,0 +1,20 @@
+{
+  "hfNote": "Sintonizza la frequenza esatta della stazione. La prima ora compare dopo due o tre minuti, quando due minuti consecutivi coincidono.",
+  "settings": {
+    "station": "Stazione",
+    "stationValues": {
+      "auto": "In base alla frequenza",
+      "dcf77": "DCF77",
+      "msf": "MSF",
+      "wwvb": "WWVB",
+      "jjy": "JJY",
+      "wwv": "WWV e WWVH",
+      "eczas": "e-CzasPL"
+    }
+  },
+  "rows": {
+    "fix": "{station}: {utc} UTC, orologio del ricevitore {clockMs} ms dalla stazione",
+    "leapSoon": "secondo intercalare annunciato",
+    "dstSoon": "cambio dell'ora annunciato"
+  }
+}

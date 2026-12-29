@@ -1,0 +1,40 @@
+{
+  "dismiss": "Schließen",
+  "firmwareDocsLink": "Firmware-Dokumentation",
+  "opensInNewTab": "(öffnet sich in einem neuen Tab)",
+  "whatDoesThisMean": "Was bedeutet das?",
+  "berndt": {
+    "title": "Das sieht nach der Firmware von H.J. Berndt aus",
+    "description": "Die Antworten des Empfängers passen zur Berndt-Firmware, nicht zur offiziellen. Berndt verwendet einige der gleichen Tasten, und was sie dort bewirken, ist nicht geklärt, daher ist für den Wechsel deine Bestätigung nötig. Nach dem Wechsel bietet die App nur vier Bedienelemente an — Bildschirmaufnahme, Speicher- und Stationsliste sowie den Schalter für die Datenausgabe — und sendet sie einzeln, mit einigen Sekunden Abstand. Alle vier wurden aus dem Code der Firmware selbst ausgelesen; zwei davon haben auch an einem echten Empfänger geantwortet.",
+    "confirm": "Zur Berndt-Firmware wechseln"
+  },
+  "unidentified": {
+    "title": "Unbekannte Antworten vom Empfänger",
+    "description": "Der Empfänger hat geantwortet, aber nichts davon passt zu einer Firmware, die diese App kennt. Es wurde keine Firmware ausgewählt und auch keine angenommen. Befehle gehen einzeln hinaus, etwa alle {seconds} s — das langsamste Tempo, das irgendeine unterstützte Firmware braucht — und von selbst wird nichts gesendet.",
+    "sampleLabel": "Was der Empfänger gesendet hat",
+    "actuallyBerndt": "Es ist doch die Berndt-Firmware"
+  },
+  "adHoc": {
+    "title": "Keine Antwort vom Empfänger",
+    "description": "Stelle am Radio Settings → USB Port → Ad hoc ein (Bluetooth → Ad hoc für eine Bluetooth-Verbindung) und wähle dann „Erneut prüfen“. Keine Antwort bedeutet meist, dass diese Fernsteuerung der offiziellen Firmware noch ausgeschaltet ist, wie bei einem neuen Radio. Die Optionen CAT TS-2000 und FM-DX, die Firmware 2.47 in diesen Menüs ergänzt hat, sind für andere Programme: Damit antwortet das Radio dieser App nicht. Solange die App die Firmware nicht erkennen kann, sendet sie alles so langsam getaktet wie die restriktivste ihr bekannte Firmware.",
+    "actuallyBerndt": "Es ist doch die Berndt-Firmware",
+    "checkAgain": "Erneut prüfen",
+    "checking": "Wird geprüft…",
+    "stillNoReply": "Weiterhin keine Antwort vom Empfänger."
+  },
+  "catMode": {
+    "title": "Das Radio ist im CAT-Modus",
+    "description": "Das Radio hat wie ein Kenwood-Transceiver geantwortet: Sein Port steht auf CAT TS-2000 (CAT TS-480 bei Firmware 2.47), dem Modus für Programme zur Radiosteuerung. Diese App spricht das Ad-hoc-Protokoll. Stelle am Radio Settings → USB Port → Ad hoc ein (Bluetooth → Ad hoc für eine Bluetooth-Verbindung) und verbinde erneut."
+  },
+  "recheck": {
+    "title": "Läuft auf diesem Radio noch die Berndt-Firmware?",
+    "description": "Die App merkt sich für dieses Radio die Firmware von H.J. Berndt, aber das Radio hat seit dem Verbinden nichts gesendet. Läuft darauf jetzt eine andere Firmware, etwa die offizielle, trennt die App die Verbindung und erkennt sie beim nächsten Verbinden.",
+    "redetect": "Trennen und neu erkennen",
+    "keep": "Es ist noch Berndt"
+  },
+  "reconnect": {
+    "title": "Erneut verbinden, um den Firmware-Wechsel abzuschließen",
+    "description": "Die Berndt-Firmware wurde bestätigt, aber dieser Browser konnte die Verbindung nicht automatisch mit {baudRate} Baud neu öffnen. Trenne die Verbindung und stelle sie erneut her — dieses Mal mit der richtigen Geschwindigkeit.",
+    "dismiss": "Verstanden"
+  }
+}

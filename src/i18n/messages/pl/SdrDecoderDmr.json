@@ -1,0 +1,118 @@
+{
+  "hfNote": "Odczytuje, kto z kim rozmawia, oraz komunikaty sterujące kanału DMR, nigdy samą mowę. Połączenia oznaczone jako prywatne są tylko wskazywane. Potrzebny jest kanał o szerokości NFM.",
+  "settings": {
+    "colourCode": "Kod koloru",
+    "colourCodeValues": {
+      "any": "Dowolny"
+    },
+    "slot": "Szczelina czasowa",
+    "slotValues": {
+      "both": "Obie"
+    }
+  },
+  "columns": {
+    "slot": "Slot",
+    "cc": "Kod koloru",
+    "kind": "Rodzaj",
+    "src": "Od (ID)",
+    "dst": "Do (ID)",
+    "group": "Połączenie",
+    "encrypted": "Prywatne",
+    "lastAtMs": "Ostatnio słyszane (UTC)",
+    "count": "Komunikaty"
+  },
+  "kinds": {
+    "call": "Połączenie",
+    "csbk": "Komunikat sterujący",
+    "dataHeader": "Nagłówek danych",
+    "system": "System",
+    "data": "Dane"
+  },
+  "callTypes": {
+    "group": "Grupowe",
+    "individual": "Indywidualne"
+  },
+  "yesNo": {
+    "yes": "Tak",
+    "no": "Nie"
+  },
+  "direct": "Tryb bezpośredni",
+  "rows": {
+    "callGroup": "Połączenie grupowe {dst} od {src}",
+    "callIndividual": "Połączenie do {dst} od {src}",
+    "callUnknown": "Połączenie, identyfikatory jeszcze nie usłyszane",
+    "emergency": "Alarm",
+    "privateCall": "Prywatne: mowa i dane nie są odczytywane",
+    "system": "System {model}, sieć {net}, stacja {site}",
+    "counted": "{count, plural, one {# komunikat jest liczony, nie pokazywany.} few {# komunikaty są liczone, nie pokazywane.} many {# komunikatów jest liczonych, nie pokazywanych.} other {# komunikatu jest liczone, nie pokazywane.}}",
+    "tier1Mode": "Tryb bezpośredni Tier I",
+    "dataSummary": "Dane {coding}: bloków {blocks}, oktetów {octets}",
+    "tailDst": "{dst}",
+    "tailDstSrc": "{dst} od {src}",
+    "fromId": "od {src}",
+    "answerProceed": "zgoda",
+    "answerRefused": "odmowa",
+    "announceOther": "Komunikat systemowy typu {type}",
+    "channelNo": "kanał {pcn}",
+    "controlMessage": "Komunikat sterujący",
+    "confirmedData": "Dane {coding} z potwierdzeniem: {blocks, plural, one {# blok} few {# bloki} many {# bloków} other {# bloku}}, {octets, plural, one {# oktet} few {# oktety} many {# oktetów} other {# oktetu}}",
+    "confirmedDataSerial": "Dane {coding} z potwierdzeniem: {blocks, plural, one {# blok} few {# bloki} many {# bloków} other {# bloku}}, {octets, plural, one {# oktet} few {# oktety} many {# oktetów} other {# oktetu}}, numer {serial}",
+    "header": {
+      "proprietary": "Nagłówek danych producenta",
+      "udt": "Nagłówek danych UDT",
+      "response": "Nagłówek danych: odpowiedź",
+      "unconfirmed": "Nagłówek danych bez potwierdzenia",
+      "confirmed": "Nagłówek danych z potwierdzeniem",
+      "shortData": "Nagłówek krótkich danych",
+      "status": "Nagłówek danych statusu",
+      "other": "Nagłówek danych DPF {dpf}"
+    }
+  },
+  "models": {
+    "tiny": "Tiny",
+    "small": "Small",
+    "large": "Large",
+    "huge": "Huge"
+  },
+  "csbk": {
+    "bsDwnAct": "Aktywacja przemiennika",
+    "uuVReq": "Żądanie połączenia",
+    "uuAnsRsp": "Odpowiedź na połączenie",
+    "nack": "Połączenie odrzucone",
+    "preCsbk": "Preambuła",
+    "ct": "Taktowanie kanału",
+    "cAloha": "Ogłoszenie kanału sterującego",
+    "cBcast": "Komunikat systemowy",
+    "cMove": "Przejście na kanał",
+    "pvGrant": "Przydział kanału: rozmowa prywatna",
+    "tvGrant": "Przydział kanału: rozmowa grupowa",
+    "btvGrant": "Przydział kanału: rozmowa rozgłoszeniowa",
+    "pdGrant": "Przydział kanału: dane prywatne",
+    "tdGrant": "Przydział kanału: dane grupowe",
+    "pClear": "Kanał zwolniony",
+    "pProtect": "Kanał chroniony",
+    "pvGrantDx": "Przydział kanału: rozmowa prywatna (dupleks)",
+    "pdGrantDx": "Przydział kanału: dane prywatne (dupleks)"
+  },
+  "announce": {
+    "0": "Parametry kanału sterującego",
+    "1": "Zegar połączenia",
+    "2": "Głosowanie",
+    "3": "Czas lokalny",
+    "4": "Rejestracja zbiorcza",
+    "5": "Częstotliwość kanału",
+    "6": "Sąsiednia stacja",
+    "7": "Ogólne parametry stacji"
+  },
+  "activity": {
+    "none": "Bezczynny",
+    "groupCsbk": "Sterowanie grupowe",
+    "individualCsbk": "Sterowanie indywidualne",
+    "groupVoice": "Mowa grupowa",
+    "individualVoice": "Mowa indywidualna",
+    "individualData": "Dane indywidualne",
+    "groupData": "Dane grupowe",
+    "emergencyGroup": "Mowa grupowa, alarm",
+    "emergencyIndividual": "Mowa indywidualna, alarm"
+  }
+}

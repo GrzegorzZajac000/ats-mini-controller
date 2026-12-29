@@ -1,0 +1,166 @@
+{
+  "section": "Spectrum",
+  "title": "Spectrum",
+  "viewInfo": "{span} of {capture} · RBW {rbw}",
+  "viewInfoShort": "{span} · RBW {rbw}",
+  "toolbar": {
+    "label": "Spectrum tools",
+    "zoomOut": "Zoom out (−)",
+    "zoomIn": "Zoom in (+)",
+    "centre": "Centre on VFO (C)",
+    "peakHold": "Peak hold",
+    "markers": "Markers",
+    "freeze": "Freeze",
+    "autoRange": "Auto range",
+    "savePng": "Save as PNG",
+    "fullscreen": "Full screen (F)",
+    "exitFullscreen": "Exit full screen (F)",
+    "more": "More spectrum tools",
+    "on": "{tool}, on",
+    "off": "{tool}, off",
+    "display": "Display settings",
+    "displayMore": "Display settings…"
+  },
+  "dbRange": {
+    "top": "Spectrum top",
+    "bottom": "Spectrum bottom",
+    "topValue": "{db} dBFS",
+    "bottomValue": "{db} dBFS"
+  },
+  "zoomWindow": {
+    "label": "Visible spectrum window"
+  },
+  "split": {
+    "label": "Spectrum and waterfall split",
+    "splitValue": "{pct}% spectrum"
+  },
+  "tooltip": {
+    "value": "{freq} MHz, {db} dBFS",
+    "freq": "{freq} MHz",
+    "db": "{db} dBFS"
+  },
+  "waterfall": {
+    "hoverFreq": "{freq} MHz",
+    "hoverTime": "{time} UTC · {s} s ago",
+    "hoverFileTime": "{time} UTC · {place} in the file",
+    "hoverFilePlace": "{place} in the file"
+  },
+  "markers": {
+    "vfo": "VFO {id} at {freq} MHz",
+    "armed": "Click the spectrum to place the marker · Esc cancels",
+    "delete": "Delete marker",
+    "value": "M{n} · {freq} · {db} dBFS",
+    "deleteNamed": "Delete marker M{n}: {freq} MHz, {db} dBFS",
+    "deltaFreq": "Δ M1→M2 {freq}",
+    "deltaDb": "M1 {a} · M2 {b} · Δ {d} dB",
+    "deleteNamedNoLevel": "Delete marker M{n}: {freq} MHz"
+  },
+  "altNote": "Spectrum canvas. Tune with the VFO frequency field or pick a signal from the Signals in view list.",
+  "axis": {
+    "freqUnit": "MHz",
+    "timeUnit": "s",
+    "freqHint": "Wheel: zoom · drag: pan",
+    "dbHint": "Double-click: auto range once"
+  },
+  "power": {
+    "armed": "Click the spectrum to place the power probe · Esc cancels",
+    "value": "{db} dBFS",
+    "delete": "Delete power probe: {freq} MHz, {db} dBFS",
+    "deleteNoLevel": "Delete power probe: {freq} MHz"
+  },
+  "signals": {
+    "empty": "No signals above the noise in view.",
+    "tune": "Tune to {freq}",
+    "level": "{db} dBFS",
+    "intro": "Every signal the spectrum shows, as text. Enter tunes; B saves a bookmark.",
+    "caption": "Signals in view",
+    "col": {
+      "freq": "Frequency",
+      "level": "Level",
+      "width": "Width",
+      "bookmark": "Bookmark",
+      "band": "Band"
+    },
+    "width": "{w} kHz",
+    "onVfo": "VFO {id}",
+    "none": "—",
+    "pause": "Pause updates",
+    "pausedFocus": "Updates pause while you are in the list.",
+    "saved": "Bookmark saved: {name}",
+    "paused": "Updates paused.",
+    "saveFailed": "Could not save the bookmark.",
+    "vfoSuffix": "(VFO {id})",
+    "sweeping": "The spectrum pauses while the scanner sweeps; this list shows the last frame."
+  },
+  "display": {
+    "label": "Spectrum display",
+    "keys": "Left and right arrows tune by the step, up and down change the bandwidth, Shift with left and right pans the view, Shift+F10 or the context menu key opens the actions."
+  },
+  "touchKeys": "Touch: tap tunes, drag pans, pinch zooms, two fingers up or down move the level range, a long press opens the actions.",
+  "announce": {
+    "freq": "{freq} MHz",
+    "bw": "Bandwidth {bw}",
+    "view": "View {lo}–{hi} MHz"
+  },
+  "passband": {
+    "rec": "REC",
+    "muted": "muted"
+  },
+  "scan": {
+    "sweeping": "Sweeping {from}–{to} MHz",
+    "holding": "Holding · {freq}",
+    "described": "Scanning {from}–{to} MHz.",
+    "describedHolding": "Scanning {from}–{to} MHz, holding on {freq} MHz."
+  },
+  "view": {
+    "scanning": "scanning {from}–{to} · step {step}",
+    "scanningSpan": "scanning {from}–{to}"
+  },
+  "actions": {
+    "title": "{freq} MHz",
+    "tune": "Tune here",
+    "addVfo": "Add a VFO here",
+    "addVfoMax": "Six VFOs is the most",
+    "bookmark": "Bookmark {freq}",
+    "bookmarked": "Bookmark saved: {name}",
+    "marker": "Add a marker here",
+    "decode": "Decode here"
+  },
+  "fullscreen": {
+    "unit": "MHz",
+    "squelch": "Squelch",
+    "open": "Open",
+    "closed": "Closed",
+    "squelchOff": "Off",
+    "noStream": "No stream",
+    "outside": "Outside the capture"
+  },
+  "flag": {
+    "name": "VFO {id}, {mode}, {bw}, squelch {state}",
+    "open": "open",
+    "closed": "closed",
+    "off": "off"
+  },
+  "edge": {
+    "show": "Show VFO {id} at {freq}",
+    "zoomIn": "Zoom in to change the width with the mouse"
+  },
+  "sql": {
+    "line": "SQL {v}",
+    "snr": "SNR {v}",
+    "failed": "Could not change the squelch level."
+  },
+  "mark": {
+    "burst": "Burst",
+    "hit": "Scanner hit",
+    "squelch": "VFO {id} opened",
+    "tip": "{kind} · {freq} · {time} UTC · {dur}",
+    "dur": "{s} s",
+    "noDur": "—",
+    "tipPlace": "{kind} · {freq} · {place} in the file · {dur}"
+  },
+  "levelRange": "Level range…",
+  "levelRangeTitle": "Level range",
+  "levelRangeHint": "Drag a handle or use the arrow keys. Two fingers up or down on the spectrum move the range too.",
+  "displayTitle": "Display settings"
+}

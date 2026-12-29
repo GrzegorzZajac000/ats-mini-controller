@@ -1,0 +1,18 @@
+{
+  "hfNote": "Not for navigation. The radial is magnetic, measured from the station; the bearing is true, from the station to your locator.",
+  "caption": "Not for navigation. Radial: magnetic, as the station sends it. Bearing: true, from the station to your locator.",
+  "columns": {
+    "ident": "Ident",
+    "kind": "Type",
+    "radialDeg": "Radial (magnetic)",
+    "quality": "Quality (%)",
+    "name": "Station",
+    "bearingTrueDeg": "Bearing to you (true)",
+    "km": "Distance"
+  },
+  "kinds": {
+    "vor": "VOR",
+    "localizer": "ILS localizer"
+  },
+  "needLocator": "Set your locator to see the station name and distance. Without it only the ident is shown."
+}

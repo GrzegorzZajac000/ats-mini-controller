@@ -1,0 +1,23 @@
+{
+  "hfNote": "Liest, wer wen auf einem D-STAR-Kanal anruft — niemals die Sprache. Rufzeichen erscheinen unverändert und werden nie nachgeschlagen. Slow-data-Bytes werden übertragen, nie gedeutet. Hört auf einem 6-kHz-Kanal.",
+  "columns": {
+    "kind": "Art",
+    "from": "Von (Rufzeichen)",
+    "to": "An (Rufzeichen)",
+    "lastAtMs": "Zuletzt gehört (UTC)",
+    "count": "Nachrichten"
+  },
+  "kinds": {
+    "call": "Gespräch",
+    "data": "Datenpaket",
+    "end": "Sendungsende"
+  },
+  "rows": {
+    "call": "Gespräch {from} → {to} über {via}",
+    "dataHeader": "Datenpaketkopf (wird nicht gelesen)",
+    "ended": "Sendungsende",
+    "timedOut": "Gespräch abgelaufen (1 s ohne Rahmen)",
+    "replaced": "Von einem neuen Gespräch abgelöst (kein Endrahmen)",
+    "slowData": "slow-data #{frame}: {bytes}"
+  }
+}

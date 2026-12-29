@@ -1,0 +1,155 @@
+{
+  "metaTitle": "On air now: shortwave and mediumwave stations",
+  "metaDescription": "A live list of the shortwave and mediumwave broadcasts scheduled for this minute, with frequency, language and target area. Free, in any browser.",
+  "title": "On air now",
+  "lead": "The shortwave and mediumwave broadcasts scheduled for this very minute. Pick a band, a language or an area, then tune.",
+  "bandTitle": "{band} band: on air now",
+  "bandMeta": "{band} shortwave band now: stations on air ({from}–{to} kHz)",
+  "bandMetaMw": "Mediumwave now: AM stations on air ({from}–{to} kHz)",
+  "bandDescription": "What is on the {band} band ({from}–{to} kHz) this minute: stations, languages, target areas and end times.",
+  "range": "{from}–{to} kHz",
+  "aboutHeading": "When to listen",
+  "bandsLabel": "Bands",
+  "allBands": "All bands",
+  "noteHeading": "About this list",
+  "note": [
+    "This is the broadcasters’ schedule, not a report of what can be heard. Whether a signal reaches you depends on the time of day, the season, your antenna and the sun.",
+    "Times are UTC, the clock shortwave listeners share; the end of each broadcast is also given in your local time.",
+    "The schedule is [EiBi](http://www.eibispace.de/) by Eike Bierwirth, free to use and updated through the season. How to read it: [the EiBi schedule browser](/guides/eibi-schedule-browser)."
+  ],
+  "ui": {
+    "search": "Search stations, languages, areas",
+    "language": "Language",
+    "area": "Target area",
+    "any": "Any",
+    "soon": "Also starting within the hour",
+    "count": "Broadcasts: {n}",
+    "local": "{time} your time",
+    "until": "until {time} UTC",
+    "untilLocal": "({time} your time)",
+    "allDay": "all day",
+    "starts": "starts in {n} min",
+    "tune": "Tune",
+    "tuneLabel": "Tune to {station}, {freq} kHz",
+    "opensController": "opens the controller",
+    "more": "Show {n} more",
+    "none": "Nothing matches these filters right now.",
+    "reset": "Clear filters",
+    "loading": "Loading the schedule…",
+    "failed": "The schedule could not load. Check your internet connection.",
+    "retry": "Try again",
+    "stale": "The newest schedule could not load, so this is the copy saved in your browser.",
+    "updated": "Schedule downloaded {date}",
+    "listLabel": "Broadcasts",
+    "noRadio": "No radio connected: Tune opens the controller, where you can connect one or try the demo.",
+    "timeSignal": "Time signal"
+  },
+  "bands": {
+    "mw": {
+      "name": "Mediumwave",
+      "chip": "MW",
+      "about": [
+        "By day mediumwave travels along the ground, so you hear stations within a few hundred kilometres. After sunset the sky reflects it back, and stations from across the continent appear between the local ones.",
+        "Tune in 9 kHz steps in Europe, Africa and Asia, and in 10 kHz steps in the Americas. Winter nights are the best time."
+      ]
+    },
+    "90m": {
+      "name": "90 m",
+      "chip": "90 m",
+      "about": [
+        "A tropical band: it was set aside for domestic stations near the equator, where mediumwave drowns in static. It carries only after dark on the path between the station and you.",
+        "Few stations are left here, so anything you hear is a catch. Try the hours around your sunset and sunrise."
+      ]
+    },
+    "75m": {
+      "name": "75 m",
+      "chip": "75 m",
+      "about": [
+        "A winter night band. Broadcasters in Europe and Asia share this range with radio amateurs in the Americas, so expect speech in SSB among the AM stations.",
+        "Best from dusk to dawn, over distances up to a few thousand kilometres."
+      ]
+    },
+    "60m": {
+      "name": "60 m",
+      "chip": "60 m",
+      "about": [
+        "Another tropical band, home to regional stations and to the time signals on 5000 kHz, which tell you at once whether the band is open.",
+        "Listen from dusk to dawn; around midwinter it can carry between continents."
+      ]
+    },
+    "49m": {
+      "name": "49 m",
+      "chip": "49 m",
+      "about": [
+        "The evening band of shortwave, busy all year. By day it covers a region of several hundred kilometres; after dark it reaches across continents.",
+        "If you are new to shortwave, start here in the evening: the signals are strong and the choice is wide."
+      ]
+    },
+    "41m": {
+      "name": "41 m",
+      "chip": "41 m",
+      "about": [
+        "A night band squeezed next to the amateurs’ 40 m, so it is crowded, with strong stations a few kilohertz apart. A narrower bandwidth helps.",
+        "Good from late afternoon to morning, and in winter for much of the day."
+      ]
+    },
+    "31m": {
+      "name": "31 m",
+      "chip": "31 m",
+      "about": [
+        "The busiest shortwave band. Something is on around the clock, and signals carry both by day and by night, which makes it the best single band to explore.",
+        "By day expect stations up to a few thousand kilometres away; in the evening the whole world competes for the same channels."
+      ]
+    },
+    "25m": {
+      "name": "25 m",
+      "chip": "25 m",
+      "about": [
+        "A bridge between the day and the night bands: long distances by day, and well into the evening when the sun is active.",
+        "Try it in the late afternoon, when both the day and the night paths are open."
+      ]
+    },
+    "22m": {
+      "name": "22 m",
+      "chip": "22 m",
+      "about": [
+        "A daytime band with room between the stations, so weak signals are easier to pick out than on 31 m.",
+        "Best from mid-morning to early evening, longer in summer."
+      ]
+    },
+    "19m": {
+      "name": "19 m",
+      "chip": "19 m",
+      "about": [
+        "The classic daytime band for long distances. Broadcasts to Asia, Africa and the Middle East fill it from morning on.",
+        "It closes some time after sunset, first in winter."
+      ]
+    },
+    "16m": {
+      "name": "16 m",
+      "chip": "16 m",
+      "about": [
+        "A daytime band for the longest hops. Signals are clear, with little static, but they need daylight along most of the path.",
+        "Listen from morning to late afternoon; when the sun is quiet, it opens for fewer hours."
+      ]
+    },
+    "15m": {
+      "name": "15 m",
+      "chip": "15 m",
+      "about": [
+        "The smallest broadcast band, with only a handful of stations in the schedule. A quiet place to hear one without neighbours.",
+        "Daylight hours only. Not the same as the amateur 15 m band around 21 MHz."
+      ]
+    },
+    "13m": {
+      "name": "13 m",
+      "chip": "13 m",
+      "about": [
+        "The highest shortwave band still in regular use. It depends on the sun: in active years it carries across the world with little power, in quiet years it can stay silent.",
+        "Listen around midday."
+      ]
+    }
+  },
+  "bandDescriptionMw": "What is on mediumwave ({from}–{to} kHz) this minute: AM stations, languages, target areas and end times.",
+  "bandTitleMw": "Mediumwave: on air now"
+}

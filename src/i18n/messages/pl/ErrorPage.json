@@ -1,0 +1,7 @@
+{
+  "heading": "Coś poszło nie tak",
+  "defaultMessage": "Wystąpił nieoczekiwany błąd.",
+  "tryAgain": "Spróbuj ponownie",
+  "reload": "Przeładuj stronę",
+  "resetDidNotHelp": "Ponowienie nie pomogło. Zwykle znaczy to, że błąd wystąpił podczas ładowania kodu strony, a to usuwa tylko przeładowanie."
+}

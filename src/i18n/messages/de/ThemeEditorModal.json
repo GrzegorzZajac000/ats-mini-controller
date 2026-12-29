@@ -1,0 +1,9 @@
+{
+  "title": "Theme-Editor",
+  "close": "Schließen",
+  "previewWaitingTitle": "Warte auf die Firmware-Version des Radios (benötigt einen Status-Frame), bevor ein Theme geschrieben werden kann",
+  "themeStringPlaceholder": "Theme-String hier einfügen (z. B. x0000xFFFFxD69A...)",
+  "requestingTheme": "Theme wird vom Gerät angefordert. Antwort im Terminal prüfen.",
+  "loadedColors": "{count, plural, one {# Farbe aus dem Theme-String geladen} other {# Farben aus dem Theme-String geladen}}",
+  "invalidThemeString": "Fehler: Ungültiges Theme-String-Format"
+}

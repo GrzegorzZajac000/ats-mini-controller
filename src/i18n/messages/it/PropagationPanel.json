@@ -1,0 +1,95 @@
+{
+  "title": "Propagazione e meteo",
+  "close": "Chiudi",
+  "loadingPropagation": "Caricamento dati di propagazione...",
+  "loadFailed": "Impossibile caricare i dati di propagazione",
+  "retry": "Riprova",
+  "refreshTitle": "Aggiorna dati",
+  "updated": "Aggiornato: {updated}",
+  "sources": {
+    "solarLabel": "Dati solari:",
+    "scalesLabel": "Scale:",
+    "weatherLabel": "Meteo:",
+    "weatherChanges": ", temperatura percepita calcolata"
+  },
+  "location": {
+    "title": "Posizione",
+    "clear": "Cancella",
+    "detecting": "Rilevamento...",
+    "autoDetect": "Rileva automaticamente",
+    "enterManually": "Inserisci manualmente",
+    "latitudePlaceholder": "Latitudine",
+    "latitudeTitle": "Latitudine",
+    "longitudePlaceholder": "Longitudine",
+    "longitudeTitle": "Longitudine",
+    "set": "Imposta"
+  },
+  "solar": {
+    "title": "Dati solari",
+    "sfi": "SFI",
+    "sn": "SN",
+    "aIndex": "Indice A",
+    "kIndex": "Indice K",
+    "xray": "Raggi X",
+    "geomag": "Geomag",
+    "solarWind": "Vento solare",
+    "solarWindValue": "{speed} km/s",
+    "sigNoise": "Rumore"
+  },
+  "weather": {
+    "title": "Meteo locale",
+    "loading": "Caricamento meteo...",
+    "temperature": "Temperatura",
+    "temperatureValue": "{temp}°C",
+    "temperatureFeelsLikeValue": "{temp}°C (percepiti {feels}°C)",
+    "humidity": "Umidità",
+    "humidityValue": "{value}%",
+    "pressure": "Pressione",
+    "pressureValue": "{value} hPa",
+    "cloudCover": "Nuvolosità",
+    "cloudCoverValue": "{value}%",
+    "wind": "Vento",
+    "windValue": "{value} km/h"
+  },
+  "bandConditions": {
+    "title": "Condizioni delle bande HF",
+    "band": "Banda",
+    "day": "Giorno",
+    "night": "Notte"
+  },
+  "vhfConditions": {
+    "title": "Condizioni VHF",
+    "locationLabels": {
+      "northernHemi": "Emisfero nord",
+      "europe": "Europa",
+      "northAmerica": "Nord America",
+      "europe6m": "Europa 6m",
+      "europe4m": "Europa 4m"
+    },
+    "locationTitles": {
+      "northernHemi": "Emisfero nord",
+      "europe": "Europa",
+      "northAmerica": "Nord America",
+      "europe6m": "Europa 6m",
+      "europe4m": "Europa 4m"
+    },
+    "nameLabels": {
+      "vhfAurora": "Aurora",
+      "eSkip": "E-Skip"
+    }
+  },
+  "noaaScales": {
+    "title": "Scale NOAA del meteo spaziale",
+    "day": "Giorno",
+    "rLabel": "R",
+    "sLabel": "S",
+    "gLabel": "G",
+    "rTitle": "Blackout radio (attuale)",
+    "sTitle": "Tempeste di radiazione solare (attuale)",
+    "gTitle": "Tempeste geomagnetiche (attuale)",
+    "rForecastTitle": "Probabilità di blackout radio (R1 o superiore)",
+    "sForecastTitle": "Probabilità di tempesta di radiazione solare (S1 o superiore)",
+    "gForecastTitle": "Scala geomagnetica prevista",
+    "rProbTitle": "Minore (R1–R2): {minor}% · Maggiore (R3+): {major}%"
+  }
+}

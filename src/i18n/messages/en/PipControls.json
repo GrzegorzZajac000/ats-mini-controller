@@ -1,0 +1,22 @@
+{
+  "unverifiedControls": "No controls are shown: this firmware build has not been verified to accept them. Use the radio’s own buttons.",
+  "connected": "Radio connected",
+  "disconnected": "Radio disconnected",
+  "tune": "Tune",
+  "tuneDown": "Tune down",
+  "tuneUp": "Tune up",
+  "band": "Band",
+  "bandDown": "Previous band",
+  "bandUp": "Next band",
+  "mode": "Mode",
+  "modePrev": "Previous mode",
+  "modeNext": "Next mode",
+  "step": "Step",
+  "stepDown": "Previous step",
+  "stepUp": "Next step",
+  "volumeGroup": "Volume",
+  "volumeDown": "Volume down",
+  "volumeUp": "Volume up",
+  "mute": "Mute",
+  "unmute": "Unmute"
+}

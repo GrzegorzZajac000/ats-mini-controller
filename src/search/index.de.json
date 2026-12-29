@@ -1,0 +1,2891 @@
+{
+ "version": 1,
+ "items": [
+  {
+   "id": "page:controller",
+   "kind": "page",
+   "title": "Steuerung",
+   "subtitle": "Kostenlose Companion-App im Browser für das ATS Mini: abstimmen, Spektrum scannen, Speicherplätze verwalten und Screenshots aufnehmen, über USB oder Bluetooth.",
+   "href": "/",
+   "keywords": []
+  },
+  {
+   "id": "page:firmware",
+   "kind": "page",
+   "title": "Firmware-Installer",
+   "subtitle": "Firmware des ATS Mini im Browser flashen oder aktualisieren",
+   "href": "/firmware",
+   "keywords": []
+  },
+  {
+   "id": "page:on-air",
+   "kind": "page",
+   "title": "Jetzt auf Sendung",
+   "subtitle": "Was in dieser Minute auf Kurz- und Mittelwelle sendet",
+   "href": "/on-air",
+   "keywords": [
+    "eibi",
+    "schedule"
+   ]
+  },
+  {
+   "id": "page:recently-heard",
+   "kind": "page",
+   "title": "Zuletzt gehört",
+   "subtitle": "Was andere Hörer in den letzten 30 Tagen geloggt haben",
+   "href": "/recently-heard",
+   "keywords": []
+  },
+  {
+   "id": "page:guides",
+   "kind": "page",
+   "title": "Anleitungen",
+   "subtitle": "Schritt-für-Schritt-Anleitungen für den ATS Mini",
+   "href": "/guides",
+   "keywords": []
+  },
+  {
+   "id": "page:rtl-sdr",
+   "kind": "page",
+   "title": "RTL-SDR im Browser",
+   "subtitle": "Spektrum, Scanner und Decoder mit einem USB-Empfänger",
+   "href": "/rtl-sdr",
+   "keywords": []
+  },
+  {
+   "id": "page:resources",
+   "kind": "page",
+   "title": "Ressourcen",
+   "subtitle": "Bandpläne, Handbücher und Frequenzlisten",
+   "href": "/resources",
+   "keywords": []
+  },
+  {
+   "id": "page:gear",
+   "kind": "page",
+   "title": "Zubehör",
+   "subtitle": "Zubehör",
+   "href": "/gear",
+   "keywords": []
+  },
+  {
+   "id": "page:about",
+   "kind": "page",
+   "title": "Über die App & FAQ",
+   "subtitle": "Funktionsweise, Datenschutz, Browser-Unterstützung",
+   "href": "/about",
+   "keywords": [
+    "Ist ATS Mini Controller kostenlos?",
+    "Funktioniert die App mit meiner Firmware-Version?",
+    "Warum kann ich in Safari kein Radio verbinden und in Firefox keins über Bluetooth?",
+    "Soll ich USB oder Bluetooth wählen?",
+    "Kann die App senden?",
+    "Funktioniert es mit einem RTL-SDR-Stick?"
+   ]
+  },
+  {
+   "id": "page:support",
+   "kind": "page",
+   "title": "Hilfe",
+   "href": "/support",
+   "keywords": []
+  },
+  {
+   "id": "page:privacy",
+   "kind": "page",
+   "title": "Datenschutzerklärung",
+   "href": "/privacy-policy",
+   "keywords": []
+  },
+  {
+   "id": "page:terms",
+   "kind": "page",
+   "title": "Nutzungsbedingungen",
+   "href": "/terms-of-service",
+   "keywords": []
+  },
+  {
+   "id": "page:on-air-mw",
+   "kind": "page",
+   "title": "Jetzt auf Sendung: Mittelwelle",
+   "subtitle": "526.5–1705 kHz",
+   "href": "/on-air/mw",
+   "keywords": [
+    "mw"
+   ]
+  },
+  {
+   "id": "page:on-air-90m",
+   "kind": "page",
+   "title": "Jetzt auf Sendung: 90-m-Band",
+   "subtitle": "3200–3400 kHz",
+   "href": "/on-air/90m",
+   "keywords": [
+    "90m"
+   ]
+  },
+  {
+   "id": "page:on-air-75m",
+   "kind": "page",
+   "title": "Jetzt auf Sendung: 75-m-Band",
+   "subtitle": "3900–4000 kHz",
+   "href": "/on-air/75m",
+   "keywords": [
+    "75m"
+   ]
+  },
+  {
+   "id": "page:on-air-60m",
+   "kind": "page",
+   "title": "Jetzt auf Sendung: 60-m-Band",
+   "subtitle": "4750–5060 kHz",
+   "href": "/on-air/60m",
+   "keywords": [
+    "60m"
+   ]
+  },
+  {
+   "id": "page:on-air-49m",
+   "kind": "page",
+   "title": "Jetzt auf Sendung: 49-m-Band",
+   "subtitle": "5900–6200 kHz",
+   "href": "/on-air/49m",
+   "keywords": [
+    "49m"
+   ]
+  },
+  {
+   "id": "page:on-air-41m",
+   "kind": "page",
+   "title": "Jetzt auf Sendung: 41-m-Band",
+   "subtitle": "7200–7450 kHz",
+   "href": "/on-air/41m",
+   "keywords": [
+    "41m"
+   ]
+  },
+  {
+   "id": "page:on-air-31m",
+   "kind": "page",
+   "title": "Jetzt auf Sendung: 31-m-Band",
+   "subtitle": "9400–9900 kHz",
+   "href": "/on-air/31m",
+   "keywords": [
+    "31m"
+   ]
+  },
+  {
+   "id": "page:on-air-25m",
+   "kind": "page",
+   "title": "Jetzt auf Sendung: 25-m-Band",
+   "subtitle": "11600–12100 kHz",
+   "href": "/on-air/25m",
+   "keywords": [
+    "25m"
+   ]
+  },
+  {
+   "id": "page:on-air-22m",
+   "kind": "page",
+   "title": "Jetzt auf Sendung: 22-m-Band",
+   "subtitle": "13570–13870 kHz",
+   "href": "/on-air/22m",
+   "keywords": [
+    "22m"
+   ]
+  },
+  {
+   "id": "page:on-air-19m",
+   "kind": "page",
+   "title": "Jetzt auf Sendung: 19-m-Band",
+   "subtitle": "15100–15830 kHz",
+   "href": "/on-air/19m",
+   "keywords": [
+    "19m"
+   ]
+  },
+  {
+   "id": "page:on-air-16m",
+   "kind": "page",
+   "title": "Jetzt auf Sendung: 16-m-Band",
+   "subtitle": "17480–17900 kHz",
+   "href": "/on-air/16m",
+   "keywords": [
+    "16m"
+   ]
+  },
+  {
+   "id": "page:on-air-15m",
+   "kind": "page",
+   "title": "Jetzt auf Sendung: 15-m-Band",
+   "subtitle": "18900–19020 kHz",
+   "href": "/on-air/15m",
+   "keywords": [
+    "15m"
+   ]
+  },
+  {
+   "id": "page:on-air-13m",
+   "kind": "page",
+   "title": "Jetzt auf Sendung: 13-m-Band",
+   "subtitle": "21450–21850 kHz",
+   "href": "/on-air/13m",
+   "keywords": [
+    "13m"
+   ]
+  },
+  {
+   "id": "guide:connecting-usb-bluetooth",
+   "kind": "guide",
+   "title": "ATS Mini verbinden: USB oder Bluetooth",
+   "subtitle": "Verbindung und Grundlagen",
+   "href": "/guides/connecting-usb-bluetooth",
+   "keywords": [
+    "ATS Mini über USB oder Bluetooth LE mit dem Browser verbinden: die einmalige Einstellung Ad hoc, passende Browser und Hilfe, wenn das Radio nicht auftaucht.",
+    "ATS Mini"
+   ]
+  },
+  {
+   "id": "guide:connecting-usb-bluetooth#vor-dem-verbinden-ad-hoc-am-radio-einschalten",
+   "kind": "guide",
+   "title": "Vor dem Verbinden: Ad hoc am Radio einschalten",
+   "subtitle": "ATS Mini verbinden: USB oder Bluetooth",
+   "href": "/guides/connecting-usb-bluetooth#vor-dem-verbinden-ad-hoc-am-radio-einschalten"
+  },
+  {
+   "id": "guide:connecting-usb-bluetooth#uber-usb-verbinden",
+   "kind": "guide",
+   "title": "Über USB verbinden",
+   "subtitle": "ATS Mini verbinden: USB oder Bluetooth",
+   "href": "/guides/connecting-usb-bluetooth#uber-usb-verbinden"
+  },
+  {
+   "id": "guide:connecting-usb-bluetooth#radio-not-in-the-list",
+   "kind": "guide",
+   "title": "Wenn das Radio nicht in der Liste steht",
+   "subtitle": "ATS Mini verbinden: USB oder Bluetooth",
+   "href": "/guides/connecting-usb-bluetooth#radio-not-in-the-list"
+  },
+  {
+   "id": "guide:connecting-usb-bluetooth#port-will-not-open",
+   "kind": "guide",
+   "title": "Wenn sich der Port nicht öffnen lässt",
+   "subtitle": "ATS Mini verbinden: USB oder Bluetooth",
+   "href": "/guides/connecting-usb-bluetooth#port-will-not-open"
+  },
+  {
+   "id": "guide:connecting-usb-bluetooth#uber-bluetooth-verbinden",
+   "kind": "guide",
+   "title": "Über Bluetooth verbinden",
+   "subtitle": "ATS Mini verbinden: USB oder Bluetooth",
+   "href": "/guides/connecting-usb-bluetooth#uber-bluetooth-verbinden"
+  },
+  {
+   "id": "guide:connecting-usb-bluetooth#was-soll-ich-nehmen",
+   "kind": "guide",
+   "title": "Was soll ich nehmen?",
+   "subtitle": "ATS Mini verbinden: USB oder Bluetooth",
+   "href": "/guides/connecting-usb-bluetooth#was-soll-ich-nehmen"
+  },
+  {
+   "id": "guide:connecting-usb-bluetooth#unterstutzte-browser",
+   "kind": "guide",
+   "title": "Unterstützte Browser",
+   "subtitle": "ATS Mini verbinden: USB oder Bluetooth",
+   "href": "/guides/connecting-usb-bluetooth#unterstutzte-browser"
+  },
+  {
+   "id": "guide:connecting-usb-bluetooth#die-eigene-webseite-des-radios-ats-mini-local",
+   "kind": "guide",
+   "title": "Die eigene Webseite des Radios: ats-mini.local",
+   "subtitle": "ATS Mini verbinden: USB oder Bluetooth",
+   "href": "/guides/connecting-usb-bluetooth#die-eigene-webseite-des-radios-ats-mini-local"
+  },
+  {
+   "id": "guide:ats-mini-bluetooth-setup",
+   "kind": "guide",
+   "title": "How to enable Bluetooth on the ATS Mini",
+   "subtitle": "Connection & basics",
+   "href": "/guides/ats-mini-bluetooth-setup",
+   "lang": "en",
+   "keywords": [
+    "Bluetooth control on the ATS Mini needs firmware 2.34 or newer and is off by default. How to update the radio, switch on Ad hoc mode and connect.",
+    "ATS Mini"
+   ]
+  },
+  {
+   "id": "guide:ats-mini-bluetooth-setup#step-1-check-your-firmware",
+   "kind": "guide",
+   "title": "Step 1: check your firmware",
+   "subtitle": "How to enable Bluetooth on the ATS Mini",
+   "href": "/guides/ats-mini-bluetooth-setup#step-1-check-your-firmware",
+   "lang": "en"
+  },
+  {
+   "id": "guide:ats-mini-bluetooth-setup#step-2-update-the-firmware",
+   "kind": "guide",
+   "title": "Step 2: update the firmware",
+   "subtitle": "How to enable Bluetooth on the ATS Mini",
+   "href": "/guides/ats-mini-bluetooth-setup#step-2-update-the-firmware",
+   "lang": "en"
+  },
+  {
+   "id": "guide:ats-mini-bluetooth-setup#step-3-switch-on-ad-hoc-mode",
+   "kind": "guide",
+   "title": "Step 3: switch on Ad hoc mode",
+   "subtitle": "How to enable Bluetooth on the ATS Mini",
+   "href": "/guides/ats-mini-bluetooth-setup#step-3-switch-on-ad-hoc-mode",
+   "lang": "en"
+  },
+  {
+   "id": "guide:ats-mini-bluetooth-setup#step-4-connect-from-the-browser",
+   "kind": "guide",
+   "title": "Step 4: connect from the browser",
+   "subtitle": "How to enable Bluetooth on the ATS Mini",
+   "href": "/guides/ats-mini-bluetooth-setup#step-4-connect-from-the-browser",
+   "lang": "en"
+  },
+  {
+   "id": "guide:ats-mini-bluetooth-setup#if-it-does-not-work",
+   "kind": "guide",
+   "title": "If it does not work",
+   "subtitle": "How to enable Bluetooth on the ATS Mini",
+   "href": "/guides/ats-mini-bluetooth-setup#if-it-does-not-work",
+   "lang": "en"
+  },
+  {
+   "id": "guide:reading-the-status-panel",
+   "kind": "guide",
+   "title": "Reading the status panel",
+   "subtitle": "Connection & basics",
+   "href": "/guides/reading-the-status-panel",
+   "lang": "en",
+   "keywords": [
+    "What every field in the live status panel means, from frequency and RSSI to SNR, BFO, calibration and battery, plus how the live feed switches on.",
+    "ATS Mini"
+   ]
+  },
+  {
+   "id": "guide:reading-the-status-panel#the-live-feed-turns-on-by-itself",
+   "kind": "guide",
+   "title": "The live feed turns on by itself",
+   "subtitle": "Reading the status panel",
+   "href": "/guides/reading-the-status-panel#the-live-feed-turns-on-by-itself",
+   "lang": "en"
+  },
+  {
+   "id": "guide:reading-the-status-panel#the-fields-one-by-one",
+   "kind": "guide",
+   "title": "The fields, one by one",
+   "subtitle": "Reading the status panel",
+   "href": "/guides/reading-the-status-panel#the-fields-one-by-one",
+   "lang": "en"
+  },
+  {
+   "id": "guide:bands-and-band-plan",
+   "kind": "guide",
+   "title": "Bands & the band plan",
+   "subtitle": "Tuning",
+   "href": "/guides/bands-and-band-plan",
+   "lang": "en",
+   "keywords": [
+    "How the ATS Mini organises its coverage into named bands (FM, the shortwave meter bands, mediumwave, the ham bands and CB) and how to jump between them.",
+    "ATS Mini"
+   ]
+  },
+  {
+   "id": "guide:bands-and-band-plan#what-the-radio-covers",
+   "kind": "guide",
+   "title": "What the radio covers",
+   "subtitle": "Bands & the band plan",
+   "href": "/guides/bands-and-band-plan#what-the-radio-covers",
+   "lang": "en"
+  },
+  {
+   "id": "guide:bands-and-band-plan#the-named-bands",
+   "kind": "guide",
+   "title": "The named bands",
+   "subtitle": "Bands & the band plan",
+   "href": "/guides/bands-and-band-plan#the-named-bands",
+   "lang": "en"
+  },
+  {
+   "id": "guide:bands-and-band-plan#switching-bands",
+   "kind": "guide",
+   "title": "Switching bands",
+   "subtitle": "Bands & the band plan",
+   "href": "/guides/bands-and-band-plan#switching-bands",
+   "lang": "en"
+  },
+  {
+   "id": "guide:bands-and-band-plan#default-mode-is-just-a-starting-point",
+   "kind": "guide",
+   "title": "Default mode is just a starting point",
+   "subtitle": "Bands & the band plan",
+   "href": "/guides/bands-and-band-plan#default-mode-is-just-a-starting-point",
+   "lang": "en"
+  },
+  {
+   "id": "guide:tuning-frequency-steps",
+   "kind": "guide",
+   "title": "Tuning: steps, direct entry & fast tune",
+   "subtitle": "Tuning",
+   "href": "/guides/tuning-frequency-steps",
+   "lang": "en",
+   "keywords": [
+    "Type a frequency and let the app drive the radio there. How tuning steps work per mode, the grid the radio snaps to, and the firmware 2.34+ fast-tune path.",
+    "ATS Mini"
+   ]
+  },
+  {
+   "id": "guide:tuning-frequency-steps#tuning-by-step",
+   "kind": "guide",
+   "title": "Tuning by step",
+   "subtitle": "Tuning: steps, direct entry & fast tune",
+   "href": "/guides/tuning-frequency-steps#tuning-by-step",
+   "lang": "en"
+  },
+  {
+   "id": "guide:tuning-frequency-steps#type-a-frequency-directly",
+   "kind": "guide",
+   "title": "Type a frequency directly",
+   "subtitle": "Tuning: steps, direct entry & fast tune",
+   "href": "/guides/tuning-frequency-steps#type-a-frequency-directly",
+   "lang": "en"
+  },
+  {
+   "id": "guide:tuning-frequency-steps#the-tuning-grid-why-7038-5-becomes-7039",
+   "kind": "guide",
+   "title": "The tuning grid (why 7038.5 becomes 7039)",
+   "subtitle": "Tuning: steps, direct entry & fast tune",
+   "href": "/guides/tuning-frequency-steps#the-tuning-grid-why-7038-5-becomes-7039",
+   "lang": "en"
+  },
+  {
+   "id": "guide:tuning-frequency-steps#fast-tune-on-firmware-2-34",
+   "kind": "guide",
+   "title": "Fast tune on firmware 2.34+",
+   "subtitle": "Tuning: steps, direct entry & fast tune",
+   "href": "/guides/tuning-frequency-steps#fast-tune-on-firmware-2-34",
+   "lang": "en"
+  },
+  {
+   "id": "guide:reception-modes",
+   "kind": "guide",
+   "title": "Reception modes: FM, AM, LSB & USB",
+   "subtitle": "Tuning",
+   "href": "/guides/reception-modes",
+   "lang": "en",
+   "keywords": [
+    "When to use each demodulation mode on the ATS Mini: AM for broadcast, single sideband (LSB/USB) for hams and utility, and how to listen to Morse.",
+    "ATS Mini"
+   ]
+  },
+  {
+   "id": "guide:reception-modes#the-four-modes",
+   "kind": "guide",
+   "title": "The four modes",
+   "subtitle": "Reception modes: FM, AM, LSB & USB",
+   "href": "/guides/reception-modes#the-four-modes",
+   "lang": "en"
+  },
+  {
+   "id": "guide:reception-modes#choosing-a-mode",
+   "kind": "guide",
+   "title": "Choosing a mode",
+   "subtitle": "Reception modes: FM, AM, LSB & USB",
+   "href": "/guides/reception-modes#choosing-a-mode",
+   "lang": "en"
+  },
+  {
+   "id": "guide:reception-modes#a-trick-ssb-on-a-tough-am-station",
+   "kind": "guide",
+   "title": "A trick: SSB on a tough AM station",
+   "subtitle": "Reception modes: FM, AM, LSB & USB",
+   "href": "/guides/reception-modes#a-trick-ssb-on-a-tough-am-station",
+   "lang": "en"
+  },
+  {
+   "id": "guide:reception-modes#in-the-app",
+   "kind": "guide",
+   "title": "In the app",
+   "subtitle": "Reception modes: FM, AM, LSB & USB",
+   "href": "/guides/reception-modes#in-the-app",
+   "lang": "en"
+  },
+  {
+   "id": "guide:calibration-ssb",
+   "kind": "guide",
+   "title": "Calibration: zero-beating SSB",
+   "subtitle": "Tuning",
+   "href": "/guides/calibration-ssb",
+   "lang": "en",
+   "keywords": [
+    "Why single-sideband voices sometimes sound too high or low on the ATS Mini, and how the per-band calibration offset fixes it against a known reference.",
+    "ATS Mini"
+   ]
+  },
+  {
+   "id": "guide:calibration-ssb#what-calibration-does",
+   "kind": "guide",
+   "title": "What calibration does",
+   "subtitle": "Calibration: zero-beating SSB",
+   "href": "/guides/calibration-ssb#what-calibration-does",
+   "lang": "en"
+  },
+  {
+   "id": "guide:calibration-ssb#how-to-set-it",
+   "kind": "guide",
+   "title": "How to set it",
+   "subtitle": "Calibration: zero-beating SSB",
+   "href": "/guides/calibration-ssb#how-to-set-it",
+   "lang": "en"
+  },
+  {
+   "id": "guide:calibration-ssb#in-the-app",
+   "kind": "guide",
+   "title": "In the app",
+   "subtitle": "Calibration: zero-beating SSB",
+   "href": "/guides/calibration-ssb#in-the-app",
+   "lang": "en"
+  },
+  {
+   "id": "guide:bandwidth-selectivity",
+   "kind": "guide",
+   "title": "Bandwidth & selectivity",
+   "subtitle": "Signal & audio",
+   "href": "/guides/bandwidth-selectivity",
+   "lang": "en",
+   "keywords": [
+    "How the ATS Mini’s filter bandwidth trades audio quality against interference rejection, the widths available per mode, and when to narrow down.",
+    "ATS Mini"
+   ]
+  },
+  {
+   "id": "guide:bandwidth-selectivity#the-widths-available",
+   "kind": "guide",
+   "title": "The widths available",
+   "subtitle": "Bandwidth & selectivity",
+   "href": "/guides/bandwidth-selectivity#the-widths-available",
+   "lang": "en"
+  },
+  {
+   "id": "guide:bandwidth-selectivity#how-to-choose",
+   "kind": "guide",
+   "title": "How to choose",
+   "subtitle": "Bandwidth & selectivity",
+   "href": "/guides/bandwidth-selectivity#how-to-choose",
+   "lang": "en"
+  },
+  {
+   "id": "guide:bandwidth-selectivity#in-the-app",
+   "kind": "guide",
+   "title": "In the app",
+   "subtitle": "Bandwidth & selectivity",
+   "href": "/guides/bandwidth-selectivity#in-the-app",
+   "lang": "en"
+  },
+  {
+   "id": "guide:gain-agc-attenuator",
+   "kind": "guide",
+   "title": "Gain: AGC, attenuator, AVC & soft mute",
+   "subtitle": "Signal & audio",
+   "href": "/guides/gain-agc-attenuator",
+   "lang": "en",
+   "keywords": [
+    "Manage the ATS Mini’s gain to tame strong signals and lift weak ones: AGC and the RF attenuator, plus the AVC and soft-mute menu settings.",
+    "ATS Mini"
+   ]
+  },
+  {
+   "id": "guide:gain-agc-attenuator#agc-and-the-attenuator",
+   "kind": "guide",
+   "title": "AGC and the attenuator",
+   "subtitle": "Gain: AGC, attenuator, AVC & soft mute",
+   "href": "/guides/gain-agc-attenuator#agc-and-the-attenuator",
+   "lang": "en"
+  },
+  {
+   "id": "guide:gain-agc-attenuator#when-to-reach-for-attenuation",
+   "kind": "guide",
+   "title": "When to reach for attenuation",
+   "subtitle": "Gain: AGC, attenuator, AVC & soft mute",
+   "href": "/guides/gain-agc-attenuator#when-to-reach-for-attenuation",
+   "lang": "en"
+  },
+  {
+   "id": "guide:gain-agc-attenuator#avc-and-soft-mute-from-the-device-menu",
+   "kind": "guide",
+   "title": "AVC and soft mute (from the device menu)",
+   "subtitle": "Gain: AGC, attenuator, AVC & soft mute",
+   "href": "/guides/gain-agc-attenuator#avc-and-soft-mute-from-the-device-menu",
+   "lang": "en"
+  },
+  {
+   "id": "guide:audio-streaming",
+   "kind": "guide",
+   "title": "Streaming the radio’s audio to your browser",
+   "subtitle": "Signal & audio",
+   "href": "/guides/audio-streaming",
+   "lang": "en",
+   "keywords": [
+    "Listen to the ATS Mini through your computer or phone by routing its audio output into the browser. The cable you need, the permission, and when it is worth it.",
+    "ATS Mini"
+   ]
+  },
+  {
+   "id": "guide:audio-streaming#what-you-need",
+   "kind": "guide",
+   "title": "What you need",
+   "subtitle": "Streaming the radio’s audio to your browser",
+   "href": "/guides/audio-streaming#what-you-need",
+   "lang": "en"
+  },
+  {
+   "id": "guide:audio-streaming#setting-it-up",
+   "kind": "guide",
+   "title": "Setting it up",
+   "subtitle": "Streaming the radio’s audio to your browser",
+   "href": "/guides/audio-streaming#setting-it-up",
+   "lang": "en"
+  },
+  {
+   "id": "guide:audio-streaming#when-it-s-worth-it",
+   "kind": "guide",
+   "title": "When it’s worth it",
+   "subtitle": "Streaming the radio’s audio to your browser",
+   "href": "/guides/audio-streaming#when-it-s-worth-it",
+   "lang": "en"
+  },
+  {
+   "id": "guide:seek-stations",
+   "kind": "guide",
+   "title": "Seek: hands-free station search",
+   "subtitle": "Finding stations",
+   "href": "/guides/seek-stations",
+   "lang": "en",
+   "keywords": [
+    "Let the ATS Mini scan the band and stop on the next listenable station. How seek works in the app, its sensitivity thresholds, and the SSB limitation.",
+    "ATS Mini"
+   ]
+  },
+  {
+   "id": "guide:seek-stations#how-it-works",
+   "kind": "guide",
+   "title": "How it works",
+   "subtitle": "Seek: hands-free station search",
+   "href": "/guides/seek-stations#how-it-works",
+   "lang": "en"
+  },
+  {
+   "id": "guide:seek-stations#adjusting-sensitivity",
+   "kind": "guide",
+   "title": "Adjusting sensitivity",
+   "subtitle": "Seek: hands-free station search",
+   "href": "/guides/seek-stations#adjusting-sensitivity",
+   "lang": "en"
+  },
+  {
+   "id": "guide:seek-stations#ssb-is-the-exception",
+   "kind": "guide",
+   "title": "SSB is the exception",
+   "subtitle": "Seek: hands-free station search",
+   "href": "/guides/seek-stations#ssb-is-the-exception",
+   "lang": "en"
+  },
+  {
+   "id": "guide:spectrum-scanner",
+   "kind": "guide",
+   "title": "The spectrum scanner",
+   "subtitle": "Finding stations",
+   "href": "/guides/spectrum-scanner",
+   "lang": "en",
+   "keywords": [
+    "Sweep a frequency range and chart signal strength to see where the activity is, a panadapter-style view the bare ATS Mini doesn’t have, then tune to a peak.",
+    "ATS Mini"
+   ]
+  },
+  {
+   "id": "guide:spectrum-scanner#running-a-scan",
+   "kind": "guide",
+   "title": "Running a scan",
+   "subtitle": "The spectrum scanner",
+   "href": "/guides/spectrum-scanner#running-a-scan",
+   "lang": "en"
+  },
+  {
+   "id": "guide:spectrum-scanner#reading-the-chart",
+   "kind": "guide",
+   "title": "Reading the chart",
+   "subtitle": "The spectrum scanner",
+   "href": "/guides/spectrum-scanner#reading-the-chart",
+   "lang": "en"
+  },
+  {
+   "id": "guide:spectrum-scanner#from-peak-to-listening",
+   "kind": "guide",
+   "title": "From peak to listening",
+   "subtitle": "The spectrum scanner",
+   "href": "/guides/spectrum-scanner#from-peak-to-listening",
+   "lang": "en"
+  },
+  {
+   "id": "guide:spectrum-scanner#choosing-the-range-and-step",
+   "kind": "guide",
+   "title": "Choosing the range and step",
+   "subtitle": "The spectrum scanner",
+   "href": "/guides/spectrum-scanner#choosing-the-range-and-step",
+   "lang": "en"
+  },
+  {
+   "id": "guide:memory-channels",
+   "kind": "guide",
+   "title": "Memory channels: build, edit, upload & back up",
+   "subtitle": "Memory & schedules",
+   "href": "/guides/memory-channels",
+   "lang": "en",
+   "keywords": [
+    "Read, edit and curate the ATS Mini’s 99 memory slots from your browser, upload them back with per-slot verification, and back up or share them as a file.",
+    "ATS Mini"
+   ]
+  },
+  {
+   "id": "guide:memory-channels#reading-what-s-on-the-radio",
+   "kind": "guide",
+   "title": "Reading what’s on the radio",
+   "subtitle": "Memory channels: build, edit, upload & back up",
+   "href": "/guides/memory-channels#reading-what-s-on-the-radio",
+   "lang": "en"
+  },
+  {
+   "id": "guide:memory-channels#editing-adding-and-deleting",
+   "kind": "guide",
+   "title": "Editing, adding and deleting",
+   "subtitle": "Memory channels: build, edit, upload & back up",
+   "href": "/guides/memory-channels#editing-adding-and-deleting",
+   "lang": "en"
+  },
+  {
+   "id": "guide:memory-channels#slot-names-firmware-2-42-and-newer",
+   "kind": "guide",
+   "title": "Slot names (firmware 2.42 and newer)",
+   "subtitle": "Memory channels: build, edit, upload & back up",
+   "href": "/guides/memory-channels#slot-names-firmware-2-42-and-newer",
+   "lang": "en"
+  },
+  {
+   "id": "guide:memory-channels#uploading-with-verification",
+   "kind": "guide",
+   "title": "Uploading with verification",
+   "subtitle": "Memory channels: build, edit, upload & back up",
+   "href": "/guides/memory-channels#uploading-with-verification",
+   "lang": "en"
+  },
+  {
+   "id": "guide:memory-channels#recall-jump-to-a-saved-station",
+   "kind": "guide",
+   "title": "Recall: jump to a saved station",
+   "subtitle": "Memory channels: build, edit, upload & back up",
+   "href": "/guides/memory-channels#recall-jump-to-a-saved-station",
+   "lang": "en"
+  },
+  {
+   "id": "guide:memory-channels#back-up-restore-and-share",
+   "kind": "guide",
+   "title": "Back up, restore and share",
+   "subtitle": "Memory channels: build, edit, upload & back up",
+   "href": "/guides/memory-channels#back-up-restore-and-share",
+   "lang": "en"
+  },
+  {
+   "id": "guide:eibi-schedule-browser",
+   "kind": "guide",
+   "title": "The EiBi shortwave schedule browser",
+   "subtitle": "Memory & schedules",
+   "href": "/guides/eibi-schedule-browser",
+   "lang": "en",
+   "keywords": [
+    "Find out what is broadcasting on shortwave right now: browse the built-in EiBi schedule, filter by on-air time, distance and language, and tune the ATS Mini or an RTL-SDR in one click.",
+    "ATS Mini",
+    "RTL-SDR"
+   ]
+  },
+  {
+   "id": "guide:eibi-schedule-browser#it-s-built-in-and-works-offline",
+   "kind": "guide",
+   "title": "It’s built in, and works offline",
+   "subtitle": "The EiBi shortwave schedule browser",
+   "href": "/guides/eibi-schedule-browser#it-s-built-in-and-works-offline",
+   "lang": "en"
+  },
+  {
+   "id": "guide:eibi-schedule-browser#what-s-on-air-now",
+   "kind": "guide",
+   "title": "What’s on air now",
+   "subtitle": "The EiBi shortwave schedule browser",
+   "href": "/guides/eibi-schedule-browser#what-s-on-air-now",
+   "lang": "en"
+  },
+  {
+   "id": "guide:eibi-schedule-browser#sort-by-distance",
+   "kind": "guide",
+   "title": "Sort by distance",
+   "subtitle": "The EiBi shortwave schedule browser",
+   "href": "/guides/eibi-schedule-browser#sort-by-distance",
+   "lang": "en"
+  },
+  {
+   "id": "guide:eibi-schedule-browser#search-and-group",
+   "kind": "guide",
+   "title": "Search and group",
+   "subtitle": "The EiBi shortwave schedule browser",
+   "href": "/guides/eibi-schedule-browser#search-and-group",
+   "lang": "en"
+  },
+  {
+   "id": "guide:eibi-schedule-browser#from-listing-to-listening",
+   "kind": "guide",
+   "title": "From listing to listening",
+   "subtitle": "The EiBi shortwave schedule browser",
+   "href": "/guides/eibi-schedule-browser#from-listing-to-listening",
+   "lang": "en"
+  },
+  {
+   "id": "guide:eibi-schedule-browser#eibi-with-an-rtl-sdr",
+   "kind": "guide",
+   "title": "EiBi with an RTL-SDR",
+   "subtitle": "The EiBi shortwave schedule browser",
+   "href": "/guides/eibi-schedule-browser#eibi-with-an-rtl-sdr",
+   "lang": "en"
+  },
+  {
+   "id": "guide:display-themes",
+   "kind": "guide",
+   "title": "Display & themes: backlight, colour themes & the theme editor",
+   "subtitle": "Display & personalisation",
+   "href": "/guides/display-themes",
+   "lang": "en",
+   "keywords": [
+    "Adjust the ATS Mini’s screen brightness, pick a built-in colour theme, and design your own from the browser with a live colour editor you can export and share.",
+    "ATS Mini"
+   ]
+  },
+  {
+   "id": "guide:display-themes#backlight-brightness",
+   "kind": "guide",
+   "title": "Backlight brightness",
+   "subtitle": "Display & themes: backlight, colour themes & the theme editor",
+   "href": "/guides/display-themes#backlight-brightness",
+   "lang": "en"
+  },
+  {
+   "id": "guide:display-themes#built-in-colour-themes",
+   "kind": "guide",
+   "title": "Built-in colour themes",
+   "subtitle": "Display & themes: backlight, colour themes & the theme editor",
+   "href": "/guides/display-themes#built-in-colour-themes",
+   "lang": "en"
+  },
+  {
+   "id": "guide:display-themes#the-theme-editor",
+   "kind": "guide",
+   "title": "The theme editor",
+   "subtitle": "Display & themes: backlight, colour themes & the theme editor",
+   "href": "/guides/display-themes#the-theme-editor",
+   "lang": "en"
+  },
+  {
+   "id": "guide:display-themes#layout-and-zoom-from-the-device-menu",
+   "kind": "guide",
+   "title": "Layout and zoom (from the device menu)",
+   "subtitle": "Display & themes: backlight, colour themes & the theme editor",
+   "href": "/guides/display-themes#layout-and-zoom-from-the-device-menu",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rds",
+   "kind": "guide",
+   "title": "RDS & FM extras",
+   "subtitle": "Display & personalisation",
+   "href": "/guides/rds",
+   "lang": "en",
+   "keywords": [
+    "What FM carries beyond audio: RDS station names, radio text and clock, plus the regional de-emphasis setting, on the ATS Mini and in the app’s RTL-SDR mode.",
+    "ATS Mini",
+    "RTL-SDR"
+   ]
+  },
+  {
+   "id": "guide:rds#what-rds-shows",
+   "kind": "guide",
+   "title": "What RDS shows",
+   "subtitle": "RDS & FM extras",
+   "href": "/guides/rds#what-rds-shows",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rds#fm-de-emphasis-set-it-for-your-region",
+   "kind": "guide",
+   "title": "FM de-emphasis (set it for your region)",
+   "subtitle": "RDS & FM extras",
+   "href": "/guides/rds#fm-de-emphasis-set-it-for-your-region",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rds#in-the-app",
+   "kind": "guide",
+   "title": "In the app",
+   "subtitle": "RDS & FM extras",
+   "href": "/guides/rds#in-the-app",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rds#rds-with-an-rtl-sdr",
+   "kind": "guide",
+   "title": "RDS with an RTL-SDR",
+   "subtitle": "RDS & FM extras",
+   "href": "/guides/rds#rds-with-an-rtl-sdr",
+   "lang": "en"
+  },
+  {
+   "id": "guide:screenshots-and-gallery",
+   "kind": "guide",
+   "title": "Screenshots & the gallery",
+   "subtitle": "Capture & power",
+   "href": "/guides/screenshots-and-gallery",
+   "lang": "en",
+   "keywords": [
+    "Capture the ATS Mini’s display into your browser, manually or automatically after each change, view a session gallery, and save the images.",
+    "ATS Mini"
+   ]
+  },
+  {
+   "id": "guide:screenshots-and-gallery#taking-a-screenshot",
+   "kind": "guide",
+   "title": "Taking a screenshot",
+   "subtitle": "Screenshots & the gallery",
+   "href": "/guides/screenshots-and-gallery#taking-a-screenshot",
+   "lang": "en"
+  },
+  {
+   "id": "guide:screenshots-and-gallery#auto-screenshot",
+   "kind": "guide",
+   "title": "Auto-screenshot",
+   "subtitle": "Screenshots & the gallery",
+   "href": "/guides/screenshots-and-gallery#auto-screenshot",
+   "lang": "en"
+  },
+  {
+   "id": "guide:screenshots-and-gallery#the-gallery",
+   "kind": "guide",
+   "title": "The gallery",
+   "subtitle": "Screenshots & the gallery",
+   "href": "/guides/screenshots-and-gallery#the-gallery",
+   "lang": "en"
+  },
+  {
+   "id": "guide:screenshots-and-gallery#a-couple-of-gotchas",
+   "kind": "guide",
+   "title": "A couple of gotchas",
+   "subtitle": "Screenshots & the gallery",
+   "href": "/guides/screenshots-and-gallery#a-couple-of-gotchas",
+   "lang": "en"
+  },
+  {
+   "id": "guide:power-battery-sleep",
+   "kind": "guide",
+   "title": "Power management: battery & sleep",
+   "subtitle": "Capture & power",
+   "href": "/guides/power-battery-sleep",
+   "lang": "en",
+   "keywords": [
+    "Read the ATS Mini’s battery level, understand its sleep modes and how they save power, and know why a sleeping screen blocks screenshots.",
+    "ATS Mini"
+   ]
+  },
+  {
+   "id": "guide:power-battery-sleep#battery-level",
+   "kind": "guide",
+   "title": "Battery level",
+   "subtitle": "Power management: battery & sleep",
+   "href": "/guides/power-battery-sleep#battery-level",
+   "lang": "en"
+  },
+  {
+   "id": "guide:power-battery-sleep#sleep",
+   "kind": "guide",
+   "title": "Sleep",
+   "subtitle": "Power management: battery & sleep",
+   "href": "/guides/power-battery-sleep#sleep",
+   "lang": "en"
+  },
+  {
+   "id": "guide:power-battery-sleep#off-timer-and-amplifier-class-firmware-2-43-and-newer",
+   "kind": "guide",
+   "title": "Off Timer and amplifier class (firmware 2.43 and newer)",
+   "subtitle": "Power management: battery & sleep",
+   "href": "/guides/power-battery-sleep#off-timer-and-amplifier-class-firmware-2-43-and-newer",
+   "lang": "en"
+  },
+  {
+   "id": "guide:power-battery-sleep#why-a-sleeping-screen-matters-in-the-app",
+   "kind": "guide",
+   "title": "Why a sleeping screen matters in the app",
+   "subtitle": "Power management: battery & sleep",
+   "href": "/guides/power-battery-sleep#why-a-sleeping-screen-matters-in-the-app",
+   "lang": "en"
+  },
+  {
+   "id": "guide:propagation-weather",
+   "kind": "guide",
+   "title": "Propagation & weather widgets",
+   "subtitle": "Advanced & conditions",
+   "href": "/guides/propagation-weather",
+   "lang": "en",
+   "keywords": [
+    "See which HF bands are likely open before you tune: solar conditions, per-band day/night ratings and VHF phenomena, plus local weather, right in the app.",
+    "ATS Mini"
+   ]
+  },
+  {
+   "id": "guide:propagation-weather#solar-conditions",
+   "kind": "guide",
+   "title": "Solar conditions",
+   "subtitle": "Propagation & weather widgets",
+   "href": "/guides/propagation-weather#solar-conditions",
+   "lang": "en"
+  },
+  {
+   "id": "guide:propagation-weather#band-conditions-at-a-glance",
+   "kind": "guide",
+   "title": "Band conditions at a glance",
+   "subtitle": "Propagation & weather widgets",
+   "href": "/guides/propagation-weather#band-conditions-at-a-glance",
+   "lang": "en"
+  },
+  {
+   "id": "guide:propagation-weather#local-weather",
+   "kind": "guide",
+   "title": "Local weather",
+   "subtitle": "Propagation & weather widgets",
+   "href": "/guides/propagation-weather#local-weather",
+   "lang": "en"
+  },
+  {
+   "id": "guide:keyboard-shortcuts-terminal",
+   "kind": "guide",
+   "title": "Keyboard shortcuts & the terminal",
+   "subtitle": "Advanced & conditions",
+   "href": "/guides/keyboard-shortcuts-terminal",
+   "lang": "en",
+   "keywords": [
+    "Operate the whole ATS Mini from the keyboard, and use the terminal log to see what the app is doing and troubleshoot when something misbehaves.",
+    "ATS Mini"
+   ]
+  },
+  {
+   "id": "guide:keyboard-shortcuts-terminal#keyboard-shortcuts",
+   "kind": "guide",
+   "title": "Keyboard shortcuts",
+   "subtitle": "Keyboard shortcuts & the terminal",
+   "href": "/guides/keyboard-shortcuts-terminal#keyboard-shortcuts",
+   "lang": "en"
+  },
+  {
+   "id": "guide:keyboard-shortcuts-terminal#the-terminal",
+   "kind": "guide",
+   "title": "The terminal",
+   "subtitle": "Keyboard shortcuts & the terminal",
+   "href": "/guides/keyboard-shortcuts-terminal#the-terminal",
+   "lang": "en"
+  },
+  {
+   "id": "guide:firmware-versions",
+   "kind": "guide",
+   "title": "Firmware-Versionen: Was ab 2.34 möglich ist",
+   "subtitle": "Nachschlagen",
+   "href": "/guides/firmware-versions",
+   "keywords": [
+    "Wie sich die App an die Firmware deines ATS Mini anpasst und welche Funktionen (schnelles Abstimmen, Bluetooth und mehr) Firmware 2.34 oder neuer brauchen.",
+    "ATS Mini"
+   ]
+  },
+  {
+   "id": "guide:firmware-versions#was-firmware-2-34-oder-neuer-braucht",
+   "kind": "guide",
+   "title": "Was Firmware 2.34 oder neuer braucht",
+   "subtitle": "Firmware-Versionen: Was ab 2.34 möglich ist",
+   "href": "/guides/firmware-versions#was-firmware-2-34-oder-neuer-braucht"
+  },
+  {
+   "id": "guide:firmware-versions#was-spatere-versionen-geandert-haben-2-41-bis-2-48",
+   "kind": "guide",
+   "title": "Was spätere Versionen geändert haben (2.41 bis 2.48)",
+   "subtitle": "Firmware-Versionen: Was ab 2.34 möglich ist",
+   "href": "/guides/firmware-versions#was-spatere-versionen-geandert-haben-2-41-bis-2-48"
+  },
+  {
+   "id": "guide:firmware-versions#altere-firmware-funktioniert-weiterhin",
+   "kind": "guide",
+   "title": "Ältere Firmware funktioniert weiterhin",
+   "subtitle": "Firmware-Versionen: Was ab 2.34 möglich ist",
+   "href": "/guides/firmware-versions#altere-firmware-funktioniert-weiterhin"
+  },
+  {
+   "id": "guide:firmware-versions#firmware-die-nicht-die-offizielle-ist",
+   "kind": "guide",
+   "title": "Firmware, die nicht die offizielle ist",
+   "subtitle": "Firmware-Versionen: Was ab 2.34 möglich ist",
+   "href": "/guides/firmware-versions#firmware-die-nicht-die-offizielle-ist"
+  },
+  {
+   "id": "guide:firmware-versions#firmware-aktuell-halten",
+   "kind": "guide",
+   "title": "Firmware aktuell halten",
+   "subtitle": "Firmware-Versionen: Was ab 2.34 möglich ist",
+   "href": "/guides/firmware-versions#firmware-aktuell-halten"
+  },
+  {
+   "id": "guide:alternative-firmware",
+   "kind": "guide",
+   "title": "Alternative firmware: Monster and Berndt",
+   "subtitle": "Reference",
+   "href": "/guides/alternative-firmware",
+   "lang": "en",
+   "keywords": [
+    "Which ATS Mini firmware the app works with, why it sometimes asks you to confirm one, and what changes on screen when you flash the Monster fork or H. J. Berndt’s firmware.",
+    "ATS Mini"
+   ]
+  },
+  {
+   "id": "guide:alternative-firmware#the-three-firmwares",
+   "kind": "guide",
+   "title": "The three firmwares",
+   "subtitle": "Alternative firmware: Monster and Berndt",
+   "href": "/guides/alternative-firmware#the-three-firmwares",
+   "lang": "en"
+  },
+  {
+   "id": "guide:alternative-firmware#do-i-have-to-tell-the-app-which-firmware-i-have",
+   "kind": "guide",
+   "title": "Do I have to tell the app which firmware I have?",
+   "subtitle": "Alternative firmware: Monster and Berndt",
+   "href": "/guides/alternative-firmware#do-i-have-to-tell-the-app-which-firmware-i-have",
+   "lang": "en"
+  },
+  {
+   "id": "guide:alternative-firmware#why-is-the-app-asking-me-to-confirm-and-is-it-safe-to-say-yes",
+   "kind": "guide",
+   "title": "Why is the app asking me to confirm, and is it safe to say yes?",
+   "subtitle": "Alternative firmware: Monster and Berndt",
+   "href": "/guides/alternative-firmware#why-is-the-app-asking-me-to-confirm-and-is-it-safe-to-say-yes",
+   "lang": "en"
+  },
+  {
+   "id": "guide:alternative-firmware#when-the-app-cannot-tell",
+   "kind": "guide",
+   "title": "When the app cannot tell",
+   "subtitle": "Alternative firmware: Monster and Berndt",
+   "href": "/guides/alternative-firmware#when-the-app-cannot-tell",
+   "lang": "en"
+  },
+  {
+   "id": "guide:alternative-firmware#why-have-some-controls-disappeared-since-i-flashed-a-different-firmware",
+   "kind": "guide",
+   "title": "Why have some controls disappeared since I flashed a different firmware?",
+   "subtitle": "Alternative firmware: Monster and Berndt",
+   "href": "/guides/alternative-firmware#why-have-some-controls-disappeared-since-i-flashed-a-different-firmware",
+   "lang": "en"
+  },
+  {
+   "id": "guide:alternative-firmware#why-is-this-firmware-so-slow-to-accept-my-clicks",
+   "kind": "guide",
+   "title": "Why is this firmware so slow to accept my clicks?",
+   "subtitle": "Alternative firmware: Monster and Berndt",
+   "href": "/guides/alternative-firmware#why-is-this-firmware-so-slow-to-accept-my-clicks",
+   "lang": "en"
+  },
+  {
+   "id": "guide:alternative-firmware#i-flashed-the-monster-fork-and-my-radio-behaves-oddly",
+   "kind": "guide",
+   "title": "I flashed the Monster fork and my radio behaves oddly",
+   "subtitle": "Alternative firmware: Monster and Berndt",
+   "href": "/guides/alternative-firmware#i-flashed-the-monster-fork-and-my-radio-behaves-oddly",
+   "lang": "en"
+  },
+  {
+   "id": "guide:alternative-firmware#can-i-still-use-my-memory-slots-the-theme-editor-the-spectrum-scanner",
+   "kind": "guide",
+   "title": "Can I still use my memory slots, the theme editor, the spectrum scanner?",
+   "subtitle": "Alternative firmware: Monster and Berndt",
+   "href": "/guides/alternative-firmware#can-i-still-use-my-memory-slots-the-theme-editor-the-spectrum-scanner",
+   "lang": "en"
+  },
+  {
+   "id": "guide:alternative-firmware#berndt-the-rest-of-the-honest-list",
+   "kind": "guide",
+   "title": "Berndt: the rest of the honest list",
+   "subtitle": "Alternative firmware: Monster and Berndt",
+   "href": "/guides/alternative-firmware#berndt-the-rest-of-the-honest-list",
+   "lang": "en"
+  },
+  {
+   "id": "guide:installing-firmware",
+   "kind": "guide",
+   "title": "Firmware auf dem ATS Mini V3 und V4 installieren",
+   "subtitle": "Firmware und Wiederherstellung",
+   "href": "/guides/installing-firmware",
+   "keywords": [
+    "Welchen Firmware-Build dein ATS Mini V3 oder V4 braucht, wie du OSPI von QSPI unterscheidest und vier Wege zum Flashen, angefangen beim Installer dieser Website.",
+    "ATS Mini"
+   ]
+  },
+  {
+   "id": "guide:installing-firmware#drei-archive-eines-davon-ist-deins",
+   "kind": "guide",
+   "title": "Drei Archive, eines davon ist deins",
+   "subtitle": "Firmware auf dem ATS Mini V3 und V4 installieren",
+   "href": "/guides/installing-firmware#drei-archive-eines-davon-ist-deins"
+  },
+  {
+   "id": "guide:installing-firmware#ospi-oder-qspi-so-unterscheidest-du-sie",
+   "kind": "guide",
+   "title": "OSPI oder QSPI: So unterscheidest du sie",
+   "subtitle": "Firmware auf dem ATS Mini V3 und V4 installieren",
+   "href": "/guides/installing-firmware#ospi-oder-qspi-so-unterscheidest-du-sie"
+  },
+  {
+   "id": "guide:installing-firmware#installieren-mit-dieser-website",
+   "kind": "guide",
+   "title": "Installieren mit dieser Website",
+   "subtitle": "Firmware auf dem ATS Mini V3 und V4 installieren",
+   "href": "/guides/installing-firmware#installieren-mit-dieser-website"
+  },
+  {
+   "id": "guide:installing-firmware#zwei-dinge-sobald-das-schreiben-fertig-ist",
+   "kind": "guide",
+   "title": "Zwei Dinge, sobald das Schreiben fertig ist",
+   "subtitle": "Firmware auf dem ATS Mini V3 und V4 installieren",
+   "href": "/guides/installing-firmware#zwei-dinge-sobald-das-schreiben-fertig-ist"
+  },
+  {
+   "id": "guide:installing-firmware#was-wohin-gehort",
+   "kind": "guide",
+   "title": "Was wohin gehört",
+   "subtitle": "Firmware auf dem ATS Mini V3 und V4 installieren",
+   "href": "/guides/installing-firmware#was-wohin-gehort"
+  },
+  {
+   "id": "guide:installing-firmware#ohne-diese-website",
+   "kind": "guide",
+   "title": "Ohne diese Website",
+   "subtitle": "Firmware auf dem ATS Mini V3 und V4 installieren",
+   "href": "/guides/installing-firmware#ohne-diese-website"
+  },
+  {
+   "id": "guide:installing-firmware#bevor-du-irgendetwas-schreibst",
+   "kind": "guide",
+   "title": "Bevor du irgendetwas schreibst",
+   "subtitle": "Firmware auf dem ATS Mini V3 und V4 installieren",
+   "href": "/guides/installing-firmware#bevor-du-irgendetwas-schreibst"
+  },
+  {
+   "id": "guide:firmware-backup-recovery",
+   "kind": "guide",
+   "title": "Firmware backup and recovery",
+   "subtitle": "Firmware & recovery",
+   "href": "/guides/firmware-backup-recovery",
+   "lang": "en",
+   "keywords": [
+    "The radio will not start after a flash: what to do, in order. Then how to take a full backup before you write, how to put one back, and what a failed write actually looks like.",
+    "ATS Mini"
+   ]
+  },
+  {
+   "id": "guide:firmware-backup-recovery#the-radio-will-not-start-after-a-flash",
+   "kind": "guide",
+   "title": "The radio will not start after a flash",
+   "subtitle": "Firmware backup and recovery",
+   "href": "/guides/firmware-backup-recovery#the-radio-will-not-start-after-a-flash",
+   "lang": "en"
+  },
+  {
+   "id": "guide:firmware-backup-recovery#forcing-recovery-mode-by-hand",
+   "kind": "guide",
+   "title": "Forcing recovery mode by hand",
+   "subtitle": "Firmware backup and recovery",
+   "href": "/guides/firmware-backup-recovery#forcing-recovery-mode-by-hand",
+   "lang": "en"
+  },
+  {
+   "id": "guide:firmware-backup-recovery#what-boot-and-reset-actually-do",
+   "kind": "guide",
+   "title": "What BOOT and RESET actually do",
+   "subtitle": "Firmware backup and recovery",
+   "href": "/guides/firmware-backup-recovery#what-boot-and-reset-actually-do",
+   "lang": "en"
+  },
+  {
+   "id": "guide:firmware-backup-recovery#taking-a-backup-before-you-write",
+   "kind": "guide",
+   "title": "Taking a backup before you write",
+   "subtitle": "Firmware backup and recovery",
+   "href": "/guides/firmware-backup-recovery#taking-a-backup-before-you-write",
+   "lang": "en"
+  },
+  {
+   "id": "guide:firmware-backup-recovery#restoring-a-backup",
+   "kind": "guide",
+   "title": "Restoring a backup",
+   "subtitle": "Firmware backup and recovery",
+   "href": "/guides/firmware-backup-recovery#restoring-a-backup",
+   "lang": "en"
+  },
+  {
+   "id": "guide:firmware-backup-recovery#what-a-failed-write-looks-like",
+   "kind": "guide",
+   "title": "What a failed write looks like",
+   "subtitle": "Firmware backup and recovery",
+   "href": "/guides/firmware-backup-recovery#what-a-failed-write-looks-like",
+   "lang": "en"
+  },
+  {
+   "id": "guide:firmware-backup-recovery#when-it-is-not-the-firmware",
+   "kind": "guide",
+   "title": "When it is not the firmware",
+   "subtitle": "Firmware backup and recovery",
+   "href": "/guides/firmware-backup-recovery#when-it-is-not-the-firmware",
+   "lang": "en"
+  },
+  {
+   "id": "guide:installing-monster-firmware",
+   "kind": "guide",
+   "title": "Installing the Monster fork",
+   "subtitle": "Firmware & recovery",
+   "href": "/guides/installing-monster-firmware",
+   "lang": "en",
+   "keywords": [
+    "The Monster fork of the ATS Mini firmware publishes no releases, but prebuilt binaries do exist — in a folder its README never mentions. What is there, what it runs on, and how to write it.",
+    "ATS Mini"
+   ]
+  },
+  {
+   "id": "guide:installing-monster-firmware#no-releases-but-there-are-binaries",
+   "kind": "guide",
+   "title": "No releases, but there are binaries",
+   "subtitle": "Installing the Monster fork",
+   "href": "/guides/installing-monster-firmware#no-releases-but-there-are-binaries",
+   "lang": "en"
+  },
+  {
+   "id": "guide:installing-monster-firmware#one-build-and-it-is-the-octal-one",
+   "kind": "guide",
+   "title": "One build, and it is the octal one",
+   "subtitle": "Installing the Monster fork",
+   "href": "/guides/installing-monster-firmware#one-build-and-it-is-the-octal-one",
+   "lang": "en"
+  },
+  {
+   "id": "guide:installing-monster-firmware#what-this-site-s-installer-can-do-with-it",
+   "kind": "guide",
+   "title": "What this site’s installer can do with it",
+   "subtitle": "Installing the Monster fork",
+   "href": "/guides/installing-monster-firmware#what-this-site-s-installer-can-do-with-it",
+   "lang": "en"
+  },
+  {
+   "id": "guide:installing-monster-firmware#before-you-flash-it",
+   "kind": "guide",
+   "title": "Before you flash it",
+   "subtitle": "Installing the Monster fork",
+   "href": "/guides/installing-monster-firmware#before-you-flash-it",
+   "lang": "en"
+  },
+  {
+   "id": "guide:installing-berndt-firmware",
+   "kind": "guide",
+   "title": "Die Firmware von H. J. Berndt installieren",
+   "subtitle": "Firmware und Wiederherstellung",
+   "href": "/guides/installing-berndt-firmware",
+   "keywords": [
+    "ATS-Mini-Firmware von H. J. Berndt: woher sie kommt, was du herunterlädst, wie du sie flashst, was in dieser App dann fehlt und wie du zur offiziellen zurückkommst.",
+    "ATS Mini"
+   ]
+  },
+  {
+   "id": "guide:installing-berndt-firmware#was-du-herunterladst",
+   "kind": "guide",
+   "title": "Was du herunterlädst",
+   "subtitle": "Die Firmware von H. J. Berndt installieren",
+   "href": "/guides/installing-berndt-firmware#was-du-herunterladst"
+  },
+  {
+   "id": "guide:installing-berndt-firmware#wofur-sie-geschrieben-wurde",
+   "kind": "guide",
+   "title": "Wofür sie geschrieben wurde",
+   "subtitle": "Die Firmware von H. J. Berndt installieren",
+   "href": "/guides/installing-berndt-firmware#wofur-sie-geschrieben-wurde"
+  },
+  {
+   "id": "guide:installing-berndt-firmware#schreiben",
+   "kind": "guide",
+   "title": "Schreiben",
+   "subtitle": "Die Firmware von H. J. Berndt installieren",
+   "href": "/guides/installing-berndt-firmware#schreiben"
+  },
+  {
+   "id": "guide:installing-berndt-firmware#das-meiste-in-dieser-app-bleibt-stumm",
+   "kind": "guide",
+   "title": "Das meiste in dieser App bleibt stumm",
+   "subtitle": "Die Firmware von H. J. Berndt installieren",
+   "href": "/guides/installing-berndt-firmware#das-meiste-in-dieser-app-bleibt-stumm"
+  },
+  {
+   "id": "guide:installing-berndt-firmware#zuruck-zur-offiziellen-firmware",
+   "kind": "guide",
+   "title": "Zurück zur offiziellen Firmware",
+   "subtitle": "Die Firmware von H. J. Berndt installieren",
+   "href": "/guides/installing-berndt-firmware#zuruck-zur-offiziellen-firmware"
+  },
+  {
+   "id": "guide:best-antenna-for-ats-mini",
+   "kind": "guide",
+   "title": "Die beste Antenne für das ATS Mini",
+   "subtitle": "Auswahl und Kauf",
+   "href": "/guides/best-antenna-for-ats-mini",
+   "keywords": [
+    "Welche Antenne für das ATS Mini? Empfehlungen für Wohnung, Reise, Balkon und Garten, dazu das Gegengewicht, das fast nichts kostet und auf Kurzwelle viel bringt.",
+    "ATS Mini"
+   ]
+  },
+  {
+   "id": "guide:best-antenna-for-ats-mini#die-kurze-antwort-nach-situation",
+   "kind": "guide",
+   "title": "Die kurze Antwort, nach Situation",
+   "subtitle": "Die beste Antenne für das ATS Mini",
+   "href": "/guides/best-antenna-for-ats-mini#die-kurze-antwort-nach-situation"
+  },
+  {
+   "id": "guide:best-antenna-for-ats-mini#so-wahlst-du-aus-drei-fragen",
+   "kind": "guide",
+   "title": "So wählst du aus: drei Fragen",
+   "subtitle": "Die beste Antenne für das ATS Mini",
+   "href": "/guides/best-antenna-for-ats-mini#so-wahlst-du-aus-drei-fragen"
+  },
+  {
+   "id": "guide:best-antenna-for-ats-mini#stab-draht-loop-oder-aktiv",
+   "kind": "guide",
+   "title": "Stab, Draht, Loop oder aktiv",
+   "subtitle": "Die beste Antenne für das ATS Mini",
+   "href": "/guides/best-antenna-for-ats-mini#stab-draht-loop-oder-aktiv"
+  },
+  {
+   "id": "guide:best-antenna-for-ats-mini#das-gegengewicht-die-verbesserung-die-fast-nichts-kostet",
+   "kind": "guide",
+   "title": "Das Gegengewicht: die Verbesserung, die fast nichts kostet",
+   "subtitle": "Die beste Antenne für das ATS Mini",
+   "href": "/guides/best-antenna-for-ats-mini#das-gegengewicht-die-verbesserung-die-fast-nichts-kostet"
+  },
+  {
+   "id": "guide:best-antenna-for-ats-mini#achte-auf-den-stecker",
+   "kind": "guide",
+   "title": "Achte auf den Stecker",
+   "subtitle": "Die beste Antenne für das ATS Mini",
+   "href": "/guides/best-antenna-for-ats-mini#achte-auf-den-stecker"
+  },
+  {
+   "id": "guide:ats-mini-starter-kit",
+   "kind": "guide",
+   "title": "ATS Mini starter kit: everything you need",
+   "subtitle": "Choosing & buying",
+   "href": "/guides/ats-mini-starter-kit",
+   "lang": "en",
+   "keywords": [
+    "The complete ATS Mini starter kit, item by item: the radio, a data-capable USB-C cable, an antenna and counterpoise, earphones — what each part is for, what it roughly costs, and what can wait.",
+    "ATS Mini"
+   ]
+  },
+  {
+   "id": "guide:ats-mini-starter-kit#the-essential-kit",
+   "kind": "guide",
+   "title": "The essential kit",
+   "subtitle": "ATS Mini starter kit: everything you need",
+   "href": "/guides/ats-mini-starter-kit#the-essential-kit",
+   "lang": "en"
+  },
+  {
+   "id": "guide:ats-mini-starter-kit#what-the-kit-roughly-costs",
+   "kind": "guide",
+   "title": "What the kit roughly costs",
+   "subtitle": "ATS Mini starter kit: everything you need",
+   "href": "/guides/ats-mini-starter-kit#what-the-kit-roughly-costs",
+   "lang": "en"
+  },
+  {
+   "id": "guide:ats-mini-starter-kit#worth-adding-later",
+   "kind": "guide",
+   "title": "Worth adding later",
+   "subtitle": "ATS Mini starter kit: everything you need",
+   "href": "/guides/ats-mini-starter-kit#worth-adding-later",
+   "lang": "en"
+  },
+  {
+   "id": "guide:ats-mini-starter-kit#first-hour-with-the-kit",
+   "kind": "guide",
+   "title": "First hour with the kit",
+   "subtitle": "ATS Mini starter kit: everything you need",
+   "href": "/guides/ats-mini-starter-kit#first-hour-with-the-kit",
+   "lang": "en"
+  },
+  {
+   "id": "guide:ats-mini-versions-compared",
+   "kind": "guide",
+   "title": "ATS Mini V3, V4 und V4b im Vergleich: Gibt es eine V5?",
+   "subtitle": "Auswahl und Kauf",
+   "href": "/guides/ats-mini-versions-compared",
+   "keywords": [
+    "AMNVOLT ATS Mini V3, V3S, V4 und V4b im Vergleich: was sich geändert hat, was gleich blieb, welche du kaufen solltest und warum „V5“-Angebote verdächtig sind.",
+    "ATS Mini"
+   ]
+  },
+  {
+   "id": "guide:ats-mini-versions-compared#die-vergleichstabelle",
+   "kind": "guide",
+   "title": "Die Vergleichstabelle",
+   "subtitle": "ATS Mini V3, V4 und V4b im Vergleich: Gibt es eine V5?",
+   "href": "/guides/ats-mini-versions-compared#die-vergleichstabelle"
+  },
+  {
+   "id": "guide:ats-mini-versions-compared#was-jede-revision-wirklich-geandert-hat",
+   "kind": "guide",
+   "title": "Was jede Revision wirklich geändert hat",
+   "subtitle": "ATS Mini V3, V4 und V4b im Vergleich: Gibt es eine V5?",
+   "href": "/guides/ats-mini-versions-compared#was-jede-revision-wirklich-geandert-hat"
+  },
+  {
+   "id": "guide:ats-mini-versions-compared#welche-solltest-du-kaufen",
+   "kind": "guide",
+   "title": "Welche solltest du kaufen?",
+   "subtitle": "ATS Mini V3, V4 und V4b im Vergleich: Gibt es eine V5?",
+   "href": "/guides/ats-mini-versions-compared#welche-solltest-du-kaufen"
+  },
+  {
+   "id": "guide:ats-mini-versions-compared#firmware-der-gro-e-gleichmacher",
+   "kind": "guide",
+   "title": "Firmware: der große Gleichmacher",
+   "subtitle": "ATS Mini V3, V4 und V4b im Vergleich: Gibt es eine V5?",
+   "href": "/guides/ats-mini-versions-compared#firmware-der-gro-e-gleichmacher"
+  },
+  {
+   "id": "guide:rtl-sdr-getting-started",
+   "kind": "guide",
+   "title": "Getting started with an RTL-SDR in the browser",
+   "subtitle": "Connection & basics",
+   "href": "/guides/rtl-sdr-getting-started",
+   "lang": "en",
+   "keywords": [
+    "Use an RTL-SDR USB stick straight from Chrome, Edge or Opera: the driver step for Windows, Linux, macOS, Android and ChromeOS, pairing the stick and your first station.",
+    "RTL-SDR"
+   ]
+  },
+  {
+   "id": "guide:rtl-sdr-getting-started#what-you-need",
+   "kind": "guide",
+   "title": "What you need",
+   "subtitle": "Getting started with an RTL-SDR in the browser",
+   "href": "/guides/rtl-sdr-getting-started#what-you-need",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rtl-sdr-getting-started#switch-the-app-to-rtl-sdr",
+   "kind": "guide",
+   "title": "Switch the app to RTL-SDR",
+   "subtitle": "Getting started with an RTL-SDR in the browser",
+   "href": "/guides/rtl-sdr-getting-started#switch-the-app-to-rtl-sdr",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rtl-sdr-getting-started#the-driver-step-per-system",
+   "kind": "guide",
+   "title": "The driver step, per system",
+   "subtitle": "Getting started with an RTL-SDR in the browser",
+   "href": "/guides/rtl-sdr-getting-started#the-driver-step-per-system",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rtl-sdr-getting-started#pair-and-connect",
+   "kind": "guide",
+   "title": "Pair and connect",
+   "subtitle": "Getting started with an RTL-SDR in the browser",
+   "href": "/guides/rtl-sdr-getting-started#pair-and-connect",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rtl-sdr-getting-started#if-the-stick-drops-out",
+   "kind": "guide",
+   "title": "If the stick drops out",
+   "subtitle": "Getting started with an RTL-SDR in the browser",
+   "href": "/guides/rtl-sdr-getting-started#if-the-stick-drops-out",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rtl-sdr-getting-started#no-stick-at-hand-open-an-iq-file",
+   "kind": "guide",
+   "title": "No stick at hand: open an IQ file",
+   "subtitle": "Getting started with an RTL-SDR in the browser",
+   "href": "/guides/rtl-sdr-getting-started#no-stick-at-hand-open-an-iq-file",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rtl-sdr-getting-started#your-first-station",
+   "kind": "guide",
+   "title": "Your first station",
+   "subtitle": "Getting started with an RTL-SDR in the browser",
+   "href": "/guides/rtl-sdr-getting-started#your-first-station",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rtl-sdr-status-strip",
+   "kind": "guide",
+   "title": "Reading the RTL-SDR status strip",
+   "subtitle": "Connection & basics",
+   "href": "/guides/rtl-sdr-status-strip",
+   "lang": "en",
+   "keywords": [
+    "What the strip under the header shows in RTL-SDR mode: the receiver, frequency and mode, sample rate, gain and PPM, the stream state and “Lower to”, the Overload badge, REC and Radio tools.",
+    "RTL-SDR"
+   ]
+  },
+  {
+   "id": "guide:rtl-sdr-status-strip#from-left-to-right",
+   "kind": "guide",
+   "title": "From left to right",
+   "subtitle": "Reading the RTL-SDR status strip",
+   "href": "/guides/rtl-sdr-status-strip#from-left-to-right",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rtl-sdr-status-strip#when-the-stream-drops-samples",
+   "kind": "guide",
+   "title": "When the stream drops samples",
+   "subtitle": "Reading the RTL-SDR status strip",
+   "href": "/guides/rtl-sdr-status-strip#when-the-stream-drops-samples",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rtl-sdr-status-strip#the-overload-badge",
+   "kind": "guide",
+   "title": "The Overload badge",
+   "subtitle": "Reading the RTL-SDR status strip",
+   "href": "/guides/rtl-sdr-status-strip#the-overload-badge",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rtl-sdr-status-strip#rec-and-saving",
+   "kind": "guide",
+   "title": "REC and saving",
+   "subtitle": "Reading the RTL-SDR status strip",
+   "href": "/guides/rtl-sdr-status-strip#rec-and-saving",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rtl-sdr-status-strip#radio-tools",
+   "kind": "guide",
+   "title": "Radio tools",
+   "subtitle": "Reading the RTL-SDR status strip",
+   "href": "/guides/rtl-sdr-status-strip#radio-tools",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rtl-sdr-status-strip#on-a-tablet-or-a-phone",
+   "kind": "guide",
+   "title": "On a tablet or a phone",
+   "subtitle": "Reading the RTL-SDR status strip",
+   "href": "/guides/rtl-sdr-status-strip#on-a-tablet-or-a-phone",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rtl-sdr-keyboard-shortcuts",
+   "kind": "guide",
+   "title": "Keyboard shortcuts in RTL-SDR mode",
+   "subtitle": "Connection & basics",
+   "href": "/guides/rtl-sdr-keyboard-shortcuts",
+   "lang": "en",
+   "keywords": [
+    "Every key of the RTL-SDR workspace: tuning and typed frequencies, modes, the spectrum, recording, bookmarks, the scanner and search, plus K, J and L while an IQ file plays.",
+    "RTL-SDR"
+   ]
+  },
+  {
+   "id": "guide:rtl-sdr-keyboard-shortcuts#when-the-keys-work",
+   "kind": "guide",
+   "title": "When the keys work",
+   "subtitle": "Keyboard shortcuts in RTL-SDR mode",
+   "href": "/guides/rtl-sdr-keyboard-shortcuts#when-the-keys-work",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rtl-sdr-keyboard-shortcuts#tuning",
+   "kind": "guide",
+   "title": "Tuning",
+   "subtitle": "Keyboard shortcuts in RTL-SDR mode",
+   "href": "/guides/rtl-sdr-keyboard-shortcuts#tuning",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rtl-sdr-keyboard-shortcuts#modes",
+   "kind": "guide",
+   "title": "Modes",
+   "subtitle": "Keyboard shortcuts in RTL-SDR mode",
+   "href": "/guides/rtl-sdr-keyboard-shortcuts#modes",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rtl-sdr-keyboard-shortcuts#spectrum",
+   "kind": "guide",
+   "title": "Spectrum",
+   "subtitle": "Keyboard shortcuts in RTL-SDR mode",
+   "href": "/guides/rtl-sdr-keyboard-shortcuts#spectrum",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rtl-sdr-keyboard-shortcuts#audio-recording-and-tools",
+   "kind": "guide",
+   "title": "Audio, recording and tools",
+   "subtitle": "Keyboard shortcuts in RTL-SDR mode",
+   "href": "/guides/rtl-sdr-keyboard-shortcuts#audio-recording-and-tools",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rtl-sdr-keyboard-shortcuts#tuning-from-search",
+   "kind": "guide",
+   "title": "Tuning from search",
+   "subtitle": "Keyboard shortcuts in RTL-SDR mode",
+   "href": "/guides/rtl-sdr-keyboard-shortcuts#tuning-from-search",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rtl-sdr-keyboard-shortcuts#playing-an-iq-file",
+   "kind": "guide",
+   "title": "Playing an IQ file",
+   "subtitle": "Keyboard shortcuts in RTL-SDR mode",
+   "href": "/guides/rtl-sdr-keyboard-shortcuts#playing-an-iq-file",
+   "lang": "en"
+  },
+  {
+   "id": "guide:switching-ats-mini-rtl-sdr",
+   "kind": "guide",
+   "title": "Switching between the ATS Mini and an RTL-SDR",
+   "subtitle": "Connection & basics",
+   "href": "/guides/switching-ats-mini-rtl-sdr",
+   "lang": "en",
+   "keywords": [
+    "The app drives two kinds of receiver. How the Device menu switches between the ATS Mini and an RTL-SDR, what happens to the one you leave, and which settings stay.",
+    "ATS Mini",
+    "RTL-SDR"
+   ]
+  },
+  {
+   "id": "guide:switching-ats-mini-rtl-sdr#where-the-switch-is",
+   "kind": "guide",
+   "title": "Where the switch is",
+   "subtitle": "Switching between the ATS Mini and an RTL-SDR",
+   "href": "/guides/switching-ats-mini-rtl-sdr#where-the-switch-is",
+   "lang": "en"
+  },
+  {
+   "id": "guide:switching-ats-mini-rtl-sdr#what-happens-when-you-switch",
+   "kind": "guide",
+   "title": "What happens when you switch",
+   "subtitle": "Switching between the ATS Mini and an RTL-SDR",
+   "href": "/guides/switching-ats-mini-rtl-sdr#what-happens-when-you-switch",
+   "lang": "en"
+  },
+  {
+   "id": "guide:switching-ats-mini-rtl-sdr#what-stays",
+   "kind": "guide",
+   "title": "What stays",
+   "subtitle": "Switching between the ATS Mini and an RTL-SDR",
+   "href": "/guides/switching-ats-mini-rtl-sdr#what-stays",
+   "lang": "en"
+  },
+  {
+   "id": "guide:switching-ats-mini-rtl-sdr#what-changes-on-the-page",
+   "kind": "guide",
+   "title": "What changes on the page",
+   "subtitle": "Switching between the ATS Mini and an RTL-SDR",
+   "href": "/guides/switching-ats-mini-rtl-sdr#what-changes-on-the-page",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rtl-sdr-workspace-spectrum-vfos",
+   "kind": "guide",
+   "title": "The RTL-SDR workspace: spectrum, VFOs, gain and squelch",
+   "subtitle": "RTL-SDR: getting started",
+   "href": "/guides/rtl-sdr-workspace-spectrum-vfos",
+   "lang": "en",
+   "keywords": [
+    "Find your way around the RTL-SDR workspace: the spectrum and waterfall, several VFOs in one capture, modes, sample rate, gain and overload, squelch, and the phone layout.",
+    "RTL-SDR"
+   ]
+  },
+  {
+   "id": "guide:rtl-sdr-workspace-spectrum-vfos#the-layout",
+   "kind": "guide",
+   "title": "The layout",
+   "subtitle": "The RTL-SDR workspace: spectrum, VFOs, gain and squelch",
+   "href": "/guides/rtl-sdr-workspace-spectrum-vfos#the-layout",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rtl-sdr-workspace-spectrum-vfos#tuning",
+   "kind": "guide",
+   "title": "Tuning",
+   "subtitle": "The RTL-SDR workspace: spectrum, VFOs, gain and squelch",
+   "href": "/guides/rtl-sdr-workspace-spectrum-vfos#tuning",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rtl-sdr-workspace-spectrum-vfos#several-vfos-at-once",
+   "kind": "guide",
+   "title": "Several VFOs at once",
+   "subtitle": "The RTL-SDR workspace: spectrum, VFOs, gain and squelch",
+   "href": "/guides/rtl-sdr-workspace-spectrum-vfos#several-vfos-at-once",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rtl-sdr-workspace-spectrum-vfos#sample-rate-and-decimation",
+   "kind": "guide",
+   "title": "Sample rate and decimation",
+   "subtitle": "The RTL-SDR workspace: spectrum, VFOs, gain and squelch",
+   "href": "/guides/rtl-sdr-workspace-spectrum-vfos#sample-rate-and-decimation",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rtl-sdr-workspace-spectrum-vfos#gain-and-overload",
+   "kind": "guide",
+   "title": "Gain and overload",
+   "subtitle": "The RTL-SDR workspace: spectrum, VFOs, gain and squelch",
+   "href": "/guides/rtl-sdr-workspace-spectrum-vfos#gain-and-overload",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rtl-sdr-workspace-spectrum-vfos#squelch",
+   "kind": "guide",
+   "title": "Squelch",
+   "subtitle": "The RTL-SDR workspace: spectrum, VFOs, gain and squelch",
+   "href": "/guides/rtl-sdr-workspace-spectrum-vfos#squelch",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rtl-sdr-workspace-spectrum-vfos#on-a-phone-or-tablet",
+   "kind": "guide",
+   "title": "On a phone or tablet",
+   "subtitle": "The RTL-SDR workspace: spectrum, VFOs, gain and squelch",
+   "href": "/guides/rtl-sdr-workspace-spectrum-vfos#on-a-phone-or-tablet",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rtl-sdr-hf-reception",
+   "kind": "guide",
+   "title": "Shortwave on an RTL-SDR: the V4 upconverter, direct sampling and converters",
+   "subtitle": "RTL-SDR: getting started",
+   "href": "/guides/rtl-sdr-hf-reception",
+   "lang": "en",
+   "keywords": [
+    "How to hear HF (below 24 MHz) on an RTL-SDR stick in the app: the Blog V4’s built-in upconverter, direct sampling on other sticks, external converters, and the antennas that make it work.",
+    "RTL-SDR"
+   ]
+  },
+  {
+   "id": "guide:rtl-sdr-hf-reception#rtl-sdr-blog-v4-the-upconverter",
+   "kind": "guide",
+   "title": "RTL-SDR Blog V4: the upconverter",
+   "subtitle": "Shortwave on an RTL-SDR: the V4 upconverter, direct sampling and converters",
+   "href": "/guides/rtl-sdr-hf-reception#rtl-sdr-blog-v4-the-upconverter",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rtl-sdr-hf-reception#other-sticks-direct-sampling",
+   "kind": "guide",
+   "title": "Other sticks: direct sampling",
+   "subtitle": "Shortwave on an RTL-SDR: the V4 upconverter, direct sampling and converters",
+   "href": "/guides/rtl-sdr-hf-reception#other-sticks-direct-sampling",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rtl-sdr-hf-reception#an-external-converter",
+   "kind": "guide",
+   "title": "An external converter",
+   "subtitle": "Shortwave on an RTL-SDR: the V4 upconverter, direct sampling and converters",
+   "href": "/guides/rtl-sdr-hf-reception#an-external-converter",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rtl-sdr-hf-reception#antennas-for-hf",
+   "kind": "guide",
+   "title": "Antennas for HF",
+   "subtitle": "Shortwave on an RTL-SDR: the V4 upconverter, direct sampling and converters",
+   "href": "/guides/rtl-sdr-hf-reception#antennas-for-hf",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rtl-sdr-recording-iq-files",
+   "kind": "guide",
+   "title": "Recording with an RTL-SDR: audio, IQ and playing IQ files",
+   "subtitle": "RTL-SDR: listening, recording & decoding",
+   "href": "/guides/rtl-sdr-recording-iq-files",
+   "lang": "en",
+   "keywords": [
+    "Record what you hear or the raw IQ capture with an RTL-SDR in the browser: formats, folders, squelch-gated and scheduled recordings, and how to open and play an IQ file.",
+    "RTL-SDR"
+   ]
+  },
+  {
+   "id": "guide:rtl-sdr-recording-iq-files#where-the-files-go",
+   "kind": "guide",
+   "title": "Where the files go",
+   "subtitle": "Recording with an RTL-SDR: audio, IQ and playing IQ files",
+   "href": "/guides/rtl-sdr-recording-iq-files#where-the-files-go",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rtl-sdr-recording-iq-files#formats-and-sizes",
+   "kind": "guide",
+   "title": "Formats and sizes",
+   "subtitle": "Recording with an RTL-SDR: audio, IQ and playing IQ files",
+   "href": "/guides/rtl-sdr-recording-iq-files#formats-and-sizes",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rtl-sdr-recording-iq-files#recording-only-what-matters",
+   "kind": "guide",
+   "title": "Recording only what matters",
+   "subtitle": "Recording with an RTL-SDR: audio, IQ and playing IQ files",
+   "href": "/guides/rtl-sdr-recording-iq-files#recording-only-what-matters",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rtl-sdr-recording-iq-files#opening-an-iq-file",
+   "kind": "guide",
+   "title": "Opening an IQ file",
+   "subtitle": "Recording with an RTL-SDR: audio, IQ and playing IQ files",
+   "href": "/guides/rtl-sdr-recording-iq-files#opening-an-iq-file",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rtl-sdr-decoders",
+   "kind": "guide",
+   "title": "Decoders in RTL-SDR mode: what they read and how to use them",
+   "subtitle": "RTL-SDR: listening, recording & decoding",
+   "href": "/guides/rtl-sdr-decoders",
+   "lang": "en",
+   "keywords": [
+    "An overview of the decoders in the app’s RTL-SDR mode, from FT8, CW and APRS to aircraft, ships, DAB+ and weather satellites: what each needs, how to start one, and what they never do.",
+    "RTL-SDR"
+   ]
+  },
+  {
+   "id": "guide:rtl-sdr-decoders#how-a-decoder-finds-its-signal",
+   "kind": "guide",
+   "title": "How a decoder finds its signal",
+   "subtitle": "Decoders in RTL-SDR mode: what they read and how to use them",
+   "href": "/guides/rtl-sdr-decoders#how-a-decoder-finds-its-signal",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rtl-sdr-decoders#what-is-in-the-list",
+   "kind": "guide",
+   "title": "What is in the list",
+   "subtitle": "Decoders in RTL-SDR mode: what they read and how to use them",
+   "href": "/guides/rtl-sdr-decoders#what-is-in-the-list",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rtl-sdr-decoders#what-decoders-never-do",
+   "kind": "guide",
+   "title": "What decoders never do",
+   "subtitle": "Decoders in RTL-SDR mode: what they read and how to use them",
+   "href": "/guides/rtl-sdr-decoders#what-decoders-never-do",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rtl-sdr-decoders#reading-and-keeping-the-results",
+   "kind": "guide",
+   "title": "Reading and keeping the results",
+   "subtitle": "Decoders in RTL-SDR mode: what they read and how to use them",
+   "href": "/guides/rtl-sdr-decoders#reading-and-keeping-the-results",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rtl-sdr-scanner-bookmarks",
+   "kind": "guide",
+   "title": "Scanner, bookmarks and scenes in RTL-SDR mode",
+   "subtitle": "RTL-SDR: listening, recording & decoding",
+   "href": "/guides/rtl-sdr-scanner-bookmarks",
+   "lang": "en",
+   "keywords": [
+    "Scan a band, a bookmark group or your own frequency list with an RTL-SDR in the browser, keep frequencies as bookmarks, save whole setups as scenes, and import lists from SDR#, SDR++ and GQRX.",
+    "RTL-SDR"
+   ]
+  },
+  {
+   "id": "guide:rtl-sdr-scanner-bookmarks#how-the-scanner-works",
+   "kind": "guide",
+   "title": "How the scanner works",
+   "subtitle": "Scanner, bookmarks and scenes in RTL-SDR mode",
+   "href": "/guides/rtl-sdr-scanner-bookmarks#how-the-scanner-works",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rtl-sdr-scanner-bookmarks#setting-up-a-scan",
+   "kind": "guide",
+   "title": "Setting up a scan",
+   "subtitle": "Scanner, bookmarks and scenes in RTL-SDR mode",
+   "href": "/guides/rtl-sdr-scanner-bookmarks#setting-up-a-scan",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rtl-sdr-scanner-bookmarks#bookmarks",
+   "kind": "guide",
+   "title": "Bookmarks",
+   "subtitle": "Scanner, bookmarks and scenes in RTL-SDR mode",
+   "href": "/guides/rtl-sdr-scanner-bookmarks#bookmarks",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rtl-sdr-scanner-bookmarks#scenes-a-whole-setup-in-one-click",
+   "kind": "guide",
+   "title": "Scenes: a whole setup in one click",
+   "subtitle": "Scanner, bookmarks and scenes in RTL-SDR mode",
+   "href": "/guides/rtl-sdr-scanner-bookmarks#scenes-a-whole-setup-in-one-click",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rtl-sdr-scanner-bookmarks#importing-from-other-programs",
+   "kind": "guide",
+   "title": "Importing from other programs",
+   "subtitle": "Scanner, bookmarks and scenes in RTL-SDR mode",
+   "href": "/guides/rtl-sdr-scanner-bookmarks#importing-from-other-programs",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rtl-sdr-troubleshooting",
+   "kind": "guide",
+   "title": "RTL-SDR troubleshooting: busy sticks, dropped samples and overload",
+   "subtitle": "RTL-SDR: getting started",
+   "href": "/guides/rtl-sdr-troubleshooting",
+   "lang": "en",
+   "keywords": [
+    "Fix the common RTL-SDR problems in the browser: the stick does not show up or cannot be opened, the stream drops samples, signals overload, the stick disconnects, or an unknown tuner opens in basic mode.",
+    "RTL-SDR"
+   ]
+  },
+  {
+   "id": "guide:rtl-sdr-troubleshooting#the-stick-is-not-in-the-browser-s-list",
+   "kind": "guide",
+   "title": "The stick is not in the browser’s list",
+   "subtitle": "RTL-SDR troubleshooting: busy sticks, dropped samples and overload",
+   "href": "/guides/rtl-sdr-troubleshooting#the-stick-is-not-in-the-browser-s-list",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rtl-sdr-troubleshooting#windows-is-using-its-tv-driver-for-this-stick",
+   "kind": "guide",
+   "title": "“Windows is using its TV driver for this stick”",
+   "subtitle": "RTL-SDR troubleshooting: busy sticks, dropped samples and overload",
+   "href": "/guides/rtl-sdr-troubleshooting#windows-is-using-its-tv-driver-for-this-stick",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rtl-sdr-troubleshooting#the-stick-is-busy",
+   "kind": "guide",
+   "title": "“The stick is busy”",
+   "subtitle": "RTL-SDR troubleshooting: busy sticks, dropped samples and overload",
+   "href": "/guides/rtl-sdr-troubleshooting#the-stick-is-busy",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rtl-sdr-troubleshooting#dropped-samples",
+   "kind": "guide",
+   "title": "Dropped samples",
+   "subtitle": "RTL-SDR troubleshooting: busy sticks, dropped samples and overload",
+   "href": "/guides/rtl-sdr-troubleshooting#dropped-samples",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rtl-sdr-troubleshooting#overload",
+   "kind": "guide",
+   "title": "Overload",
+   "subtitle": "RTL-SDR troubleshooting: busy sticks, dropped samples and overload",
+   "href": "/guides/rtl-sdr-troubleshooting#overload",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rtl-sdr-troubleshooting#the-stick-disconnected",
+   "kind": "guide",
+   "title": "The stick disconnected",
+   "subtitle": "RTL-SDR troubleshooting: busy sticks, dropped samples and overload",
+   "href": "/guides/rtl-sdr-troubleshooting#the-stick-disconnected",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rtl-sdr-troubleshooting#rtl2832u-found-tuner-not-recognised",
+   "kind": "guide",
+   "title": "“RTL2832U found, tuner not recognised”",
+   "subtitle": "RTL-SDR troubleshooting: busy sticks, dropped samples and overload",
+   "href": "/guides/rtl-sdr-troubleshooting#rtl2832u-found-tuner-not-recognised",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rtl-sdr-troubleshooting#noise-everywhere",
+   "kind": "guide",
+   "title": "Noise everywhere",
+   "subtitle": "RTL-SDR troubleshooting: busy sticks, dropped samples and overload",
+   "href": "/guides/rtl-sdr-troubleshooting#noise-everywhere",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rtl-sdr-choosing-stick-antennas",
+   "kind": "guide",
+   "title": "Choosing an RTL-SDR stick and antennas",
+   "subtitle": "Choosing & buying",
+   "href": "/guides/rtl-sdr-choosing-stick-antennas",
+   "lang": "en",
+   "keywords": [
+    "Which RTL-SDR stick to buy for this app, R820T2 or R828D, RTL-SDR Blog V3 or V4, and which antennas, filters and cables actually help on VHF, UHF and shortwave.",
+    "RTL-SDR"
+   ]
+  },
+  {
+   "id": "guide:rtl-sdr-choosing-stick-antennas#the-tuner-what-the-app-supports",
+   "kind": "guide",
+   "title": "The tuner: what the app supports",
+   "subtitle": "Choosing an RTL-SDR stick and antennas",
+   "href": "/guides/rtl-sdr-choosing-stick-antennas#the-tuner-what-the-app-supports",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rtl-sdr-choosing-stick-antennas#blog-v3-or-v4",
+   "kind": "guide",
+   "title": "Blog V3 or V4",
+   "subtitle": "Choosing an RTL-SDR stick and antennas",
+   "href": "/guides/rtl-sdr-choosing-stick-antennas#blog-v3-or-v4",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rtl-sdr-choosing-stick-antennas#antennas-by-what-you-want-to-hear",
+   "kind": "guide",
+   "title": "Antennas by what you want to hear",
+   "subtitle": "Choosing an RTL-SDR stick and antennas",
+   "href": "/guides/rtl-sdr-choosing-stick-antennas#antennas-by-what-you-want-to-hear",
+   "lang": "en"
+  },
+  {
+   "id": "guide:rtl-sdr-choosing-stick-antennas#filters-lna-and-cables",
+   "kind": "guide",
+   "title": "Filters, LNA and cables",
+   "subtitle": "Choosing an RTL-SDR stick and antennas",
+   "href": "/guides/rtl-sdr-choosing-stick-antennas#filters-lna-and-cables",
+   "lang": "en"
+  },
+  {
+   "id": "gear:ats-mini-radio",
+   "kind": "gear",
+   "title": "AMNVOLT ATS Mini: V3S, V4 und V4b",
+   "subtitle": "Empfänger",
+   "href": "/gear/ats-mini-radio",
+   "keywords": [
+    "Worin sich AMNVOLT ATS Mini V3, V3S, V4 und V4b unterscheiden, welche du kaufen solltest und worauf du für ein echtes, flashbares Gerät achten musst.",
+    "ATS Mini"
+   ]
+  },
+  {
+   "id": "gear:antennas",
+   "kind": "gear",
+   "title": "Antennas",
+   "subtitle": "Antenna",
+   "href": "/gear/antennas",
+   "lang": "en",
+   "keywords": [
+    "Antenna upgrades over the stock whip: a longer telescopic, a counterpoise wire, compact loops, active antennas and a longwire — and which one suits your situation.",
+    "ATS Mini",
+    "RTL-SDR"
+   ]
+  },
+  {
+   "id": "gear:adapters",
+   "kind": "gear",
+   "title": "Antenna adapters & connectors",
+   "subtitle": "Adapter / connector",
+   "href": "/gear/adapters",
+   "lang": "en",
+   "keywords": [
+    "How to fit a bigger or different antenna to the ATS Mini without buying the wrong connector — the SMA-male rule, the RP-SMA trap, and which adapter does what.",
+    "ATS Mini",
+    "RTL-SDR"
+   ]
+  },
+  {
+   "id": "gear:accessories",
+   "kind": "gear",
+   "title": "Accessories & tools",
+   "subtitle": "Accessory",
+   "href": "/gear/accessories",
+   "lang": "en",
+   "keywords": [
+    "The extras that make the ATS Mini and an RTL-SDR stick nicer to live with — a stand, an antenna mount, the right cables, good earphones, a coax lead and a DC block for the stick, and an antenna-tuning tool.",
+    "ATS Mini",
+    "RTL-SDR"
+   ]
+  },
+  {
+   "id": "gear:rtl-sdr-receivers",
+   "kind": "gear",
+   "title": "RTL-SDR receiver versions",
+   "subtitle": "Receiver",
+   "href": "/gear/rtl-sdr-receivers",
+   "lang": "en",
+   "keywords": [
+    "Which RTL-SDR stick to buy for the browser: the RTL-SDR Blog V3 kit, the dongle alone or the USB-C V3C, the new V4L (Lite), and what happened to the V4.",
+    "RTL-SDR"
+   ]
+  },
+  {
+   "id": "gear:rtl-sdr-antennas",
+   "kind": "gear",
+   "title": "RTL-SDR antennas and filters",
+   "subtitle": "Antenna",
+   "href": "/gear/rtl-sdr-antennas",
+   "lang": "en",
+   "keywords": [
+    "Antennas for an RTL-SDR stick beyond the kit dipole: the dipole set, a discone for wideband listening, a 1090 MHz antenna for aircraft, plus an FM broadcast stop filter and an LNA.",
+    "RTL-SDR"
+   ]
+  },
+  {
+   "id": "resource:http://www.eibispace.de/",
+   "kind": "resource",
+   "title": "EiBi Shortwave Schedules",
+   "subtitle": "Broadcast schedules & frequency databases",
+   "href": "http://www.eibispace.de/",
+   "external": true,
+   "lang": "en",
+   "keywords": [
+    "The fullest free shortwave broadcast schedule there is. You don’t have to download it by hand: the same station list is built into the app, in the EiBi tab."
+   ]
+  },
+  {
+   "id": "resource:https://new.hfcc.org/data/",
+   "kind": "resource",
+   "title": "HFCC / IBB Global Broadcast Database",
+   "subtitle": "Broadcast schedules & frequency databases",
+   "href": "https://new.hfcc.org/data/",
+   "external": true,
+   "lang": "en",
+   "keywords": [
+    "The official coordinated international shortwave schedules, submitted by the broadcasters themselves. It is the primary source most other lists are built from."
+   ]
+  },
+  {
+   "id": "resource:https://www1.s2.starcat.ne.jp/ndxc/",
+   "kind": "resource",
+   "title": "Aoki / Nagoya DX Circle list",
+   "subtitle": "Broadcast schedules & frequency databases",
+   "href": "https://www1.s2.starcat.ne.jp/ndxc/",
+   "external": true,
+   "lang": "en",
+   "keywords": [
+    "A broadcast-only schedule that is excellent for pinning down exactly which station is on a given frequency at a given time."
+   ]
+  },
+  {
+   "id": "resource:https://www.short-wave.info/",
+   "kind": "resource",
+   "title": "short-wave.info",
+   "subtitle": "Broadcast schedules & frequency databases",
+   "href": "https://www.short-wave.info/",
+   "external": true,
+   "lang": "en",
+   "keywords": [
+    "A fast graphical lookup: type a frequency and instantly see what is likely on it right now, by language, broadcaster and target area."
+   ]
+  },
+  {
+   "id": "resource:https://shortwavedb.org/",
+   "kind": "resource",
+   "title": "Shortwave DB",
+   "subtitle": "Broadcast schedules & frequency databases",
+   "href": "https://shortwavedb.org/",
+   "external": true,
+   "lang": "en",
+   "keywords": [
+    "Searches four databases (EiBi, Aoki, HFCC and ITU) at once with a forgiving plus/minus 2.5 kHz match, handy when a signal drifts off the exact channel."
+   ]
+  },
+  {
+   "id": "resource:https://www.mwlist.org/mwlist_quick_and_easy.php",
+   "kind": "resource",
+   "title": "MWLIST (longwave & mediumwave)",
+   "subtitle": "Broadcast schedules & frequency databases",
+   "href": "https://www.mwlist.org/mwlist_quick_and_easy.php",
+   "external": true,
+   "lang": "en",
+   "keywords": [
+    "A worldwide longwave and mediumwave station database, the AM-band coverage the shortwave lists lack. Worth having for identifying nighttime MW catches."
+   ]
+  },
+  {
+   "id": "resource:https://www.fmlist.org/",
+   "kind": "resource",
+   "title": "FMLIST (FM / DAB / TV)",
+   "subtitle": "Broadcast schedules & frequency databases",
+   "href": "https://www.fmlist.org/",
+   "external": true,
+   "lang": "en",
+   "keywords": [
+    "The worldwide FM, DAB and TV transmitter database. Identify an FM catch by its frequency, RDS code, power and location."
+   ]
+  },
+  {
+   "id": "resource:https://tf.nist.gov/stations/iform.html",
+   "kind": "resource",
+   "title": "NIST WWV / WWVH time stations",
+   "subtitle": "Time signals, utility, marine, aero & beacons",
+   "href": "https://tf.nist.gov/stations/iform.html",
+   "external": true,
+   "lang": "en",
+   "keywords": [
+    "The US standard time stations on 2.5, 5, 10, 15 and 20 MHz (WWV also 25). The easiest signals to find, and a handy reference for checking your dial and judging band conditions."
+   ]
+  },
+  {
+   "id": "resource:https://nrc.canada.ca/en/certifications-evaluations-standards/canadas-official-time/nrc-shortwave-station-broadcasts-chu",
+   "kind": "resource",
+   "title": "NRC CHU time station (Canada)",
+   "subtitle": "Time signals, utility, marine, aero & beacons",
+   "href": "https://nrc.canada.ca/en/certifications-evaluations-standards/canadas-official-time/nrc-shortwave-station-broadcasts-chu",
+   "external": true,
+   "lang": "en",
+   "keywords": [
+    "Canada’s shortwave time station on 3330, 7850 and 14670 kHz. Note: its shortwave transmitter is being shut down on 22 June 2026, so catch it while you can."
+   ]
+  },
+  {
+   "id": "resource:https://en.wikipedia.org/wiki/Category:Time_signal_radio_stations",
+   "kind": "resource",
+   "title": "Time signal stations (Wikipedia)",
+   "subtitle": "Time signals, utility, marine, aero & beacons",
+   "href": "https://en.wikipedia.org/wiki/Category:Time_signal_radio_stations",
+   "external": true,
+   "lang": "en",
+   "keywords": [
+    "A directory of the world’s time and standard-frequency stations: which are reachable on your ATS Mini (RWM, BPM on HF) and which are low-frequency (DCF77, MSF, WWVB)."
+   ]
+  },
+  {
+   "id": "resource:https://www.dxinfocentre.com/volmet.htm",
+   "kind": "resource",
+   "title": "HF VOLMET schedule (DX Info Centre)",
+   "subtitle": "Time signals, utility, marine, aero & beacons",
+   "href": "https://www.dxinfocentre.com/volmet.htm",
+   "external": true,
+   "lang": "en",
+   "keywords": [
+    "Continuous automated aviation weather, in USB on fixed HF channels. It is one of the most satisfying things to catch, and the table gives the frequency and time slot for each station."
+   ]
+  },
+  {
+   "id": "resource:https://rxx.classaxe.com/en/rww/signals",
+   "kind": "resource",
+   "title": "NDB beacon database (classaxe)",
+   "subtitle": "Time signals, utility, marine, aero & beacons",
+   "href": "https://rxx.classaxe.com/en/rww/signals",
+   "external": true,
+   "lang": "en",
+   "keywords": [
+    "Identify the slow-Morse beacons on longwave (about 190 to 530 kHz), plus NAVTEX and DGPS, cross-referenced against thousands of listeners’ logs."
+   ]
+  },
+  {
+   "id": "resource:https://www.ndblist.info/",
+   "kind": "resource",
+   "title": "NDB List community",
+   "subtitle": "Time signals, utility, marine, aero & beacons",
+   "href": "https://www.ndblist.info/",
+   "external": true,
+   "lang": "en",
+   "keywords": [
+    "The community and downloadable handbooks behind longwave-beacon hunting, including the monthly coordinated listening events that give you a target list."
+   ]
+  },
+  {
+   "id": "resource:https://en.wikipedia.org/wiki/List_of_Navtex_stations",
+   "kind": "resource",
+   "title": "NAVTEX stations (Wikipedia)",
+   "subtitle": "Time signals, utility, marine, aero & beacons",
+   "href": "https://en.wikipedia.org/wiki/List_of_Navtex_stations",
+   "external": true,
+   "lang": "en",
+   "keywords": [
+    "Which maritime-safety station transmits in your time slot on 518 kHz. It is a scheduled, decodable LF/MF data broadcast of weather and navigation warnings."
+   ]
+  },
+  {
+   "id": "resource:https://priyom.org/",
+   "kind": "resource",
+   "title": "Priyom.org (numbers stations)",
+   "subtitle": "Time signals, utility, marine, aero & beacons",
+   "href": "https://priyom.org/",
+   "external": true,
+   "lang": "en",
+   "keywords": [
+    "The reference for numbers stations and military HF signals (including the Russian \"Buzzer\"), with a live UTC schedule so you can tune in at the right minute."
+   ]
+  },
+  {
+   "id": "resource:https://www.udxf.nl/",
+   "kind": "resource",
+   "title": "UDXF — Utility DXers Forum",
+   "subtitle": "Time signals, utility, marine, aero & beacons",
+   "href": "https://www.udxf.nl/",
+   "external": true,
+   "lang": "en",
+   "keywords": [
+    "The hub for HF utility monitoring: the maritime, aeronautical and military signals that fill the spectrum between the broadcast bands."
+   ]
+  },
+  {
+   "id": "resource:https://www.swpc.noaa.gov/communities/space-weather-enthusiasts-dashboard",
+   "kind": "resource",
+   "title": "NOAA SWPC — Space Weather Enthusiasts Dashboard",
+   "subtitle": "Propagation & space weather",
+   "href": "https://www.swpc.noaa.gov/communities/space-weather-enthusiasts-dashboard",
+   "external": true,
+   "lang": "en",
+   "keywords": [
+    "The authoritative space-weather hub. See at a glance whether a radio blackout or geomagnetic storm is hurting the bands before you blame the radio."
+   ]
+  },
+  {
+   "id": "resource:https://www.swpc.noaa.gov/communities/radio-communications",
+   "kind": "resource",
+   "title": "NOAA SWPC — Radio Communications (D-RAP)",
+   "subtitle": "Propagation & space weather",
+   "href": "https://www.swpc.noaa.gov/communities/radio-communications",
+   "external": true,
+   "lang": "en",
+   "keywords": [
+    "An HF-focused map of where signals are being absorbed right now. It explains sudden daytime fade-outs during a solar flare."
+   ]
+  },
+  {
+   "id": "resource:https://prop.kc2g.com/",
+   "kind": "resource",
+   "title": "prop.kc2g.com — real-time MUF maps",
+   "subtitle": "Propagation & space weather",
+   "href": "https://prop.kc2g.com/",
+   "external": true,
+   "lang": "en",
+   "keywords": [
+    "Real-time maps of the maximum usable frequency, built from actual ionosonde measurements. It is arguably the single most useful \"which band is open?\" map."
+   ]
+  },
+  {
+   "id": "resource:https://www.voacap.com/",
+   "kind": "resource",
+   "title": "VOACAP Online",
+   "subtitle": "Propagation & space weather",
+   "href": "https://www.voacap.com/",
+   "external": true,
+   "lang": "en",
+   "keywords": [
+    "Predict, for a specific broadcaster and your own location, which hours and bands give the best chance of reception. The SWL edition is made for listeners."
+   ]
+  },
+  {
+   "id": "resource:https://www.dxmaps.com/",
+   "kind": "resource",
+   "title": "DXMAPS",
+   "subtitle": "Propagation & space weather",
+   "href": "https://www.dxmaps.com/",
+   "external": true,
+   "lang": "en",
+   "keywords": [
+    "Live maps of what is actually being heard right now, including Sporadic-E and greyline openings worth chasing."
+   ]
+  },
+  {
+   "id": "resource:https://www.swpc.noaa.gov/products/geophysical-alert-wwv-text",
+   "kind": "resource",
+   "title": "NOAA WWV text bulletin",
+   "subtitle": "Propagation & space weather",
+   "href": "https://www.swpc.noaa.gov/products/geophysical-alert-wwv-text",
+   "external": true,
+   "lang": "en",
+   "keywords": [
+    "The compact solar-flux and A/K-index numbers, updated every three hours. It is a five-second sanity check on band expectations: high flux plus low K means good shortwave."
+   ]
+  },
+  {
+   "id": "resource:https://www.spaceweatherlive.com/",
+   "kind": "resource",
+   "title": "SpaceWeatherLive",
+   "subtitle": "Propagation & space weather",
+   "href": "https://www.spaceweatherlive.com/",
+   "external": true,
+   "lang": "en",
+   "keywords": [
+    "Advanced: a polished real-time dashboard with flare and storm push-alerts, so you are warned the moment HF conditions are threatened."
+   ]
+  },
+  {
+   "id": "resource:https://www.sws.bom.gov.au/HF_Systems/6/5",
+   "kind": "resource",
+   "title": "SWS / BOM Australia — ionospheric map",
+   "subtitle": "Propagation & space weather",
+   "href": "https://www.sws.bom.gov.au/HF_Systems/6/5",
+   "external": true,
+   "lang": "en",
+   "keywords": [
+    "Advanced: an independent, government-grade ionospheric map with strong southern-hemisphere and Pacific coverage the US and European tools cover less well."
+   ]
+  },
+  {
+   "id": "resource:https://dxmap.f5uii.net/",
+   "kind": "resource",
+   "title": "HamDXMap (F5UII)",
+   "subtitle": "Propagation & space weather",
+   "href": "https://dxmap.f5uii.net/",
+   "external": true,
+   "lang": "en",
+   "keywords": [
+    "Advanced: one screen combining MUF, greyline, aurora, solar indices and live spots, with links straight to online receivers."
+   ]
+  },
+  {
+   "id": "resource:https://dr2w.de/",
+   "kind": "resource",
+   "title": "DR2W — HF coverage maps",
+   "subtitle": "Propagation & space weather",
+   "href": "https://dr2w.de/",
+   "external": true,
+   "lang": "en",
+   "keywords": [
+    "Advanced: high-resolution maps of expected signal quality by band and hour, going beyond a simple open-or-closed reading."
+   ]
+  },
+  {
+   "id": "resource:http://websdr.org/",
+   "kind": "resource",
+   "title": "WebSDR.org",
+   "subtitle": "Online SDRs & DX communities",
+   "href": "http://websdr.org/",
+   "external": true,
+   "lang": "en",
+   "keywords": [
+    "The directory of public, browser-tunable receivers worldwide. Compare your ATS Mini against a high-end remote antenna, or reach bands and regions your location cannot."
+   ]
+  },
+  {
+   "id": "resource:http://kiwisdr.com/public/",
+   "kind": "resource",
+   "title": "KiwiSDR public receiver list",
+   "subtitle": "Online SDRs & DX communities",
+   "href": "http://kiwisdr.com/public/",
+   "external": true,
+   "lang": "en",
+   "keywords": [
+    "A large global network of wideband HF receivers you can tune in your browser. Great for scouting conditions before tuning, or confirming a faint signal."
+   ]
+  },
+  {
+   "id": "resource:http://rx.linkfanel.net/",
+   "kind": "resource",
+   "title": "SDR receiver map (linkfanel)",
+   "subtitle": "Online SDRs & DX communities",
+   "href": "http://rx.linkfanel.net/",
+   "external": true,
+   "lang": "en",
+   "keywords": [
+    "An interactive map of KiwiSDR receivers, with a signal-to-noise ranking so you can pick the best-performing site near a target broadcaster."
+   ]
+  },
+  {
+   "id": "resource:https://rx-tx.info/map-sdr-points",
+   "kind": "resource",
+   "title": "Map of SDR receivers (rx-tx.info)",
+   "subtitle": "Online SDRs & DX communities",
+   "href": "https://rx-tx.info/map-sdr-points",
+   "external": true,
+   "lang": "en",
+   "keywords": [
+    "A combined map of WebSDR, KiwiSDR and OpenWebRX receivers in one place, useful for finding one covering a specific niche band."
+   ]
+  },
+  {
+   "id": "resource:https://www.sigidwiki.com/wiki/Signal_Identification_Guide",
+   "kind": "resource",
+   "title": "Signal Identification Wiki (SigID)",
+   "subtitle": "Online SDRs & DX communities",
+   "href": "https://www.sigidwiki.com/wiki/Signal_Identification_Guide",
+   "external": true,
+   "lang": "en",
+   "keywords": [
+    "The \"what is that signal?\" reference. Match an odd buzz, warble or data burst by its sound and waterfall to find out exactly what it is."
+   ]
+  },
+  {
+   "id": "resource:https://dxheat.com/dxc/",
+   "kind": "resource",
+   "title": "DXHeat DX cluster",
+   "subtitle": "Online SDRs & DX communities",
+   "href": "https://dxheat.com/dxc/",
+   "external": true,
+   "lang": "en",
+   "keywords": [
+    "A live DX cluster showing which stations are on the air and where, with band filters and an activity heatmap. Tune straight to active SSB/CW signals."
+   ]
+  },
+  {
+   "id": "resource:http://www.dxsummit.fi/",
+   "kind": "resource",
+   "title": "DX Summit",
+   "subtitle": "Online SDRs & DX communities",
+   "href": "http://www.dxsummit.fi/",
+   "external": true,
+   "lang": "en",
+   "keywords": [
+    "One of the longest-running web DX clusters, a reliable cross-check for real-time band openings."
+   ]
+  },
+  {
+   "id": "resource:https://swling.com/blog/",
+   "kind": "resource",
+   "title": "The SWLing Post",
+   "subtitle": "Online SDRs & DX communities",
+   "href": "https://swling.com/blog/",
+   "external": true,
+   "lang": "en",
+   "keywords": [
+    "A leading shortwave-listening blog: receiver reviews, antenna tips, DX news and \"what to listen to\" guides for the exact audience that buys an ATS Mini."
+   ]
+  },
+  {
+   "id": "resource:https://www.rtl-sdr.com/",
+   "kind": "resource",
+   "title": "RTL-SDR Blog",
+   "subtitle": "Online SDRs & DX communities",
+   "href": "https://www.rtl-sdr.com/",
+   "external": true,
+   "lang": "en",
+   "keywords": [
+    "SDR news and decoding tutorials, a good way to learn to identify and decode the digital and utility signals you find on the bands."
+   ]
+  },
+  {
+   "id": "resource:https://github.com/esp32-si4732/ats-mini/discussions",
+   "kind": "resource",
+   "title": "ATS Mini firmware — Discussions",
+   "subtitle": "Online SDRs & DX communities",
+   "href": "https://github.com/esp32-si4732/ats-mini/discussions",
+   "external": true,
+   "lang": "en",
+   "keywords": [
+    "The most directly relevant community: firmware updates, hardware mods and troubleshooting, straight from the people who write the firmware your radio runs."
+   ]
+  },
+  {
+   "id": "resource:https://github.com/esp32-si4732/awesome-ats-mini",
+   "kind": "resource",
+   "title": "Awesome ATS Mini (project list)",
+   "subtitle": "Online SDRs & DX communities",
+   "href": "https://github.com/esp32-si4732/awesome-ats-mini",
+   "external": true,
+   "lang": "en",
+   "keywords": [
+    "The firmware project’s own list of forks and other ATS Mini projects, with a short note on what each one adds and which hardware it needs. A good place to start if you are thinking about a different firmware."
+   ]
+  },
+  {
+   "id": "resource:https://www.reddit.com/r/ATSminiRadio/",
+   "kind": "resource",
+   "title": "r/ATSminiRadio (Reddit)",
+   "subtitle": "Online SDRs & DX communities",
+   "href": "https://www.reddit.com/r/ATSminiRadio/",
+   "external": true,
+   "lang": "en",
+   "keywords": [
+    "The ATS Mini owners’ subreddit: questions, builds, firmware news and what people hear on the radio you own."
+   ]
+  },
+  {
+   "id": "resource:https://www.reddit.com/r/shortwave/",
+   "kind": "resource",
+   "title": "r/shortwave (Reddit)",
+   "subtitle": "Online SDRs & DX communities",
+   "href": "https://www.reddit.com/r/shortwave/",
+   "external": true,
+   "lang": "en",
+   "keywords": [
+    "A large, beginner-friendly community for reception reports, \"help me ID this\" threads, and antenna and listening tips."
+   ]
+  },
+  {
+   "id": "resource:https://www.rtl-sdr.com/rtl-sdr-quick-start-guide/",
+   "kind": "resource",
+   "title": "RTL-SDR Blog quick start guide",
+   "subtitle": "RTL-SDR: setup, user guides and file formats",
+   "href": "https://www.rtl-sdr.com/rtl-sdr-quick-start-guide/",
+   "external": true,
+   "lang": "en",
+   "keywords": [
+    "The maker’s step-by-step start with an RTL-SDR stick: antennas to try, the first signal and setting the gain. Its software steps are for desktop programs such as SDR#; in this app the stick works in the browser instead."
+   ]
+  },
+  {
+   "id": "resource:https://www.rtl-sdr.com/V4/",
+   "kind": "resource",
+   "title": "RTL-SDR Blog V4 user guide",
+   "subtitle": "RTL-SDR: setup, user guides and file formats",
+   "href": "https://www.rtl-sdr.com/V4/",
+   "external": true,
+   "lang": "en",
+   "keywords": [
+    "How the V4 receives shortwave without direct sampling, what its bias-T can power, and the drivers it needs in other programs. The V4 is no longer made, but plenty are in use."
+   ]
+  },
+  {
+   "id": "resource:https://www.rtl-sdr.com/v4l/",
+   "kind": "resource",
+   "title": "RTL-SDR Blog V4L (Lite) user guide",
+   "subtitle": "RTL-SDR: setup, user guides and file formats",
+   "href": "https://www.rtl-sdr.com/v4l/",
+   "external": true,
+   "lang": "en",
+   "keywords": [
+    "The maker’s guide to the V4L with its R828S tuner, including the updated drivers other programs need. In this app the V4L has basic support for now."
+   ]
+  },
+  {
+   "id": "resource:https://zadig.akeo.ie/",
+   "kind": "resource",
+   "title": "Zadig (Windows USB driver tool)",
+   "subtitle": "RTL-SDR: setup, user guides and file formats",
+   "href": "https://zadig.akeo.ie/",
+   "external": true,
+   "lang": "en",
+   "keywords": [
+    "The tool that swaps the stick’s TV-tuner driver for WinUSB on Windows, the one step the browser needs before it can open the stick."
+   ]
+  },
+  {
+   "id": "resource:https://sigmf.org/",
+   "kind": "resource",
+   "title": "SigMF specification",
+   "subtitle": "RTL-SDR: setup, user guides and file formats",
+   "href": "https://sigmf.org/",
+   "external": true,
+   "lang": "en",
+   "keywords": [
+    "The open format for recorded radio signals: the IQ samples plus a small file that says how they were captured. The app can record IQ as SigMF and open SigMF files from other programs."
+   ]
+  },
+  {
+   "id": "resource:https://www.iaru-r1.org/on-the-air/band-plans/",
+   "kind": "resource",
+   "title": "IARU Region 1 band plans",
+   "subtitle": "Band plans, modes & learning",
+   "href": "https://www.iaru-r1.org/on-the-air/band-plans/",
+   "external": true,
+   "lang": "en",
+   "keywords": [
+    "Which mode to expect at any frequency across HF and VHF. It is the right reference for Europe, Africa and the Middle East."
+   ]
+  },
+  {
+   "id": "resource:https://www.arrl.org/graphical-frequency-allocations",
+   "kind": "resource",
+   "title": "ARRL band plan & charts (US)",
+   "subtitle": "Band plans, modes & learning",
+   "href": "https://www.arrl.org/graphical-frequency-allocations",
+   "external": true,
+   "lang": "en",
+   "keywords": [
+    "The US and Region 2 equivalent: clean, printable charts of band allocations and sub-bands."
+   ]
+  },
+  {
+   "id": "resource:https://swling.com/FindingStations.htm",
+   "kind": "resource",
+   "title": "Getting started in shortwave listening",
+   "subtitle": "Band plans, modes & learning",
+   "href": "https://swling.com/FindingStations.htm",
+   "external": true,
+   "lang": "en",
+   "keywords": [
+    "A clear beginner’s guide: kHz versus MHz, UTC time, and how to find stations and schedules. Good to read before the technical references."
+   ]
+  },
+  {
+   "id": "resource:https://www.w1hkj.org/",
+   "kind": "resource",
+   "title": "fldigi (W1HKJ)",
+   "subtitle": "Band plans, modes & learning",
+   "href": "https://www.w1hkj.org/",
+   "external": true,
+   "lang": "en",
+   "keywords": [
+    "Free software that turns the radio’s audio into decoded text (RTTY, PSK, CW and more), with a reference of what each digital mode looks and sounds like."
+   ]
+  },
+  {
+   "id": "resource:https://wsjt.sourceforge.io/wsjtx.html",
+   "kind": "resource",
+   "title": "WSJT-X (FT8, WSPR)",
+   "subtitle": "Band plans, modes & learning",
+   "href": "https://wsjt.sourceforge.io/wsjtx.html",
+   "external": true,
+   "lang": "en",
+   "keywords": [
+    "Decode weak-signal modes like FT8 and WSPR. WSPR in particular is an excellent objective way to see which bands are open from a small receiver."
+   ]
+  },
+  {
+   "id": "resource:https://github.com/EliasOenal/multimon-ng",
+   "kind": "resource",
+   "title": "multimon-ng",
+   "subtitle": "Band plans, modes & learning",
+   "href": "https://github.com/EliasOenal/multimon-ng",
+   "external": true,
+   "lang": "en",
+   "keywords": [
+    "A lightweight command-line decoder for pager (POCSAG/FLEX), AFSK and Morse signals taken from the radio’s audio output."
+   ]
+  },
+  {
+   "id": "resource:https://www.drm.org/",
+   "kind": "resource",
+   "title": "Digital Radio Mondiale (DRM)",
+   "subtitle": "Band plans, modes & learning",
+   "href": "https://www.drm.org/",
+   "external": true,
+   "lang": "en",
+   "keywords": [
+    "Explains the digital shortwave broadcasts you will hear as a characteristic \"hiss\". The stock ATS Mini cannot decode DRM, but knowing the signal helps you identify it."
+   ]
+  },
+  {
+   "id": "resource:https://www.hamradioschool.com/",
+   "kind": "resource",
+   "title": "Ham Radio School",
+   "subtitle": "Band plans, modes & learning",
+   "href": "https://www.hamradioschool.com/",
+   "external": true,
+   "lang": "en",
+   "keywords": [
+    "Structured theory on modes, propagation and antennas, with free quizzes, for when you want to go deeper or eventually get licensed to transmit."
+   ]
+  }
+ ]
+}

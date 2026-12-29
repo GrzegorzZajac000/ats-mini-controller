@@ -1,0 +1,86 @@
+{
+  "label": "Stan odbiornika",
+  "notConnected": "Nie połączono",
+  "chip": {
+    "menu": "Połączenie odbiornika",
+    "deviceInfo": "Info o urządzeniu",
+    "disconnect": "Rozłącz",
+    "lost": "Rozłączono",
+    "reconnect": "Połącz ponownie",
+    "close": "Zamknij odbiornik",
+    "fileInfo": "Informacje o pliku",
+    "openFile": "Otwórz inny plik",
+    "closeFile": "Zamknij plik",
+    "fileLost": "Nieczytelny"
+  },
+  "rate": "RATE",
+  "gain": "GAIN",
+  "ppm": "PPM",
+  "stream": {
+    "ok": "Strumień OK",
+    "dropped": "{count} utraconych",
+    "dropping": "Gubienie próbek",
+    "loss": "{pct} % · {lost}/s utraconych",
+    "lossShort": "{pct} % utraconych",
+    "useRate": "Użyj {rate}",
+    "lowerTo": "Zmniejsz do {rate}",
+    "lost": "Brak strumienia",
+    "playing": "Odtwarzanie",
+    "paused": "Wstrzymano",
+    "ended": "Koniec"
+  },
+  "droppingToast": {
+    "message": "Odbiornik gubi próbki przy {rate}."
+  },
+  "tools": {
+    "label": "Narzędzia radia",
+    "scanner": "Skaner",
+    "decoders": "Dekodery",
+    "survey": "Przegląd szerokopasmowy",
+    "signalHistory": "Historia sygnałów",
+    "calibrate": "Skalibruj częstotliwość",
+    "deviceInfo": "Informacje o urządzeniu i test USB",
+    "preferences": "Preferencje",
+    "logbook": "Dziennik nasłuchu",
+    "shortcuts": "Skróty klawiszowe",
+    "share": "Udostępnij ten odbiornik",
+    "needsStick": "Najpierw połącz odbiornik",
+    "desc": {
+      "scanner": "Zakres, zakładki lub lista; trafienia i aktywność",
+      "survey": "Mapa cieplna całego zakresu w czasie",
+      "decoders": "ADS-B, AIS, APRS, pagery i więcej",
+      "signalHistory": "Poziom VFO w czasie, CSV",
+      "calibrate": "Zmierz błąd PPM na znanej nośnej",
+      "deviceInfo": "EEPROM, tuner, stabilne częstotliwości próbkowania",
+      "preferences": "Odtwarzanie w tle, ekran bez wygaszania",
+      "logbook": "Odbiory zapisane w twoim dzienniku",
+      "share": "Pozwól innym słuchać, peer to peer",
+      "shortcuts": "Wszystkie klawisze obszaru SDR",
+      "fileInfo": "Format, próbkowanie, długość i początek nagrania"
+    },
+    "fileInfo": "Informacje o pliku"
+  },
+  "logbook": "Dziennik nasłuchu",
+  "gainAuto": "AGC",
+  "rec": {
+    "short": "REC",
+    "label": "Nagrywanie",
+    "paused": "wstrzymane",
+    "started": "Rozpoczęto nagrywanie: {file}",
+    "saved": "Zapisano nagranie: {file}",
+    "saving": "zapisywanie…"
+  },
+  "sidePanel": "Zakładki, stacje i skaner",
+  "volume": {
+    "label": "Głośność ogólna",
+    "mute": "Wycisz odbiornik",
+    "value": "{v} %"
+  },
+  "overload": {
+    "label": "Przester",
+    "hint": "zmniejsz wzmocnienie",
+    "tip": "Wejście odbiornika jest przesterowane: zmniejsz wzmocnienie (albo wyłącz AGC i ustaw mniejsze wzmocnienie) lub odsuń się od silnych nadajników.",
+    "settings": "Ustawienia wzmocnienia…",
+    "announce": "Wejście przesterowane: zmniejsz wzmocnienie."
+  }
+}

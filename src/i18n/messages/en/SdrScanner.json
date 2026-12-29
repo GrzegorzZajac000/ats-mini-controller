@@ -1,0 +1,150 @@
+{
+  "view": {
+    "label": "Scanner view",
+    "scan": "Scan",
+    "activity": "Activity"
+  },
+  "source": {
+    "label": "Scan",
+    "range": "Range",
+    "bookmarks": "Bookmarks",
+    "list": "List"
+  },
+  "range": {
+    "from": "From",
+    "to": "To",
+    "unit": "MHz",
+    "invalid": "Not a frequency: type MHz, e.g. 144 or 144.0125.",
+    "outOfRange": "Out of range: the receiver tunes up to {max} MHz."
+  },
+  "step": "Step",
+  "dwell": "Dwell",
+  "dwellMs": "{ms} ms",
+  "resumeAfter": "Resume after",
+  "resumeS": "{s} s silence",
+  "threshold": {
+    "label": "Threshold",
+    "squelch": "Squelch · {db}",
+    "squelchOff": "Squelch (off on VFO {id})",
+    "squelchSnr": "Squelch (SNR on VFO {id}, Auto used)",
+    "auto": "Auto · noise + 10 dB",
+    "manual": "Manual",
+    "level": "Level, dBFS",
+    "noteSquelchOff": "VFO {id} has its squelch off: the scan uses Auto.",
+    "noteSquelchSnr": "VFO {id} opens its squelch on SNR: the scan uses Auto.",
+    "levelBad": "A level is a number from −120 to 0 dBFS."
+  },
+  "onSignal": {
+    "label": "On signal",
+    "listen": "Stop and listen",
+    "stay": "Stop until I skip",
+    "log": "Log and keep scanning"
+  },
+  "bookmarks": {
+    "group": "Group",
+    "all": "All groups",
+    "gone": "{group} (no bookmarks)",
+    "goneHint": "No bookmark is in “{group}” any more: choose another group or All groups.",
+    "count": "{count, plural, one {# bookmark} other {# bookmarks}} marked for scans",
+    "none": "No bookmark here is marked for scans: turn on “Include in bookmark scans” in its editor."
+  },
+  "list": {
+    "label": "Frequencies",
+    "hint": "One per line: 145.5M, 7074k, 162.4/12.5k.",
+    "count": "{count, plural, one {# frequency} other {# frequencies}}",
+    "bad": "Line {line} is not a frequency.",
+    "untunable": "Line {line}: {freq} MHz is outside what the receiver tunes (up to {max} MHz).",
+    "badWidth": "Line {line}: a width is 50 Hz to 500 kHz.",
+    "tooMany": "{count, plural, one {# line} other {# lines}} is more than {max, number}."
+  },
+  "plan": {
+    "fits": "{count, plural, one {# channel} other {# channels}} · inside the capture",
+    "hops": "{count} channels · {windows} windows: the receiver retunes, other VFOs go quiet and the spectrum pauses until a hit.",
+    "tooMany": "{count, plural, one {# channel} other {# channels}} is more than {max, number}: narrow the range or take a larger step.",
+    "stepTooFine": "The step is too fine at this sample rate: use {rate}.",
+    "stepTooFineWider": "The step is too fine at this sample rate: use a wider step.",
+    "invalid": "From must be below To.",
+    "locked": "Stop the scan to change what it scans.",
+    "recentre": "{count, plural, one {# channel} other {# channels}} · one window: the capture moves there at Start.",
+    "fileFits": "{count, plural, one {# channel} other {# channels}} · the scan stays inside the recording's band ({from}–{to} MHz)",
+    "outsideRecording": "Keep the scan inside the recording's band: {from}–{to} MHz."
+  },
+  "start": "Start scan",
+  "pause": "Pause",
+  "resume": "Resume",
+  "stop": "Stop",
+  "needsStick": "Connect the receiver first",
+  "status": {
+    "sweep": "Sweep {sweep} · {channels, plural, one {# channel} other {# channels}} · {secs, number} s per sweep",
+    "watching": "Watching {channels, plural, one {# channel} other {# channels}}",
+    "holding": "Holding on {freq} · {db} dBFS",
+    "resumesIn": "resumes in {s} s",
+    "paused": "Paused on {freq}",
+    "holdOnly": "Skip and Lock out work while the scanner holds a channel."
+  },
+  "progress": "Sweep progress",
+  "skip": "Skip",
+  "lockOut": "Lock out",
+  "announce": {
+    "start": "Scanning {from}–{to} MHz, {count, plural, one {# channel} other {# channels}}.",
+    "hold": "Holding on {freq} MHz.",
+    "resume": "Scanning again.",
+    "paused": "Scan paused.",
+    "stopped": "Scan stopped."
+  },
+  "stopped": {
+    "tuned": "Scan stopped: you tuned VFO {id}.",
+    "recentred": "Scan stopped: the capture moved.",
+    "scene": "Scan stopped: a scene took over the receiver.",
+    "rate": "Scan stopped: the receiver's sample rate or input changed.",
+    "removed": "Scan stopped: VFO {id} was removed.",
+    "schedule": "Scan stopped for a scheduled recording.",
+    "busy": "Scan stopped: the receiver is busy with a measurement or a test.",
+    "playback": "Scan stopped: an IQ file is playing.",
+    "disconnected": "Scan stopped: the receiver was closed.",
+    "tuneFailed": "Scan stopped: the receiver refused {freq} MHz.",
+    "profile": "Scan stopped: another receiver's settings were loaded.",
+    "other": "Scan stopped."
+  },
+  "startError": {
+    "notRunning": "Connect the receiver first.",
+    "busy": "The receiver is busy (a measurement, a test, a scene or a connection). Try again in a moment.",
+    "empty": "Nothing to scan: the range, the group or the list is empty.",
+    "invalid": "This scan is not valid: check From, To and the step.",
+    "tooMany": "{count, plural, one {# channel} other {# channels}} is more than {max, number}: narrow the range or take a larger step.",
+    "recordingIq": "An IQ recording is running, and this scan would move its centre.",
+    "noSquelch": "VFO {id} has its squelch off: turn it on, or pick another threshold.",
+    "stepTooFine": "The step is too fine at this sample rate: use {rate}.",
+    "stepTooFineWider": "The step is too fine at this sample rate: use a wider step.",
+    "untunable": "The stick cannot tune {freq} MHz with its input as set: check the HF setting in Source, or start the range higher.",
+    "notAnswering": "The stick stopped answering. Unplug it and connect again.",
+    "other": "The scan did not start.",
+    "outsideRecording": "This scan reaches outside the recording: keep it inside {from}–{to} MHz.",
+    "speed": "Set the playback speed to 1× first: a scan needs real time."
+  },
+  "hits": {
+    "title": "Hits",
+    "list": "Hits",
+    "keys": "↑ and ↓ move between hits, Home and End jump to the first and last; Enter saves.",
+    "export": "Export hits as CSV",
+    "save": "Save {freq} as a bookmark",
+    "empty": "No hits yet."
+  },
+  "lockouts": {
+    "title": "{count, plural, one {Locked out · # frequency} other {Locked out · # frequencies}}",
+    "unlock": "Unlock {freq}",
+    "clear": "Unlock all"
+  },
+  "activity": {
+    "label": "Busiest frequencies",
+    "intro": "Busiest frequencies since {time} UTC, by time above the scanner's threshold.",
+    "empty": "Start a scan to collect activity.",
+    "row": "{open} open · {count, plural, one {# transmission} other {# transmissions}}",
+    "watched": "of {watched} watched",
+    "live": "Live",
+    "reset": "Reset statistics",
+    "resetDone": "Statistics reset."
+  },
+  "holdHint": "To stay on this station, press Pause. Stop puts VFO {id} back where it started.",
+  "stopHint": "Stop puts VFO {id} back where it started."
+}

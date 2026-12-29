@@ -1,0 +1,104 @@
+@use 'type' as *;
+@use 'mixins' as *;
+@use 'breakpoints' as *;
+
+// 440 wide, raised, hairline, elevation (menus level in dark too),
+// header 64 px (8 right / 20 left), body 16/20/24.
+.panel {
+  background: var(--color-bg-raised);
+  border-left: 1px solid var(--color-border-default);
+  bottom: 0;
+  box-shadow: var(--elevation-3);
+  display: flex;
+  flex-direction: column;
+  outline: none;
+  position: fixed;
+  right: 0;
+  // Under the sticky site header (64) and status bar (56 desktop, 52 tablet).
+  top: 120px;
+  width: min(440px, 100vw);
+  z-index: 40;
+
+  @include tablet {
+    top: 116px;
+  }
+
+  @include overlay-motion($from: translateX(24px), $closed: '&[hidden]');
+
+  &[hidden] {
+    display: none;
+  }
+
+  &:focus-visible {
+    @include focus-ring(-2px);
+  }
+}
+
+// Mobile: a bottom sheet over a scrim (modal there; see SidePanel.js).
+.sheet {
+  border-left: 0;
+  border-radius: var(--radius-xl) var(--radius-xl) 0 0;
+  border-top: 1px solid var(--color-border-default);
+  box-shadow: var(--elevation-4);
+  max-height: 88dvh;
+  top: auto;
+  width: 100vw;
+  z-index: 70;
+
+  @include overlay-motion($from: translateY(100%), $in: var(--dur-slow), $out: var(--dur-base), $closed: '&[hidden]');
+}
+
+.scrim {
+  background: var(--color-bg-scrim);
+  inset: 0;
+  position: fixed;
+  z-index: 69;
+
+  @starting-style {
+    opacity: 0;
+  }
+
+  transition: opacity var(--dur-base) var(--ease-standard);
+}
+
+.header {
+  align-items: center;
+  border-bottom: 1px solid var(--color-border-default);
+  display: flex;
+  flex: none;
+  gap: 10px;
+  min-height: 64px;
+  padding: 0 var(--space-2) 0 var(--space-5);
+}
+
+.icon {
+  color: var(--color-fg-accent);
+  flex: none;
+  height: var(--size-icon);
+  width: var(--size-icon);
+}
+
+.title {
+  @include type('heading-h3');
+
+  min-width: 0;
+}
+
+.close {
+  margin-left: auto;
+}
+
+.body {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: var(--space-4);
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: var(--space-4) var(--space-5) var(--space-6);
+
+  @include mobile {
+    padding-bottom: calc(var(--space-6) + env(safe-area-inset-bottom));
+  }
+}

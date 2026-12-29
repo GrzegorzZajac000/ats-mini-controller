@@ -1,0 +1,27 @@
+{
+  "title": "Sostenitori",
+  "description": "Sostieni ATS Mini Controller con un caffè su Buy Me a Coffee e guarda il riepilogo anonimo del supporto ricevuto negli ultimi 30 giorni.",
+  "backLink": "← Torna al controller",
+  "heading": "Sostieni ATS Mini Controller",
+  "intro": "ATS Mini Controller è gratuito, senza account e senza funzioni a pagamento. Se ti rende più piacevole usare la radio, puoi offrirmi un caffè. Mi aiuta a continuare a sviluppare e mantenere l’app.",
+  "cta": "Offrimi un caffè",
+  "ctaNote": "Apre buymeacoffee.com. Il pagamento è gestito da Buy Me a Coffee e Stripe.",
+  "factsHeading": "Da sapere",
+  "facts": {
+    "voluntary": "Il caffè è una mancia volontaria per l’app gratuita e non dà alcun vantaggio. L’app funziona allo stesso modo per tutti.",
+    "anonymous": "Questa pagina mostra solo il giorno e l’importo di ogni pagamento. Nomi, indirizzi email e messaggi non vengono mai pubblicati.",
+    "refunds": "Hai cambiato idea? Entro 14 giorni il pagamento viene rimborsato senza bisogno di una motivazione. La <support>pagina di assistenza</support> spiega come fare.",
+    "statement": "Sull’estratto conto il pagamento compare di solito come {descriptor}.",
+    "policies": "I dettagli sono nei <terms>termini di servizio</terms> e nell’<privacy>informativa sulla privacy</privacy>."
+  },
+  "counter": {
+    "heading": "Ultimi {days} giorni",
+    "totalLabel": "raccolti",
+    "count": "{count, plural, one {# pagamento} other {# pagamenti}}",
+    "listHeading": "Supporto recente",
+    "empty": "Negli ultimi {days} giorni non è ancora arrivato alcun supporto. Il tuo potrebbe essere il primo.",
+    "loading": "Caricamento del riepilogo…",
+    "error": "Il riepilogo del supporto non è disponibile al momento. Riprova più tardi.",
+    "footnote": "Importi al lordo delle commissioni. I pagamenti rimborsati non sono conteggiati."
+  }
+}

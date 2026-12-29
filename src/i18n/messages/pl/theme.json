@@ -1,0 +1,8 @@
+{
+  "toggled": "Przełączono edytor motywu",
+  "requestingData": "Pobieranie danych motywu",
+  "notWrittenFirmwareUnknown": "Motyw nie został zapisany: wersja firmware jeszcze nieznana (oczekiwanie na ramkę statusu).",
+  "settingTheme": "Ustawianie motywu (cmd ''{cmd}'', firmware {firmware})",
+  "unknownAction": "Nieznana akcja motywu: {action}",
+  "sendError": "Błąd wysyłania komendy motywu: {error}"
+}

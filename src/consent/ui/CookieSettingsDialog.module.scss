@@ -1,0 +1,290 @@
+@use 'type' as *;
+@use 'mixins' as *;
+@use 'breakpoints' as *;
+
+// Cookie settings: the app's Dialog at 640, a full-screen dialog with
+// a sticky footer on phones. The footer is the three choices; the body
+// scrolls.
+.dialog {
+  @include mobile {
+    height: 100dvh;
+    margin: 0;
+    max-height: none;
+    max-width: none;
+    width: 100vw;
+
+    > div {
+      border-radius: 0;
+      height: 100%;
+      max-height: none;
+    }
+  }
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.saved {
+  @include type('body-small');
+
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-3);
+}
+
+.idRow {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.idLabel {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+}
+
+.id {
+  @include type('mono-small');
+
+  overflow-wrap: anywhere;
+  user-select: all;
+}
+
+.hint {
+  color: var(--color-fg-muted);
+}
+
+.controller {
+  @include type('body-small');
+
+  color: var(--color-fg-muted);
+}
+
+.inline {
+  color: var(--color-fg-accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.category {
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-4);
+}
+
+.head {
+  align-items: flex-start;
+  display: flex;
+  gap: var(--space-3);
+  justify-content: space-between;
+}
+
+.headText {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.categoryTitle {
+  @include type('label-strong');
+}
+
+.subtitle {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+}
+
+// "Always on" is text, not a disabled control: nothing for a person to try.
+.always {
+  @include type('label-small');
+
+  align-items: center;
+  background: var(--color-bg-subtle);
+  border-radius: var(--radius-full);
+  color: var(--color-fg-muted);
+  display: inline-flex;
+  flex: none;
+  gap: 6px;
+  padding: 4px 10px;
+
+  svg {
+    height: 14px;
+    width: 14px;
+  }
+}
+
+// On/Off written out beside the switch, so the state is never position or
+// colour alone (1.4.1).
+.control {
+  align-items: center;
+  display: flex;
+  flex: none;
+  gap: var(--space-2);
+}
+
+.state {
+  @include type('label-default');
+
+  color: var(--color-fg-muted);
+}
+
+.description {
+  @include type('body-small');
+
+  color: var(--color-fg-muted);
+}
+
+.disclosure {
+  @include type('label-default');
+  @include state-transition((color));
+
+  align-items: center;
+  align-self: flex-start;
+  background: none;
+  border: 0;
+  border-radius: var(--radius-sm);
+  color: var(--color-fg-accent);
+  display: inline-flex;
+  gap: var(--space-1);
+  min-height: 28px;
+  padding: 4px 2px;
+}
+
+.chevron {
+  height: 16px;
+  transition: transform var(--dur-base) var(--ease-standard);
+  width: 16px;
+
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+  }
+}
+
+.chevronOpen {
+  transform: rotate(180deg);
+}
+
+.details {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+
+  // A class that sets `display` beats the hidden attribute's own rule.
+  &[hidden] {
+    display: none;
+  }
+}
+
+.caption {
+  @include visually-hidden;
+}
+
+.table {
+  @include type('body-small');
+
+  border-collapse: collapse;
+  width: 100%;
+
+  @include mobile {
+    display: none;
+  }
+
+  th,
+  td {
+    border-top: 1px solid var(--color-border-default);
+    padding: var(--space-2) var(--space-3) var(--space-2) 0;
+    text-align: start;
+    vertical-align: top;
+  }
+
+  th {
+    @include type('label-small');
+
+    border-top: 0;
+    color: var(--color-fg-muted);
+  }
+}
+
+.cards {
+  display: none;
+
+  @include mobile {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+  }
+}
+
+.card {
+  @include type('body-small');
+
+  border-top: 1px solid var(--color-border-default);
+  padding-top: var(--space-2);
+
+  dt {
+    @include type('label-small');
+
+    color: var(--color-fg-muted);
+    margin-top: var(--space-2);
+  }
+
+  dd {
+    margin: 0;
+  }
+}
+
+.cookieName {
+  @include type('mono-small');
+
+  display: block;
+}
+
+.cookieKind {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+  display: block;
+}
+
+.transfer {
+  @include type('body-small');
+
+  color: var(--color-fg-muted);
+}
+
+.note {
+  @include type('body-small');
+
+  color: var(--color-fg-muted);
+}
+
+// The footer's three buttons: the two choices are one width (the longer
+// label's); "Save my choices" is the only primary and sits at the end.
+.choice {
+  white-space: normal;
+}
+
+.save {
+  margin-inline-start: auto;
+
+  // Phones: the one primary takes the row of its own.
+  @include mobile {
+    flex: 1 1 100%;
+    margin-inline-start: 0;
+  }
+}

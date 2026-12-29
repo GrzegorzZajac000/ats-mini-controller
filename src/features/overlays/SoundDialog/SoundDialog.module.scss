@@ -1,0 +1,55 @@
+@use 'type' as *;
+
+.intro {
+  @include type('body-default');
+}
+
+.notes {
+  @include type('body-small');
+
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-lg);
+  color: var(--color-fg-muted);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-4);
+
+  dt {
+    color: var(--color-fg-default);
+    font-weight: 600;
+  }
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-5);
+}
+
+.link {
+  @include type('label-default');
+
+  color: var(--color-fg-accent);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.hint {
+  @include type('body-small');
+
+  color: var(--color-fg-muted);
+}
+
+.error {
+  @include type('body-small');
+
+  color: var(--color-fg-danger);
+
+  // Stays rendered while empty (a live region hidden with display:none
+  // may not announce); the negative margin takes back the body's gap.
+  &:empty {
+    margin-top: calc(-1 * var(--space-4));
+  }
+}

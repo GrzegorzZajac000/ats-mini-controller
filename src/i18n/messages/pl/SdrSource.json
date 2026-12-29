@@ -1,0 +1,168 @@
+{
+  "mode": {
+    "label": "Połączenie",
+    "usb": "USB",
+    "file": "Plik"
+  },
+  "group": {
+    "device": "Urządzenie",
+    "capture": "Próbkowanie",
+    "tuner": "Tuner",
+    "signal": "Sygnał IQ"
+  },
+  "device": {
+    "unknownTuner": "Nieznany tuner",
+    "infoAction": "Info o urządzeniu i test USB",
+    "needsStick": "Podłącz odbiornik, żeby odczytać jego dane, przetestować łącze USB albo zmierzyć filtr."
+  },
+  "sampleRate": {
+    "label": "Częstotliwość próbkowania",
+    "note": "Stabilne w tym odbiorniku. Powyżej {max} może gubić próbki.",
+    "testUsb": "Testuj USB",
+    "tip": "Jak szeroki wycinek widma odbiornik przechwytuje naraz. Wyższa wartość pokazuje więcej, ale bardziej obciąża procesor i łącze USB."
+  },
+  "decimation": {
+    "label": "Decymacja",
+    "off": "Wył.",
+    "tip": "Dzieli częstotliwość próbkowania w aplikacji: węższy widok, więcej szczegółów i mniej pracy dla każdego VFO. Gdy jest wyłączona, zostaje całe przechwytywane pasmo."
+  },
+  "gain": {
+    "label": "Wzmocnienie",
+    "auto": "Auto",
+    "manual": "Ręcznie",
+    "tip": "Auto pozwala tunerowi samemu dobrać wzmocnienie. Ręcznie ustala je na stałe: podnieś je dla słabych sygnałów, obniż, gdy silne przesterowują odbiornik."
+  },
+  "advanced": {
+    "title": "Wzmocnienie zaawansowane",
+    "lna": "LNA",
+    "mixer": "Mieszacz",
+    "vga": "VGA",
+    "lnaTip": "Pierwszy wzmacniacz, tuż za anteną. Najbardziej wpływa na słabe sygnały i na słyszany szum.",
+    "mixerTip": "Wzmacniacz w stopniu mieszacza tunera, między wzmacniaczem antenowym a ostatnim.",
+    "vgaTip": "Ostatni wzmacniacz, za mieszaczem i przed układem RTL. Najpierw ustaw dwa pozostałe.",
+    "open": "Stopnie wzmocnienia…",
+    "stages": "Stopnie wzmocnienia"
+  },
+  "rtlAgc": {
+    "label": "RTL digital AGC",
+    "hint": "Wzmocnienie cyfrowe w RTL2832U. Zostaw wyłączone, chyba że przy próbkowaniu bezpośrednim."
+  },
+  "correction": {
+    "label": "Korekcja",
+    "unit": "ppm",
+    "tcxoNote": "Odbiornik z TCXO: zwykle w granicach 1 ppm.",
+    "calibrate": "Kalibruj",
+    "tip": "Koryguje błąd kwarcu odbiornika w ppm (częściach na milion), żeby widoczne częstotliwości były prawdziwe. Przycisk Kalibruj zmierzy go na znanym sygnale."
+  },
+  "tunerBw": {
+    "label": "Pasmo tunera",
+    "auto": "Auto",
+    "measure": "Zmierz filtr tunera…",
+    "notMeasured": "Jeszcze nie zmierzony.",
+    "needsMeasure": "Ręczne szerokości wymagają jednorazowego pomiaru filtra tunera w tym odbiorniku.",
+    "autoDefault": "Auto używa domyślnego filtra tunera.",
+    "autoMeasured": "Auto: pasmo {width} przy tym próbkowaniu.",
+    "manualMeasured": "Zmierzone pasmo: {width} (−3 dB).",
+    "clamped": "Niedostępne przy tym próbkowaniu. Używam najszerszego zmierzonego pasma: {width}.",
+    "noFit": "Niedostępne przy tym próbkowaniu. Używam domyślnego filtra tunera.",
+    "loLimit": "Przy górnym końcu zakresu strojenia pasmo nie jest wyśrodkowane.",
+    "notAccepted": {
+      "tuner": "Zapisany pomiar dotyczy innego tunera.",
+      "fingerprint": "Zapisany pomiar pochodzi z innego odbiornika o tym samym numerze seryjnym.",
+      "calibration": "Kalibracja filtra tunera zmieniła się od czasu pomiaru.",
+      "version": "Zapisany pomiar pochodzi z innej wersji aplikacji.",
+      "invalid": "Zapisany pomiar jest uszkodzony."
+    },
+    "measuringNote": "Trwa pomiar filtra tunera. Te ustawienia zadziałają, gdy się skończy.",
+    "optionEffective": "{nominal} (≈{effective})",
+    "optionMeasureFirst": "{width} · najpierw zmierz filtr tunera",
+    "optionUnavailable": "{width} · niedostępne w tym odbiorniku",
+    "optionRateUnavailable": "{width} · niedostępne przy tym próbkowaniu",
+    "someUnavailable": "Szerokości, których filtr tego odbiornika nie da przy tym próbkowaniu, nie są dostępne."
+  },
+  "hf": {
+    "label": "KF (0–28,8 MHz)",
+    "autoV4": "Auto · upconverter V4",
+    "auto": "Auto",
+    "directI": "Próbkowanie bezpośrednie I",
+    "directQ": "Próbkowanie bezpośrednie Q",
+    "converter": "Konwerter zewnętrzny",
+    "off": "Wył.",
+    "hint": "Inne odbiorniki: próbkowanie bezpośrednie I lub Q albo konwerter zewnętrzny.",
+    "recentred": "Przy tym ustawieniu KF tuner nie zejdzie tak nisko, więc przechwytywanie przesunęło się na {freq}.",
+    "autoSwitch": "{band, select, hf {Poniżej 30 MHz: włączono odbiór KF} other {Znowu powyżej 30 MHz: wróciły ustawienia UKF}}{mode, select, none {.} other {, {mode}.}}",
+    "error": "Nie można przełączyć ścieżki KF.",
+    "unavailable": {
+      "notYet": "Odbiór KF na V4L nie jest jeszcze obsługiwany."
+    }
+  },
+  "offset": {
+    "label": "Strojenie z przesunięciem"
+  },
+  "biasT": {
+    "label": "Bias-T",
+    "note": "4,5 V na wejściu antenowym do LNA lub anteny aktywnej. Pyta przed włączeniem.",
+    "confirm": {
+      "title": "Włączyć bias-T?",
+      "body": "Podaje 4,5 V na gniazdo antenowe, aby zasilić LNA lub antenę aktywną.",
+      "warning": "Jeśli antena zwiera składową stałą (pętla, dipol pętlowy, vertical zwarty dla DC), odbiornik może ulec uszkodzeniu. Włączaj tylko, gdy podłączone jest coś, co oczekuje zasilania.",
+      "dontAsk": "Nie pytaj ponownie dla tego odbiornika",
+      "cancel": "Anuluj",
+      "confirm": "Włącz bias-T"
+    },
+    "error": "Nie można przełączyć bias-T.",
+    "hardwired": "Ten {product} ma bias-T włączone na stałe; nie da się go wyłączyć.",
+    "hardwiredBadge": "Na stałe"
+  },
+  "converter": {
+    "label": "Przesunięcie konwertera",
+    "unit": "MHz",
+    "hint": "Do konwerterów zewnętrznych, np. −125 MHz do Ham It Up."
+  },
+  "dc": "Usuń pik DC",
+  "iq": "Koryguj niezrównoważenie IQ",
+  "swap": "Zamień I z Q",
+  "notch": {
+    "label": "Filtr wycinający (FM + DAB)",
+    "note": "Przełącza sam V4: włączony poza 85–112 i 172–242 MHz.",
+    "state": "Tylko odczyt: przełącza go sam V4."
+  },
+  "failed": {
+    "sampleRate": "Nie można zmienić częstotliwości próbkowania.",
+    "decimation": "Nie można zmienić decymacji.",
+    "gain": "Nie można zmienić wzmocnienia.",
+    "rtlAgc": "Nie można przełączyć RTL digital AGC.",
+    "correction": "Nie można zmienić korekcji PPM.",
+    "tunerBw": "Nie można zmienić pasma tunera.",
+    "converter": "Nie można zastosować przesunięcia konwertera."
+  },
+  "dcTip": "Usuwa pik na środku widma, który tworzy składowa stała (DC) samego odbiornika.",
+  "iqTip": "Wyrównuje kanały I i Q odbiornika, dzięki czemu słabną lustrzane kopie silnych sygnałów.",
+  "swapTip": "Odwraca widmo. Używaj tylko wtedy, gdy sygnały pojawiają się po złej stronie środka.",
+  "file": {
+    "group": "Nagranie",
+    "format": "Format",
+    "rate": "Częstotliwość próbkowania",
+    "length": "Długość",
+    "start": "Początek",
+    "size": "Rozmiar",
+    "startUnknown": "Brak w pliku",
+    "formatValue": "{container} · {datatype}",
+    "container": {
+      "wav": "WAV",
+      "rf64": "RF64",
+      "sigmf": "SigMF",
+      "raw": "Surowe IQ"
+    },
+    "centre": {
+      "label": "Częstotliwość środkowa",
+      "unit": "MHz",
+      "tipName": "Częstotliwość środkowa",
+      "tip": "Częstotliwość, wokół której zrobiono nagranie. Popraw ją, a każdy VFO zostanie na swoim sygnale.",
+      "approx": "Odgadnięta z nazwy pliku: sprawdź ją."
+    },
+    "notSaved": "Zmiany wprowadzone podczas odtwarzania pliku nie są zapisywane.",
+    "close": "Zamknij plik",
+    "summary": "{rate} · plik"
+  }
+}

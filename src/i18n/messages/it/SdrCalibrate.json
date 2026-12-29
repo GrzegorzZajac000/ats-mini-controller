@@ -1,0 +1,20 @@
+{
+  "title": "Calibra la correzione di frequenza",
+  "step1": "1. Scegli un segnale di cui conosci la frequenza",
+  "reference": "Riferimento",
+  "unit": "MHz",
+  "hint": "Una portante forte e stabile è l’ideale: un pager, il bordo di un blocco DAB o una portante broadcast. Lascia scaldare la chiavetta per 5 minuti prima.",
+  "step2": "2. Misurato",
+  "expected": "atteso",
+  "peakTag": "picco",
+  "peak": "PICCO",
+  "offset": "SCOSTAMENTO",
+  "correction": "CORREZIONE",
+  "measure": "Misura",
+  "measureAgain": "Misura di nuovo",
+  "cancel": "Annulla",
+  "apply": "Applica {value} ppm",
+  "applyNone": "Applica la correzione",
+  "noFrame": "In attesa del primo frame dello spettro…",
+  "outside": "Il riferimento è fuori dalla cattura — sintonizzalo in vista prima."
+}

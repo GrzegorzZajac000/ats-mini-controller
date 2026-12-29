@@ -1,0 +1,114 @@
+@use 'type' as *;
+@use 'mixins' as *;
+
+.card {
+  @include state-transition((border-color, background-color));
+
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: var(--space-4);
+  position: relative;
+
+  &:hover {
+    border-color: var(--color-border-strong);
+  }
+
+  // GuideCard / Focus: an accent outline round the whole card.
+  &:focus-within {
+    @include focus-ring;
+  }
+}
+
+.top {
+  align-items: flex-start;
+  display: flex;
+  justify-content: space-between;
+}
+
+.iconTile {
+  align-items: center;
+  background: var(--color-bg-accent-subtle);
+  border-radius: var(--radius-md);
+  display: flex;
+  height: 32px;
+  justify-content: center;
+  width: 32px;
+}
+
+.icon {
+  color: var(--color-fg-accent);
+  height: 18px;
+  width: 18px;
+}
+
+.title {
+  @include type('label-strong');
+}
+
+.link {
+  color: var(--color-fg-default);
+
+  &:focus-visible {
+    outline: none;
+  }
+
+  &::after {
+    content: '';
+    inset: 0;
+    position: absolute;
+  }
+}
+
+.summary {
+  @include type('body-small');
+
+  color: var(--color-fg-muted);
+  flex: 1 1 auto;
+}
+
+.devices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.footer {
+  @include type('label-small');
+
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+}
+
+.meta,
+.read {
+  align-items: center;
+  display: inline-flex;
+  gap: 6px;
+}
+
+.meta {
+  color: var(--color-fg-muted);
+}
+
+.read {
+  @include type('label-small-strong');
+
+  color: var(--color-fg-accent);
+}
+
+.card:hover .read {
+  text-decoration: underline;
+}
+
+.metaIcon {
+  height: 14px;
+  width: 14px;
+}

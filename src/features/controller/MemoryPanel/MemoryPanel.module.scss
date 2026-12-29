@@ -1,0 +1,104 @@
+@use 'type' as *;
+@use 'mixins' as *;
+@use 'breakpoints' as *;
+
+.panel {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  min-height: 0;
+}
+
+// Toolbar: three equal secondary buttons, 12/16 padding (48 px tall
+// on touch screens, as in the mobile frame).
+.toolbar {
+  display: flex;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-4) var(--space-2);
+
+  @include mobile {
+    padding: 0 0 var(--space-2);
+  }
+}
+
+.action {
+  flex: 1 1 0;
+  min-width: 0;
+
+  @include mobile {
+    min-height: var(--size-target);
+  }
+}
+
+.search {
+  padding: var(--space-2) var(--space-4) 0;
+
+  @include mobile {
+    padding: var(--space-2) 0 0;
+  }
+}
+
+.summary,
+.progress {
+  @include type('body-small');
+
+  color: var(--color-fg-muted);
+  padding: var(--space-2) var(--space-4) 0;
+
+  @include mobile {
+    padding: var(--space-3) 0 0;
+  }
+}
+
+.pending {
+  color: var(--color-fg-info);
+}
+
+.progress {
+  font-variant-numeric: tabular-nums;
+}
+
+.list {
+  flex: 1 1 auto;
+  list-style: none;
+  margin-top: var(--space-2);
+  min-height: 0;
+  overflow-y: auto;
+  padding: 0 var(--space-1) var(--space-2);
+
+  // The containing block of the rows' visually hidden text: without it,
+  // those absolutely positioned spans escape this scroll box, and 99 rows'
+  // worth of them made the page ~3600 px longer, all empty, under the footer.
+  // (Phones have no scroll box here: the page scrolls the list.)
+  @include tablet-up {
+    position: relative;
+  }
+
+  // Tablets have no sticky sidebar to bound the card, so the list needs its
+  // own cap; without it all 99 rows went into the page (8600 px at 834).
+  @include tablet {
+    max-height: 60dvh;
+  }
+
+  // Phones: the list is its own surface card in the page.
+  @include mobile {
+    background: var(--color-bg-surface);
+    border: 1px solid var(--color-border-default);
+    border-radius: var(--radius-lg);
+    margin-top: var(--space-4);
+    overflow: visible;
+    padding: 0 var(--space-1);
+  }
+}
+
+.noMatch {
+  @include type('body-small');
+
+  color: var(--color-fg-muted);
+  padding: var(--space-6) var(--space-4);
+  text-align: center;
+}
+
+.srOnly {
+  @include visually-hidden;
+}

@@ -1,0 +1,21 @@
+{
+  "heading": "Audio",
+  "connectSound": "Ton verbinden",
+  "inputLabel": "Eingang (vom Radio)",
+  "inputFallback": "Eingang",
+  "deviceCurrent": "Aktueller Eingang",
+  "outputLabel": "Ausgang (Wiedergabe)",
+  "outputDefault": "Systemstandard",
+  "outputFallback": "Ausgang",
+  "outputUnsupported": "Dieser Browser unterstützt die Ausgangswahl nicht.",
+  "record": "Aufnehmen",
+  "recordTitle": "Radio-Audio in eine Datei aufnehmen",
+  "recordFormat": "Aufnahmeformat",
+  "stopRecording": "Stopp",
+  "stopRecordingTitle": "Aufnahme stoppen und Datei speichern",
+  "recordingMeta": "{time} · ~{size}",
+  "sizeKB": "{value} KB",
+  "sizeMB": "{value} MB",
+  "disconnect": "Ton trennen",
+  "close": "Schließen"
+}

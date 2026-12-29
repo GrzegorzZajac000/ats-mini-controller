@@ -1,0 +1,6 @@
+{
+  "title": "Cifre DTMF",
+  "burstEnd": "Una sequenza finisce dopo 1,5 s senza cifre.",
+  "digits": "Cifre",
+  "duration": "Durata"
+}

@@ -1,0 +1,128 @@
+// App code (not a port).
+// A copy of src/ui/MenuButton/MenuButton.module.scss for DecoderMenu.js (see
+// there why the decoders UI does not share that module).
+@use 'type' as *;
+@use 'mixins' as *;
+@use 'popover' as *;
+
+.root {
+  display: inline-flex;
+  position: relative;
+}
+
+.trigger svg:last-child {
+  @include state-transition((transform));
+}
+
+.open.trigger svg:last-child {
+  transform: rotate(180deg);
+}
+
+.panel {
+  @include popover-panel;
+
+  // A long list ("Add decoder") stays on screen and scrolls inside itself,
+  // vertically only; a focused item scrolls into view on Tab.
+  max-block-size: min(28rem, 60dvh);
+  max-inline-size: calc(100vw - var(--space-4));
+  min-width: min(240px, calc(100vw - var(--space-4)));
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: var(--space-2);
+}
+
+.panel[data-align='start'] {
+  left: 0;
+}
+
+.panel[data-align='end'] {
+  right: 0;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  list-style: none;
+}
+
+.item {
+  @include state-transition;
+
+  align-items: center;
+  background: transparent;
+  border-radius: var(--radius-md);
+  color: var(--color-fg-default);
+  display: flex;
+  gap: var(--space-3);
+  min-height: var(--size-control);
+  padding: 6px var(--space-3);
+  text-align: left;
+  width: 100%;
+
+  &:hover:not(:disabled) {
+    background: var(--color-bg-subtle);
+  }
+
+  &:disabled {
+    color: var(--color-fg-subtle);
+    cursor: not-allowed;
+
+    .icon,
+    .description {
+      color: var(--color-fg-subtle);
+    }
+  }
+
+  &:focus-visible {
+    @include focus-ring;
+  }
+}
+
+// Unavailable but focusable (aria-disabled + its reason): drawn like :disabled,
+// with no hover fill (.item:hover has the higher specificity, so match it).
+.item.unavailable,
+.item.unavailable:hover {
+  background: transparent;
+  color: var(--color-fg-subtle);
+  cursor: not-allowed;
+
+  .icon,
+  .description {
+    color: var(--color-fg-subtle);
+  }
+}
+
+.reason {
+  @include visually-hidden;
+}
+
+// The reason under a kept description reads as secondary: italic, same colour.
+.reasonLine {
+  font-style: italic;
+}
+
+.icon {
+  color: var(--color-fg-muted);
+  flex: none;
+  height: var(--size-icon);
+  width: var(--size-icon);
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.label {
+  @include type('label-default');
+}
+
+.description {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+}
+

@@ -1,0 +1,31 @@
+{
+  "unverifiedControls": "No controls are shown: this firmware build has not been verified to accept them. Use the radio’s own buttons.",
+  "title": "Cockpit view",
+  "exit": "Exit cockpit",
+  "connected": "Connected",
+  "disconnected": "Disconnected",
+  "battery": "{value} V",
+  "noDevice": "No radio connected",
+  "step": "Step",
+  "sMeter": "Signal strength (RSSI)",
+  "displayRegion": "Radio display",
+  "controlsRegion": "Radio controls",
+  "band": "Band",
+  "bandDown": "Previous band",
+  "bandUp": "Next band",
+  "mode": "Mode",
+  "modePrev": "Previous mode",
+  "modeNext": "Next mode",
+  "stepLabel": "Step",
+  "stepDown": "Previous step",
+  "stepUp": "Next step",
+  "volume": "Volume",
+  "volumeDown": "Volume down",
+  "volumeUp": "Volume up",
+  "mute": "Mute",
+  "unmute": "Unmute",
+  "knob": {
+    "label": "Tuning knob",
+    "hint": "Drag to tune, arrow keys for single steps"
+  }
+}

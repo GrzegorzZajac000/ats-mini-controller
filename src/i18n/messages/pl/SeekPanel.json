@@ -1,0 +1,36 @@
+{
+  "title": "Szukanie stacji",
+  "close": "Zamknij",
+  "description": "Programowe szukanie stacji odwzorowujące wbudowane w firmware menu Seek: przechodzi krok po kroku przez bieżące pasmo, szukając następnej stacji, której RSSI i SNR osiągają ustawione progi.",
+  "waitingForStatus": "Oczekiwanie na status urządzenia… upewnij się, że urządzenie jest połączone i wysyła ramki danych przez port szeregowy.",
+  "ssbWarning": "Szukanie stacji nie jest dostępne w trybach SSB (LSB/USB). W SSB firmware używa strojenia BFO. Przełącz na AM lub FM, aby użyć szukania.",
+  "statusLabels": {
+    "band": "Pasmo",
+    "mode": "Tryb",
+    "frequency": "Częstotliwość",
+    "rssi": "RSSI",
+    "snr": "SNR",
+    "steps": "Kroki"
+  },
+  "buttons": {
+    "seekDown": "Szukaj w dół",
+    "seekDownTitle": "Szukaj najbliższej silniejszej stacji, skanując w dół pasma",
+    "seekUp": "Szukaj w górę",
+    "seekUpTitle": "Szukaj najbliższej silniejszej stacji, skanując w górę pasma",
+    "stop": "Zatrzymaj szukanie"
+  },
+  "status": {
+    "seeking": "Szukanie {direction, select, next {w górę} other {w dół}}…",
+    "stopping": "Zatrzymywanie…",
+    "cancelled": "Szukanie anulowane",
+    "found": "Stacja: {freq} · RSSI {rssi} · SNR {snr} (kroki: {steps})",
+    "noStationFound": "Szukanie zakończone – nie znaleziono stacji",
+    "error": "Błąd: {message}"
+  },
+  "toast": {
+    "deviceStatusUnavailable": "Status urządzenia niedostępny",
+    "ssbNotSupported": "Szukanie nie jest obsługiwane w trybach SSB (zgodnie z firmware)",
+    "found": "Znaleziono stację na {freq}",
+    "error": "Błąd szukania: {message}"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "title": "Empfang teilen",
+  "scheduled": "{station} (laut EiBi-Sendeplan)",
+  "cardHeading": "Empfang",
+  "screenAlt": "Display des Radios",
+  "showStation": "Sender anzeigen",
+  "hint": "Das Bild entsteht in deinem Browser. Sieh es dir vor dem Senden an: Es zeigt, was auf dem Display des Radios steht.",
+  "hintCard": "Das Bild entsteht in deinem Browser. Sieh es dir vor dem Senden an.",
+  "share": "Teilen…",
+  "copyImage": "Bild kopieren",
+  "download": "PNG herunterladen",
+  "copyLink": "Link kopieren",
+  "copied": "Bild kopiert.",
+  "downloaded": "Bild heruntergeladen.",
+  "linkCopied": "Link kopiert. Er öffnet die App auf dieser Frequenz.",
+  "linkFailed": "Der Link ließ sich nicht kopieren: {link}",
+  "failed": "Das hat nicht geklappt. Versuche „PNG herunterladen“.",
+  "drawFailed": "Das Bild ließ sich nicht erstellen. Den Link kannst du trotzdem kopieren."
+}

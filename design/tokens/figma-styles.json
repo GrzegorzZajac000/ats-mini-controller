@@ -1,0 +1,292 @@
+{
+  "source": "Text and effect styles exported from the design file",
+  "exportedAt": "2026-09-27",
+  "text": {
+    "Display/Frequency Hero": {
+      "family": "Geist Mono",
+      "style": "SemiBold",
+      "weight": 600,
+      "size": 96,
+      "lineHeight": 104,
+      "letterSpacingPercent": -3
+    },
+    "Display/Frequency XL": {
+      "family": "Geist Mono",
+      "style": "SemiBold",
+      "weight": 600,
+      "size": 44,
+      "lineHeight": 52,
+      "letterSpacingPercent": -2
+    },
+    "Display/Frequency L": {
+      "family": "Geist Mono",
+      "style": "SemiBold",
+      "weight": 600,
+      "size": 24,
+      "lineHeight": 32,
+      "letterSpacingPercent": -1
+    },
+    "Display/Frequency M": {
+      "family": "Geist Mono",
+      "style": "SemiBold",
+      "weight": 600,
+      "size": 20,
+      "lineHeight": 28,
+      "letterSpacingPercent": -1
+    },
+    "Heading/H1": {
+      "family": "Geist",
+      "style": "Bold",
+      "weight": 700,
+      "size": 36,
+      "lineHeight": 44,
+      "letterSpacingPercent": -2
+    },
+    "Heading/H2": {
+      "family": "Geist",
+      "style": "SemiBold",
+      "weight": 600,
+      "size": 24,
+      "lineHeight": 32,
+      "letterSpacingPercent": -1
+    },
+    "Heading/H3": {
+      "family": "Geist",
+      "style": "SemiBold",
+      "weight": 600,
+      "size": 18,
+      "lineHeight": 26,
+      "letterSpacingPercent": 0
+    },
+    "Heading/H4": {
+      "family": "Geist",
+      "style": "SemiBold",
+      "weight": 600,
+      "size": 16,
+      "lineHeight": 24,
+      "letterSpacingPercent": 0
+    },
+    "Body/Large": {
+      "family": "Geist",
+      "style": "Regular",
+      "weight": 400,
+      "size": 18,
+      "lineHeight": 28,
+      "letterSpacingPercent": 0
+    },
+    "Body/Default": {
+      "family": "Geist",
+      "style": "Regular",
+      "weight": 400,
+      "size": 16,
+      "lineHeight": 24,
+      "letterSpacingPercent": 0
+    },
+    "Body/Small": {
+      "family": "Geist",
+      "style": "Regular",
+      "weight": 400,
+      "size": 14,
+      "lineHeight": 20,
+      "letterSpacingPercent": 0
+    },
+    "Label/Default": {
+      "family": "Geist",
+      "style": "Medium",
+      "weight": 500,
+      "size": 14,
+      "lineHeight": 20,
+      "letterSpacingPercent": 0
+    },
+    "Label/Strong": {
+      "family": "Geist",
+      "style": "SemiBold",
+      "weight": 600,
+      "size": 14,
+      "lineHeight": 20,
+      "letterSpacingPercent": 0
+    },
+    "Label/Small": {
+      "family": "Geist",
+      "style": "Medium",
+      "weight": 500,
+      "size": 12,
+      "lineHeight": 16,
+      "letterSpacingPercent": 0
+    },
+    "Label/Small Strong": {
+      "family": "Geist",
+      "style": "SemiBold",
+      "weight": 600,
+      "size": 12,
+      "lineHeight": 16,
+      "letterSpacingPercent": 0
+    },
+    "Overline": {
+      "family": "Geist",
+      "style": "SemiBold",
+      "weight": 600,
+      "size": 11,
+      "lineHeight": 16,
+      "letterSpacingPercent": 8,
+      "textCase": "UPPER"
+    },
+    "Mono/Default": {
+      "family": "Geist Mono",
+      "style": "Medium",
+      "weight": 500,
+      "size": 14,
+      "lineHeight": 20,
+      "letterSpacingPercent": 0
+    },
+    "Mono/Small": {
+      "family": "Geist Mono",
+      "style": "Medium",
+      "weight": 500,
+      "size": 12,
+      "lineHeight": 16,
+      "letterSpacingPercent": 0
+    }
+  },
+  "elevationLight": {
+    "1 Card": [
+      {
+        "x": 0,
+        "y": 1,
+        "blur": 2,
+        "spread": 0,
+        "color": {
+          "r": 0.063,
+          "g": 0.094,
+          "b": 0.078,
+          "a": 0.06
+        }
+      },
+      {
+        "x": 0,
+        "y": 4,
+        "blur": 12,
+        "spread": -4,
+        "color": {
+          "r": 0.063,
+          "g": 0.094,
+          "b": 0.078,
+          "a": 0.05
+        }
+      }
+    ],
+    "2 Raised": [
+      {
+        "x": 0,
+        "y": 1,
+        "blur": 3,
+        "spread": 0,
+        "color": {
+          "r": 0.063,
+          "g": 0.094,
+          "b": 0.078,
+          "a": 0.07
+        }
+      },
+      {
+        "x": 0,
+        "y": 8,
+        "blur": 20,
+        "spread": -6,
+        "color": {
+          "r": 0.063,
+          "g": 0.094,
+          "b": 0.078,
+          "a": 0.08
+        }
+      }
+    ],
+    "3 Menu": [
+      {
+        "x": 0,
+        "y": 2,
+        "blur": 4,
+        "spread": -1,
+        "color": {
+          "r": 0.063,
+          "g": 0.094,
+          "b": 0.078,
+          "a": 0.08
+        }
+      },
+      {
+        "x": 0,
+        "y": 12,
+        "blur": 28,
+        "spread": -6,
+        "color": {
+          "r": 0.063,
+          "g": 0.094,
+          "b": 0.078,
+          "a": 0.12
+        }
+      }
+    ],
+    "4 Dialog": [
+      {
+        "x": 0,
+        "y": 4,
+        "blur": 8,
+        "spread": -2,
+        "color": {
+          "r": 0.063,
+          "g": 0.094,
+          "b": 0.078,
+          "a": 0.1
+        }
+      },
+      {
+        "x": 0,
+        "y": 24,
+        "blur": 48,
+        "spread": -12,
+        "color": {
+          "r": 0.063,
+          "g": 0.094,
+          "b": 0.078,
+          "a": 0.16
+        }
+      }
+    ]
+  },
+  "elevationDark": {
+    "_note": "Dark has no card/chrome shadows (levels 1-2: depth from surface steps). Menus, popovers, toasts and dialogs keep the drop shadow bound to effect/shadow.",
+    "3 Menu": [
+      {
+        "x": 0,
+        "y": 2,
+        "blur": 6,
+        "spread": 0,
+        "colorToken": "--color-effect-shadow"
+      },
+      {
+        "x": 0,
+        "y": 16,
+        "blur": 40,
+        "spread": -4,
+        "colorToken": "--color-effect-shadow"
+      }
+    ],
+    "4 Dialog": [
+      {
+        "x": 0,
+        "y": 2,
+        "blur": 6,
+        "spread": 0,
+        "colorToken": "--color-effect-shadow"
+      },
+      {
+        "x": 0,
+        "y": 16,
+        "blur": 40,
+        "spread": -4,
+        "colorToken": "--color-effect-shadow"
+      }
+    ]
+  }
+}

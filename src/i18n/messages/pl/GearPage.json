@@ -1,0 +1,12 @@
+{
+  "title": "Akcesoria",
+  "description": "Starannie wybrane akcesoria do ATS Mini i odbiorników RTL-SDR: anteny, filtry, przejściówki i złącza, dodatki oraz który odbiornik kupić — z praktycznymi poradnikami zakupowymi.",
+  "ogTitle": "Akcesoria | {site}",
+  "backToController": "← Powrót do kontrolera",
+  "heading": "Akcesoria do ATS Mini i RTL-SDR",
+  "intro": "Anteny, filtry, przejściówki, dodatki i same odbiorniki — wszystko to, dzięki czemu ATS Mini i odbiornik RTL-SDR są wygodniejsze w użyciu i lepiej odbierają. Każdy poradnik wyjaśnia, co faktycznie pomaga, a czego unikać, a każdy produkt ma oznaczenie odbiornika, do którego pasuje. Dopiero zaczynasz? Zacznij od <guides>poradników</guides>.",
+  "sections": {
+    "receivers": "Odbiorniki",
+    "accessories": "Akcesoria"
+  }
+}

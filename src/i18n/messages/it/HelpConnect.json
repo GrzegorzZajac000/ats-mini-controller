@@ -1,0 +1,47 @@
+{
+  "cancelled": {
+    "usb": "Nessuna porta scelta. Accendi la radio e usa un cavo dati, poi sceglila di nuovo.",
+    "ble": "Nessuna radio scelta. Sulla radio imposta il Bluetooth su Ad hoc e scollega gli altri dispositivi, poi riprova."
+  },
+  "notListed": "La radio non è nell’elenco?",
+  "usbSteps": {
+    "power": "Accendi la radio. Una radio spenta, anche dall’Off Timer, non compare nell’elenco.",
+    "cable": "Usa un cavo dati. Con un cavo di sola ricarica l’elenco resta vuoto.",
+    "name": "Cerca “USB JTAG/serial debug unit” o una porta COM, ttyACM o cu.usbmodem. La radio compare di rado come ATS Mini."
+  },
+  "bleSteps": {
+    "adHoc": "Sulla radio imposta Settings → Bluetooth → Ad hoc (firmware 2.34 o successivo). Con Off e HID non è visibile.",
+    "other": "Scollega qualsiasi altro telefono, computer, scheda o app. Finché uno è connesso, la radio non compare nell’elenco.",
+    "name": "Tieni la radio accesa e vicina. Cerca ATS-Mini o il nome che le hai dato."
+  },
+  "cableLink": "Quale cavo funziona",
+  "usbGuideLink": "Altri controlli per l’USB",
+  "bleGuideLink": "Altri controlli per il Bluetooth",
+  "usb": {
+    "busyTab": "Questa app è connessa a una radio in un’altra scheda. Disconnettila lì o chiudi quella scheda, poi riprova.",
+    "busyInstaller": "L’installer del firmware in un’altra scheda sta usando la radio. Completalo o chiudi quella scheda, poi riprova.",
+    "busy": "La radio è nell’elenco, ma la sua porta non si è aperta. Probabilmente la sta usando un altro programma: questa app in un altro browser, un programma CAT, di log o FM-DX, Arduino IDE o un monitor seriale. Chiudilo e riprova. Se non basta, scollega la radio e ricollegala.",
+    "linux": "Su Linux il tuo utente deve anche poter usare le porte seriali: aggiungilo al gruppo dialout (uucp su Arch), poi esci e rientra. Un browser da Snap o Flatpak può richiedere anche il permesso per le porte seriali.",
+    "picker": "Il browser non ha aperto l’elenco delle porte. Ricarica la pagina, poi premi di nuovo Connetti.",
+    "api": "Questo browser non può usare le porte seriali USB. Scegli Bluetooth LE oppure usa Chrome, Edge, Opera o Firefox 151 o successivo su un computer.",
+    "noUsbId": "La porta scelta non è un dispositivo USB, quindi probabilmente non è la radio. Premi di nuovo «Connetti» e scegli “USB JTAG/serial debug unit” o la porta COM, ttyACM o cu.usbmodem che compare quando colleghi la radio."
+  },
+  "ble": {
+    "noAdapter": "Il browser non trova il Bluetooth su questo dispositivo. Accendi il Bluetooth o collega un adattatore, oppure connettiti con un cavo USB.",
+    "permission": "Il browser non ha il permesso di cercare dispositivi Bluetooth. Consentilo nelle impostazioni di sistema (su Android: Dispositivi nelle vicinanze), poi riprova.",
+    "disabled": "Questo browser non consente ai siti di usare il Bluetooth. Apri le impostazioni del browser, vai a Privacy e sicurezza → Impostazioni sito → Dispositivi Bluetooth, consenti ai siti di chiedere di connettersi, poi ricarica questa pagina. Se il browser è gestito dalla tua organizzazione, connettiti invece con un cavo USB.",
+    "unsupported": "Questo browser non può usare il Bluetooth LE su questo dispositivo. Connettiti con un cavo USB oppure usa Chrome o Edge.",
+    "vanished": "La radio è sparita dall’elenco mentre la sceglievi. Tienila accesa e vicina, premi Connetti e sceglila di nuovo.",
+    "picker": "Il browser non ha aperto l’elenco dei dispositivi Bluetooth. Ricarica la pagina, poi premi di nuovo Connetti.",
+    "outOfRange": "Il browser ha perso la radio durante la connessione. Se un altro telefono o un’app è connesso alla radio, scollegalo; altrimenti spegni e riaccendi il Bluetooth della radio. Poi premi di nuovo Connetti.",
+    "timeout": "La radio non ha risposto in tempo. Controlla che il suo Bluetooth sia su Ad hoc e che nient’altro sia connesso, poi riprova.",
+    "serviceMissing": "La radio ha risposto, ma il computer non vede il controllo remoto. Se la radio compare nelle impostazioni Bluetooth del sistema, rimuovila lì. Spegni e riaccendi la radio, poi riconnettiti da qui.",
+    "notify": "La radio si è connessa, ma non è stato possibile attivare i suoi aggiornamenti. Spegni e riaccendi la radio, poi riprova. Se è iniziato dopo un cambio di firmware, rimuovi la radio nelle impostazioni Bluetooth del sistema.",
+    "link": "La radio è stata trovata, ma il collegamento Bluetooth non ha retto. Tieni la radio vicina, con il Bluetooth su Ad hoc, e riprova. La radio accetta una sola connessione Bluetooth alla volta: prima scollega qualsiasi altro telefono, computer o app. Su Windows, se continua a non riuscire, rimuovi la radio in Impostazioni → Bluetooth e dispositivi e poi riconnettiti da qui."
+  },
+  "otherTab": {
+    "controller": "Questa app è connessa a una radio in un’altra scheda.",
+    "installer": "L’installer del firmware in un’altra scheda sta usando una radio."
+  },
+  "silentNoUsbId": "La porta scelta non è un dispositivo USB, quindi probabilmente non è la radio. Disconnetti, premi di nuovo «Connetti» e scegli “USB JTAG/serial debug unit” o la porta COM, ttyACM o cu.usbmodem che compare quando colleghi la radio."
+}

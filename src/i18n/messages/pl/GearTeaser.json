@@ -1,0 +1,23 @@
+{
+  "heading": "Akcesoria radiowe, które polecamy",
+  "intro": "Wybrane ręcznie poradniki zakupowe do ATS Mini — rzeczy, dzięki którym radio odbiera więcej i służy dłużej.",
+  "items": {
+    "antennas": {
+      "title": "Anteny",
+      "blurb": "Teleskopy, przewody, pętle i anteny aktywne lepsze od fabrycznej anteny."
+    },
+    "adapters": {
+      "title": "Przejściówki i złącza",
+      "blurb": "Zasada SMA męskiego, pułapka RP-SMA i który adapter do czego służy."
+    },
+    "accessories": {
+      "title": "Akcesoria i narzędzia",
+      "blurb": "Podstawka, uchwyt antenowy, właściwy kabel i dobre słuchawki."
+    },
+    "radio": {
+      "title": "Sam odbiornik",
+      "blurb": "V3, V3S czy V4 — którą rewizję ATS Mini kupić i co sprawdzić."
+    }
+  },
+  "browseAll": "Zobacz wszystkie akcesoria →"
+}

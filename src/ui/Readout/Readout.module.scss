@@ -1,0 +1,28 @@
+@use 'type' as *;
+
+.list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4) var(--space-5);
+}
+
+.readout {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.label {
+  @include type('overline');
+
+  color: var(--color-fg-subtle);
+}
+
+.value {
+  @include type('mono-default');
+
+  color: var(--color-fg-default);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}

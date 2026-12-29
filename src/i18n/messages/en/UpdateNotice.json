@@ -1,0 +1,6 @@
+{
+  "title": "A new version of ATS Mini Controller is available",
+  "description": "This tab is still running the previous version. Reload the page to switch to the new one. Reloading disconnects the radio if it is connected.",
+  "reload": "Reload",
+  "dismiss": "Dismiss"
+}

@@ -1,0 +1,51 @@
+{
+  "connected": "Connected",
+  "manufacturer": "Manufacturer",
+  "product": "Product",
+  "serial": "Serial number",
+  "usbId": "USB ID",
+  "tuner": "Tuner",
+  "crystal": "Crystal",
+  "crystalPlain": "28.8 MHz",
+  "crystalTcxo": "28.8 MHz · TCXO",
+  "capsTitle": "What this stick can do",
+  "caps": {
+    "range": "{min} – {max}",
+    "hfUpconverter": "HF via upconverter (0.5–28.8 MHz)",
+    "hfDirect": "HF via direct sampling",
+    "biasT": "Bias-T (4.5 V, GPIO0)",
+    "notch": "Auto notch filters",
+    "gainSteps": "29 gain steps, 0–49.6 dB",
+    "noOffset": "No offset tuning (low-IF)"
+  },
+  "test": {
+    "title": "USB throughput test",
+    "ran": "Ran {time} UTC · {secs} s per rate",
+    "notRun": "{secs} s per rate · not run yet",
+    "rate": "Sample rate",
+    "received": "Samples received",
+    "time": "Transfer time",
+    "result": "Result",
+    "excellent": "Excellent",
+    "good": "Good",
+    "marginal": "Marginal",
+    "notRecommended": "Not recommended",
+    "selected": "selected",
+    "progress": "Testing {rate} MS/s ({done} of {total})…",
+    "failed": "The test stopped — the stick stopped responding.",
+    "runAgain": "Run the test again",
+    "busy": "The tuner filter measurement is running. Try again when it finishes."
+  },
+  "eeprom": {
+    "save": "Save EEPROM dump",
+    "failed": "Could not read the EEPROM."
+  },
+  "done": "Done",
+  "needsStick": "The stick is not connected: connect it again to save the EEPROM or run the test.",
+  "file": {
+    "capsTitle": "In this recording",
+    "band": "{from}–{to} MHz",
+    "approx": "Centre guessed from the file name",
+    "centre": "Centre"
+  }
+}

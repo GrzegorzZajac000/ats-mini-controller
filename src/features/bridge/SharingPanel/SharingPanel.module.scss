@@ -1,0 +1,250 @@
+@use 'type' as *;
+@use 'mixins' as *;
+@use 'breakpoints' as *;
+
+// 440 wide, raised card with a dialog shadow, floating 12 px under the
+// chrome and 16 px from the end edge; header 64, body 16/20/20, footer with
+// a full-width Stop. Above the sticky status bar (z 45), under dialogs.
+.panel {
+  background: var(--color-bg-raised);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-xl);
+  bottom: var(--space-4);
+  box-shadow: var(--elevation-4);
+  display: flex;
+  flex-direction: column;
+  max-width: calc(100vw - var(--space-8));
+  outline: none;
+  position: fixed;
+  right: var(--space-4);
+  top: calc(64px + var(--space-3));
+  width: 440px;
+  z-index: 46;
+
+  // The controller with a radio: 56 px header + 48 px status bar.
+  :global(html[data-condensed]) & {
+    @include tablet-up {
+      top: calc(104px + var(--space-3));
+    }
+  }
+
+  // Below 640 px (a desktop window at 400% zoom is 320 px wide): the window
+  // less 16 px a side, between the 56 px header and the BottomBar (68 px; on
+  // a content page the radio dock's 64 px mini bar sits on it), and the whole
+  // card scrolls, so Stop is reachable however short the window is.
+  @include mobile {
+    bottom: calc(68px + var(--space-2) + env(safe-area-inset-bottom));
+    left: var(--space-4);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    top: calc(56px + var(--space-2));
+    width: auto;
+
+    :global(html[data-radio-dock='bar']) & {
+      bottom: calc(68px + var(--radio-dock-bar-height, 64px) + var(--space-2) + env(safe-area-inset-bottom));
+    }
+  }
+
+  @include overlay-motion($from: translateX(24px), $closed: '&[hidden]');
+
+  &[hidden] {
+    display: none;
+  }
+
+  &:focus-visible {
+    @include focus-ring(-2px);
+  }
+}
+
+.header {
+  align-items: center;
+  border-bottom: 1px solid var(--color-border-default);
+  display: flex;
+  flex: none;
+  gap: 10px;
+  min-height: 64px;
+  padding: var(--space-2) var(--space-2) var(--space-2) var(--space-5);
+}
+
+.titleIcon {
+  color: var(--color-fg-accent);
+  flex: none;
+  height: var(--size-icon);
+  width: var(--size-icon);
+}
+
+// Title and guest count: the count goes under the title when a narrow
+// window has no room for both beside the close button.
+.heading {
+  align-items: center;
+  display: flex;
+  flex: 1 1 auto;
+  flex-wrap: wrap;
+  gap: var(--space-1) 10px;
+  min-width: 0;
+}
+
+.title {
+  @include type('heading-h3');
+}
+
+.close {
+  margin-left: auto;
+}
+
+.body {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: var(--space-5);
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: var(--space-4) var(--space-5) var(--space-5);
+
+  // The card scrolls instead (see .panel): grow to fill, never shrink.
+  @include mobile {
+    flex: 1 0 auto;
+    overflow-y: visible;
+  }
+}
+
+.states,
+.audioLost {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.state {
+  @include type('body-small');
+
+  align-items: flex-start;
+  color: var(--color-fg-default);
+  display: flex;
+  gap: var(--space-2);
+
+  .icon {
+    color: var(--color-fg-warning);
+  }
+}
+
+.error {
+  @include type('body-small');
+
+  align-items: flex-start;
+  color: var(--color-fg-danger);
+  display: flex;
+  gap: var(--space-2);
+}
+
+.icon {
+  flex: none;
+  height: var(--size-icon);
+  width: var(--size-icon);
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.label {
+  @include type('label-strong');
+}
+
+.qr {
+  align-self: flex-start;
+}
+
+.guests {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.row {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+}
+
+.count,
+.muted {
+  @include type('body-small');
+
+  color: var(--color-fg-muted);
+}
+
+.list {
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-lg);
+  list-style: none;
+  overflow: hidden;
+}
+
+.guest {
+  align-items: center;
+  display: flex;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-2) var(--space-3) var(--space-3);
+
+  & + & {
+    border-top: 1px solid var(--color-border-default);
+  }
+}
+
+.avatar {
+  @include type('label-small-strong');
+
+  align-items: center;
+  background: var(--color-bg-accent-subtle);
+  border-radius: 50%;
+  color: var(--color-fg-accent);
+  display: flex;
+  flex: none;
+  height: 32px;
+  justify-content: center;
+  width: 32px;
+}
+
+.guestText {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.guestName {
+  @include type('label-strong');
+
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-2);
+}
+
+.note {
+  @include type('body-small');
+
+  align-items: center;
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-lg);
+  display: flex;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+
+  .icon {
+    color: var(--color-fg-muted);
+  }
+}
+
+.footer {
+  border-top: 1px solid var(--color-border-default);
+  flex: none;
+  padding: var(--space-3) var(--space-5) var(--space-4);
+}

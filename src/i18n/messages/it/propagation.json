@@ -1,0 +1,6 @@
+{
+  "solarFetchFailed": "Impossibile recuperare i dati solari",
+  "weatherFetchFailed": "Impossibile recuperare i dati meteo",
+  "geolocationNotSupported": "Geolocalizzazione non supportata",
+  "invalidCoordinates": "Coordinate non valide"
+}

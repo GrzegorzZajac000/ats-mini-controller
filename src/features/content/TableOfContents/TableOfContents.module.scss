@@ -1,0 +1,128 @@
+@use 'type' as *;
+@use 'mixins' as *;
+@use 'breakpoints' as *;
+
+// Desktop: a sticky card in the aside. Below desktop, or on a desktop the
+// docked radio panel narrowed (breakpoints' below-wide-page): the disclosure.
+.desktop {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  position: sticky;
+  top: 88px;
+
+  @include below-wide-page {
+    display: none;
+  }
+}
+
+.mobile {
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-lg);
+  display: none;
+
+  @include below-wide-page {
+    display: block;
+  }
+}
+
+.card {
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: var(--space-4);
+}
+
+.heading {
+  @include type('overline');
+
+  color: var(--color-fg-subtle);
+  margin-bottom: var(--space-2);
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  list-style: none;
+}
+
+.numbered {
+  counter-reset: toc;
+
+  .link::before {
+    content: counter(toc) '. ';
+    counter-increment: toc;
+  }
+}
+
+.link {
+  @include type('label-small');
+  @include state-transition((color, background-color));
+
+  border-radius: var(--radius-sm);
+  color: var(--color-fg-muted);
+  display: block;
+  padding: 6px var(--space-2);
+
+  &:hover {
+    color: var(--color-fg-default);
+  }
+}
+
+// The section being read: bold, full colour on a filled row (weight, not
+// colour alone, tells it apart).
+.current {
+  @include type('label-small-strong');
+
+  background: var(--color-bg-subtle);
+  color: var(--color-fg-default);
+}
+
+.trigger {
+  @include type('label-strong');
+
+  align-items: center;
+  background: transparent;
+  display: flex;
+  gap: var(--space-3);
+  min-height: 48px;
+  padding: 0 var(--space-4);
+  text-align: left;
+  width: 100%;
+}
+
+.triggerIcon {
+  color: var(--color-fg-muted);
+  flex: none;
+  height: 20px;
+  width: 20px;
+}
+
+.triggerLabel {
+  flex: 1 1 auto;
+}
+
+.chevron {
+  color: var(--color-fg-muted);
+  flex: none;
+  height: var(--size-icon);
+  transition: transform var(--dur-fast) var(--ease-standard);
+  width: var(--size-icon);
+
+  &.open {
+    transform: rotate(180deg);
+  }
+}
+
+.panel {
+  border-top: 1px solid var(--color-border-default);
+  padding: var(--space-2);
+
+  &[hidden] {
+    display: none;
+  }
+}

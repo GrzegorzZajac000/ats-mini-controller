@@ -1,0 +1,15 @@
+.row {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-4);
+  justify-content: space-between;
+}
+
+.row > :first-child {
+  flex: 1 1 auto;
+}
+
+.lead {
+  width: 120px;
+}

@@ -1,0 +1,83 @@
+@use 'type' as *;
+@use 'mixins' as *;
+
+.box {
+  @include state-transition((border-color));
+
+  align-items: center;
+  background: var(--color-bg-sunken);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+  display: flex;
+  gap: var(--space-2);
+  min-width: 0;
+  padding: 0 var(--space-3);
+
+  &:focus-within {
+    @include focus-ring;
+  }
+}
+
+.md {
+  @include control-height;
+}
+
+.lg {
+  min-height: var(--size-target);
+}
+
+.invalid {
+  border-color: var(--color-fg-danger);
+}
+
+.disabled {
+  opacity: 0.6;
+}
+
+.icon {
+  color: var(--color-fg-subtle);
+  flex: none;
+  height: var(--size-icon);
+  width: var(--size-icon);
+}
+
+.input {
+  @include type('body-default');
+
+  background: transparent;
+  border: 0;
+  color: var(--color-fg-default);
+  flex: 1 1 auto;
+  min-width: 0;
+  outline: none;
+  padding: var(--space-2) 0;
+
+  &::placeholder {
+    color: var(--color-fg-subtle);
+  }
+
+  // The box draws the ring (see :focus-within above).
+  &:focus-visible {
+    outline: none;
+  }
+}
+
+.lg .input {
+  @include type('mono-default');
+
+  font-size: 18px;
+  line-height: 26px;
+}
+
+// A unit (Hz, ppm, MHz, dB) keeps the box's 12 px end padding, as far from
+// the end edge as the value sits from the start (a word 3 px
+// from the border read as cut off). Only an embedded control (an icon
+// button, a unit switch) leans into the padding: it has room of its own.
+.end {
+  display: flex;
+  flex: none;
+}
+
+.end:has(button, [role='radiogroup']) {
+  margin-inline-end: calc(var(--space-3) * -1 + 3px);
+}

@@ -1,0 +1,7 @@
+{
+  "title": "Demo: ein simuliertes Radio",
+  "description": "Sender und Signale sind erfunden, Ton gibt es keinen. Stimme ab, scanne, bearbeite den Speicher: Keine Änderung bleibt erhalten.",
+  "connect": "Mein Radio verbinden",
+  "end": "Demo beenden",
+  "buy": "Noch kein Radio? Kaufen"
+}

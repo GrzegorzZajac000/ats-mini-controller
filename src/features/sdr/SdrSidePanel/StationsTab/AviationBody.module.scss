@@ -1,0 +1,243 @@
+@use 'type' as *;
+@use 'mixins' as *;
+
+// Stations → Aviation in the tab's flex column: the notice, the
+// search, the location buttons, then the airports and navaids. The body
+// scrolls as one (no inner scroller per airport); every line wraps, so
+// nothing scrolls sideways at 320 px (1.4.10).
+
+.body {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-height: 0;
+  overflow-y: auto;
+  padding: var(--space-3) var(--space-3) var(--space-3);
+}
+
+// Always shown, never a dismissible tip.
+.notice {
+  background: var(--color-bg-sunken);
+  border: 1px solid var(--color-border-default);
+  border-inline-start: 3px solid var(--color-fg-warning);
+  border-radius: var(--radius-md);
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  gap: 2px;
+  padding: var(--space-2) var(--space-3);
+}
+
+.noticeTitle {
+  @include type('label-strong');
+
+  color: var(--color-fg-default);
+  margin: 0;
+}
+
+.noticeText,
+.credit {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+  margin: 0;
+}
+
+.search {
+  align-items: stretch;
+  display: flex;
+  flex: none;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.field {
+  flex: 1 1 12rem;
+  min-width: 0;
+
+  // The whole box takes the press (48 px on touch: control-height).
+  input {
+    align-self: stretch;
+  }
+}
+
+.find {
+  flex: none;
+}
+
+.hint,
+.problem,
+.results {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.problem {
+  color: var(--color-fg-danger);
+}
+
+.results {
+  @include type('label-strong');
+
+  color: var(--color-fg-default);
+}
+
+.locate {
+  display: flex;
+  flex: none;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-2);
+}
+
+.labels {
+  flex: none;
+}
+
+.airports,
+.freqs,
+.navaids {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.airports {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.airport {
+  border-top: 1px solid var(--color-border-default);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  padding-top: var(--space-2);
+}
+
+.airportHead {
+  align-items: flex-start;
+  display: flex;
+  gap: var(--space-2);
+  justify-content: space-between;
+}
+
+.airportName {
+  @include type('label-strong');
+
+  color: var(--color-fg-default);
+  margin: 0;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.ident {
+  @include type('mono-small');
+
+  color: var(--color-fg-accent);
+}
+
+.name {
+  color: var(--color-fg-default);
+}
+
+.monitor {
+  flex: none;
+}
+
+.where {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.sectionTitle {
+  @include type('label-strong');
+
+  border-top: 1px solid var(--color-border-default);
+  color: var(--color-fg-default);
+  margin: var(--space-2) 0 0;
+  padding-top: var(--space-2);
+}
+
+// Type · channel · spacing · description · Tune, wrapping when narrow.
+.freq,
+.navaid {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 var(--space-2);
+  min-height: var(--size-control-sm);
+
+  @media (pointer: coarse) {
+    min-height: var(--size-control);
+  }
+}
+
+.type {
+  @include type('mono-small');
+
+  color: var(--color-fg-muted);
+  flex: none;
+  min-width: 5ch;
+}
+
+.channel {
+  @include type('mono-small');
+
+  color: var(--color-fg-default);
+  flex: none;
+  font-variant-numeric: tabular-nums;
+}
+
+.badges {
+  display: inline-flex;
+  flex: none;
+  gap: var(--space-1);
+}
+
+.desc {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+  flex: 1 1 6rem;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.navText {
+  display: flex;
+  flex: 1 1 8rem;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.navName {
+  @include type('label-default');
+
+  color: var(--color-fg-default);
+  overflow-wrap: anywhere;
+}
+
+.tune {
+  flex: none;
+  margin-inline-start: auto;
+}
+
+// 48 px presses on a touch screen (2.5.8; the SDR phone rule).
+@media (pointer: coarse) {
+  .field,
+  .find,
+  .locate button,
+  .monitor > button {
+    min-height: var(--size-target);
+  }
+}

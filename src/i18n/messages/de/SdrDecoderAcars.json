@@ -1,0 +1,7 @@
+{
+  "bcsFailed": "Prüfsumme falsch",
+  "blocks": "{count, plural, one {# Block} other {# Blöcke}}",
+  "incomplete": "Nachricht unvollständig",
+  "uplink": "Boden an Flugzeug",
+  "downlink": "Flugzeug an Boden"
+}

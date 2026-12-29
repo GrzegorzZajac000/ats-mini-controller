@@ -1,0 +1,44 @@
+{
+  "errors": {
+    "PORT_BUSY": "La porta della radio non si è aperta, quindi alla radio non è arrivato nulla. Probabilmente la sta usando un altro programma: questa app in un altro browser, un programma CAT, di log o FM-DX, Arduino IDE o un monitor seriale. Chiudilo, poi premi di nuovo «Leggi il chip». Se non basta, scollega la radio e ricollegala.",
+    "NOT_CONNECTED": "All'installatore non è stata ceduta alcuna porta USB. Torna al passaggio 1 e scegli la porta della radio: nella radio stessa non c'è nulla che non vada.",
+    "WRONG_CHIP": "La scheda su questa porta non è un ESP32-S3, quindi non è un ATS Mini. Controlla di aver scelto la porta della radio e non quella di un altro dispositivo seriale USB.",
+    "CONNECT_FAILED": "La radio non ha mai risposto al primo contatto. Controlla che il cavo USB trasporti dati e non solo alimentazione, prova un'altra porta e assicurati che la radio sia accesa e non in standby.",
+    "BAUD_CHANGE_FAILED": "La radio ha risposto correttamente alla velocità bassa, ma il collegamento non è riuscito a salire a 921600 baud. Il sospetto ricade sull'adattatore USB-seriale o sul cavo, non sulla radio: prova un cavo diverso, o una porta direttamente sul computer invece che su un hub.",
+    "FLASH_VERIFY_FAILED": "L'ESP32-S3 ha risposto, ma il suo chip di memoria flash no. Non è un problema di cavo e cambiarlo non servirà: indica un guasto sulla scheda della radio stessa.",
+    "CHIP_READ_FAILED": "Il collegamento è caduto mentre venivano letti i dati eFuse del chip. La porta è già stata rilasciata, quindi ripeti semplicemente i passaggi 1 e 2.",
+    "INVALID_PSRAM_READING": "La capacità della PSRAM è tornata come qualcosa di diverso da un numero, e l'app non intende indovinare di quale hardware si tratti. Riprova; se succede ogni volta, conviene segnalarlo come bug anziché trattarlo come un guasto hardware.",
+    "BACKUP_FAILED": "La lettura del firmware attuale non è riuscita. Non è stato scritto nulla: la radio è esattamente com'era. Premi di nuovo “Leggi il chip” al passaggio 2, poi rileggi la copia. Se non riesce ancora, usa un altro cavo USB o una porta direttamente sul computer invece di un hub.",
+    "WRITE_FAILED": "La scrittura non è arrivata alla fine e la radio potrebbe non avviarsi finché il firmware non sarà scritto correttamente. È ancora collegata, quindi puoi riprovare la scrittura — oppure scrivere la copia di sicurezza che hai fatto.",
+    "RESET_FAILED": "Il firmware è stato scritto correttamente. È fallito soltanto il riavvio automatico: spegni e riaccendi la radio a mano. Non riscriverlo una seconda volta: il nuovo firmware è già al suo posto.",
+    "NOT_A_ZIP": "Questo file non è un archivio ZIP. Scarica il file .zip da una release, non i singoli file sciolti.",
+    "NOT_A_ZIP_RAW": "Questa è una singola immagine del firmware (.bin), non un archivio di release. Spunta sopra «Ho un'immagine .bin grezza invece di un archivio di release» e caricala di nuovo, oppure scarica il file .zip in «Scarica la release corrispondente».",
+    "TRUNCATED": "L'archivio è incompleto o danneggiato: finisce prima di quanto dichiari il suo stesso indice. Scaricalo di nuovo.",
+    "UNSUPPORTED_COMPRESSION": "L'archivio usa un metodo di compressione che questa app non sa leggere. Usa il file originale della release invece di una copia riconfezionata.",
+    "NO_ROOT_DIR": "L'archivio contiene file sciolti senza una cartella attorno. Un archivio di release tiene tutto in una sola cartella chiamata per esempio ats-mini-v2.38-ospi, l'unico posto da cui si leggono versione e variante, quindi l'app non tira a indovinare. Scarica di nuovo il .zip in «Scarica la release corrispondente» e trascinalo così come è stato scaricato, senza scompattarlo. Per un singolo .bin da un'altra fonte, spunta invece «Ho un'immagine .bin grezza invece di un archivio di release».",
+    "UNRECOGNISED_ROOT": "La cartella di primo livello di questo archivio non ha il nome di un archivio di release (per esempio ats-mini-v2.38-ospi), quindi non se ne ricava la variante e l'app non tira a indovinare. «Source code (zip)» di GitHub e un repository scaricato come ZIP contengono il codice sorgente, non le immagini del firmware. Prendi il .zip per la tua radio in «Scarica la release corrispondente» e trascinalo così come è stato scaricato, senza rinominarlo né ricomprimerlo. Per un singolo .bin da un'altra fonte, spunta invece «Ho un'immagine .bin grezza invece di un archivio di release».",
+    "MULTIPLE_ROOTS": "L'archivio ha più di una voce di primo livello. Un archivio di release contiene una sola cartella chiamata per esempio ats-mini-v2.38-ospi, l'unico posto da cui si leggono versione e variante, quindi l'app non tira a indovinare. Scarica di nuovo il .zip in «Scarica la release corrispondente» e trascinalo così come è stato scaricato, senza ricomprimerlo né aggiungere file.",
+    "MISSING_FILE": "All'archivio manca una delle immagini che una release contiene. Usa il file originale della release invece di una copia parziale o modificata.",
+    "DUPLICATE_FILE": "L'archivio contiene lo stesso file due volte e l'app non indovina quale copia sia quella giusta: la voce che vedi nell'elenco del file ZIP non è necessariamente quella che verrebbe scritta. Usa il file originale della release invece di una copia riconfezionata.",
+    "FILE_UNREADABLE": "Il browser non è riuscito a leggere questo file. Probabilmente è stato spostato, sostituito o eliminato dopo averlo scelto, oppure si trova in una cartella cloud e non è mai stato scaricato. Salvalo di nuovo in una cartella locale come Download, poi sceglilo di nuovo.",
+    "DOWNLOAD_FAILED": "Impossibile scaricare il firmware. Controlla la connessione a internet e riprova, oppure apri “Altre versioni, o scarica il file a mano” nel passo 3, scarica lì il file .zip e caricalo nel passo 4. Sulla radio non è stato scritto nulla.",
+    "CHECKSUM_MISMATCH": "Il file scaricato non corrisponde al checksum pubblicato dal progetto firmware ed è stato scartato. Riprova. Se succede di nuovo, scarica il file .zip a mano nel passo 3. Sulla radio non è stato scritto nulla."
+  },
+  "portBusy": {
+    "controller": "Questa app è connessa a una radio in un’altra scheda. Disconnettila lì o chiudi quella scheda, poi premi di nuovo «Leggi il chip».",
+    "installer": "L’installer del firmware in un’altra scheda sta usando la radio. Completalo o chiudi quella scheda, poi premi di nuovo «Leggi il chip»."
+  },
+  "detectNote": "La lettura del chip riavvia la radio in modalità di programmazione. Lo schermo resta spento finché il nuovo firmware non è scritto, o finché non spegni e riaccendi la radio.",
+  "notInstalling": "Alla fine non installi? Spegni e riaccendi la radio per farla ripartire.",
+  "connectFailedForce": "Ancora nessuna risposta? Metti la radio in modalità di programmazione a mano, poi premi di nuovo «Leggi il chip». La guida spiega come fare, anche su una scheda senza tasto BOOT: <guideLink>Forzare a mano la modalità di ripristino</guideLink>.",
+  "connectError": "Il browser non ha ceduto alcuna porta USB. Il motivo tecnico è qui sotto: di solito è una policy che blocca Web Serial su questa pagina.",
+  "noUsbId": "La porta scelta non è un dispositivo USB, quindi probabilmente non è la radio. Al passaggio 1 scegli un'altra porta: “USB JTAG/serial debug unit” o la porta COM, ttyACM o cu.usbmodem che compare quando colleghi la radio.",
+  "linuxPort": "Su Linux il tuo utente deve anche poter usare le porte seriali: aggiungilo al gruppo dialout (uucp su Arch), poi esci e rientra. Un browser da Snap o Flatpak può richiedere anche il permesso per le porte seriali.",
+  "handheld": {
+    "body": "Il firmware arriva alla radio con un cavo USB da un computer, in Chrome, Edge, Opera o Firefox 151 (maggio 2026) o successivo. Con un telefono o un tablet non si può. Invia a te stesso questa pagina e aprila sul computer.",
+    "send": "Invia la pagina a me",
+    "demo": "Prova la radio demo",
+    "copied": "Link copiato. Incollalo in un messaggio o una nota da aprire sul computer.",
+    "copyFailed": "Copia non riuscita. L’indirizzo è {url}"
+  }
+}

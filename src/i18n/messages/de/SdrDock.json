@@ -1,0 +1,37 @@
+{
+  "title": "Empfänger",
+  "toggle": "Empfänger-Bedienfeld",
+  "show": "Empfänger-Bedienfeld einblenden",
+  "hide": "Empfänger-Bedienfeld einklappen",
+  "usb": "USB",
+  "disconnected": "Getrennt",
+  "openReceiver": "Empfänger öffnen",
+  "mute": "Empfänger stummschalten",
+  "rail": {
+    "now": "VFO {id}: {freq} MHz, {mode}",
+    "nowRecording": "VFO {id}: {freq} MHz, {mode}, Aufnahme läuft",
+    "lost": "Getrennt. Zuletzt: VFO {id}, {freq} MHz, {mode}",
+    "lostFile": "Datei nicht lesbar. Zuletzt: VFO {id}, {freq} MHz, {mode}"
+  },
+  "bar": {
+    "open": "Empfänger-Bedienfeld öffnen: {freq} MHz, {mode}, VFO {id}"
+  },
+  "lost": {
+    "title": "Empfänger getrennt",
+    "body": "Empfänger um {time} UTC getrennt.",
+    "bodyRecording": "Empfänger um {time} UTC getrennt. Die Aufnahme ist bis zu diesem Moment gespeichert.",
+    "reconnect": "Erneut verbinden",
+    "close": "Bedienfeld schließen",
+    "notPlugged": "Stecke den Empfänger wieder ein und drücke dann „Erneut verbinden“.",
+    "pluggedBack": "Der Empfänger ist wieder eingesteckt. Drücke „Erneut verbinden“.",
+    "fileTitle": "Die Aufnahme lässt sich nicht mehr lesen",
+    "fileBody": "Das Lesen der Datei hat um {time} UTC aufgehört.",
+    "fileBodyRecording": "Das Lesen der Datei hat um {time} UTC aufgehört. Deine Aufnahme ist bis zu diesem Moment gespeichert."
+  },
+  "shortcutsNote": "Diese Tasten funktionieren auf der Empfängerseite.",
+  "overload": {
+    "state": "Eingang übersteuert",
+    "settings": "Empfängereinstellungen öffnen"
+  },
+  "file": "Datei"
+}

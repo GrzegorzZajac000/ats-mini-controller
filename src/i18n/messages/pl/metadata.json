@@ -1,0 +1,55 @@
+{
+  "siteTitle": "ATS Mini Controller: zdalne sterowanie odbiornikiem ATS Mini z przeglądarki",
+  "siteDescription": "Darmowa aplikacja do sterowania radiem ATS Mini z przeglądarki: strojenie, skanowanie widma, komórki pamięci i zrzuty ekranu przez USB lub Bluetooth.",
+  "siteKeywords": [
+    "ATS Mini",
+    "zdalne sterowanie ATS Mini",
+    "odbiornik SI4732",
+    "radio ESP32",
+    "sterowanie radiem przez Web Serial",
+    "radio Web Bluetooth",
+    "odbiornik krótkofalowy",
+    "odbiornik SSB",
+    "rozkłady EiBi",
+    "skaner widma"
+  ],
+  "noscript": "ATS Mini Controller to darmowe, działające w przeglądarce zdalne sterowanie odbiornikiem krótkofalowym ATS Mini (ESP32-S3 + SI4732). Wymaga JavaScriptu oraz przeglądarki z obsługą Web Serial (USB) lub Web Bluetooth: Chrome, Edge, Opery albo Firefoxa 151 lub nowszego na komputerze (tylko USB).",
+  "jsonLd": {
+    "browserRequirements": "Wymaga przeglądarki z Web Serial lub Web Bluetooth: Chrome, Edge albo Opery, a na komputerze także Firefoxa 151 lub nowszego (tylko USB)",
+    "featureList": [
+      "Zdalne sterowanie strojeniem, pasmem, trybem, szerokością pasma, krokiem, AGC i głośnością",
+      "Łączność USB (Web Serial) i Bluetooth LE (Web Bluetooth)",
+      "Strojenie do dowolnej częstotliwości z automatyczną zmianą pasma i trybu",
+      "99 komórek pamięci z edycją, wgrywaniem i weryfikacją",
+      "Przeglądarka rozkładów stacji krótkofalowych EiBi z pamięcią podręczną offline",
+      "Skaner widma z wykresami RSSI/SNR",
+      "Zrzuty ekranu wyświetlacza radia i galeria sesji",
+      "Edytor motywu wyświetlacza firmware",
+      "Strumieniowanie dźwięku do przeglądarki",
+      "Widżety danych słonecznych, propagacji i pogody"
+    ],
+    "aboutRadioName": "Przenośny odbiornik radiowy ATS Mini (ESP32-S3 + SI4732)",
+    "aboutRtlSdrName": "Odbiornik SDR na USB RTL-SDR (RTL2832U)",
+    "guidesCollectionName": "Poradniki {siteName}",
+    "guidesDescription": "Poradniki krok po kroku dotyczące odbiornika ATS Mini, odbiorników USB RTL-SDR i aplikacji webowej ATS Mini Controller.",
+    "guidesPartOfName": "Poradniki",
+    "resourcesCollectionName": "Zasoby | {siteName}",
+    "resourcesDescription": "Wyselekcjonowane zasoby zewnętrzne dla słuchaczy fal krótkich i użytkowników ATS Mini.",
+    "gearCollectionName": "Akcesoria {siteName}",
+    "gearDescription": "Wyselekcjonowane anteny, filtry, przejściówki, akcesoria i odbiorniki do ATS Mini i RTL-SDR wraz z poradnikami zakupowymi.",
+    "gearPartOfName": "Akcesoria"
+  },
+  "breadcrumbs": {
+    "home": "Strona główna",
+    "about": "O aplikacji",
+    "gear": "Akcesoria",
+    "guides": "Poradniki",
+    "resources": "Zasoby",
+    "recentlyHeard": "Ostatnio słyszane",
+    "firmware": "Instalator firmware'u",
+    "privacyPolicy": "Polityka prywatności",
+    "termsOfService": "Regulamin",
+    "support": "Pomoc",
+    "sponsors": "Sponsorzy"
+  }
+}

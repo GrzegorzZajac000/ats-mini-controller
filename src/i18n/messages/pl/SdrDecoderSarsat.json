@@ -1,0 +1,51 @@
+{
+  "hfNote": "To prawdziwe radiopławy ratunkowe, a system Cospas-Sarsat odbiera już każdy alarm. Jeśli któraś wygląda na nieznaną służbom ratowniczym, powiadom krajowe centrum ratownicze albo lokalny numer alarmowy. Aplikacja niczego nie zgłasza, nie wysyła i nie przekazuje dalej.",
+  "columns": {
+    "hexId": "Identyfikator pławy",
+    "type": "Rodzaj",
+    "country": "Kraj",
+    "protocol": "Protokół",
+    "lat": "Szerokość",
+    "lon": "Długość",
+    "freq": "Częstotliwość",
+    "count": "Odebrano",
+    "last": "Ostatnio (UTC)",
+    "flags": "Tryb"
+  },
+  "types": {
+    "epirb": "EPIRB (statek)",
+    "elt": "ELT (statek powietrzny)",
+    "plb": "PLB (osoba)",
+    "other": "Inny lub nieznany"
+  },
+  "flags": {
+    "none": "Normalny",
+    "test": "Test",
+    "selfTest": "Autotest"
+  },
+  "protocols": {
+    "user-orbitography": "Orbitografia (protokół użytkownika)",
+    "user-aviation": "Lotniczy (protokół użytkownika)",
+    "user-maritime": "Morski (protokół użytkownika)",
+    "user-serial": "Numer seryjny (protokół użytkownika)",
+    "user-national": "Krajowy (protokół użytkownika)",
+    "user-reserved": "Zarezerwowany (protokół użytkownika)",
+    "user-radio-callsign": "Znak wywoławczy radiowy (protokół użytkownika)",
+    "user-test": "Test (protokół użytkownika)",
+    "loc-spare": "Rezerwa (protokół lokalizacyjny)",
+    "loc-epirb-mmsi": "EPIRB z MMSI (protokół lokalizacyjny)",
+    "loc-elt-24bit": "ELT z 24-bitowym adresem (protokół lokalizacyjny)",
+    "loc-elt-serial": "ELT z numerem seryjnym (protokół lokalizacyjny)",
+    "loc-elt-operator": "ELT z kodem operatora (protokół lokalizacyjny)",
+    "loc-epirb-serial": "EPIRB z numerem seryjnym (protokół lokalizacyjny)",
+    "loc-plb-serial": "PLB z numerem seryjnym (protokół lokalizacyjny)",
+    "loc-national-elt": "Krajowy ELT (protokół lokalizacyjny)",
+    "loc-elt-dt": "ELT do śledzenia w niebezpieczeństwie (protokół lokalizacyjny)",
+    "loc-national-epirb": "Krajowy EPIRB (protokół lokalizacyjny)",
+    "loc-national-plb": "Krajowy PLB (protokół lokalizacyjny)",
+    "loc-ship-security": "Ochrona statku (protokół lokalizacyjny)",
+    "loc-rls": "Potwierdzenie zwrotne (protokół lokalizacyjny)",
+    "loc-test": "Test (protokół lokalizacyjny)",
+    "loc-national-test": "Test krajowy (protokół lokalizacyjny)"
+  }
+}

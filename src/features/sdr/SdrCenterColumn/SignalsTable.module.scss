@@ -1,0 +1,124 @@
+@use 'type' as *;
+
+.scroll {
+  max-height: 192px;
+  min-width: 0;
+  overflow-y: auto;
+  // The sticky header must not cover a row scrolled into view (WCAG 2.4.11).
+  scroll-padding-top: var(--signals-head, 32px);
+}
+// The Output section open for good: the grid gets most of
+// its 500 px body and still scrolls inside it.
+:global([data-sdr-output-always]) .scroll {
+  max-height: 420px;
+}
+
+
+.grid {
+  border-collapse: collapse;
+  table-layout: fixed;
+  width: 100%;
+
+  &:focus-visible {
+    outline-offset: -2px;
+  }
+}
+
+.head,
+.cell {
+  // Nothing is cut: the numbers have columns wide enough, and the free text
+  // (Bookmark, Band, the headers) wraps. "(VFO A)" is what marks the tuned
+  // row without colour, so it can never be the part that disappears.
+  overflow-wrap: anywhere;
+  padding: var(--space-1) 6px;
+  text-align: start;
+}
+
+.freq,
+.level,
+.width {
+  white-space: nowrap;
+}
+
+.head {
+  @include type('label-small');
+
+  background: var(--color-bg-surface);
+  color: var(--color-fg-muted);
+  font-weight: 600;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.cell {
+  @include type('label-default');
+
+  font-variant-numeric: tabular-nums;
+}
+
+// Column shares: the frequency and the Bookmark name need the room.
+th.freq,
+td.freq { width: 21%; }
+th.level,
+td.level { width: 16%; }
+th.width,
+td.width { width: 16%; }
+th.bookmark,
+td.bookmark { width: 25%; }
+th.band,
+td.band { width: 22%; }
+
+.bm {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 var(--space-1);
+}
+
+.bmName {
+  min-width: 0;
+}
+
+.bmVfo {
+  flex: none;
+  white-space: nowrap;
+}
+
+.level,
+.width {
+  color: var(--color-fg-muted);
+}
+
+.row {
+  cursor: pointer;
+
+  & + & {
+    border-top: 1px solid var(--color-border-default);
+  }
+
+  &:hover {
+    background: var(--color-bg-subtle);
+  }
+
+  &:focus-visible {
+    outline: var(--focus-ring-width) solid var(--color-border-focus);
+    outline-offset: -2px;
+  }
+}
+
+// The tuned row says so in words in its Bookmark cell (never colour alone).
+.tuned {
+  background: var(--color-bg-accent-subtle);
+
+  .freq,
+  .bookmark {
+    color: var(--color-fg-accent);
+  }
+}
+
+.empty {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+  padding: var(--space-2);
+}

@@ -1,0 +1,182 @@
+{
+  "title": "Firmware-Installer",
+  "metaTitle": "ATS-Mini-Firmware: neueste Version, Download und Update",
+  "description": "Neueste offizielle ATS-Mini-Firmware über USB im Browser laden und installieren: V3- oder V4-Platine erkennen, Release prüfen und zuerst sichern.",
+  "latestRelease": "Neueste offizielle Firmware bei Veröffentlichung dieser Seite: {version} ({date}). Der Installer unten zeigt immer die aktuellen Releases.",
+  "ogTitle": "Firmware-Installer | {siteName}",
+  "backToController": "← Zurück zum Controller",
+  "intro": "Diese Seite schreibt eine neue Firmware über das USB-Kabel auf ein ATS Mini, ganz ohne Installation. Sie prüft das Archiv, das du angibst, gegen die Hardware-Variante, die der Chip meldet – denn die beiden Builds sind nicht austauschbar, und in den Abbildern selbst steht nirgends, welches welches ist.",
+  "attribution": {
+    "heading": "Danksagungen und Lizenzen",
+    "esptool": "Das Schreiben selbst übernimmt <link>esptool-js</link>, das Browser-Werkzeug von Espressif Systems, hier unter der Apache-2.0-Lizenz eingesetzt.",
+    "firmware": "Die Firmware-Abbilder stammen aus dem <link>ATS-Mini-Firmware-Projekt</link> und werden unter der MIT-Lizenz veröffentlicht.",
+    "noEndorsement": "Weder Espressif Systems noch das ATS-Mini-Firmware-Projekt stehen mit dieser Website in Verbindung, und keines von beiden unterstützt sie."
+  },
+  "warranty": {
+    "heading": "Keine Gewährleistung",
+    "body": "Beim Schreiben wird direkt in den Flash-Speicher des Radios geschrieben. Ein abgebrochener Schreibvorgang oder ein Abbild für andere Hardware kann dazu führen, dass der Empfänger nicht mehr startet; ihn zurückzuholen kann eine serielle Konsole und ein manuelles Rettungs-Flash erfordern. Du tust das vollständig auf eigenes Risiko. Diese Website gibt keinerlei Gewährleistung und übernimmt keine Verantwortung für ein beschädigtes oder unbrauchbares Gerät.",
+    "gateReminder": "Noch einmal, bevor du anfängst: Das kann den Empfänger unbrauchbar machen, und du tust es auf eigenes Risiko."
+  },
+  "wizard": {
+    "loading": "Installer wird geladen…",
+    "stepsLabel": "Schritte der Firmware-Installation"
+  },
+  "writeLock": {
+    "banner": {
+      "write": "Die Firmware wird geschrieben. Schließe diesen Tab nicht, trenne das Radio nicht und verlasse diese Seite nicht, bis der Vorgang abgeschlossen ist — ein abgebrochener Schreibvorgang kann dazu führen, dass der Empfänger nicht mehr startet.",
+      "backup": "Die aktuelle Firmware des Radios wird ausgelesen. Schließe diesen Tab nicht, trenne das Radio nicht und verlasse diese Seite nicht, bis der Vorgang abgeschlossen ist — ein abgebrochener Lesevorgang hinterlässt keine Sicherung, und eine Sicherung lässt sich nur anlegen, solange das Radio funktioniert."
+    },
+    "blocked": {
+      "write": "Dieser Link ist gesperrt, während die Firmware geschrieben wird. Die Seite jetzt zu verlassen würde den Schreibvorgang auf halbem Weg abbrechen, und das Radio startet möglicherweise nicht mehr.",
+      "backup": "Dieser Link ist gesperrt, während die Sicherung ausgelesen wird. Die Seite jetzt zu verlassen bricht den Lesevorgang ab, und du müsstest ihn von vorn beginnen."
+    }
+  },
+  "variants": {
+    "ospi": "OSPI (8 MB PSRAM)",
+    "qspi": "QSPI (2 MB PSRAM)",
+    "lilygo-t-embed": "LilyGO T-Embed"
+  },
+  "steps": {
+    "connect": {
+      "title": "Über USB verbinden",
+      "intro": "Der Installer braucht den USB-Port des Radios für sich allein. Ist die App bereits über USB verbunden, wird diese Verbindung geschlossen und der Port übergeben; andernfalls fragt der Browser, welchen du meinst.",
+      "action": "USB-Port des Radios auswählen",
+      "retry": "Anderen Port auswählen",
+      "busy": "Warte auf den Port…",
+      "handedOver": "Die eigene USB-Verbindung des Controllers wurde geschlossen und ihr Port an den Installer übergeben.",
+      "picked": "Ein USB-Port wurde ausgewählt.",
+      "cancelled": "Es wurde kein Port ausgewählt.",
+      "bleNotice": "Das Radio ist über Bluetooth verbunden. Über Bluetooth lässt sich keine Firmware schreiben – der Bootloader des ESP32-S3 ist ausschließlich über die serielle USB-Verbindung erreichbar. Trenne Bluetooth und schließe das Radio mit einem USB-Datenkabel an.",
+      "manualRoutes": "Du kannst die Firmware stattdessen auch mit einem Desktop-Programm schreiben – <guideLink>Firmware installieren</guideLink> beschreibt die manuellen Wege."
+    },
+    "detect": {
+      "title": "Hardware bestimmen",
+      "intro": "Die beiden ATS-Mini-Builds unterscheiden sich nur darin, wie viel PSRAM das Modul mitbringt, und in den Firmware-Abbildern ist nicht vermerkt, für welches sie gedacht sind. Die aus der eFuse des Chips gelesene Kapazität ist der einzige Anhaltspunkt.",
+      "action": "Chip auslesen",
+      "busy": "Chip wird ausgelesen…",
+      "chipLabel": "Chip",
+      "psramLabel": "PSRAM",
+      "psramUnknown": "nicht erkannt",
+      "psramRaw": "Kapazitätscode {cap}, Hersteller {vendor}",
+      "vendorUnknown": "nicht gemeldet",
+      "featuresLabel": "Chip-Merkmale",
+      "variantLabel": "Firmware-Build für diese Hardware",
+      "variantUnknown": "Nicht bestimmbar",
+      "notRecognised": "Die eFuse hat keine PSRAM-Kapazität geliefert, die diese App kennt, deshalb kann sie eine 8-MB-OSPI-Platine nicht von einer 2-MB-QSPI-Platine unterscheiden. Prüfe von Hand, welche Version du hast, bevor du weitermachst – <guideLink>Firmware installieren</guideLink> erklärt, wie.",
+      "locked": "Wähle zuerst in Schritt 1 den USB-Port des Radios aus."
+    },
+    "download": {
+      "title": "Passende Version herunterladen",
+      "intro": "Das sind die neuesten veröffentlichten Releases des Firmware-Projekts auf GitHub, live gelesen – nichts davon steckt fest in dieser Seite.",
+      "loading": "Release-Liste wird geladen…",
+      "error": "Die Release-Liste konnte nicht geladen werden: {message}",
+      "empty": "Es kam kein veröffentlichtes Release zurück. Öffne die Release-Seite des Projekts direkt.",
+      "releasesLink": "Release-Seite auf GitHub öffnen",
+      "publishedAt": "Veröffentlicht am {date}",
+      "recommended": "Passt zu diesem Radio",
+      "mismatchWarning": "Für {variant} gebaut – nicht für dieses Radio",
+      "unknownAssetVariant": "Aus diesem Dateinamen lässt sich die Variante nicht ablesen",
+      "unknownVariantWarning": "Die Hardware-Variante ist unbekannt, deshalb kann keine Datei empfohlen werden. Alle Archive unten stehen ohne Empfehlung da.",
+      "otaNote": "Angeboten werden nur die .zip-Archive. Die daneben veröffentlichte Datei -ota.bin ist allein die Anwendungspartition; sie gehört an eine andere Flash-Adresse und ersetzt kein vollständiges Abbild.",
+      "deadLinkNote": "Builds zwischen zwei getaggten Releases werden gelöscht, sobald ein neuerer sie ablöst – ein hier aufgeführter Link kann also schon Minuten später ins Leere führen. Liefert ein Download 404, lade diese Seite neu.",
+      "locked": "Bestimme zuerst in Schritt 2 die Hardware.",
+      "customSummary": "Andere Firmware für dieses Radio",
+      "customIntro": "Die Liste oben enthält ausschließlich die Releases des offiziellen Projekts. Es gibt zwei weitere Firmwares, und sie werden genutzt; keine davon lässt sich über diese Seite herunterladen, und beide müssen über den Weg für Roh-Images weiter unten hereinkommen.",
+      "customMonsterName": "Monster-Fork",
+      "customMonsterNote": "— ein Fork der offiziellen Firmware. Er veröffentlicht überhaupt keine Releases; die Images liegen in einem Ordner im Repository, und es existiert nur ein Build für Octal-PSRAM.",
+      "customBerndtName": "Firmware von H. J. Berndt",
+      "customBerndtNote": "— ein eigenständiges Projekt, kein Fork. Ein einzelnes zusammengeführtes Image auf der Seite des Autors, für beide Speichertypen.",
+      "customGuideLink": "So wird sie installiert",
+      "customWarning": "Keine von beiden trägt den Ordnernamen, aus dem diese Seite die Variante liest — hier kann also nichts gegen deine Hardware geprüft werden. Die Zuordnung liegt bei dir: Lies zuerst die Anleitung.",
+      "fetch": "Firmware {version} herunterladen und laden",
+      "fetching": "Wird heruntergeladen und geprüft…",
+      "fetchNote": "Der {variant}-Build vom Firmware-Projekt auf GitHub, geprüft gegen die veröffentlichte SHA-256-Prüfsumme. Auf das Radio wird noch nichts geschrieben.",
+      "fetchOther": "{version} herunterladen und laden",
+      "manualSummary": "Andere Versionen oder Datei von Hand herunterladen"
+    },
+    "load": {
+      "title": "Abbild laden und prüfen",
+      "intro": "Gib das gerade heruntergeladene Archiv an. Nichts verlässt deinen Rechner – die Datei wird im Browser gelesen.",
+      "fileLabel": "Firmware-Archiv (.zip)",
+      "rawFileLabel": "Rohes Abbild (.bin)",
+      "dropHint": "Du kannst eine Datei auch auf dieses Feld ziehen.",
+      "dropActive": "Loslassen, um diese Datei zu laden",
+      "rawToggle": "Ich habe ein rohes .bin-Abbild statt eines Release-Archivs",
+      "rawExplain": "Eine nackte .bin trägt keinerlei Variantenkennung, kann also nie gegen die Hardware geprüft werden. Die App liest den Kopf des Abbilds, um zu bestimmen, wohin es gehört, statt eine Adresse anzunehmen.",
+      "reading": "Datei wird gelesen…",
+      "archiveHeading": "Inhalt des Archivs",
+      "versionLabel": "Version",
+      "variantLabel": "Variante",
+      "changelogHeading": "Änderungsliste aus dem Archiv",
+      "bandResetNote": "Läuft auf dem Radio Firmware 2.42 oder älter? Beim ersten Start setzen 2.43 und neuer die gespeicherte Frequenz, Betriebsart, Schrittweite, Bandbreite und SSB-Kalibrierung jedes Bands auf die Standardwerte zurück. Die Speicherplätze bleiben erhalten.",
+      "rawHeading": "Rohes Abbild",
+      "rawKindMerged": "Das ist ein vollständiges zusammengeführtes Abbild. Es wird an 0x0 geschrieben und deckt den gesamten Flash ab – alles, was das Radio gespeichert hat, wird ersetzt.",
+      "rawKindApp": "Das ist allein die Anwendungspartition – genau das, was das Projekt als Datei -ota.bin veröffentlicht. Sie wird an 0x10000 geschrieben, nicht an 0x0. An 0x0 geschrieben läge sie über dem Bootloader, und das Radio würde überhaupt nicht mehr starten.",
+      "rawKindUnknown": "Diese Datei ist kein erkennbares ESP32-Abbild. Es lässt sich keine Flash-Adresse daraus ablesen, deshalb wird sie nirgendwohin geschrieben.",
+      "rawAddress": "Flash-Adresse: {address}",
+      "rawNoVariant": "Ein rohes Abbild trägt keine Variantenkennung, lässt sich also überhaupt nicht gegen diese Hardware prüfen.",
+      "override": "Mir ist klar, dass nicht bestätigt werden konnte, ob das Abbild zu diesem Radio passt, und ich will es trotzdem schreiben",
+      "overrideHint": "Dieses Häkchen gibt das Schreiben frei. Es macht das Abbild nicht passend für diese Platine.",
+      "clear": "Diese Datei entfernen",
+      "locked": "Bestimme zuerst in Schritt 2 die Hardware.",
+      "fetched": "Die Datei ist heruntergeladen, geprüft und geladen. Weiter mit Schritt 5."
+    },
+    "write": {
+      "title": "Erst sichern, dann schreiben",
+      "intro": "Die Sicherung ist ein Abbild von allem, was gerade im Flash des Radios steht. Sie ist der einzige Weg zurück, falls sich die neue Firmware als falsch für diese Hardware erweist.",
+      "backupToggle": "Zuerst eine Sicherung der aktuellen Firmware auslesen (empfohlen)",
+      "backupAction": "Aktuelle Firmware auslesen",
+      "backupBusy": "Wird ausgelesen…",
+      "backupProgressLabel": "Fortschritt der Sicherung",
+      "backupDone": "Sicherung fertig — {size}. Dein Browser speichert sie als {name}.",
+      "backupDownload": "Erneut herunterladen",
+      "backupHint": "Die vollen 8 MB zu lesen dauert einige Minuten. Danach lädt dein Browser die Datei von selbst herunter: Bewahre sie dort auf, wo du sie wiederfindest.",
+      "modeLabel": "Was geschrieben wird",
+      "modeThreeFile": "Drei Dateien (etwa 1,7 MB)",
+      "modeThreeFileHint": "Bootloader, Partitionstabelle, Boot-Auswahl und Anwendung, getrennt geschrieben. Die Einstellungen und Speicherplätze des Radios liegen außerhalb dieser Bereiche und überstehen das meist.",
+      "modeMerged": "Zusammengeführtes Abbild (8 MB)",
+      "modeMergedHint": "Ein Abbild über den gesamten Flash. Langsamer, und es löscht immer die Einstellungen und Speicherplätze des Radios.",
+      "modeRawNote": "Ein rohes Abbild wird genau so geschrieben, wie es geliefert wurde, an die oben genannte Adresse. Eine Modus-Auswahl gibt es dafür nicht.",
+      "risk": "Ich nehme in Kauf, dass dieses Radio durch das Schreiben unbrauchbar werden kann, und tue es auf eigenes Risiko.",
+      "riskGuide": "Bevor du das Häkchen setzt, lies <guideLink>Firmware sichern und wiederherstellen</guideLink> – dort steht, was zu tun ist, wenn das Radio nicht mehr startet.",
+      "action": "Firmware schreiben",
+      "busy": "Wird geschrieben…",
+      "progressLabel": "Fortschritt des Schreibvorgangs",
+      "fileProgress": "Datei {index} von {count}",
+      "percent": "{percent} %",
+      "done": "Geschrieben. Die neue Firmware ist auf dem Radio.",
+      "logHeading": "Ausgabe des Schreibprogramms",
+      "logLabel": "Laufende Ausgabe des Schreibprogramms",
+      "failureHeading": "Schreiben fehlgeschlagen",
+      "locked": "Lade und prüfe zuerst in Schritt 4 ein Firmware-Abbild.",
+      "afterHeading": "Firmware installiert. Zwei Schritte am Radio, dann verbinden",
+      "afterPowerCycle": "<b>Schalte das Radio aus und wieder ein.</b> Der Installer fordert den Chip auf, sich selbst neu zu starten, doch das gelingt nur auf Platinen, die die Reset-Leitung verdrahten — ein dunkler Bildschirm heißt also nicht, dass das Schreiben fehlgeschlagen ist.",
+      "afterAdHoc": "<b>Schalte die Fernsteuerung wieder ein.</b> Stelle am Radio <b>USB Port → Ad hoc</b> für eine Kabelverbindung oder <b>Bluetooth → Ad hoc</b> für Bluetooth ein. Ab Firmware 2.34 sind beide standardmäßig aus: Ein zusammengeführter Schreibvorgang löscht diese Einstellungen immer, ein Drei-Datei-Schreibvorgang kann es. Solange keine davon an ist, erreicht diese App das Radio überhaupt nicht.",
+      "connectApp": "Radio mit der App verbinden"
+    }
+  },
+  "reasons": {
+    "unsupported": "Dieser Browser unterstützt kein Web Serial, deshalb funktioniert auf dieser Seite nichts. Nimm Chrome, Edge, Opera oder Firefox ab Version 151 auf einem Computer.",
+    "noPort": "Dem Installer wurde noch kein USB-Port übergeben.",
+    "noChip": "Die Hardware wurde noch nicht bestimmt.",
+    "noImage": "Es wurde kein Firmware-Abbild geladen.",
+    "imageRefused": "Die geladene Datei ist kein brauchbares Firmware-Abbild.",
+    "overrideRequired": "Es konnte nicht bestätigt werden, dass das Abbild zu diesem Radio passt – setze in Schritt 4 das Häkchen, um fortzufahren.",
+    "riskRequired": "Setze oben das Häkchen, um fortzufahren.",
+    "backupRequired": "Lies zuerst die Sicherung aus, oder schalte die Sicherung ab.",
+    "backupAlreadyRead": "In dieser Sitzung wurde bereits eine Sicherung ausgelesen.",
+    "alreadyWritten": "Die Firmware wurde in dieser Sitzung bereits geschrieben. Lade die Seite neu, um erneut zu schreiben."
+  },
+  "verdict": {
+    "MATCH": "Der Chip meldet {detected}-Hardware, und dieses Abbild ist der {archive}-Build. Sie passen zusammen.",
+    "MISMATCH": "Der Chip meldet {detected}-Hardware, dieses Abbild ist aber der {archive}-Build. Es zu schreiben wird das Radio mit ziemlicher Sicherheit am Starten hindern.",
+    "NOT_DETECTED": "Die Hardware-Variante ließ sich nicht aus dem Chip lesen, deshalb kann dieses {archive}-Abbild nicht dagegen geprüft werden.",
+    "TEMBED_NEEDS_CONFIRMATION": "Das ist der Build für das LilyGO T-Embed – eine andere Platine, keine PSRAM-Variante des ATS Mini. Keine eFuse-Lesung kann das je bestätigen, deshalb kann die App nicht feststellen, ob es zu diesem Gerät gehört."
+  },
+  "errors": {
+    "UNKNOWN": "Etwas ist schiefgegangen, wofür diese Seite keinen konkreten Rat hat: {message}"
+  },
+  "handheld": {
+    "title": "Dafür brauchst du einen Computer"
+  }
+}

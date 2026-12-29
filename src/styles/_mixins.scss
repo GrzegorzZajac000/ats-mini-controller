@@ -1,0 +1,115 @@
+// Shared mixins of the redesign. Every value comes from src/styles/tokens.css;
+// a hex or rgba literal in a redesign module is a bug (tests/unit/redesignStyles.test.js).
+//   @use 'mixins' as *;
+
+@use 'sass:list';
+
+@mixin visually-hidden {
+  border: 0;
+  clip-path: inset(50%);
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  padding: 0;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+}
+
+// The one focus indicator (WCAG 2.4.7 / 2.4.11): a 2 px ring outside a 2 px
+// gap. Never animated. base.css applies it to every :focus-visible; use this
+// only where an element needs the ring drawn somewhere else (an inset list).
+@mixin focus-ring($offset: var(--focus-ring-gap)) {
+  outline: var(--focus-ring-width) solid var(--color-border-focus);
+  outline-offset: $offset;
+}
+
+// Colour/background/border changes on hover, press and selection. Not
+// motion in the vestibular sense, so it stays under reduced motion.
+@mixin state-transition($props: (background-color, border-color, color, box-shadow)) {
+  $list: ();
+  @each $p in $props {
+    $list: list.append($list, $p var(--dur-fast) var(--ease-standard), comma);
+  }
+  transition: $list;
+}
+
+// Enter/exit of a floating layer, per design/tokens/motion.json: in on $in with $ease, out on $out with --ease-exit. The
+// element animates in with @starting-style and out by matching `$closed`
+// (default: losing [open]); `display`/`overlay` switch discretely at the end so
+// the exit is visible. Reduced motion keeps the fade and drops the travel:
+// "state still changes, only the travel goes". The element must carry the
+// data-motion attribute, which exempts it from the legacy kill-switch in
+// base.css.
+//   dialog  translateY(0) scale(.98), base in, fast out, emphasized
+//   sheet   translateY(100%), slow, emphasized        drawer translateX(-100%)
+//   menu    translateY(-4px), base, standard           toast  translateY(8px)
+@mixin overlay-motion(
+  $from: translateY(8px),
+  $in: var(--dur-base),
+  $out: var(--dur-fast),
+  $ease: var(--ease-emphasized),
+  $closed: '&:not([open])'
+) {
+  opacity: 1;
+  transform: none;
+  transition:
+    opacity $in $ease,
+    transform $in $ease,
+    overlay $in allow-discrete,
+    display $in allow-discrete;
+
+  @starting-style {
+    opacity: 0;
+    transform: $from;
+  }
+
+  #{$closed} {
+    opacity: 0;
+    transform: $from;
+    transition-duration: $out;
+    transition-timing-function: var(--ease-exit);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    @starting-style {
+      transform: none;
+    }
+
+    #{$closed} {
+      transform: none;
+    }
+  }
+}
+
+// The dimmed layer behind a modal (::backdrop). Fades only.
+@mixin backdrop-motion($in: var(--dur-base), $out: var(--dur-fast)) {
+  &::backdrop {
+    background: var(--color-bg-scrim);
+    opacity: 1;
+    transition:
+      opacity $in var(--ease-standard),
+      overlay $in allow-discrete,
+      display $in allow-discrete;
+  }
+
+  @starting-style {
+    &::backdrop {
+      opacity: 0;
+    }
+  }
+
+  &:not([open])::backdrop {
+    opacity: 0;
+    transition-duration: $out;
+  }
+}
+
+// A 40 px control that grows to 48 px on touch.
+@mixin control-height($desktop: var(--size-control), $touch: var(--size-target)) {
+  min-height: $desktop;
+
+  @media (pointer: coarse) {
+    min-height: $touch;
+  }
+}

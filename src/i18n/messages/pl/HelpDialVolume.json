@@ -1,0 +1,3 @@
+{
+  "description": "Firmware 2.49 i nowsze pozwala ustawić pokrętło na głośność. Strzałki, gałka, skanowanie i wyszukiwanie obracają tym pokrętłem, więc aplikacja przestała wysyłać obroty i przywróciła głośność. W radiu otwórz menu i przytrzymaj Volume przez pół sekundy, aż pojawi się „Dial: Frequency”, a potem naciśnij przycisk poniżej."
+}

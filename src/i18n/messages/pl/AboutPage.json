@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "title": "O aplikacji i FAQ",
+    "description": "Co robi ATS Mini Controller z radiem ATS Mini i z odbiornikami RTL-SDR na USB, jakich przeglądarek i firmware’u wymaga, jak się połączyć i jak ta darmowa aplikacja obchodzi się z twoimi danymi."
+  },
+  "backLink": "← Powrót do kontrolera",
+  "title": "O aplikacji {siteName}",
+  "intro": "{siteName} to darmowa aplikacja webowa, która zamienia przeglądarkę w pilota do odbiornika <docsLink>ATS Mini</docsLink> — kieszonkowego radia na bazie ESP32-S3 / SI4732, odbierającego FM, fale długie, średnie i krótkie, z obsługą SSB. Aplikacja komunikuje się z <firmwareLink>firmware</firmwareLink> radia przez USB (Web Serial API) lub Bluetooth LE (Web Bluetooth API). Nie trzeba niczego instalować, a komunikacja z radiem nigdy nie opuszcza Twojego komputera. Ma też eksperymentalny tryb dla odbiorników RTL-SDR na USB.",
+  "featuresHeading": "Co można z nią zrobić",
+  "features": {
+    "tune": "<strong>Strojenie zdalne.</strong> Wpisz dowolną częstotliwość, a aplikacja ustawi na nią radio, przełączając za Ciebie pasmo, tryb i krok. Na firmware 2.34+ korzysta z szybkiego strojenia bezpośredniego.",
+    "control": "<strong>Pełna kontrola.</strong> Pasmo, tryb (FM/AM/LSB/USB), szerokość pasma, krok strojenia, AGC/tłumik, głośność, podświetlenie, kalibracja i uśpienie — z przycisków na ekranie lub skrótów klawiszowych.",
+    "memory": "<strong>Zarządzanie pamięcią.</strong> Odczytuj, edytuj i wgrywaj 99 komórek pamięci radia z weryfikacją po wgraniu, a także zapisuj je do lokalnego pliku i wczytuj z niego.",
+    "eibi": "<strong>Przeglądanie rozkładów EiBi.</strong> Pełna baza audycji krótkofalowych EiBi, buforowana offline w przeglądarce, z filtrowaniem według stacji aktualnie na antenie, odległości i języka. Dostrój się do stacji jednym kliknięciem.",
+    "spectrum": "<strong>Skanowanie widma.</strong> Przemiataj zakres częstotliwości i wykreślaj RSSI/SNR, aby wychwycić aktywność, a potem dostrój się do szczytu.",
+    "screenshots": "<strong>Zrzuty ekranu.</strong> Przechwytuj obraz wyświetlacza radia, opcjonalnie po każdej komendzie, z galerią sesji.",
+    "themes": "<strong>Edycja motywów wyświetlacza.</strong> Zmieniaj kolory motywu firmware z poziomu przeglądarki.",
+    "audio": "<strong>Streaming audio.</strong> Przekieruj wyjście audio radia do karty przeglądarki.",
+    "propagation": "<strong>Podgląd propagacji.</strong> Dane słoneczne na żywo (strumień słoneczny, indeksy A/K, warunki na pasmach) oraz lokalna pogoda do pracy w terenie."
+  },
+  "sdrHeading": "Tryb odbiornika RTL-SDR",
+  "sdr": {
+    "intro": "Oprócz ATS Mini aplikacja współpracuje z odbiornikami RTL-SDR, tanimi odbiornikami USB na układzie Realtek RTL2832U. Wybierz RTL-SDR w menu Urządzenie w nagłówku. Przeglądarka otwiera odbiornik przez WebUSB i demoduluje sygnał w karcie, więc nic z niego nie opuszcza twojego komputera. Tryb jest oznaczony jako <strong>eksperymentalny</strong>: licz się z niedoróbkami.",
+    "doesHeading": "Co potrafi",
+    "does": {
+      "spectrum": "Widmo i wodospad, na których stroisz kliknięciem, dotknięciem, kółkiem albo klawiaturą, z maksymalnie sześcioma VFO słuchającymi naraz w przechwytywanym paśmie.",
+      "recording": "Nagrywanie dźwięku i IQ do wybranego folderu, także według harmonogramu, oraz odtwarzanie plików IQ (WAV, RF64, SigMF) jako źródła.",
+      "scanner": "Skaner, zakładki i sceny, RDS oraz stacje z rozkładu EiBi, spotów i danych lotniczych.",
+      "decoders": "Dekodery od CW, FT8 i APRS po ADS-B, AIS, DAB+ i zdjęcia z satelitów pogodowych, z eksportem tego, co odbiorą.",
+      "dock": "Panel radia na stronach z poradnikami i akcesoriami, gdy odbiornik pracuje."
+    },
+    "doesNotHeading": "Czego nie robi",
+    "doesNot": {
+      "network": "Nie ma rtl_tcp ani innego źródła sieciowego: odbiornik jest podłączony do urządzenia, na którym działa przeglądarka.",
+      "transmit": "Nie nadaje: odbiornik RTL-SDR tylko odbiera.",
+      "decrypt": "Nie odszyfrowuje: ruch szyfrowany jest tylko oznaczany jako szyfrowany.",
+      "voice": "Nie dekoduje cyfrowej mowy: przy DMR, dPMR, D-STAR i TETRA dekodery pokazują sygnalizację, nie rozmowy."
+    },
+    "v4l": "RTL-SDR Blog V4L (tuner R828S) ma obsługę podstawową: stroi od 24 MHz, na razie bez fal krótkich. Starsze tunery otwierają się w trybie podstawowym.",
+    "responsibility": "Aplikacja jest narzędziem do nasłuchu. To, czy wolno ci odbierać, nagrywać, eksportować albo udostępniać dany sygnał, zależy od miejsca, w którym jesteś, i od samego sygnału; decydujesz o tym ty i ty za to odpowiadasz.",
+    "guideLink": "Zacznij od <link>pierwszych kroków z RTL-SDR</link>; strona <gear>wersje odbiornika RTL-SDR</gear> podpowiada, który odbiornik kupić."
+  },
+  "requirementsHeading": "Wymagania",
+  "requirements": {
+    "device": "Odbiornik ATS Mini. Zdalne sterowanie przez USB działa na starszym firmware; Bluetooth LE i szybkie strojenie wymagają <strong>firmware 2.34 lub nowszego</strong>.",
+    "browser": "Chrome, Edge lub Opera na komputerze (USB i Bluetooth), Firefox 151 (maj 2026) lub nowszy na komputerze (tylko USB) albo Chrome na Androidzie (tylko Bluetooth). Safari nie ma ani Web Serial, ani Web Bluetooth.",
+    "radioSettings": "W radiu: <em>Settings → USB Port → Ad hoc</em> dla USB lub <em>Settings → Bluetooth → Ad hoc</em> dla BLE.",
+    "sdr": "Do trybu RTL-SDR: odbiornik USB z układem RTL2832U (pełną obsługę ma tuner R820T, R820T2 albo R828D) i przeglądarka z WebUSB: Chrome, Edge albo Opera na komputerze lub Chrome na Androidzie z przejściówką USB OTG. Windows i Linux wymagają jednorazowego kroku ze sterownikiem."
+  },
+  "connectHeading": "Jak się połączyć",
+  "connect": {
+    "step1": "Otwórz aplikację i wybierz transport — USB lub Bluetooth (baud rate pozostaje ustawiony na 115200).",
+    "step2": "Kliknij <strong>Połącz</strong> i wskaż swoje radio w przeglądarkowym oknie wyboru urządzenia. Ze względów bezpieczeństwa przeglądarki wymagają, aby ten wybór został dokonany ręcznie.",
+    "step3": "Aplikacja odczytuje status radia, a Ty przejmujesz kontrolę. Naciśnij <kbd>?</kbd> w aplikacji, aby zobaczyć skróty klawiszowe.",
+    "guideLink": "Pierwszy raz? Poradnik zawiera pełny opis <link>łączenia przez USB lub Bluetooth</link>, w tym ustawienie <em>Ad hoc</em> w firmware i listę działających przeglądarek."
+  },
+  "privacyHeading": "Prywatność i dane",
+  "privacy": "Sterowanie radiem odbywa się między przeglądarką a odbiornikiem: ruch USB i Bluetooth, dziennik nasłuchu i ustawienia aplikacji zostają na Twoim urządzeniu, a dźwięk również, chyba że udostępnisz radio. Wtedy osoby, którym przekażesz link i hasło, otrzymują jego dźwięk i odczyty w postaci zaszyfrowanej, bezpośrednio z Twojej przeglądarki albo przez serwer pośredniczący Cloudflare, a jeśli na to pozwolisz, mogą też stroić radio. Serwer serwisu tylko łączy przeglądarki ze sobą, nie nagrywa i nie przechowuje dźwięku ani poleceń; Twoja przeglądarka i przeglądarka każdego słuchacza widzą nawzajem swoje adresy IP. Serwis działa na Cloudflare i nie używa plików cookie reklamowych: jedyny własny plik cookie, który nie wymaga zgody, zapamiętuje język, a Cloudflare może dodać pliki cookie potrzebne do zabezpieczeń. Analityka (Google Analytics) i automatyczne zgłoszenia błędów działają tylko wtedy, gdy zezwolisz na nie w ustawieniach cookie, a raport o problemie wysyłasz sam przyciskiem „Wyślij raport”. Spoty PSK Reporter przychodzą bezpośrednio z PSK Reporter, pogoda z MET Norway przez ten serwis, bez Twojego adresu IP, a udostępnianie wpisów z dziennika w kanale „Ostatnio słyszane” jest dobrowolne. Szczegóły opisuje <link>polityka prywatności</link>.",
+  "faqHeading": "Najczęściej zadawane pytania",
+  "faq": {
+    "free": {
+      "q": "Czy ATS Mini Controller jest darmowy?",
+      "a": "Tak. Jest całkowicie darmowy, bez subskrypcji i blokowania funkcji."
+    },
+    "firmware": {
+      "q": "Czy zadziała z moją wersją firmware?",
+      "a": "Zdalne sterowanie przez USB działa na każdym w miarę aktualnym firmware ATS Mini. Bluetooth LE, szybkie strojenie bezpośrednie i nowszy zestaw komend edytora motywów wymagają firmware 2.34+; aplikacja automatycznie wykrywa wersję i się dostosowuje."
+    },
+    "browser": {
+      "q": "Dlaczego nie mogę podłączyć radia w Safari albo przez Bluetooth w Firefoxie?",
+      "a": "Safari nie ma interfejsów Web Serial ani Web Bluetooth, potrzebnych do podłączenia radia. Firefox ma na komputerze Web Serial od wersji 151 (maj 2026), więc łączy się przez USB, ale nie ma Web Bluetooth. Obie mogą natomiast odtwarzać radio, które ktoś Ci udostępni, tak jak każda aktualna przeglądarka z obsługą WebRTC. Baner w aplikacji poinformuje Cię, gdy Twoja przeglądarka nie może podłączyć radia."
+    },
+    "transport": {
+      "q": "Wybrać USB czy Bluetooth?",
+      "a": "USB przesyła zrzuty ekranu w sekundę–dwie, ale wprowadza zakłócenia z linii zasilania do wyjścia audio radia. Bluetooth LE przenosi tylko sterowanie, nie dźwięk; pozwala zostawić radio na baterii, więc dźwięk doprowadzony kablem do komputera jest czysty, choć zrzuty ekranu trwają znacznie dłużej (około 30 sekund) z powodu limitu przepustowości BLE w firmware."
+    },
+    "transmit": {
+      "q": "Czy aplikacja może nadawać?",
+      "a": "Nie. ATS Mini i odbiorniki RTL-SDR tylko odbierają; aplikacja tylko słucha i steruje ustawieniami odbiornika."
+    },
+    "rtlsdr": {
+      "q": "Czy działa z odbiornikiem RTL-SDR?",
+      "a": "Tak, w eksperymentalnym trybie RTL-SDR: wybierz RTL-SDR w menu Urządzenie w nagłówku. Wymaga przeglądarki z WebUSB, czyli Chrome, Edge albo Opery na komputerze lub Chrome na Androidzie. Odbiorniki z tunerem R820T, R820T2 albo R828D mają pełną obsługę; RTL-SDR Blog V4L ma obsługę podstawową, na razie bez fal krótkich."
+    }
+  },
+  "licencesHeading": "Licencje stron trzecich",
+  "licences": {
+    "intro": "ATS Mini Controller powstał na bazie oprogramowania open source. Każdy z poniższych pakietów zachowuje własną informację o prawach autorskich i własną licencję; nazwa licencji prowadzi do jej pełnej treści.",
+    "item": "<nameLink>{name}</nameLink> — {holder}, <licenceLink>{licence}</licenceLink>",
+    "notes": {
+      "lucide": "Ikony wywodzące się z Feather: © 2013–obecnie Cole Bemis, licencja MIT.",
+      "lame": "Wersja 1.2.7, bez zmian (<source>kod źródłowy</source>), ładowana jako osobny moduł i tylko wtedy, gdy nagrywasz dźwięk do MP3. LGPL 3.0 rozszerza uprawnienia z <gpl>GNU GPL 3.0</gpl>. To oprogramowanie korzysta z LAME — <link>lame.sourceforge.io</link>.",
+      "ft8": "Dekoder FT8 to przeniesiona do JavaScriptu część tej biblioteki.",
+      "esptoolDeps": "Dołączany razem z esptool-js, wyłącznie na stronie instalatora firmware.",
+      "rtlsdr": "Kod USB i sterownika tunera w trybie RTL-SDR to zmodyfikowany port części tego projektu.",
+      "radioreceiver": "Kod USB i sterownika tunera w trybie RTL-SDR oraz projekt jego filtra dolnoprzepustowego to zmodyfikowane porty części tego projektu.",
+      "signals": "Projekt filtra dolnoprzepustowego i śledzenie nośnej AM w trybie RTL-SDR to zmodyfikowane porty części tego projektu."
+    },
+    "sourceCode": "{siteName} to wolne oprogramowanie na licencji <licenceLink>GNU Affero General Public License</licenceLink> w wersji 3 lub nowszej. <link>Kod źródłowy na GitHubie</link>.",
+    "fullTexts": "<link>Licencje stron trzecich (pełne teksty)</link>: pełna treść licencji Apache 2.0 i MIT oraz informacje o prawach autorskich do kodu przeniesionego z powyższych projektów.",
+    "esptool": "Samo wgrywanie wykonuje <link>esptool-js</link> w wersji 0.6.1, © Espressif Systems (Shanghai) CO LTD, używane na licencji Apache License, Version 2.0. Pakiet nie zawiera pliku NOTICE, więc zachowanie <licenceLink>treści licencji</licenceLink> i tej informacji o prawach autorskich w pełni wypełnia jej wymogi.",
+    "firmware": "Obrazy firmware pochodzą z <link>projektu firmware ATS Mini</link>, © 2025 ESP32-SI4732 Radio, opublikowanego na licencji <licenceLink>MIT</licenceLink>.",
+    "noEndorsement": "Ani Espressif Systems, ani projekt firmware ATS Mini nie są powiązane z tą stroną i żadne z nich jej nie popiera."
+  },
+  "authorHeading": "Autor i kontakt",
+  "author": {
+    "intro": "Aplikację stworzył <authorLink>{authorName}</authorLink>. {siteName} to niezależny projekt, niepowiązany z projektem firmware ATS Mini ani żadnym producentem sprzętu.",
+    "contact": "Pytania, zgłoszenia błędów lub uwagi? Napisz na <emailLink>{email}</emailLink>."
+  }
+}

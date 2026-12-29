@@ -1,0 +1,9 @@
+{
+  "heading": "Tune to Frequency",
+  "placeholderMHz": "e.g. 107.9",
+  "placeholderKHz": "e.g. 7050",
+  "tune": "Tune",
+  "cancel": "Cancel",
+  "current": "Current: {freq} ({band} / {mode})",
+  "unavailable": "Frequency entry is hidden: this firmware build has not been verified to accept a tuning command. Tune with the radio’s own knob."
+}

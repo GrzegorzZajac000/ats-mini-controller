@@ -1,0 +1,7 @@
+{
+  "scanStopped": "Scansione fermata — la radio ha smesso di inviare frame di stato (in sospensione, o logging remoto disattivato). Riattivala / premi T, poi scansiona di nuovo.",
+  "noStatusFrames": "Scansione terminata ma non è arrivato alcun frame di stato dal dispositivo — abilita il logging remoto (premi T) così lo scanner può leggere l’intensità del segnale.",
+  "scanComplete": "Scansione completata · {count} forti",
+  "nothingToScan": "Niente da scansionare",
+  "noStations": "Nessuna stazione da scansionare — scegli prima una sorgente con voci"
+}

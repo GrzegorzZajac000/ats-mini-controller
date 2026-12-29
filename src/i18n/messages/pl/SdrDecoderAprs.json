@@ -1,0 +1,9 @@
+{
+  "columns": {
+    "call": "Stacja",
+    "last": "Ostatnio słyszana (UTC)",
+    "km": "Odległość",
+    "path": "Ścieżka",
+    "comment": "Komentarz"
+  }
+}

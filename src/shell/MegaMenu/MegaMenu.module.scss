@@ -1,0 +1,234 @@
+@use 'type' as *;
+@use 'mixins' as *;
+@use 'popover' as *;
+
+.root {
+  position: relative;
+}
+
+// NavItem: 40 px, 12 px sides, Label/Default muted; Current =
+// accent-subtle fill + Label/Strong accent (fill + weight, not colour alone).
+.navItem {
+  @include type('label-default');
+  @include state-transition;
+
+  align-items: center;
+  background: transparent;
+  border-radius: var(--radius-md);
+  color: var(--color-fg-muted);
+  display: inline-flex;
+  gap: var(--space-1);
+  height: var(--size-control);
+  padding: 0 var(--space-3);
+  white-space: nowrap;
+
+  // Compact on a fine pointer (the four items were too
+  // big for the header); a touch screen keeps a 44 px target.
+  @media (pointer: fine) {
+    height: var(--size-control-sm);
+    padding: 0 var(--space-2);
+  }
+
+  @media (pointer: coarse) {
+    height: 44px;
+  }
+}
+
+@media (hover: hover) {
+  .navItem:hover {
+    background: var(--color-bg-subtle);
+    color: var(--color-fg-default);
+  }
+}
+
+.open {
+  background: var(--color-bg-subtle);
+  color: var(--color-fg-default);
+}
+
+.current {
+  @include type('label-strong');
+
+  background: var(--color-bg-accent-subtle);
+  color: var(--color-fg-accent);
+}
+
+.chevron {
+  height: 16px;
+  transition: transform var(--dur-fast) var(--ease-standard);
+  width: 16px;
+}
+
+.flipped {
+  transform: rotate(180deg);
+}
+
+// MegaMenu/Learn: 720 wide, 12 px padding, radius xl, raised.
+.panel {
+  @include popover-panel;
+
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  left: 0;
+  padding: var(--space-3);
+  width: max-content;
+}
+
+.grid {
+  display: grid;
+  gap: var(--space-2);
+  grid-template-columns: 320px;
+  list-style: none;
+}
+
+.twoColumns {
+  grid-template-columns: repeat(2, 320px);
+}
+
+// MenuItem: 12 px padding, 40 px icon tile, title + description.
+.item {
+  @include state-transition;
+
+  border-radius: var(--radius-md);
+  display: flex;
+  gap: var(--space-3);
+  padding: var(--space-3);
+
+  &:hover {
+    background: var(--color-bg-subtle);
+
+    .iconTile {
+      background: var(--color-bg-subtle-hover);
+    }
+
+    .description {
+      color: var(--color-fg-muted);
+    }
+  }
+}
+
+.here .title {
+  color: var(--color-fg-accent);
+}
+
+.iconTile {
+  align-items: center;
+  background: var(--color-bg-subtle);
+  border-radius: var(--radius-md);
+  color: var(--color-fg-accent);
+  display: inline-flex;
+  flex: none;
+  height: var(--size-control);
+  justify-content: center;
+  width: var(--size-control);
+}
+
+.icon {
+  height: var(--size-icon);
+  width: var(--size-icon);
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.title {
+  @include type('label-strong');
+
+  color: var(--color-fg-default);
+}
+
+.description {
+  @include type('body-small');
+
+  color: var(--color-fg-muted);
+}
+
+// Support strip: amber-subtle band under the links.
+// Controller-strip: neutral, text over a link. Zero intrinsic width
+// so the panel stays as wide as its links, not as this sentence.
+.hint {
+  @include type('body-small');
+
+  background: var(--color-bg-subtle);
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 100%;
+  padding: 10px var(--space-3);
+  width: 0;
+
+  // No pages above it (RTL-SDR's Tools): then it sets the panel's width.
+  &:first-child {
+    width: 280px;
+  }
+}
+
+.hintText {
+  color: var(--color-fg-muted);
+}
+
+.hintLink {
+  @include type('label-strong');
+
+  align-items: center;
+  align-self: flex-start;
+  color: var(--color-fg-accent);
+  display: inline-flex;
+  gap: var(--space-1);
+  min-height: 24px;
+
+  &:hover {
+    text-decoration: underline;
+  }
+
+  &:focus-visible {
+    @include focus-ring;
+
+    border-radius: var(--radius-sm);
+  }
+}
+
+.hintArrow {
+  height: 16px;
+  width: 16px;
+}
+
+.support {
+  @include type('body-small');
+
+  align-items: center;
+  background: var(--color-bg-support-subtle);
+  border-radius: var(--radius-lg);
+  display: flex;
+  gap: 10px;
+  padding: 10px var(--space-3);
+}
+
+.supportIcon {
+  color: var(--color-fg-support);
+  flex: none;
+  height: 18px;
+  width: 18px;
+}
+
+.supportText {
+  color: var(--color-fg-muted);
+  flex: 1 1 auto;
+}
+
+.supportLink {
+  @include type('label-strong');
+
+  color: var(--color-fg-support);
+  white-space: nowrap;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}

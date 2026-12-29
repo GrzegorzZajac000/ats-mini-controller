@@ -1,0 +1,7 @@
+{
+  "name": "Natural Earth",
+  "version": "fixture",
+  "scale": "1:50m",
+  "url": "https://example.invalid/natural-earth/",
+  "downloaded": "2026-10-24"
+}

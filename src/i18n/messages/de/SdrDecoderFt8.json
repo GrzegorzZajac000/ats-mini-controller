@@ -1,0 +1,9 @@
+{
+  "columns": {
+    "time": "Zeitfenster (UTC)",
+    "score": "Wertung",
+    "dt": "Δt (s)",
+    "audioHz": "Audio",
+    "message": "Nachricht"
+  }
+}

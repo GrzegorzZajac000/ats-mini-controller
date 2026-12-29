@@ -1,0 +1,72 @@
+{
+  "open": "Apri un file IQ",
+  "openHint": "WAV, RF64, SigMF o IQ grezzo. Il file resta su questo dispositivo.",
+  "dropHere": "Rilascia il file per aprirlo",
+  "title": "Apri una registrazione IQ",
+  "summary": "Il file",
+  "name": "File",
+  "format": "Formato",
+  "rate": "Frequenza di campionamento",
+  "length": "Durata",
+  "start": "Registrato",
+  "unknown": "Nessun dato",
+  "startUtc": "{date} {time} UTC",
+  "centre": "Frequenza centrale (MHz)",
+  "centreHint": "La frequenza al centro della registrazione.",
+  "centreFromName": "Dal nome del file.",
+  "centreApprox": "Dal nome del file, che indica la frequenza sintonizzata: il centro può essere diverso. Controllalo sullo spettro.",
+  "centreChanges": "La registrazione cambia frequenza più avanti; si apre alla prima.",
+  "rateField": "Frequenza di campionamento (MS/s)",
+  "rateHint": "Il file non la indica. Da {min} a {max} MS/s.",
+  "datatype": "Tipo di campioni",
+  "datatypeHint": "I file grezzi non lo indicano; il nome del file suggerisce questo.",
+  "play": "Riproduci",
+  "cancel": "Annulla",
+  "datatypes": {
+    "cu8": "8 bit senza segno (cu8)",
+    "cs8": "8 bit con segno (cs8)",
+    "cs16": "16 bit con segno (cs16)",
+    "cf32": "32 bit in virgola mobile (cf32)"
+  },
+  "containers": {
+    "wav": "WAV",
+    "rf64": "RF64",
+    "sigmf": "SigMF",
+    "raw": "IQ grezzo"
+  },
+  "errors": {
+    "centreRequired": "Scrivi la frequenza centrale in MHz.",
+    "centreInvalid": "Scrivi una frequenza in MHz, per esempio {example}.",
+    "rateRequired": "Scrivi la frequenza di campionamento in MS/s.",
+    "rateRange": "Scrivi una frequenza di campionamento da {min} a {max} MS/s.",
+    "centreRange": "Scrivi una frequenza centrale sopra 0 e fino a {max} MHz."
+  },
+  "refused": {
+    "notIq": "{name} non è una registrazione IQ che questa app sa leggere: WAV, RF64, SigMF o IQ grezzo.",
+    "unsupported": {
+      "channels": "{name} non è un WAV IQ: una registrazione IQ ha due canali, I e Q.",
+      "bits": "{name} usa una dimensione di campione che questa app non legge: solo 8 bit, 16 bit o 32 bit in virgola mobile.",
+      "float64": "{name} usa campioni in virgola mobile a 64 bit; si leggono solo quelli a 32 bit.",
+      "datatype": "{name} contiene campioni {datatype}; questa app legge cu8, ci8, ci16_le e cf32_le.",
+      "format": "{name} è un WAV che questa app non legge: solo PCM o 32 bit in virgola mobile.",
+      "other": "{name} è in una forma che questa app non legge."
+    },
+    "needsData": "Sono solo i metadati SigMF. Scegli insieme il file .sigmf-meta e il suo .sigmf-data.",
+    "empty": "{name} non contiene campioni.",
+    "unreadable": "Impossibile leggere {name}. Se è su un'unità rimovibile, controlla che sia ancora collegata.",
+    "tooFast": "{name} è registrato a {rate}; questa app riproduce al massimo {limit}.",
+    "tooSlow": "{name} è registrato a {rate}; servono almeno {limit}.",
+    "recording": "Ferma prima la registrazione: aprire un file chiude questa sessione.",
+    "busy": "Il ricevitore è occupato (la misura del filtro del tuner o una connessione). Apri il file quando finisce.",
+    "invalid": "La frequenza di campionamento o quella centrale non è utilizzabile. Controlla i campi e riprova.",
+    "failed": "Impossibile riprodurre {name}. Sceglilo di nuovo, o un altro file.",
+    "chooseAgain": "Scegli di nuovo"
+  },
+  "lost": {
+    "title": "La registrazione non si può più leggere",
+    "body": "La lettura si è fermata {time, select, unknown {a un orario sconosciuto} other {alle {time}}}: il file è stato spostato o modificato, o la sua unità non c'è più.",
+    "bodyRecording": "La lettura si è fermata {time, select, unknown {a un orario sconosciuto} other {alle {time}}}: il file è stato spostato o modificato, o la sua unità non c'è più. La tua registrazione è stata salvata fino a quel momento.",
+    "openAnother": "Apri un altro file",
+    "close": "Chiudi"
+  }
+}

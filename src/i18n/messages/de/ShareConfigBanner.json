@@ -1,0 +1,10 @@
+{
+  "ariaLabel": "Geteilte Konfiguration",
+  "title": "Geteilte Konfiguration",
+  "hint": "Verbinde das Radio, um sie anzuwenden.",
+  "cancel": "Abbrechen",
+  "apply": "Anwenden",
+  "applyTitleConnected": "Diese Konfiguration auf das Radio anwenden",
+  "applyTitleDisconnected": "Verbinde zuerst das Radio",
+  "dismiss": "Ausblenden"
+}

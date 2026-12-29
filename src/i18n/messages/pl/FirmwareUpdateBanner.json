@@ -1,0 +1,8 @@
+{
+  "title": "Dostępny jest firmware {latest}",
+  "description": "To radio ma wersję {current}. Możesz je zaktualizować przez USB instalatorem firmware'u na tej stronie, w Chrome, Edge, Operze albo Firefoxie 151 lub nowszym na komputerze.",
+  "forkNote": "Masz zmodyfikowaną wersję firmware'u, na przykład RESONIK? Ta aktualizacja ją zastąpi.",
+  "openInstaller": "Otwórz instalator firmware'u",
+  "releaseNotes": "Co nowego w {latest}",
+  "dismiss": "Ukryj informację o aktualizacji firmware'u"
+}

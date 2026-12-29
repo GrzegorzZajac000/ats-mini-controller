@@ -1,0 +1,162 @@
+{
+  "pause": "Sospendi aggiornamenti",
+  "paused": "Aggiornamenti sospesi.",
+  "pausedFocus": "Gli aggiornamenti sono sospesi mentre sei nell'elenco.",
+  "none": "—",
+  "units": {
+    "mhz": "{value} MHz",
+    "km": "{value} km",
+    "deg": "{value}°",
+    "hz": "{value} Hz"
+  },
+  "columns": {
+    "time": "Ora (UTC)",
+    "frequency": "Frequenza",
+    "text": "Messaggio",
+    "label": "Nome",
+    "call": "Nominativo",
+    "count": "Numero",
+    "level": "Livello",
+    "lat": "Latitudine",
+    "lon": "Longitudine",
+    "distance": "Distanza",
+    "heading": "Rotta",
+    "probe": {
+      "tone": "Tono",
+      "count": "Manipolazioni",
+      "last": "Ultima (UTC)"
+    },
+    "grid": "Locator"
+  },
+  "list": {
+    "caption": "Messaggi decodificati",
+    "empty": "Ancora nessun messaggio.",
+    "encrypted": "cifrato",
+    "keys": "Le frecce su e giù passano da un messaggio all’altro, Pag↑ e Pag↓ di una schermata, Home e Fine al primo e all’ultimo.",
+    "dropped": "{count, plural, one {# messaggio più vecchio non è più mostrato.} other {# messaggi più vecchi non sono più mostrati.}}"
+  },
+  "table": {
+    "caption": "Tabella decodificata",
+    "empty": "Ancora niente di decodificato.",
+    "sortHint": "Scegli l’intestazione di una colonna per ordinare in base a essa.",
+    "action": "Azione",
+    "rowAction": "{action}: {row}"
+  },
+  "image": {
+    "alt": "Immagine {mode}, {width} × {height} pixel, ricevute {lines} righe su {height}, iniziata alle {time} UTC su {freq} MHz.",
+    "altNoStart": "Immagine {mode}, {width} × {height} pixel, ricevute {lines} righe su {height}.",
+    "progress": "{lines} righe su {height}",
+    "empty": "Ancora nessuna immagine.",
+    "save": "Salva PNG",
+    "saveFailed": "Non è stato possibile salvare l’immagine."
+  },
+  "map": {
+    "keys": "Le frecce spostano la mappa, + e − ingrandiscono e riducono, 0 ripristina la vista.",
+    "zoomIn": "Ingrandisci",
+    "zoomOut": "Riduci",
+    "reset": "Ripristina la vista",
+    "useMyLocation": "Usa la mia posizione",
+    "locating": "Ricerca della tua posizione…",
+    "locationFailed": "Non è stato possibile trovare la tua posizione.",
+    "locationDenied": "L’accesso alla posizione è stato negato.",
+    "locationSet": "Ricevitore impostato su {grid}.",
+    "ringLabel": "{km} km",
+    "receiver": "Il tuo ricevitore",
+    "label": "Mappa delle posizioni decodificate",
+    "tableCaption": "Posizioni sulla mappa",
+    "summary": "{count, plural, =0 {Ancora niente sulla mappa.} one {# posizione.} other {# posizioni.}}",
+    "summaryNearest": "{count, plural, one {# posizione} other {# posizioni}}, la più vicina a {km} km.",
+    "setLocator": "Imposta il tuo locatore per vedere distanze e cerchi di portata.",
+    "locatorLabel": "Locatore",
+    "locatorHint": "4 o 6 caratteri, per esempio JN61 o JN61fv.",
+    "locatorInvalid": "Questo non è un locatore. Usa 4 o 6 caratteri, per esempio JN61fv.",
+    "locatorSave": "Imposta locatore",
+    "locatorCurrent": "Locatore del ricevitore: {grid}",
+    "locatorChange": "Cambia locatore",
+    "locatorClear": "Rimuovi locatore",
+    "loading": "Caricamento della mappa…",
+    "loadFailed": "Non è stato possibile caricare la mappa. La tabella qui sotto elenca ogni posizione.",
+    "retry": "Riprova"
+  },
+  "export": {
+    "label": "Esporta",
+    "formats": {
+      "csv": "CSV",
+      "kml": "KML (Google Earth)",
+      "gpx": "GPX (tracce)",
+      "adif": "ADIF (registro)",
+      "json": "JSON (tutto)",
+      "png": "Immagine PNG"
+    },
+    "descriptions": {
+      "csv": "La tabella, o i messaggi, per un foglio di calcolo.",
+      "kml": "Le tracce, per Google Earth e altre app di mappe.",
+      "gpx": "Le tracce con i loro orari, per gli strumenti GPS.",
+      "adif": "Nominativi ascoltati, per un registro.",
+      "json": "Tutto ciò che mostra questo decoder, come dati.",
+      "png": "L’immagine com’è ora."
+    }
+  },
+  "spot": {
+    "add": "Aggiungi al diario",
+    "addName": "Aggiungi al diario: {call}",
+    "inLog": "Nel diario",
+    "inLogName": "{call}: nel diario",
+    "added": "{call} aggiunto al diario.",
+    "duplicate": "{call} è già nel diario.",
+    "failed": "Non è stato possibile aggiungere {call} al diario."
+  },
+  "pulses": {
+    "caption": "Ultimo treno di impulsi",
+    "summary": "{modulation} · {coding} · breve {short}, lungo {long}, pausa {gap} · {count, plural, one {# impulso} other {# impulsi}}",
+    "us": "{value} µs",
+    "at": "{time} UTC",
+    "empty": "Ancora nessun treno di impulsi.",
+    "modulation": {
+      "ook": "OOK",
+      "fsk": "FSK"
+    },
+    "coding": {
+      "pwm": "PWM",
+      "ppm": "PPM",
+      "manchester": "Manchester",
+      "unknown": "codifica sconosciuta"
+    }
+  },
+  "audio": {
+    "title": "In riproduzione",
+    "service": "Programma",
+    "ensemble": "Multiplex",
+    "pty": "Tipo di programma",
+    "bitrate": "Bitrate",
+    "codec": "Codec",
+    "status": "Audio",
+    "text": "Testo",
+    "noText": "Ancora nessun testo.",
+    "listen": "Ascolta",
+    "listenName": "Ascolta {name}",
+    "none": "Scegli un programma nella tabella e premi Ascolta.",
+    "readText": "Leggi il testo",
+    "textCopy": "Il testo quando hai premuto Leggi il testo:",
+    "slideshow": "Presentazione di {name}",
+    "statusValues": {
+      "idle": "Non in riproduzione",
+      "buffering": "Buffering",
+      "playing": "In riproduzione",
+      "codec": "Codec non supportato da questo browser",
+      "encrypted": "Cifrato: non riproducibile"
+    },
+    "codecLine": "{codec} · {rate}",
+    "codecNames": {
+      "lc": "AAC-LC",
+      "he": "HE-AAC",
+      "hev2": "HE-AAC v2",
+      "mp2": "MPEG Layer II",
+      "data": "Dati"
+    },
+    "kbps": "{value} kbit/s",
+    "loading": "Caricamento…",
+    "loadFailed": "Impossibile caricare questo pannello.",
+    "retry": "Riprova"
+  }
+}

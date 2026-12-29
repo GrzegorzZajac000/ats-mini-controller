@@ -1,0 +1,25 @@
+.spinner {
+  animation: spin 800ms linear infinite;
+  fill: none;
+  flex: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-width: 2.5;
+
+  // Reduced motion: a still ring. The busy state is conveyed in text.
+  @media (prefers-reduced-motion: reduce) {
+    animation: none;
+  }
+}
+
+.sm { height: 16px; width: 16px; }
+.md { height: var(--size-icon); width: var(--size-icon); }
+.lg { height: var(--size-icon-lg); width: var(--size-icon-lg); }
+
+.track {
+  opacity: 0.25;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}

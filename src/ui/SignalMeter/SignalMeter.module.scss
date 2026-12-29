@@ -1,0 +1,16 @@
+.meter {
+  align-items: flex-end;
+  display: inline-flex;
+  gap: 2px;
+  height: 18px;
+}
+
+.bar {
+  background: var(--color-bg-subtle-hover);
+  border-radius: 1px;
+  width: 4px;
+}
+
+.on {
+  background: var(--color-bg-accent);
+}

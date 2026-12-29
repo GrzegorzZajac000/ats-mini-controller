@@ -1,0 +1,6 @@
+{
+  "hfNote": "Reads alert headers on NOAA Weather Radio or broadcast audio. Event names stay as the service sends them.",
+  "rows": {
+    "eom": "End of message"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "dismiss": "Zamknij",
+  "firmwareDocsLink": "Dokumentacja firmware",
+  "opensInNewTab": "(otwiera się w nowej karcie)",
+  "whatDoesThisMean": "Co to oznacza?",
+  "berndt": {
+    "title": "To wygląda na firmware H.J. Berndta",
+    "description": "Odpowiedzi radia pasują do firmware Berndta, nie do oficjalnego. Berndt używa niektórych z tych samych klawiszy, a nie ustalono, co one tam robią, więc zmiana wymaga Twojego potwierdzenia. Po przełączeniu aplikacja udostępnia tylko cztery funkcje — zrzut ekranu, listę pamięci i listę stacji oraz przełącznik wysyłania danych — i wysyła je pojedynczo, w kilkusekundowych odstępach. Wszystkie cztery odczytano z kodu samego firmware’u; dwie z nich odpowiedziały też na prawdziwym radiu.",
+    "confirm": "Przełącz na firmware Berndta"
+  },
+  "unidentified": {
+    "title": "Nierozpoznane odpowiedzi radia",
+    "description": "Radio odpowiedziało, ale to, co przysłało, nie pasuje do żadnego firmware znanego tej aplikacji. Żaden firmware nie został wybrany ani przyjęty z góry. Wysyłane polecenia idą pojedynczo, co około {seconds} s — to najwolniejsze tempo, jakiego wymaga którekolwiek z obsługiwanych firmware — i nic nie wychodzi samo z siebie.",
+    "sampleLabel": "Co przysłało radio",
+    "actuallyBerndt": "To jednak firmware Berndta"
+  },
+  "adHoc": {
+    "title": "Brak odpowiedzi z radia",
+    "description": "Ustaw na radiu Settings → USB Port → Ad hoc (Bluetooth → Ad hoc przy połączeniu Bluetooth) i naciśnij Sprawdź ponownie. Brak odpowiedzi zwykle znaczy, że ta opcja zdalnego sterowania w oryginalnym firmware jest wyłączona, tak jak w nowym radiu. Opcje CAT TS-2000 i FM-DX, które firmware 2.47 dodało do tych menu, służą innym programom: w nich radio nic tej aplikacji nie odpowiada. Dopóki aplikacja nie rozpozna firmware'u, rozsuwa wszystko, co wysyła, tak wolno jak najbardziej restrykcyjny firmware, który zna.",
+    "actuallyBerndt": "To jednak firmware Berndta",
+    "checkAgain": "Sprawdź ponownie",
+    "checking": "Sprawdzam…",
+    "stillNoReply": "Nadal brak odpowiedzi z radia."
+  },
+  "catMode": {
+    "title": "Radio jest w trybie CAT",
+    "description": "Radio odpowiedziało jak transceiver Kenwood: jego port jest ustawiony na CAT TS-2000 (CAT TS-480 w firmware 2.47), tryb dla programów sterujących radiem. Ta aplikacja mówi protokołem Ad hoc. W radiu ustaw Settings → USB Port → Ad hoc (Bluetooth → Ad hoc przy połączeniu Bluetooth) i połącz się ponownie."
+  },
+  "recheck": {
+    "title": "Czy to radio ma nadal firmware Berndta?",
+    "description": "Aplikacja pamięta dla tego radia firmware H.J. Berndta, ale radio nic nie wysłało od połączenia. Jeśli ma teraz inny firmware, na przykład oficjalny, aplikacja się rozłączy i rozpozna go przy następnym połączeniu.",
+    "redetect": "Rozłącz i wykryj ponownie",
+    "keep": "To nadal Berndt"
+  },
+  "reconnect": {
+    "title": "Połącz ponownie, aby dokończyć zmianę firmware",
+    "description": "Firmware Berndta zostało potwierdzone, ale ta przeglądarka nie mogła automatycznie ponownie otworzyć połączenia z prędkością {baudRate} baud. Rozłącz i połącz ponownie — tym razem zostanie użyta właściwa prędkość.",
+    "dismiss": "Rozumiem"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "savedToSlot": "Saved \"{name}\" to memory slot {slotNumber}. Use Upload to write it to the device.",
+  "freqKHz": "{freq} kHz",
+  "connected": "Radio connected.",
+  "connectionLost": "Radio connection lost.",
+  "pipWindowTitle": "ATS Mini controls",
+  "logged": "Logged {freq} {mode} to your logbook.",
+  "loggedDuplicate": "Already logged this reception in the last minute.",
+  "loggedNoFrame": "Device status not available. Ensure serial logging is active (toggle with T key).",
+  "loggedCleared": "The log was just cleared — this reception was not saved.",
+  "loggedSaveFailed": "Could not save this reception to your logbook."
+}

@@ -1,0 +1,7 @@
+{
+  "settings": {
+    "rate": "Szybkość (BPSK31, 63 lub 125)",
+    "audioHz": "Częstotliwość akustyczna (Hz)"
+  },
+  "hfNote": "Ustaw sygnał blisko tej częstotliwości akustycznej: dekoder podąża za nim do 50 Hz w każdą stronę."
+}

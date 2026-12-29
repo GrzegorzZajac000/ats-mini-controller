@@ -1,0 +1,7 @@
+{
+  "deviceStatusUnavailable": "Gerätestatus nicht verfügbar",
+  "ssbNotSupported": "Der Suchlauf wird in SSB-Modi nicht unterstützt (wie in der Firmware)",
+  "timeoutWaitingForFrequencyChange": "Zeitüberschreitung beim Warten auf die Frequenzänderung",
+  "noStationAboveThreshold": "Kein Sender über dem Schwellenwert in diesem Band gefunden",
+  "stepLimitReached": "Schrittlimit ({limit}) erreicht"
+}

@@ -1,0 +1,62 @@
+{
+  "notice": "Not for navigation",
+  "noticeText": "For listening only. Frequencies change: the official publications are the source.",
+  "attribution": "Data: OurAirports (public domain), {date}",
+  "attributionNoDate": "Data: OurAirports (public domain)",
+  "search": {
+    "label": "Airport, code, locator or lat, lon",
+    "placeholder": "EPWA or JO91",
+    "submit": "Find"
+  },
+  "hint": "An ICAO or IATA code, a locator (JO91), “lat, lon”, or an airport name near a place you found.",
+  "noMatch": "Nothing found for “{query}”. Try an ICAO code (EPWA), a locator (JO91) or “52.2, 21.0”.",
+  "unknownCode": "No airport with the code {code} in the data.",
+  "useLocation": "Use my location",
+  "useSaved": "Use your saved location ({grid})",
+  "locationNote": "Your location stays in this browser and is neither saved nor sent. Only the airport list of a coarse 20° × 30° area is downloaded.",
+  "geo": {
+    "denied": "Location access was denied.",
+    "unavailable": "Your location could not be found.",
+    "unsupported": "This browser cannot share its location."
+  },
+  "loading": "Loading airport data…",
+  "loadFailed": "The airport data did not load. Check the connection and try again.",
+  "results": "{count, plural, =0 {No airports} one {# airport} other {# airports}} near {place}",
+  "place": {
+    "location": "your location",
+    "saved": "your saved location"
+  },
+  "showLabels": "Show on the spectrum",
+  "airports": "Airports",
+  "airport": {
+    "distance": "{km} km · {deg}°",
+    "frequencies": "Frequencies of {ident}"
+  },
+  "freq": {
+    "tune": "Tune to {ident} {type}, channel {channel}, {spacing}",
+    "spacing833": "8.33 kHz spacing",
+    "spacing25": "25 kHz spacing",
+    "spacingNone": "off the channel grid",
+    "uhf": "UHF"
+  },
+  "navaids": {
+    "title": "Navaids nearby",
+    "none": "No navaids within 150 km.",
+    "tune": "Tune to {ident} {type}, {freq}"
+  },
+  "monitor": {
+    "label": "Monitor",
+    "scan": "Scan these frequencies",
+    "scanDescription": "{count, plural, one {# frequency} other {# frequencies}} in the scanner’s list",
+    "scanNone": "None of these frequencies can be tuned on this receiver",
+    "vfos": "Listen on VFOs",
+    "vfosAll": "{count, plural, one {Adds # AM VFO} other {Adds # AM VFOs}}",
+    "vfosPartial": "{k} of {n} fit; the rest are not added",
+    "vfosRoom": "{fits} of {n} fit, room for {add}; the rest are not added",
+    "vfosNone": "These frequencies span {span} MHz; the capture is {width} MHz wide",
+    "vfosFull": "Already at {max} VFOs",
+    "scanning": "Scanning {count, plural, one {# frequency} other {# frequencies}} of {ident}",
+    "added": "{count, plural, one {# VFO} other {# VFOs}} added for {ident}",
+    "undo": "Undo"
+  }
+}

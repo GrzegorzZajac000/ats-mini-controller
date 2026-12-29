@@ -1,0 +1,71 @@
+{
+  "hfNote": "Liest, wer wen anruft, und die Steuernachrichten eines dPMR-Kanals — niemals die Sprache oder Nachrichteninhalte. Angehängte Daten und Herstellerinhalte werden nie gelesen. Hört auf einem 6,25-kHz-Kanal.",
+  "columns": {
+    "kind": "Art",
+    "src": "Von (ID)",
+    "dst": "An (ID)",
+    "group": "Gespräch",
+    "lastAtMs": "Zuletzt gehört (UTC)",
+    "count": "Nachrichten"
+  },
+  "kinds": {
+    "call": "Gespräch",
+    "control": "Steuernachricht",
+    "status": "Status",
+    "data": "Daten",
+    "end": "Sendungsende",
+    "beacon": "Bake"
+  },
+  "callTypes": {
+    "group": "Gruppe",
+    "individual": "Einzel"
+  },
+  "yesNo": {
+    "yes": "Ja",
+    "no": "Nein"
+  },
+  "rows": {
+    "callGroup": "Gruppengespräch {dst} von {src}",
+    "callIndividual": "Gespräch an {dst} von {src}",
+    "stoppedContent": "Herstellerinhalt: wird nicht über den Kopf hinaus gelesen",
+    "counted": "{count, plural, one {# Nachricht wird gezählt, nicht gezeigt.} other {# Nachrichten werden gezählt, nicht gezeigt.}}",
+    "ended": "Sendungsende ({seconds, number} s)",
+    "timedOut": "Gespräch abgelaufen (1 s ohne Rahmen)",
+    "fromTo": "{src} → {dst}",
+    "mtUnknown": "Nachrichtentyp {mt}",
+    "modeUnknown": "Modus {mode}",
+    "ackNack": "ACK/NACK, Typ {type}, Grund {reason}",
+    "dataHeader": "Datenkopf",
+    "appendedData": "Angehängte Daten (Inhalt wird nicht gelesen)",
+    "packetHeader": "Paketdaten-Kopf",
+    "beacon": "Bake",
+    "endStatus": "Ende (Status {status})",
+    "endPlain": "Sendungsende",
+    "mt": {
+      "0": "Verbindungsbeginn",
+      "1": "Verbindungsanfrage",
+      "2": "Trennungsanfrage",
+      "3": "ACK/NACK",
+      "4": "Wartung / Systemanfrage",
+      "5": "Bestätigung der Systemanfrage",
+      "6": "Systemzustellung",
+      "7": "Antwort auf Statusabfrage",
+      "8": "Statusabfrage",
+      "9": "Basisstations-Befehl",
+      "10": "Basisstations-Zugriff",
+      "11": "Rundruf",
+      "12": "Zufallszugriff",
+      "14": "UDT-Kopf",
+      "15": "UDT-Anhangsdaten"
+    },
+    "mode": {
+      "0": "Sprache",
+      "1": "Sprache und langsame Daten",
+      "2": "Daten Typ 1",
+      "3": "Daten Typ 2",
+      "4": "Paketdaten Typ 3",
+      "5": "Sprache mit angehängten Daten",
+      "6": "Dienst"
+    }
+  }
+}

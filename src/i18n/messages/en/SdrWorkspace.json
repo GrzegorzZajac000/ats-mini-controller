@@ -1,0 +1,103 @@
+{
+  "rail": {
+    "title": "Receiver",
+    "toggle": "Settings panel",
+    "overlayLabel": "Receiver settings",
+    "sheetTitle": "Receiver settings",
+    "short": {
+      "source": "Source",
+      "radio": "Radio",
+      "audio": "Audio",
+      "display": "Display",
+      "recording": "Record"
+    }
+  },
+  "section": {
+    "source": "Source",
+    "radio": "Radio",
+    "audio": "Audio",
+    "display": "Display",
+    "recording": "Recording"
+  },
+  "tip": {
+    "about": "About {label}"
+  },
+  "summary": {
+    "source": "{rate} · {gain}",
+    "gainAuto": "Auto gain",
+    "gainDb": "{gain} dB",
+    "hf": {
+      "upconverter": "HF upconverter",
+      "direct": "HF direct sampling"
+    },
+    "radio": "{mode} · {bw}",
+    "radioSquelch": "{mode} · squelch {thr}",
+    "display": "FFT {n} · {map}",
+    "radioAgc": "{mode} · {agc}",
+    "agc": {
+      "off": "AGC off",
+      "slow": "AGC slow",
+      "medium": "AGC medium",
+      "fast": "AGC fast",
+      "custom": "custom AGC"
+    },
+    "audio": "Volume {v} % · {filter}",
+    "audioOut": "Volume {v} % · {out}",
+    "filter": {
+      "voice": "Voice",
+      "narrow": "Narrow",
+      "broadcast": "Broadcast",
+      "notch50": "Notch 50 Hz",
+      "notch60": "Notch 60 Hz",
+      "none": "no filter"
+    },
+    "recIdle": "Off · {format}",
+    "recOn": "REC {time} · {format}",
+    "recOnName": "On · {format}",
+    "recSaving": "Saving… · {format}",
+    "snr": "{v} dB SNR"
+  },
+  "output": {
+    "label": "Output",
+    "signals": "Signals in view",
+    "rds": "RDS",
+    "history": "Signal history",
+    "recordings": "Recordings",
+    "show": "Show output panel",
+    "hide": "Hide output panel"
+  },
+  "panel": {
+    "label": "Bookmarks, stations and scanner",
+    "toggle": "Side panel",
+    "bookmarks": "Bookmarks",
+    "stations": "Stations",
+    "scanner": "Scanner",
+    "search": "Search bookmarks",
+    "importExport": "Import, export",
+    "filter": "Filter bookmarks",
+    "filterAll": "All",
+    "filterInView": "In view",
+    "filterScenes": "Scenes",
+    "footer": "Stored in this browser. Export to back up.",
+    "short": {
+      "bookmarks": "Marks",
+      "stations": "Stations",
+      "scanner": "Scan"
+    }
+  },
+  "more": {
+    "title": "Radio tools",
+    "survey": "Wideband survey",
+    "recordings": "Recordings",
+    "stations": "Stations",
+    "logbook": "Logbook"
+  },
+  "tone": {
+    "ctcss": "CTCSS {value}",
+    "dcs": "DCS {value}",
+    "use": "Use as squelch tone",
+    "isSet": "Squelch tone set",
+    "heard": "VFO {id}: {tone}",
+    "setSay": "VFO {id} squelch tone set to {value} Hz."
+  }
+}

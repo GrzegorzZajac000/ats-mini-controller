@@ -1,0 +1,7 @@
+{
+  "upcoming": "Tra {min} min: {station} su {freq} kHz",
+  "started": "Ora in onda: {station} su {freq} kHz",
+  "spot": "Preferito avvistato: {label} su {freq} kHz",
+  "spotAged": "Preferito avvistato: {label} su {freq} kHz · {age}",
+  "tune": "Sintonizza"
+}

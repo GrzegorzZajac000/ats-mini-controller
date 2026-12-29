@@ -1,0 +1,36 @@
+{
+  "settings": {
+    "stations": "Sender",
+    "stationsValues": {
+      "all": "Alle Sender"
+    },
+    "subjects": "Meldungsarten",
+    "subjectsValues": {
+      "all": "Alle Arten",
+      "warnings": "Nur Warnungen und Seenotrettung"
+    }
+  },
+  "subjectNames": {
+    "A": "Nautische Warnung",
+    "B": "Wetterwarnung",
+    "C": "Eisbericht",
+    "D": "Seenotrettung, Piraterie, Tsunami",
+    "E": "Wettervorhersage",
+    "F": "Lotsen und VTS",
+    "G": "AIS-Dienst",
+    "H": "LORAN",
+    "J": "GNSS",
+    "K": "Andere Navigationssysteme",
+    "L": "Nautische Warnung (weitere)",
+    "V": "Sonderdienst",
+    "W": "Sonderdienst",
+    "X": "Sonderdienst",
+    "Y": "Sonderdienst",
+    "Z": "Keine Meldungen vorhanden"
+  },
+  "header": "Sender {station} · {subject} · Nr. {serial}",
+  "errors": "{count, plural, one {# Zeichen verloren} other {# Zeichen verloren}}",
+  "incomplete": "Meldung unvollständig",
+  "alwaysShown": "Warnungen, Seenotrettung und Meldungen mit der Nummer 00 werden immer angezeigt.",
+  "hfNote": "518 und 490 kHz brauchen den KW-Pfad des Empfängers (den Upconverter eines Blog V4 oder Direktsampling) und eine Antenne für Mittel- und Langwelle."
+}

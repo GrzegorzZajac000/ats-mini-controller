@@ -1,0 +1,39 @@
+{
+  "hfNote": "Legge la segnalazione di una cella TETRA — chi chiama chi e i messaggi di controllo — mai la voce. Le chiamate cifrate sono solo segnalate come tali. Ascolta su una portante da 25 kHz.",
+  "columns": {
+    "mcc": "MCC",
+    "mnc": "MNC",
+    "la": "Area di localizzazione",
+    "downlink": "Downlink",
+    "uplink": "Uplink",
+    "encClass": "Crittografia",
+    "lastAtMs": "Ultimo ascolto (UTC)",
+    "count": "Messaggi"
+  },
+  "encClasses": {
+    "none": "Nessuna",
+    "available": "Disponibile",
+    "unknown": "Sconosciuta"
+  },
+  "kinds": {
+    "aach": "Accesso allo slot",
+    "sync": "Sincronizzazione cella",
+    "sysinfo": "Informazioni cella",
+    "call": "Chiamata",
+    "control": "Messaggio di controllo",
+    "neighbour": "Cella vicina"
+  },
+  "rows": {
+    "callFromTo": "Chiamata {id} da {src} a {dst}",
+    "callSetup": "Chiamata {id} da {src}",
+    "callTo": "Chiamata {id} a {dst}",
+    "callNoIds": "Chiamata {id}, ID non ancora ricevuti",
+    "callEnded": "Chiamata {id} terminata",
+    "callEnd": "Chiamata {id} terminata ({cause, select, user {su richiesta dell’utente} encryption {il chiamato richiede la cifratura} other {causa {code}}})",
+    "cell": "Rete {mcc} {mnc}, area {la}, portante {carrier}",
+    "neighbour": "Portante vicina {carrier}",
+    "neighbourArea": "Portante vicina {carrier}, area {la}",
+    "locationAccepted": "Aggiornamento di posizione accettato",
+    "locationAcceptedArea": "Aggiornamento di posizione accettato, area {la}"
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "homeLabel": "{siteName} – strona główna",
+  "skipToContent": "Przejdź do treści",
+  "skipToRadio": "Przejdź do sterowania radiem",
+  "nav": {
+    "label": "Główna",
+    "controller": "Kontroler",
+    "tools": "Narzędzia",
+    "learn": "Wiedza",
+    "gear": "Akcesoria",
+    "firmware": "Instalator firmware'u",
+    "firmwareDescription": "Wgraj lub zaktualizuj firmware ATS Mini w przeglądarce",
+    "onAir": "Co teraz nadaje",
+    "onAirDescription": "Audycje na falach krótkich i średnich w tej minucie",
+    "recentlyHeard": "Ostatnio słyszane",
+    "recentlyHeardDescription": "Co słuchacze zanotowali w ostatnich 30 dniach",
+    "guides": "Poradniki",
+    "guidesDescription": "Instrukcje krok po kroku dla ATS Mini",
+    "rtlSdr": "RTL-SDR w przeglądarce",
+    "rtlSdrDescription": "Widmo, skaner i dekodery z odbiornikiem USB",
+    "resources": "Zasoby",
+    "resourcesDescription": "Plany pasm, instrukcje i listy częstotliwości",
+    "about": "O aplikacji i FAQ",
+    "aboutDescription": "Jak to działa, prywatność, obsługiwane przeglądarki",
+    "supportStrip": "Bezpłatna, bez reklam i dostępna dla każdego. Podoba się?",
+    "toolsHint": "Skaner, wyszukiwanie stacji, dekoder i dziennik są na stronie Kontrolera.",
+    "toolsHintSdr": "Skaner, dekodery i dziennik są na stronie Kontrolera.",
+    "toolsHintLink": "Otwórz Kontroler",
+    "buyCoffee": "Postaw kawę"
+  },
+  "menu": {
+    "open": "Otwórz menu",
+    "title": "Menu"
+  },
+  "search": {
+    "label": "Szukaj stron i stacji",
+    "placeholder": "Szukaj stron i stacji…",
+    "title": "Szukaj",
+    "results": "Wyniki",
+    "count": "{count, plural, =0 {Brak wyników} one {# wynik} few {# wyniki} many {# wyników} other {# wyniku}}",
+    "empty": "Nic nie pasuje do „{query}”. Wpisz stację, częstotliwość, np. 9580, albo nazwę strony.",
+    "tuneTo": "Nastrój na {freq}",
+    "tuneToMode": "Nastrój na {freq} {mode}",
+    "tuneHint": "Otwiera kontroler z tą częstotliwością gotową do zastosowania.",
+    "connectFirst": "Najpierw połącz radio, żeby nastroić {freq}.",
+    "hintMove": "przejście",
+    "hintOpen": "otwórz",
+    "hintClose": "zamknij",
+    "groups": {
+      "tune": "Częstotliwość",
+      "actions": "Akcje",
+      "pages": "Strony",
+      "memory": "Pamięć",
+      "bookmarks": "Zakładki",
+      "stations": "Stacje (EiBi)",
+      "guides": "Poradniki",
+      "gear": "Akcesoria",
+      "resources": "Zasoby"
+    },
+    "actions": {
+      "themeLight": "Przełącz na jasny motyw",
+      "themeDark": "Przełącz na ciemny motyw",
+      "themeSystem": "Motyw zgodny z systemem"
+    },
+    "opensInNewTab": "otwiera się w nowej karcie",
+    "close": "Zamknij wyszukiwanie",
+    "closeEsc": "Zamknij wyszukiwanie, Esc",
+    "clear": "Wyczyść pole wyszukiwania"
+  },
+  "help": {
+    "label": "Pomoc",
+    "gettingStarted": "Pierwsze kroki",
+    "shortcuts": "Skróty klawiszowe"
+  },
+  "language": {
+    "label": "Język",
+    "button": "Język: {language}",
+    "buttonCode": "Język: {language}, {code}"
+  },
+  "sponsor": {
+    "cta": "Wesprzyj"
+  },
+  "theme": {
+    "label": "Motyw"
+  },
+  "device": {
+    "menuTitle": "Urządzenie",
+    "switcher": "Urządzenie: {device}{firmware, select, none {} other {, {firmware}}}",
+    "atsMini": "ATS Mini",
+    "atsMiniDescription": "Odbiornik Si4732 · szeregowy lub Bluetooth",
+    "detected": "Firmware {firmware} {version} · wykryty automatycznie",
+    "detectedNoVersion": "Firmware {firmware} · wykryty automatycznie",
+    "firmware": {
+      "official": "oficjalny",
+      "monster": "Monster",
+      "berndt": "Berndt"
+    },
+    "rtlSdr": "RTL-SDR",
+    "rtlSdrDescription": "Radio programowalne na USB",
+    "experimental": "Eksperymentalne",
+    "note": "Przełączanie urządzeń zachowuje ustawienia. W karcie może być połączone tylko jedno urządzenie.",
+    "rtlSdrStick": "{stick}{tuner, select, none {} other { · {tuner}}}",
+    "rtlSdrDetected": "{summary} · WebUSB",
+    "rtlSdrFile": "{summary} · plik IQ"
+  },
+  "footer": {
+    "label": "Serwis",
+    "about": "Bezpłatny pilot w przeglądarce do odbiornika ATS Mini. Bez kont, analityka tylko za Twoją zgodą – dane radia nie opuszczają Twojego komputera.",
+    "controller": "Kontroler",
+    "learn": "Wiedza",
+    "project": "Projekt",
+    "legal": "Informacje prawne",
+    "radio": "Radio",
+    "sponsors": "Sponsorzy",
+    "support": "Pomoc",
+    "contact": "Kontakt",
+    "sourceCode": "Kod źródłowy",
+    "firmwareRepo": "Firmware ATS Mini",
+    "privacy": "Polityka prywatności",
+    "terms": "Regulamin",
+    "copyright": "© {year} {siteName} · Niezwiązany z producentami sprzętu ATS Mini",
+    "bannerTitle": "Pomóż utrzymać {siteName} za darmo",
+    "bannerBody": "Bez przywilejów i płatnych funkcji – ta sama aplikacja dla wszystkich.",
+    "bannerLabel": "Wesprzyj projekt",
+    "aboutHeading": "O {siteName}",
+    "intro": "{siteName} to darmowa aplikacja internetowa do zdalnego sterowania odbiornikiem <a>ATS Mini</a> przez USB lub Bluetooth, prosto z przeglądarki. Nic nie trzeba instalować, a dane radia nie opuszczają Twojego komputera.",
+    "firmwareDocs": "Dokumentacja firmware",
+    "gear": "Akcesoria"
+  },
+  "deviceBusyConfirm": {
+    "write": "Trwa wgrywanie firmware'u do radia. Zmiana języka opuści tę stronę i przerwie zapis w połowie, przez co odbiornik może się nie uruchomić. Opuścić mimo to?",
+    "backup": "Trwa odczyt firmware'u radia do kopii zapasowej. Zmiana języka opuści tę stronę i porzuci odczyt. Opuścić mimo to?"
+  },
+  "bottomBar": {
+    "label": "Sekcje",
+    "more": "Więcej"
+  },
+  "more": {
+    "title": "Więcej",
+    "device": "Urządzenie",
+    "panels": "Panele",
+    "explore": "Odkrywaj",
+    "settings": "Ustawienia",
+    "decoder": "Dekoder",
+    "gallery": "Galeria",
+    "cockpit": "Kokpit",
+    "miniWindow": "Mini okno",
+    "themeEditor": "Edytor motywu",
+    "language": "Język · {language}"
+  },
+  "sponsorCard": {
+    "title": "Podoba Ci się {siteName}?",
+    "body": "Za darmo, bez kont, analityka tylko za Twoją zgodą. Kawa pomaga go utrzymać.",
+    "why": "Dlaczego warto wesprzeć?",
+    "hide": "Ukryj tę kartę"
+  },
+  "welcome": {
+    "getStarted": "Zaczynamy"
+  },
+  "shortcuts": {
+    "enable": "Włącz skróty klawiszowe",
+    "enableHint": "Pojedyncze klawisze sterują radiem na stronie Kontrolera, chyba że piszesz w polu tekstowym.",
+    "or": "lub",
+    "rows": {
+      "tune": "Dostrój o jeden krok",
+      "volume": "Głośność w górę / w dół",
+      "ok": "OK",
+      "band": "Następne / poprzednie pasmo",
+      "mode": "Następna / poprzednia emisja",
+      "step": "Następny / poprzedni krok",
+      "bandwidth": "Następna / poprzednia szerokość pasma",
+      "agc": "ARW w górę / w dół",
+      "backlight": "Podświetlenie jaśniej / ciemniej",
+      "calibration": "Kalibracja w górę / w dół",
+      "sleep": "Uśpienie wł. / wył.",
+      "toggleLog": "Przełącz log statusu",
+      "screenshot": "Zrzut ekranu",
+      "logEntry": "Zapisz odbiór",
+      "cockpit": "Widok kokpitu",
+      "search": "Szukaj stron i stacji"
+    }
+  }
+}

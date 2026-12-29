@@ -1,0 +1,168 @@
+{
+  "mode": {
+    "label": "Verbindung",
+    "usb": "USB",
+    "file": "Datei"
+  },
+  "group": {
+    "device": "Gerät",
+    "capture": "Abtastung",
+    "tuner": "Tuner",
+    "signal": "IQ-Signal"
+  },
+  "device": {
+    "unknownTuner": "Unbekannter Tuner",
+    "infoAction": "Geräteinfo und USB-Test",
+    "needsStick": "Verbinde den Empfänger, um seine Daten zu lesen, die USB-Verbindung zu testen oder seinen Filter zu messen."
+  },
+  "sampleRate": {
+    "label": "Abtastrate",
+    "note": "Stabil auf diesem Empfänger. Über {max} kann er Samples verlieren.",
+    "testUsb": "USB testen",
+    "tip": "Wie breit der Ausschnitt des Spektrums ist, den der Empfänger auf einmal erfasst. Höhere Raten zeigen mehr, kosten aber mehr CPU und USB-Bandbreite."
+  },
+  "decimation": {
+    "label": "Dezimierung",
+    "off": "Aus",
+    "tip": "Teilt die Abtastrate in der App: eine schmalere Ansicht mit feineren Details und weniger Arbeit für jeden VFO. Aus behält den ganzen Erfassungsbereich."
+  },
+  "gain": {
+    "label": "Verstärkung",
+    "auto": "Auto",
+    "manual": "Manuell",
+    "tip": "Bei Auto wählt der Tuner seine Verstärkung selbst. Manuell legt sie fest: Erhöhe sie für schwache Signale, senke sie, wenn starke den Empfänger übersteuern."
+  },
+  "advanced": {
+    "title": "Erweiterte Verstärkung",
+    "lna": "LNA",
+    "mixer": "Mischer",
+    "vga": "VGA",
+    "lnaTip": "Der erste Verstärker, direkt hinter der Antenne. Er wirkt sich am stärksten auf schwache Signale und auf das hörbare Rauschen aus.",
+    "mixerTip": "Der Verstärker in der Mischerstufe des Tuners, zwischen dem Antennenverstärker und dem letzten.",
+    "vgaTip": "Der letzte Verstärker, nach dem Mischer und vor dem RTL-Chip. Stelle zuerst die anderen beiden ein.",
+    "open": "Verstärkerstufen…",
+    "stages": "Verstärkerstufen"
+  },
+  "rtlAgc": {
+    "label": "Digitale RTL-AGC",
+    "hint": "Digitale Verstärkung im RTL2832U. Aus lassen, außer bei Direktsampling."
+  },
+  "correction": {
+    "label": "Korrektur",
+    "unit": "ppm",
+    "tcxoNote": "Empfänger mit TCXO: meist innerhalb von 1 ppm.",
+    "calibrate": "Kalibrieren",
+    "tip": "Gleicht den Quarzfehler des Empfängers in Millionsteln aus, damit die angezeigten Frequenzen stimmen. „Kalibrieren“ misst ihn an einem bekannten Signal."
+  },
+  "tunerBw": {
+    "label": "Tuner-Bandbreite",
+    "auto": "Auto",
+    "measure": "Tuner-Filter messen…",
+    "notMeasured": "Noch nicht gemessen.",
+    "needsMeasure": "Manuelle Bandbreiten brauchen eine einmalige Messung des Tuner-Filters dieses Empfängers.",
+    "autoDefault": "Auto nutzt den Standardfilter des Tuners.",
+    "autoMeasured": "Auto: Durchlassbereich {width} bei dieser Abtastrate.",
+    "manualMeasured": "Gemessener Durchlassbereich: {width} (−3 dB).",
+    "clamped": "Bei dieser Abtastrate nicht verfügbar. Genutzt wird der breiteste gemessene Durchlassbereich: {width}.",
+    "noFit": "Bei dieser Abtastrate nicht verfügbar. Genutzt wird der Standardfilter des Tuners.",
+    "loLimit": "Nahe dem oberen Ende des Abstimmbereichs liegt der Durchlassbereich nicht mittig.",
+    "notAccepted": {
+      "tuner": "Die gespeicherte Messung gehört zu einem anderen Tuner.",
+      "fingerprint": "Die gespeicherte Messung stammt von einem anderen Empfänger mit derselben Seriennummer.",
+      "calibration": "Die Filterkalibrierung des Tuners hat sich seit der Messung geändert.",
+      "version": "Die gespeicherte Messung stammt aus einer anderen App-Version.",
+      "invalid": "Die gespeicherte Messung ist beschädigt."
+    },
+    "measuringNote": "Der Tuner-Filter wird gemessen. Diese Einstellungen gelten, sobald die Messung fertig ist.",
+    "optionEffective": "{nominal} (≈{effective})",
+    "optionMeasureFirst": "{width} · zuerst den Tuner-Filter messen",
+    "optionUnavailable": "{width} · bei diesem Empfänger nicht verfügbar",
+    "optionRateUnavailable": "{width} · bei dieser Abtastrate nicht verfügbar",
+    "someUnavailable": "Breiten, die der Filter dieses Empfängers bei dieser Abtastrate nicht liefern kann, werden nicht angeboten."
+  },
+  "hf": {
+    "label": "KW (0–28,8 MHz)",
+    "autoV4": "Auto · V4-Upconverter",
+    "auto": "Auto",
+    "directI": "Direktsampling I",
+    "directQ": "Direktsampling Q",
+    "converter": "Externer Konverter",
+    "off": "Aus",
+    "hint": "Andere Empfänger: Direktsampling I oder Q oder ein externer Konverter.",
+    "recentred": "Mit dieser KW-Einstellung kommt der Tuner nicht so tief, deshalb liegt der Erfassungsbereich jetzt bei {freq}.",
+    "autoSwitch": "{band, select, hf {Unter 30 MHz: KW-Empfang an} other {Wieder über 30 MHz: UKW-Einstellungen zurück}}{mode, select, none {.} other {, {mode}.}}",
+    "error": "Der KW-Pfad konnte nicht umgeschaltet werden.",
+    "unavailable": {
+      "notYet": "KW auf dem V4L wird noch nicht unterstützt."
+    }
+  },
+  "offset": {
+    "label": "Offset-Tuning"
+  },
+  "biasT": {
+    "label": "Bias-T",
+    "note": "4,5 V am Antenneneingang für einen LNA oder eine Aktivantenne. Fragt vor dem Einschalten.",
+    "confirm": {
+      "title": "Bias-T einschalten?",
+      "body": "Damit liegen 4,5 V an der Antennenbuchse, um einen LNA oder eine Aktivantenne zu versorgen.",
+      "warning": "Wenn die Antenne Gleichstrom kurzschließt (eine Loop, ein Faltdipol, ein gleichstromgeerdeter Vertikalstrahler), kann der Empfänger beschädigt werden. Schalte es nur ein, wenn etwas angeschlossen ist, das eine Versorgung erwartet.",
+      "dontAsk": "Für diesen Empfänger nicht mehr fragen",
+      "cancel": "Abbrechen",
+      "confirm": "Bias-T einschalten"
+    },
+    "error": "Das Bias-T konnte nicht geschaltet werden.",
+    "hardwired": "Bei {product} ist das Bias-T fest eingeschaltet; es lässt sich nicht abschalten.",
+    "hardwiredBadge": "Fest verdrahtet"
+  },
+  "converter": {
+    "label": "Konverter-Offset",
+    "unit": "MHz",
+    "hint": "Für externe Konverter, z. B. −125 MHz für einen Ham It Up."
+  },
+  "dc": "DC-Spike entfernen",
+  "iq": "IQ-Ungleichgewicht korrigieren",
+  "swap": "I und Q vertauschen",
+  "notch": {
+    "label": "Notch-Filter (UKW + DAB)",
+    "note": "Der V4 schaltet ihn selbst: aktiv außerhalb von 85–112 und 172–242 MHz.",
+    "state": "Nur Anzeige: Der V4 schaltet ihn selbst."
+  },
+  "failed": {
+    "sampleRate": "Die Abtastrate konnte nicht geändert werden.",
+    "decimation": "Die Dezimierung konnte nicht geändert werden.",
+    "gain": "Die Verstärkung konnte nicht geändert werden.",
+    "rtlAgc": "Die digitale RTL-AGC konnte nicht umgeschaltet werden.",
+    "correction": "Die PPM-Korrektur konnte nicht geändert werden.",
+    "tunerBw": "Die Tuner-Bandbreite konnte nicht geändert werden.",
+    "converter": "Der Konverter-Offset konnte nicht übernommen werden."
+  },
+  "dcTip": "Entfernt den DC-Spike in der Spektrummitte, den der Gleichspannungsversatz des Empfängers erzeugt.",
+  "iqTip": "Gleicht die I- und Q-Kanäle des Empfängers ab, damit Spiegelsignale starker Sender schwächer werden.",
+  "swapTip": "Spiegelt das Spektrum. Nur nötig, wenn Signale auf der falschen Seite der Mitte erscheinen.",
+  "file": {
+    "group": "Aufnahme",
+    "format": "Format",
+    "rate": "Abtastrate",
+    "length": "Länge",
+    "start": "Beginn",
+    "size": "Größe",
+    "startUnknown": "Nicht in der Datei",
+    "formatValue": "{container} · {datatype}",
+    "container": {
+      "wav": "WAV",
+      "rf64": "RF64",
+      "sigmf": "SigMF",
+      "raw": "Rohe IQ-Daten"
+    },
+    "centre": {
+      "label": "Mittenfrequenz",
+      "unit": "MHz",
+      "tipName": "Mittenfrequenz",
+      "tip": "Die Frequenz, um die herum die Aufnahme entstand. Korrigierst du sie, bleibt jeder VFO auf seinem Signal.",
+      "approx": "Aus dem Dateinamen geschätzt: Prüfe sie."
+    },
+    "notSaved": "Änderungen während der Wiedergabe einer Datei werden nicht gespeichert.",
+    "close": "Datei schließen",
+    "summary": "{rate} · Datei"
+  }
+}

@@ -1,0 +1,62 @@
+@use 'type' as *;
+
+// The Audio body on the rail's grid (RailRow.module.scss): groups 24 px
+// apart, rows 16 px apart inside a group. Nothing here keeps a word on one
+// line.
+
+.body {
+  display: flex;
+  flex-direction: column;
+  // 24 px between groups, a rule and 16 px more above each later one.
+  gap: var(--space-6);
+  min-width: 0;
+}
+
+.unit {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+}
+
+// The mini spectrum (decorative, aria-hidden): bar colour rides `color` so
+// the canvas stays theme-aware without re-reading tokens per frame.
+.spectrum {
+  color: var(--color-fg-accent);
+  display: block;
+  height: 64px;
+  width: 100%;
+}
+
+.vfoList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  list-style: none;
+  margin: 0;
+  min-width: 0;
+  padding: 0;
+}
+
+.vfoRow {
+  align-items: center;
+  display: flex;
+  gap: var(--space-2);
+  min-height: 40px;
+  min-width: 0;
+}
+
+.dot {
+  border-radius: var(--radius-full);
+  flex: none;
+  height: 8px;
+  width: 8px;
+}
+
+// The VFO's name wraps under a narrow column rather than being cut.
+.vfoName {
+  @include type('label-default');
+
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}

@@ -1,0 +1,118 @@
+{
+  "hfNote": "Reads who calls whom and the control messages of a DMR channel, never the voice. Calls flagged private are only marked as such. Needs a channel as wide as NFM.",
+  "settings": {
+    "colourCode": "Colour code",
+    "colourCodeValues": {
+      "any": "Any"
+    },
+    "slot": "Timeslot",
+    "slotValues": {
+      "both": "Both"
+    }
+  },
+  "columns": {
+    "slot": "Slot",
+    "cc": "Colour code",
+    "kind": "Type",
+    "src": "From (ID)",
+    "dst": "To (ID)",
+    "group": "Call",
+    "encrypted": "Private",
+    "lastAtMs": "Last heard (UTC)",
+    "count": "Messages"
+  },
+  "kinds": {
+    "call": "Call",
+    "csbk": "Control message",
+    "dataHeader": "Data header",
+    "system": "System",
+    "data": "Data"
+  },
+  "callTypes": {
+    "group": "Group",
+    "individual": "Individual"
+  },
+  "yesNo": {
+    "yes": "Yes",
+    "no": "No"
+  },
+  "direct": "Direct mode",
+  "rows": {
+    "callGroup": "Group call {dst} from {src}",
+    "callIndividual": "Call to {dst} from {src}",
+    "callUnknown": "Call, IDs not heard yet",
+    "emergency": "Emergency",
+    "privateCall": "Private: voice and data are not read",
+    "system": "{model} system, network {net}, site {site}",
+    "counted": "{count, plural, one {# message is counted, not shown.} other {# messages are counted, not shown.}}",
+    "tier1Mode": "Tier I direct mode",
+    "dataSummary": "{coding} data: {blocks} blocks, {octets} octets",
+    "tailDst": "{dst}",
+    "tailDstSrc": "{dst} from {src}",
+    "fromId": "from {src}",
+    "answerProceed": "proceed",
+    "answerRefused": "refused",
+    "announceOther": "System broadcast type {type}",
+    "channelNo": "channel {pcn}",
+    "controlMessage": "Control message",
+    "confirmedData": "Confirmed {coding} data: {blocks, plural, one {# block} other {# blocks}}, {octets, plural, one {# octet} other {# octets}}",
+    "confirmedDataSerial": "Confirmed {coding} data: {blocks, plural, one {# block} other {# blocks}}, {octets, plural, one {# octet} other {# octets}}, serial {serial}",
+    "header": {
+      "proprietary": "Proprietary data header",
+      "udt": "UDT data header",
+      "response": "Response data header",
+      "unconfirmed": "Unconfirmed data header",
+      "confirmed": "Confirmed data header",
+      "shortData": "Short data header",
+      "status": "Status data header",
+      "other": "DPF {dpf} data header"
+    }
+  },
+  "models": {
+    "tiny": "Tiny",
+    "small": "Small",
+    "large": "Large",
+    "huge": "Huge"
+  },
+  "csbk": {
+    "bsDwnAct": "Repeater activation",
+    "uuVReq": "Call request",
+    "uuAnsRsp": "Call answer",
+    "nack": "Call refused",
+    "preCsbk": "Preamble",
+    "ct": "Channel timing",
+    "cAloha": "Control channel announcement",
+    "cBcast": "System broadcast",
+    "cMove": "Move to channel",
+    "pvGrant": "Channel grant: private voice",
+    "tvGrant": "Channel grant: talkgroup voice",
+    "btvGrant": "Channel grant: broadcast voice",
+    "pdGrant": "Channel grant: private data",
+    "tdGrant": "Channel grant: talkgroup data",
+    "pClear": "Channel cleared",
+    "pProtect": "Channel protected",
+    "pvGrantDx": "Channel grant: private voice (duplex)",
+    "pdGrantDx": "Channel grant: private data (duplex)"
+  },
+  "announce": {
+    "0": "Control channel parameters",
+    "1": "Call timer",
+    "2": "Vote now",
+    "3": "Local time",
+    "4": "Mass registration",
+    "5": "Channel frequency",
+    "6": "Adjacent site",
+    "7": "General site parameters"
+  },
+  "activity": {
+    "none": "Idle",
+    "groupCsbk": "Group control",
+    "individualCsbk": "Individual control",
+    "groupVoice": "Group voice",
+    "individualVoice": "Individual voice",
+    "individualData": "Individual data",
+    "groupData": "Group data",
+    "emergencyGroup": "Emergency group voice",
+    "emergencyIndividual": "Emergency individual voice"
+  }
+}

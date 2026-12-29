@@ -1,0 +1,26 @@
+{
+  "label": "Odtwarzanie",
+  "length": "Długość {time}",
+  "play": "Odtwórz",
+  "pause": "Wstrzymaj",
+  "position": "Pozycja",
+  "valueOf": "{at} z {length}",
+  "loop": "Zapętl",
+  "speed": {
+    "label": "Prędkość {speed}",
+    "current": "Bieżąca prędkość",
+    "audioNote": "Dźwięk słychać tylko przy 1×."
+  },
+  "reason": {
+    "seekRecording": "Podczas nagrywania nie można przewijać.",
+    "speedRecording": "Zatrzymaj nagrywanie, żeby zmienić prędkość.",
+    "speedScanning": "Zatrzymaj skanowanie, żeby zmienić prędkość."
+  },
+  "refused": {
+    "notFile": "Żaden plik nie jest odtwarzany.",
+    "seekRecording": "Zatrzymaj nagrywanie, żeby przewinąć plik.",
+    "speedRecording": "Zatrzymaj nagrywanie, żeby zmienić prędkość.",
+    "speedScanning": "Zatrzymaj skanowanie, żeby zmienić prędkość.",
+    "other": "Plik tego nie przyjął. Spróbuj jeszcze raz."
+  }
+}

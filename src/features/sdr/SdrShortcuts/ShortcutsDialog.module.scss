@@ -1,0 +1,98 @@
+@use 'type' as *;
+@use 'mixins' as *;
+
+// The dialog's body holds the scroll region and no longer scrolls itself
+// (two classes: the primitive's `.body` may come later in the chunk order).
+.body.body {
+  overflow: hidden;
+}
+
+// The list and the note: the one scroll box, focusable so a
+// keyboard can scroll it; its ring is drawn inside, where nothing clips it.
+.scroll {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: var(--space-4);
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+
+  &:focus-visible {
+    @include focus-ring(-2px);
+  }
+}
+
+.groups {
+  display: grid;
+  gap: var(--space-4) var(--space-6);
+  grid-template-columns: 1fr 1fr;
+}
+
+.group {
+  min-width: 0;
+}
+
+.groupLabel {
+  @include type('label-default');
+
+  font-weight: var(--font-weight-semibold);
+  margin: 0 0 var(--space-2);
+}
+
+.rows {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.row {
+  align-items: center;
+  display: flex;
+  gap: var(--space-2);
+  min-height: 24px;
+}
+
+.keys {
+  display: flex;
+  flex: none;
+  gap: var(--space-1);
+}
+
+.action {
+  @include type('body-small');
+
+  min-width: 0;
+}
+
+.note {
+  @include type('body-small');
+
+  color: var(--color-fg-muted);
+  margin: 0;
+}
+
+// The Search row's other-platform cap (the SearchButton precedent): ⌘K
+// until the pre-paint script says otherwise, Ctrl K on other platforms.
+.capOther {
+  display: none;
+}
+
+:global(html[data-platform='other']) {
+  .capApple {
+    display: none;
+  }
+
+  .capOther {
+    display: inline-block;
+  }
+}
+
+@media (max-width: 700px) {
+  .groups {
+    grid-template-columns: 1fr;
+  }
+}

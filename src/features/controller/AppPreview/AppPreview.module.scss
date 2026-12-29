@@ -1,0 +1,42 @@
+@use 'type' as *;
+@use 'breakpoints' as *;
+
+.preview {
+  margin-top: var(--space-4);
+}
+
+.heading {
+  @include type('heading-h3');
+
+  color: var(--color-fg-default);
+  margin: 0 0 var(--space-4);
+}
+
+// Both pictures at one height: the widths share the row by aspect ratio.
+.shots {
+  display: flex;
+  gap: var(--space-4);
+
+  img {
+    border: 1px solid var(--color-border-default);
+    border-radius: var(--radius-lg);
+    display: block;
+    height: auto;
+    min-width: 0;
+  }
+
+  img:first-child {
+    flex: 16 1 0;
+  }
+
+  img:last-child {
+    flex: 5 1 0;
+  }
+
+  // On a phone the phone's picture is the one that can be read.
+  @include mobile {
+    img:first-child {
+      display: none;
+    }
+  }
+}

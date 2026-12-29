@@ -1,0 +1,7 @@
+{
+  "title": "Demo: una radio simulata",
+  "description": "Stazioni e segnali sono inventati e non c’è audio. Sintonizza, scansiona, modifica la memoria: nessuna modifica viene conservata.",
+  "connect": "Collega la mia radio",
+  "end": "Termina la demo",
+  "buy": "Senza radio? Acquistala"
+}

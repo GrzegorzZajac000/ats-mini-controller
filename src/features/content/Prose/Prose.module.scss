@@ -1,0 +1,148 @@
+@use 'type' as *;
+@use 'mixins' as *;
+
+// Guide article: Body/Large 18/28 text, 20 px rhythm, H2 24/32.
+.prose {
+  @include type('body-large');
+
+  color: var(--color-fg-default);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  min-width: 0;
+
+  a {
+    color: var(--color-fg-accent);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  strong {
+    font-weight: 600;
+  }
+
+  code {
+    font-family: var(--font-mono);
+    font-size: 0.9em;
+  }
+}
+
+.h2 {
+  @include type('heading-h2');
+
+  margin-top: var(--space-2);
+}
+
+.h3 {
+  @include type('heading-h3');
+}
+
+.note {
+  @include type('body-small');
+
+  background: var(--color-bg-support-subtle);
+  border: 1px solid var(--color-fg-warning);
+  border-radius: var(--radius-md);
+  display: flex;
+  gap: var(--space-3);
+  padding: var(--space-4);
+}
+
+.noteIcon {
+  color: var(--color-fg-warning);
+  flex: none;
+  height: 18px;
+  margin-top: 1px;
+  width: 18px;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding-left: var(--space-6);
+
+  li::marker {
+    color: var(--color-fg-accent);
+  }
+}
+
+// Dl: a bordered list, one row per term.
+.dl {
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.dlRow {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: var(--space-3) var(--space-4);
+
+  & + & {
+    border-top: 1px solid var(--color-border-default);
+  }
+
+  dt {
+    @include type('label-strong');
+  }
+
+  dd {
+    @include type('body-default');
+
+    color: var(--color-fg-muted);
+  }
+}
+
+.tableWrap {
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-md);
+  overflow-x: auto;
+}
+
+.table {
+  @include type('body-small');
+
+  border-collapse: collapse;
+  min-width: 100%;
+
+  th {
+    @include type('label-small');
+
+    background: var(--color-bg-surface);
+    color: var(--color-fg-muted);
+    text-align: left;
+  }
+
+  th,
+  td {
+    padding: 10px var(--space-3);
+    vertical-align: top;
+  }
+
+  td {
+    border-top: 1px solid var(--color-border-default);
+  }
+}
+
+.figure {
+  margin: 0;
+
+  img {
+    border: 1px solid var(--color-border-default);
+    border-radius: var(--radius-md);
+    display: block;
+    height: auto;
+    max-height: 640px;
+    max-width: 100%;
+    width: auto;
+  }
+
+  figcaption {
+    @include type('body-small');
+
+    color: var(--color-fg-muted);
+    margin-top: var(--space-2);
+  }
+}

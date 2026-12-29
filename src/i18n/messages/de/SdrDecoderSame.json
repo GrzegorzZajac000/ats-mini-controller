@@ -1,0 +1,6 @@
+{
+  "hfNote": "Liest Warnkopfzeilen aus NOAA Weather Radio oder Rundfunk-Audio. Ereignisnamen bleiben so, wie der Dienst sie sendet.",
+  "rows": {
+    "eom": "Ende der Meldung"
+  }
+}

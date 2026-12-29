@@ -1,0 +1,247 @@
+{
+  "title": "Tastenkürzel",
+  "groups": [
+    {
+      "id": "tuning",
+      "label": "Abstimmen",
+      "rows": [
+        {
+          "keys": [
+            "↑ ↓"
+          ],
+          "label": "Einen Schritt höher / tiefer"
+        },
+        {
+          "keys": [
+            "← →"
+          ],
+          "label": "Ziffer wählen"
+        },
+        {
+          "keys": [
+            "[ ]"
+          ],
+          "label": "Kleinerer / größerer Schritt"
+        },
+        {
+          "keys": [
+            "C"
+          ],
+          "label": "Auf den VFO zentrieren"
+        },
+        {
+          "keys": [
+            "Bild↑ Bild↓"
+          ],
+          "label": "Vorheriger / nächster VFO"
+        },
+        {
+          "keys": [
+            "Enter"
+          ],
+          "label": "Frequenz eingeben (145,5M, 7074k, 162,4/12,5k)"
+        },
+        {
+          "keys": [
+            "Entf",
+            "Rücktaste"
+          ],
+          "label": "VFO entfernen (auf seinem Tab)"
+        }
+      ]
+    },
+    {
+      "id": "modes",
+      "label": "Betriebsarten",
+      "rows": [
+        {
+          "keys": [
+            "N"
+          ],
+          "label": "NFM"
+        },
+        {
+          "keys": [
+            "W"
+          ],
+          "label": "WFM"
+        },
+        {
+          "keys": [
+            "A"
+          ],
+          "label": "AM"
+        },
+        {
+          "keys": [
+            "U",
+            "L"
+          ],
+          "label": "USB / LSB",
+          "fileKeys": [
+            "U"
+          ],
+          "fileLabel": "USB"
+        },
+        {
+          "keys": [
+            "K"
+          ],
+          "label": "CW",
+          "fileHidden": true
+        },
+        {
+          "keys": [
+            "X"
+          ],
+          "label": "RAW"
+        }
+      ]
+    },
+    {
+      "id": "spectrum",
+      "label": "Spektrum",
+      "rows": [
+        {
+          "keys": [
+            "+ −"
+          ],
+          "label": "Zoomen"
+        },
+        {
+          "keys": [
+            "0"
+          ],
+          "label": "Gesamter Erfassungsbereich"
+        },
+        {
+          "keys": [
+            "P"
+          ],
+          "label": "Spitzenwert halten"
+        },
+        {
+          "keys": [
+            "Z"
+          ],
+          "label": "Einfrieren"
+        },
+        {
+          "keys": [
+            "M"
+          ],
+          "label": "Marker setzen"
+        },
+        {
+          "keys": [
+            "F"
+          ],
+          "label": "Vollbild"
+        },
+        {
+          "keys": [
+            "← →"
+          ],
+          "label": "Schrittweise abstimmen"
+        },
+        {
+          "keys": [
+            "↑ ↓"
+          ],
+          "label": "Schmalere / breitere Bandbreite"
+        },
+        {
+          "keys": [
+            "Umschalt ← →"
+          ],
+          "label": "Ansicht verschieben"
+        },
+        {
+          "keys": [
+            "Enter"
+          ],
+          "label": "Auf das Signal abstimmen (Signale im Bild)"
+        },
+        {
+          "keys": [
+            "B"
+          ],
+          "label": "Signal als Lesezeichen speichern (Signale im Bild)"
+        }
+      ]
+    },
+    {
+      "id": "audio",
+      "label": "Audio und Werkzeuge",
+      "rows": [
+        {
+          "keys": [
+            "Leertaste"
+          ],
+          "label": "Stummschalten"
+        },
+        {
+          "keys": [
+            "R"
+          ],
+          "label": "Aufnehmen / stoppen"
+        },
+        {
+          "keys": [
+            "B"
+          ],
+          "label": "Diese Frequenz als Lesezeichen speichern"
+        },
+        {
+          "keys": [
+            "S"
+          ],
+          "label": "Scanner"
+        },
+        {
+          "keys": [
+            "D"
+          ],
+          "label": "Decoder",
+          "decoders": true
+        },
+        {
+          "keys": [
+            "⌘K"
+          ],
+          "label": "Suchen",
+          "otherKeys": [
+            "Strg K"
+          ]
+        },
+        {
+          "keys": [
+            "?"
+          ],
+          "label": "Diese Liste"
+        }
+      ]
+    }
+  ],
+  "note": "Tastenkürzel funktionieren nur, wenn der Fokus nicht in einem Textfeld liegt. Die Spektrum-Tasten wirken, wenn das Spektrum fokussiert ist. Über dem Spektrum stimmt das Mausrad ab (Strg: Bandbreite, Umschalt: Passband-Shift), über der Frequenzachse zoomt es.",
+  "fileGroup": {
+    "id": "playback",
+    "label": "Datei abspielen",
+    "rows": [
+      {
+        "keys": [
+          "K"
+        ],
+        "label": "Abspielen / Pause"
+      },
+      {
+        "keys": [
+          "J",
+          "L"
+        ],
+        "label": "10 s zurück / vor"
+      }
+    ]
+  },
+  "fileNote": "Während eine Datei läuft, steuern K und L die Wiedergabe: Wähle CW und LSB in der Liste der Betriebsarten."
+}

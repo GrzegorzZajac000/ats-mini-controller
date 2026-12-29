@@ -1,0 +1,12 @@
+{
+  "title": "Gear",
+  "description": "Hand-picked gear for the ATS Mini and RTL-SDR receivers: antennas, filters, adapters and connectors, accessories, and which receiver to buy — with practical buying guides.",
+  "ogTitle": "Gear | {site}",
+  "backToController": "← Back to the controller",
+  "heading": "Gear for the ATS Mini and RTL-SDR",
+  "intro": "Antennas, filters, adapters, accessories and the receivers themselves — the things that make the ATS Mini and an RTL-SDR stick better to own and listen with. Each guide explains what actually helps and what to avoid, and every product is tagged with the receiver it suits. New to the radio? Start with the <guides>guides</guides>.",
+  "sections": {
+    "receivers": "Receivers",
+    "accessories": "Accessories"
+  }
+}

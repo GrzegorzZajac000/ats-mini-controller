@@ -1,0 +1,31 @@
+{
+  "title": "Abstimmen",
+  "field": "Frequenz",
+  "unit": "Einheit",
+  "keypad": "Tastenfeld",
+  "key": {
+    "delete": "Letzte Ziffer löschen"
+  },
+  "echo": {
+    "entry": "{text} {unit}",
+    "empty": "Feld leer"
+  },
+  "tune": "Abstimmen",
+  "invalid": "Auf diese Frequenz kann der Empfänger nicht abstimmen: Gib 0–{max} MHz ein, z. B. 145,5 oder 7074k.",
+  "bands": {
+    "title": "Schnellwahl",
+    "anchor": "{freq} MHz · {mode}",
+    "fm": "UKW 88–108",
+    "air": "Flugfunk 118–137",
+    "twoMetre": "2 m",
+    "marine": "Seefunk",
+    "pmr": "PMR446",
+    "seventyCm": "70 cm",
+    "ism": "ISM 433"
+  },
+  "recent": {
+    "title": "Zuletzt eingegeben",
+    "empty": "Hier erscheinen die Frequenzen, die du eingibst.",
+    "item": "{freq} {mode}"
+  }
+}

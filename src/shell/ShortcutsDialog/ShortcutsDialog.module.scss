@@ -1,0 +1,48 @@
+@use 'breakpoints' as *;
+@use 'type' as *;
+
+.enable {
+  border-bottom: 1px solid var(--color-border-default);
+  padding-bottom: var(--space-3);
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+}
+
+// 32 px rows, an 88 px key column, the label beside it.
+.row {
+  align-items: center;
+  display: grid;
+  gap: var(--space-3);
+  grid-template-columns: 88px minmax(0, 1fr);
+  min-height: 32px;
+  padding: var(--space-1) 0;
+}
+
+.keys {
+  display: flex;
+  gap: var(--space-1);
+}
+
+.key {
+  border-radius: 6px;
+  color: var(--color-fg-default);
+  line-height: 22px;
+  min-width: 24px;
+  padding: 0 7px;
+  text-align: center;
+}
+
+.label {
+  @include type('body-small');
+
+  color: var(--color-fg-muted);
+}
+
+.notPhone {
+  @include mobile {
+    display: none;
+  }
+}

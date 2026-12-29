@@ -1,0 +1,31 @@
+{
+  "unverifiedControls": "Es werden keine Bedienelemente angezeigt: Für diesen Firmware-Build ist nicht bestätigt, dass er sie annimmt. Nutze die Tasten des Empfängers.",
+  "title": "Cockpit-Ansicht",
+  "exit": "Cockpit verlassen",
+  "connected": "Verbunden",
+  "disconnected": "Getrennt",
+  "battery": "{value} V",
+  "noDevice": "Kein Radio verbunden",
+  "step": "Schritt",
+  "sMeter": "Signalstärke (RSSI)",
+  "displayRegion": "Radioanzeige",
+  "controlsRegion": "Radiosteuerung",
+  "band": "Band",
+  "bandDown": "Vorheriges Band",
+  "bandUp": "Nächstes Band",
+  "mode": "Modus",
+  "modePrev": "Vorheriger Modus",
+  "modeNext": "Nächster Modus",
+  "stepLabel": "Schritt",
+  "stepDown": "Vorheriger Schritt",
+  "stepUp": "Nächster Schritt",
+  "volume": "Lautstärke",
+  "volumeDown": "Leiser",
+  "volumeUp": "Lauter",
+  "mute": "Stummschalten",
+  "unmute": "Stummschaltung aufheben",
+  "knob": {
+    "label": "Abstimmknopf",
+    "hint": "Zum Abstimmen ziehen, Pfeiltasten für Einzelschritte"
+  }
+}

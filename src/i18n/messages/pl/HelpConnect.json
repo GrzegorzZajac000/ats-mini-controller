@@ -1,0 +1,47 @@
+{
+  "cancelled": {
+    "usb": "Nie wybrano portu. Włącz radio i użyj kabla do przesyłu danych, a potem wybierz je ponownie.",
+    "ble": "Nie wybrano radia. Ustaw w radiu Bluetooth na Ad hoc i rozłącz inne urządzenia, a potem spróbuj ponownie."
+  },
+  "notListed": "Radia nie ma na liście?",
+  "usbSteps": {
+    "power": "Włącz radio. Wyłączone radio, także przez Off Timer, nie pojawia się na liście.",
+    "cable": "Użyj kabla do przesyłu danych. Przy kablu tylko do ładowania lista jest pusta.",
+    "name": "Szukaj pozycji „USB JTAG/serial debug unit” albo portu COM, ttyACM lub cu.usbmodem. Radio rzadko widnieje jako ATS Mini."
+  },
+  "bleSteps": {
+    "adHoc": "W radiu ustaw Settings → Bluetooth → Ad hoc (firmware 2.34 lub nowszy). Przy Off i HID radia nie widać.",
+    "other": "Rozłącz każdy inny telefon, komputer, kartę i aplikację. Dopóki któreś jest połączone, radia nie ma na liście.",
+    "name": "Trzymaj radio włączone i blisko. Szukaj ATS-Mini albo własnej nazwy radia."
+  },
+  "cableLink": "Jaki kabel zadziała",
+  "usbGuideLink": "Więcej porad dla USB",
+  "bleGuideLink": "Więcej porad dla Bluetooth",
+  "usb": {
+    "busyTab": "Ta aplikacja jest połączona z radiem w innej karcie. Rozłącz je tam albo zamknij tamtą kartę i spróbuj ponownie.",
+    "busyInstaller": "Instalator firmware w innej karcie używa radia. Dokończ tam instalację albo zamknij tamtą kartę i spróbuj ponownie.",
+    "busy": "Radio jest na liście, ale jego port się nie otworzył. Najpewniej używa go inny program: ta aplikacja w innej przeglądarce, program CAT, do logowania łączności lub FM-DX, Arduino IDE albo monitor portu szeregowego. Zamknij go i spróbuj ponownie. Jeśli to nie pomoże, odłącz radio i podłącz je jeszcze raz.",
+    "linux": "Na Linuksie twój użytkownik potrzebuje też dostępu do portów szeregowych: dodaj go do grupy dialout (na Archu uucp), a potem wyloguj się i zaloguj ponownie. Przeglądarka ze Snapa lub Flatpaka może też potrzebować uprawnienia do portów szeregowych.",
+    "picker": "Przeglądarka nie otworzyła listy portów. Odśwież stronę i ponownie naciśnij Połącz.",
+    "api": "Ta przeglądarka nie obsługuje portów szeregowych USB. Wybierz Bluetooth LE albo użyj Chrome, Edge, Opery lub Firefoxa 151 albo nowszego na komputerze.",
+    "noUsbId": "Wybrany port nie jest urządzeniem USB, więc to raczej nie radio. Naciśnij „Połącz” jeszcze raz i wybierz „USB JTAG/serial debug unit” albo port COM, ttyACM lub cu.usbmodem, który pojawia się po podłączeniu radia."
+  },
+  "ble": {
+    "noAdapter": "Przeglądarka nie znajduje Bluetooth na tym urządzeniu. Włącz Bluetooth lub podłącz adapter albo połącz się kablem USB.",
+    "permission": "Przeglądarka nie ma zgody na wyszukiwanie urządzeń Bluetooth. Zezwól na to w ustawieniach systemu (na Androidzie: Urządzenia w pobliżu) i spróbuj ponownie.",
+    "disabled": "Ta przeglądarka nie pozwala stronom używać Bluetooth. Otwórz ustawienia przeglądarki, przejdź do Prywatność i bezpieczeństwo → Ustawienia witryn → Urządzenia Bluetooth, pozwól stronom pytać o połączenie i odśwież tę stronę. Jeśli przeglądarką zarządza twoja organizacja, połącz się kablem USB.",
+    "unsupported": "Ta przeglądarka nie może używać Bluetooth LE na tym urządzeniu. Połącz się kablem USB albo użyj Chrome lub Edge.",
+    "vanished": "Radio zniknęło z listy w chwili wyboru. Trzymaj je włączone i blisko, naciśnij Połącz i wybierz je ponownie.",
+    "picker": "Przeglądarka nie otworzyła listy urządzeń Bluetooth. Odśwież stronę i ponownie naciśnij Połącz.",
+    "outOfRange": "Przeglądarka straciła radio podczas łączenia. Jeśli z radiem jest połączony inny telefon lub aplikacja, rozłącz je; jeśli nie, wyłącz i włącz Bluetooth w radiu. Potem ponownie naciśnij Połącz.",
+    "timeout": "Radio nie odpowiedziało na czas. Sprawdź, czy jego Bluetooth jest ustawiony na Ad hoc i czy nic innego nie jest z nim połączone, a potem spróbuj ponownie.",
+    "serviceMissing": "Radio odpowiedziało, ale komputer nie widzi w nim zdalnego sterowania. Jeśli radio jest w ustawieniach Bluetooth systemu, usuń je tam. Wyłącz i włącz radio, a potem połącz się stąd ponownie.",
+    "notify": "Radio się połączyło, ale nie udało się włączyć jego aktualizacji. Wyłącz i włącz radio, a potem spróbuj ponownie. Jeśli zaczęło się to po zmianie firmware, usuń radio w ustawieniach Bluetooth systemu.",
+    "link": "Radio zostało znalezione, ale połączenie Bluetooth się nie utrzymało. Trzymaj radio blisko, z Bluetooth ustawionym na Ad hoc, i spróbuj ponownie. Radio przyjmuje jedno połączenie Bluetooth naraz: najpierw rozłącz inny telefon, komputer albo aplikację. Na Windows, jeśli to się powtarza, usuń radio w Ustawienia → Bluetooth i urządzenia, a potem połącz się stąd jeszcze raz."
+  },
+  "otherTab": {
+    "controller": "Ta aplikacja jest połączona z radiem w innej karcie.",
+    "installer": "Instalator firmware w innej karcie używa radia."
+  },
+  "silentNoUsbId": "Wybrany port nie jest urządzeniem USB, więc to raczej nie radio. Rozłącz się, naciśnij „Połącz” jeszcze raz i wybierz „USB JTAG/serial debug unit” albo port COM, ttyACM lub cu.usbmodem, który pojawia się po podłączeniu radia."
+}

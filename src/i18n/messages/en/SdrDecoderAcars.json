@@ -1,0 +1,7 @@
+{
+  "bcsFailed": "Check failed",
+  "blocks": "{count, plural, one {# block} other {# blocks}}",
+  "incomplete": "Message incomplete",
+  "uplink": "Ground to aircraft",
+  "downlink": "Aircraft to ground"
+}

@@ -1,0 +1,74 @@
+{
+  "settings": {
+    "mode": "Modulation",
+    "modeValues": {
+      "auto": "Automatisch",
+      "qpsk72": "QPSK 72k",
+      "oqpsk72": "OQPSK 72k"
+    }
+  },
+  "modes": {
+    "qpsk72": "QPSK 72k",
+    "oqpsk72": "OQPSK 72k"
+  },
+  "status": {
+    "searching": "Suche nach dem Signal",
+    "locked": "Signal eingerastet",
+    "decoding": "Bilder werden dekodiert",
+    "lost": "Signal verloren"
+  },
+  "offset": "Versatz {value} kHz",
+  "frames": "{ok, plural, one {# Rahmen} other {# Rahmen}} gut, {bad} schlecht",
+  "truncated": "Der Bildspeicher ist voll: neue Zeilen werden nicht mehr angefügt.",
+  "composite": {
+    "label": "Bild",
+    "channel": "Kanal {apid}",
+    "rgb": "Farbe (RGB)",
+    "rgbSwap": "Farbe, vertauscht (BGR)"
+  },
+  "columns": {
+    "aos_utc": "Aufgang (UTC)",
+    "satellite": "Satellit",
+    "max_el_deg": "Größte Höhe",
+    "aos_az_deg": "Aufgang (Azimut)",
+    "los_az_deg": "Untergang (Azimut)",
+    "duration_s": "Dauer (s)",
+    "los_utc": "Untergang (UTC)",
+    "state": "Wann"
+  },
+  "passState": {
+    "now": "Jetzt",
+    "next": "Als Nächstes",
+    "later": "Später"
+  },
+  "passes": {
+    "needGrid": "Setze deinen Locator, um zu sehen, wann Satelliten über dich fliegen. Er bleibt auf diesem Gerät.",
+    "needTle": "Füge Bahnelemente (TLEs) ein, um Überflüge zu sehen.",
+    "none": "In den nächsten 24 Stunden erreicht kein Überflug 10°.",
+    "minEl": "Überflüge, die 10° oder mehr erreichen (eine technische Grenze), in den nächsten 24 Stunden der Stream-Zeit.",
+    "noTle": "Noch keine Bahnelemente.",
+    "tleCount": "{count, plural, one {# Satellit.} other {# Satelliten.}}",
+    "tleAge": "{count, plural, one {# Satellit} other {# Satelliten}}, die ältesten Elemente sind {days, plural, one {# Tag} other {# Tage}} alt.",
+    "tleStale": "Einige Elemente sind älter als {days} Tage (eine technische Grenze): die Vorhersagen driften. Füge frische ein.",
+    "tleLabel": "Bahnelemente (TLE)",
+    "tleHint": "Zweizeilige Elementsätze, jeweils mit optionaler Namenszeile davor, bis zu 8 Satelliten. Bleiben auf diesem Gerät.",
+    "save": "Elemente speichern",
+    "saved": "{count, plural, =0 {Elemente entfernt.} one {# Satellit gespeichert.} other {# Satelliten gespeichert.}}",
+    "fetch": "Von CelesTrak holen",
+    "fetchNote": "Fragt celestrak.org nach den Meteor-M-Elementen, höchstens alle 2 Stunden einmal. CelesTrak sieht deine IP-Adresse; dein Locator wird nicht gesendet.",
+    "fetchWait": "CelesTrak wird höchstens alle 2 Stunden gefragt: Hol die Elemente wieder nach {time} UTC.",
+    "fetched": "{count, plural, one {# Satellit geholt.} other {# Satelliten geholt.}}",
+    "errors": {
+      "shape": "Das sind keine TLE-Zeilen: Jeder Satz besteht aus zwei Zeilen mit 69 Zeichen, die mit 1 und 2 beginnen.",
+      "checksum": "Die Prüfsumme einer Zeile stimmt nicht: kopiere die Elemente noch einmal.",
+      "tooLong": "Das sind mehr als 8 KB Text.",
+      "tooMany": "Das sind mehr als 8 Satelliten.",
+      "network": "CelesTrak war nicht erreichbar.",
+      "status": "CelesTrak hat mit {status} geantwortet. Die nächsten 2 Stunden wird nicht noch einmal gefragt.",
+      "recent": "Schon geholt: CelesTrak aktualisiert die Elemente alle 2 Stunden. Hol sie wieder nach {time} UTC.",
+      "catalogue": "Für diese Satelliten kann CelesTrak nicht gefragt werden: Füge ihre Elemente ein.",
+      "answerTooLong": "Die Antwort von CelesTrak war zu lang.",
+      "failed": "Die Elemente konnten nicht gespeichert werden."
+    }
+  }
+}

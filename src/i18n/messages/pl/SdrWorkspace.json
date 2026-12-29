@@ -1,0 +1,103 @@
+{
+  "rail": {
+    "title": "Odbiornik",
+    "toggle": "Ustawienia",
+    "overlayLabel": "Ustawienia odbiornika",
+    "sheetTitle": "Ustawienia odbiornika",
+    "short": {
+      "source": "Źródło",
+      "radio": "Radio",
+      "audio": "Audio",
+      "display": "Ekran",
+      "recording": "Zapis"
+    }
+  },
+  "section": {
+    "source": "Źródło",
+    "radio": "Radio",
+    "audio": "Audio",
+    "display": "Wyświetlacz",
+    "recording": "Nagrywanie"
+  },
+  "tip": {
+    "about": "Informacje: {label}"
+  },
+  "summary": {
+    "source": "{rate} · {gain}",
+    "gainAuto": "Wzmocnienie auto",
+    "gainDb": "{gain} dB",
+    "hf": {
+      "upconverter": "KF przez upconverter",
+      "direct": "KF próbkowanie bezpośrednie"
+    },
+    "radio": "{mode} · {bw}",
+    "radioSquelch": "{mode} · squelch {thr}",
+    "display": "FFT {n} · {map}",
+    "radioAgc": "{mode} · {agc}",
+    "agc": {
+      "off": "AGC wył.",
+      "slow": "AGC wolne",
+      "medium": "AGC średnie",
+      "fast": "AGC szybkie",
+      "custom": "AGC własne"
+    },
+    "audio": "Głośność {v} % · {filter}",
+    "audioOut": "Głośność {v} % · {out}",
+    "filter": {
+      "voice": "Mowa",
+      "narrow": "Wąski",
+      "broadcast": "Radiofonia",
+      "notch50": "Notch 50 Hz",
+      "notch60": "Notch 60 Hz",
+      "none": "bez filtra"
+    },
+    "recIdle": "Wył. · {format}",
+    "recOn": "REC {time} · {format}",
+    "recOnName": "Wł. · {format}",
+    "recSaving": "Zapisywanie… · {format}",
+    "snr": "{v} dB SNR"
+  },
+  "output": {
+    "label": "Wyjście",
+    "signals": "Sygnały w widoku",
+    "rds": "RDS",
+    "history": "Historia sygnałów",
+    "recordings": "Nagrania",
+    "show": "Pokaż panel wyjścia",
+    "hide": "Ukryj panel wyjścia"
+  },
+  "panel": {
+    "label": "Zakładki, stacje i skaner",
+    "toggle": "Panel boczny",
+    "bookmarks": "Zakładki",
+    "stations": "Stacje",
+    "scanner": "Skaner",
+    "search": "Szukaj w zakładkach",
+    "importExport": "Import, eksport",
+    "filter": "Filtruj zakładki",
+    "filterAll": "Wszystkie",
+    "filterInView": "W widoku",
+    "filterScenes": "Sceny",
+    "footer": "Przechowywane w tej przeglądarce. Wyeksportuj, by zachować kopię.",
+    "short": {
+      "bookmarks": "Zakładki",
+      "stations": "Stacje",
+      "scanner": "Skan"
+    }
+  },
+  "more": {
+    "title": "Narzędzia radia",
+    "survey": "Przegląd pasma",
+    "recordings": "Nagrania",
+    "stations": "Stacje",
+    "logbook": "Dziennik nasłuchu"
+  },
+  "tone": {
+    "ctcss": "CTCSS {value}",
+    "dcs": "DCS {value}",
+    "use": "Użyj jako tonu squelcha",
+    "isSet": "Ton squelcha ustawiony",
+    "heard": "VFO {id}: {tone}",
+    "setSay": "Ton squelcha VFO {id} ustawiony na {value} Hz."
+  }
+}

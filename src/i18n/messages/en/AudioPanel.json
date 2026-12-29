@@ -1,0 +1,21 @@
+{
+  "heading": "Audio",
+  "connectSound": "Connect sound",
+  "inputLabel": "Input (from radio)",
+  "inputFallback": "Input",
+  "deviceCurrent": "Current input",
+  "outputLabel": "Output (listen on)",
+  "outputDefault": "System default",
+  "outputFallback": "Output",
+  "outputUnsupported": "Output selection is not supported by this browser.",
+  "record": "Record",
+  "recordTitle": "Record radio audio to a file",
+  "recordFormat": "Recording format",
+  "stopRecording": "Stop",
+  "stopRecordingTitle": "Stop recording and save the file",
+  "recordingMeta": "{time} · ~{size}",
+  "sizeKB": "{value} KB",
+  "sizeMB": "{value} MB",
+  "disconnect": "Disconnect sound",
+  "close": "Close"
+}

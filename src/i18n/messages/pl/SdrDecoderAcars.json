@@ -1,0 +1,7 @@
+{
+  "bcsFailed": "Suma kontrolna się nie zgadza",
+  "blocks": "{count, plural, one {# blok} few {# bloki} many {# bloków} other {# bloku}}",
+  "incomplete": "Wiadomość niekompletna",
+  "uplink": "Z ziemi do samolotu",
+  "downlink": "Z samolotu na ziemię"
+}

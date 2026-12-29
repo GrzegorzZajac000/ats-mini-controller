@@ -1,0 +1,53 @@
+{
+  "title": "Measure tuner filter",
+  "intro": "Experimental. Measures the passband of each filter setting on this stick so you can choose a tuner bandwidth. It takes about 6 minutes at 2.4 MS/s. Audio, recording and playback stop while it runs.",
+  "antenna": "Disconnect the antenna first, or fit a terminator with the bias-T off: signals from the antenna get into the measurement and stop it.",
+  "antennaForced": "Disconnect the antenna first. Don't fit a terminator: this stick always powers its antenna input. Signals from the antenna get into the measurement and stop it.",
+  "start": "Start",
+  "cancel": "Cancel",
+  "again": "Measure again",
+  "forget": "Forget measurement",
+  "busyNote": "Waits until the current measurement has finished.",
+  "progressLabel": "Measurement progress",
+  "progress": "{percent} %, about {eta} left",
+  "progressNoEta": "{percent} %",
+  "phase": {
+    "prepare": "Preparing the stick",
+    "level": "Setting the gain",
+    "check": "Checking for interference",
+    "floor": "Measuring the noise floor",
+    "lpf": "Measuring low-pass settings",
+    "hpf": "Measuring high-pass settings",
+    "verify": "Verifying bandwidths",
+    "alias": "Checking the receiver's own filtering",
+    "repeat": "Checking repeatability",
+    "restore": "Restoring your settings"
+  },
+  "resultTitle": "Result",
+  "done": "{count, plural, one {Measured # bandwidth} other {Measured # bandwidths}}, from {narrowest} to {widest}.",
+  "measuredOn": "Measured on {date}.",
+  "cancelled": "Measurement cancelled. Nothing was saved.",
+  "table": {
+    "caption": "Measured passbands",
+    "width": "Passband (−3 dB)",
+    "from": "From",
+    "to": "To"
+  },
+  "error": {
+    "noRadio": "Connect the stick first.",
+    "unsupportedTuner": "This stick's tuner can't be measured.",
+    "directSampling": "Tune to 24 MHz or above first.",
+    "biasT": "Switch the bias-T off first.",
+    "busy": "Another test is running.",
+    "schedule": "A scheduled recording starts soon. Measure after it.",
+    "level": "Couldn't set a usable gain. Disconnect the antenna and try again.",
+    "interference": "Signals got into the measurement. Disconnect the antenna and try again.",
+    "notMeasurable": "The filter edges couldn't be measured on this stick.",
+    "inconsistent": "The results were inconsistent. Try again; if it repeats, keep Auto.",
+    "alias": "The receiver's own filtering let signals through. Keep Auto on this stick.",
+    "unstable": "The results drifted during the run. Let the stick warm up for a few minutes and try again.",
+    "usb": "The USB connection failed during the measurement.",
+    "restore": "Your settings couldn't be restored. Disconnect the stick and connect it again.",
+    "internal": "Something went wrong. Nothing was saved."
+  }
+}

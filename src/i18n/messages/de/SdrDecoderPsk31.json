@@ -1,0 +1,7 @@
+{
+  "settings": {
+    "rate": "Geschwindigkeit (BPSK31, 63 oder 125)",
+    "audioHz": "Tonfrequenz (Hz)"
+  },
+  "hfNote": "Leg das Signal in die Nähe dieser Tonfrequenz: Der Decoder folgt ihm bis 50 Hz nach beiden Seiten."
+}

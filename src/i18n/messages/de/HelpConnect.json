@@ -1,0 +1,47 @@
+{
+  "cancelled": {
+    "usb": "Kein Port gewählt. Schalte das Radio ein und nimm ein Datenkabel, dann wähle es noch einmal.",
+    "ble": "Kein Radio gewählt. Stelle am Radio Bluetooth auf Ad hoc und trenne andere Geräte, dann versuche es erneut."
+  },
+  "notListed": "Radio nicht in der Liste?",
+  "usbSteps": {
+    "power": "Schalte das Radio ein. Ein ausgeschaltetes Radio, auch per Off Timer, steht nicht in der Liste.",
+    "cable": "Nimm ein Datenkabel. Mit einem reinen Ladekabel bleibt die Liste leer.",
+    "name": "Such nach „USB JTAG/serial debug unit“ oder einem COM-, ttyACM- oder cu.usbmodem-Port. Als ATS Mini erscheint das Radio selten."
+  },
+  "bleSteps": {
+    "adHoc": "Stelle am Radio Settings → Bluetooth → Ad hoc ein (Firmware 2.34 oder neuer). Bei Off und HID ist es unsichtbar.",
+    "other": "Trenne jedes andere Handy, jeden Computer, Tab und jede App. Solange eines verbunden ist, steht das Radio nicht in der Liste.",
+    "name": "Lass das Radio eingeschaltet und in der Nähe. Such nach ATS-Mini oder dem Namen, den du ihm gegeben hast."
+  },
+  "cableLink": "Welches Kabel funktioniert",
+  "usbGuideLink": "Mehr Prüfungen für USB",
+  "bleGuideLink": "Mehr Prüfungen für Bluetooth",
+  "usb": {
+    "busyTab": "Diese App ist in einem anderen Tab mit einem Radio verbunden. Trenne es dort oder schließ den Tab, dann versuche es erneut.",
+    "busyInstaller": "Der Firmware-Installer in einem anderen Tab nutzt das Radio. Schließ ihn dort ab oder schließ den Tab, dann versuche es erneut.",
+    "busy": "Das Radio steht in der Liste, aber sein Port ließ sich nicht öffnen. Wahrscheinlich nutzt ihn ein anderes Programm: diese App in einem anderen Browser, ein CAT-, Logbuch- oder FM-DX-Programm, die Arduino IDE oder ein serieller Monitor. Schließe es und versuche es erneut. Hilft das nicht, zieh das Radio ab und steck es wieder ein.",
+    "linux": "Unter Linux braucht dein Benutzer außerdem Zugriff auf serielle Ports: Füge ihn der Gruppe dialout hinzu (unter Arch uucp), dann melde dich ab und wieder an. Ein Browser aus Snap oder Flatpak braucht eventuell auch die Berechtigung für serielle Ports.",
+    "picker": "Der Browser hat die Liste der Ports nicht geöffnet. Lade die Seite neu und drück dann erneut auf Verbinden.",
+    "api": "Dieser Browser kann keine seriellen USB-Ports nutzen. Wähle Bluetooth LE oder nimm Chrome, Edge, Opera oder Firefox ab Version 151 auf einem Computer.",
+    "noUsbId": "Der gewählte Port ist kein USB-Gerät, also wahrscheinlich nicht das Radio. Drücke noch einmal auf „Verbinden“ und wähle „USB JTAG/serial debug unit“ oder den COM-, ttyACM- oder cu.usbmodem-Port, der beim Anstecken des Radios erscheint."
+  },
+  "ble": {
+    "noAdapter": "Dein Browser findet auf diesem Gerät kein Bluetooth. Schalte Bluetooth ein oder steck einen Adapter ein, oder verbinde dich per USB-Kabel.",
+    "permission": "Der Browser darf nicht nach Bluetooth-Geräten suchen. Erlaube es in den Systemeinstellungen (unter Android: Geräte in der Nähe) und versuche es erneut.",
+    "disabled": "Dieser Browser erlaubt Websites kein Bluetooth. Öffne die Einstellungen des Browsers, geh zu Datenschutz und Sicherheit → Website-Einstellungen → Bluetooth-Geräte, erlaube Websites zu fragen und lade diese Seite neu. Wenn deine Organisation den Browser verwaltet, verbinde dich stattdessen per USB-Kabel.",
+    "unsupported": "Dieser Browser kann auf diesem Gerät kein Bluetooth LE nutzen. Verbinde dich per USB-Kabel oder nimm Chrome oder Edge.",
+    "vanished": "Das Radio ist beim Auswählen aus der Liste verschwunden. Lass es eingeschaltet und in der Nähe, drück auf Verbinden und wähle es erneut.",
+    "picker": "Der Browser hat die Liste der Bluetooth-Geräte nicht geöffnet. Lade die Seite neu und drück dann erneut auf Verbinden.",
+    "outOfRange": "Der Browser hat das Radio beim Verbinden verloren. Ist ein anderes Handy oder eine App mit dem Radio verbunden, trenne sie; sonst schalte Bluetooth am Radio aus und wieder ein. Drück dann erneut auf Verbinden.",
+    "timeout": "Das Radio hat nicht rechtzeitig geantwortet. Prüfe, ob sein Bluetooth auf Ad hoc steht und nichts anderes mit ihm verbunden ist, dann versuche es erneut.",
+    "serviceMissing": "Das Radio hat geantwortet, aber dein Computer findet keine Fernsteuerung darauf. Steht das Radio in den Bluetooth-Einstellungen deines Systems, entferne es dort. Schalte das Radio aus und wieder ein und verbinde dich dann hier erneut.",
+    "notify": "Das Radio ist verbunden, aber seine Meldungen ließen sich nicht einschalten. Schalte das Radio aus und wieder ein und versuche es erneut. Begann das nach einem Firmware-Wechsel, entferne das Radio in den Bluetooth-Einstellungen deines Systems.",
+    "link": "Das Radio wurde gefunden, aber die Bluetooth-Verbindung hielt nicht. Halte das Radio in der Nähe, mit Bluetooth auf Ad hoc, und versuche es erneut. Das Radio nimmt nur eine Bluetooth-Verbindung gleichzeitig an: Trenne vorher jedes andere Handy, jeden Computer und jede App. Unter Windows: Wenn es weiter fehlschlägt, entferne das Radio unter Einstellungen → Bluetooth und Geräte und verbinde dich dann hier erneut."
+  },
+  "otherTab": {
+    "controller": "Diese App ist in einem anderen Tab mit einem Radio verbunden.",
+    "installer": "Der Firmware-Installer in einem anderen Tab nutzt ein Radio."
+  },
+  "silentNoUsbId": "Der gewählte Port ist kein USB-Gerät, also wahrscheinlich nicht das Radio. Trenne die Verbindung, drücke noch einmal auf „Verbinden“ und wähle „USB JTAG/serial debug unit“ oder den COM-, ttyACM- oder cu.usbmodem-Port, der beim Anstecken des Radios erscheint."
+}

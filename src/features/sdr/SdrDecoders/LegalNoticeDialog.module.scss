@@ -1,0 +1,15 @@
+@use 'type' as *;
+
+// Its own sheet: the dialog is in the workspace chunk (SdrCenterColumn hosts
+// it), and DecodersTab.module.scss must stay in the tab's lazy chunk.
+.notice {
+  @include type('body-default');
+
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+
+  p {
+    margin: 0;
+  }
+}

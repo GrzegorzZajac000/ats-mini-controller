@@ -1,0 +1,257 @@
+@use '../../styles/variables' as *;
+
+.panel {
+  @include box-panel;
+
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  h3 {
+    color: $text-green;
+    font-size: 1.1rem;
+    margin: 0;
+  }
+
+  h4 {
+    color: $text;
+    font-size: 0.95rem;
+    margin: 0;
+  }
+}
+
+.intro,
+.description {
+  color: $text-muted;
+  font-size: 0.85rem;
+  margin: 0;
+}
+
+.hint {
+  background-color: rgba(60, 190, 108, 0.12);
+  border: 1px solid $primary;
+  border-radius: 6px;
+  color: $text;
+  font-size: 0.85rem;
+  margin: 0;
+  padding: 8px 10px;
+}
+
+.group {
+  border-top: 1px solid $border;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-top: 16px;
+
+  &:first-of-type {
+    border-top: 0;
+    padding-top: 0;
+  }
+}
+
+.buttonRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+
+  button {
+    @include button-base;
+
+    font-size: 0.85rem;
+    justify-content: center;
+    min-width: 72px;
+  }
+}
+
+.sweepControls {
+  align-items: flex-end;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.field {
+  @include form-label;
+
+  input {
+    @include form-input;
+
+    max-width: 100px;
+    padding: 8px 10px;
+  }
+}
+
+.status {
+  color: $text-green;
+  font-size: 0.85rem;
+  margin: 0;
+  min-height: 1.1em;
+}
+
+.tableScroll {
+  background-color: $mainBg;
+  border-radius: 6px;
+  max-height: 280px;
+  overflow: auto;
+  padding: 4px;
+
+  table {
+    border-collapse: collapse;
+    width: 100%;
+  }
+
+  th,
+  td {
+    border-bottom: 1px solid $border;
+    padding: 4px 8px;
+    text-align: left;
+    white-space: nowrap;
+  }
+
+  th {
+    color: $text-muted;
+    font-size: 0.75rem;
+    position: sticky;
+    text-transform: uppercase;
+    top: 0;
+    background-color: $mainBg;
+  }
+}
+
+.mono {
+  font-family: 'Geist Mono', 'Courier New', monospace;
+  font-size: 0.8rem;
+
+  pre {
+    margin: 0;
+    white-space: pre-wrap;
+    word-break: break-all;
+  }
+}
+
+// One <details> per gap step in the delay-measurement sweep. Native
+// disclosure widget: keyboard-operable and exposed to assistive tech with no
+// extra ARIA needed.
+.sweepResults {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 360px;
+  overflow-y: auto;
+}
+
+.sweepResult {
+  background-color: $mainBg;
+  border-radius: 6px;
+  padding: 8px 10px;
+
+  summary {
+    color: $text;
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-weight: 600;
+  }
+
+  &[open] summary {
+    margin-bottom: 8px;
+  }
+}
+
+.sweepDetail {
+  display: grid;
+  gap: 4px 12px;
+  grid-template-columns: max-content 1fr;
+
+  dt {
+    color: $text-muted;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+
+  dd {
+    background-color: $boxBg;
+    border-radius: 4px;
+    margin: 0;
+    max-height: 140px;
+    overflow-y: auto;
+    padding: 6px 8px;
+  }
+
+  @media all and (max-width: 500px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+// Secondary, collapsed-by-default disclosure holding the addLog mirror below
+// the primary (tapped-bytes) raw view — visually de-emphasized so it reads
+// as "for comparison", not as another primary record.
+.secondaryDetails {
+  color: $text-muted;
+
+  summary {
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-weight: 600;
+  }
+
+  &[open] summary {
+    margin-bottom: 8px;
+  }
+}
+
+.decodedList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  li {
+    border-bottom: 1px solid $border;
+    padding: 4px 8px;
+
+    &:last-child {
+      border-bottom: 0;
+    }
+  }
+}
+
+.srOnly {
+  border: 0;
+  clip: rect(0, 0, 0, 0);
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  padding: 0;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+}
+
+// Standing rules and their consequences (refused tokens, an unpaced write
+// that the firmware's gate may swallow) — stated before the user acts.
+.warning {
+  background-color: rgba(170, 41, 41, 0.15);
+  border: 1px solid $danger;
+  border-radius: 6px;
+  color: $text;
+  font-size: 0.85rem;
+  margin: 8px 0 0;
+  padding: 8px 10px;
+}
+
+.gateOptOut {
+  align-items: center;
+  color: $text;
+  display: flex;
+  font-size: 0.85rem;
+  gap: 8px;
+  margin-top: 10px;
+
+  input {
+    accent-color: $primary;
+    // SC 2.5.8: keep the pointer target at 24x24 CSS px.
+    height: 24px;
+    width: 24px;
+  }
+}

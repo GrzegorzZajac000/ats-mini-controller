@@ -1,0 +1,145 @@
+@use 'type' as *;
+@use 'mixins' as *;
+
+// App code (not a port). The phone's Tune sheet: the field,
+// the keypad, Tune, the quick bands and the recent frequencies, one column in
+// the sheet's own scroll (MobileSheet's body: 16 px sides, 358 px at 390).
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  min-width: 0;
+  padding-top: var(--space-1);
+}
+
+// The field's box as tall as a key, and the input filling it: the whole box
+// is what a finger aims at (48 px or more), not the text line inside.
+// Selectors of two and three classes: over the Input primitive's own sizes
+// (`.lg`, `.lg .input`), whichever stylesheet loads last.
+.body .field {
+  min-height: 48px;
+  min-width: 0;
+}
+
+// The entry reads like the frequency it will become.
+.body .field .input {
+  @include type('display-frequency-l');
+
+  align-self: stretch;
+}
+
+// Three keys to a row, 48 px tall (the touch floor; WCAG 2.5.8 asks 24;
+// The design draws 52, which pushed Recent under the fold at 390 × 844 once the
+// pills were one line): wide enough at 320 px for a thumb (~90 px each).
+.keypad {
+  display: grid;
+  gap: var(--space-2);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.key {
+  @include type('display-frequency-l');
+  @include state-transition;
+
+  align-items: center;
+  background: var(--color-bg-subtle);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-md);
+  color: var(--color-fg-default);
+  display: flex;
+  justify-content: center;
+  min-height: 48px;
+  min-width: 0;
+  // Quick presses are presses, not a double-tap zoom.
+  touch-action: manipulation;
+  user-select: none;
+
+  &:active {
+    background: var(--color-bg-subtle-hover);
+  }
+
+  &:focus-visible {
+    @include focus-ring;
+  }
+}
+
+@media (hover: hover) {
+  .key:hover,
+  .chip:hover {
+    background: var(--color-bg-subtle-hover);
+  }
+}
+
+.keyIcon {
+  height: 24px;
+  width: 24px;
+}
+
+.group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.heading {
+  @include type('label-strong');
+
+  color: var(--color-fg-default);
+}
+
+// The quick bands: one-line pills that wrap as a row,
+// the band alone drawn (its frequency and mode are the description). 48 px on
+// touch, where the sheet's shortTargets check stands; a label never
+// wraps inside its pill, the row wraps instead.
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.chip {
+  @include type('label-default');
+  @include state-transition;
+  @include control-height(var(--size-control-sm), var(--size-target));
+
+  align-items: center;
+  background: var(--color-bg-subtle);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-full);
+  color: var(--color-fg-default);
+  display: flex;
+  max-width: 100%;
+  padding: 0 var(--space-4);
+  white-space: nowrap;
+
+  &:focus-visible {
+    @include focus-ring;
+  }
+}
+
+.recent {
+  display: flex;
+  flex-direction: column;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+// The frequency and mode in the figures the field uses (two classes: over
+// ListRow's own type, whichever stylesheet loads last).
+.recent .recentRow {
+  @include type('mono-default');
+
+  padding-inline: var(--space-2);
+}
+
+.empty {
+  @include type('body-small');
+
+  color: var(--color-fg-muted);
+}

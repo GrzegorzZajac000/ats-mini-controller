@@ -1,0 +1,8 @@
+{
+  "settings": {
+    "baud": "Geschwindigkeit (Baud)",
+    "shiftHz": "Shift (Hz)",
+    "centreHz": "Mittenton (Hz)",
+    "reverse": "Mark und Space tauschen"
+  }
+}

@@ -1,0 +1,151 @@
+@use 'type' as *;
+
+// "Save a preset": the name, label above; "What it
+// holds" with a switch per part, label beside (the rail's grid rules).
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.label {
+  @include type('label-default');
+
+  color: var(--color-fg-default);
+}
+
+.parts {
+  border: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin: 0;
+  min-width: 0;
+  padding: 0;
+
+  legend {
+    margin-block-end: var(--space-2);
+    padding: 0;
+  }
+}
+
+.hint {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+  margin: 0;
+}
+
+.problem {
+  @include type('label-small');
+
+  color: var(--color-fg-danger);
+  margin: 0;
+}
+
+// "Presets": Saved, then Built-in, each an overline over
+// its rows.
+.lists {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+
+  &:focus-visible {
+    outline: none;
+  }
+}
+
+.group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.overline {
+  @include type('overline');
+
+  color: var(--color-fg-muted);
+  margin: 0;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.row {
+  align-items: center;
+  background: var(--color-bg-subtle);
+  border-radius: var(--radius-md);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  min-height: 56px;
+  padding: var(--space-2) var(--space-3);
+}
+
+.rowRenaming {
+  align-items: stretch;
+  flex-direction: column;
+}
+
+.rowText {
+  display: flex;
+  flex: 1 1 12rem;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.rowName {
+  @include type('label-default');
+
+  overflow-wrap: anywhere;
+}
+
+.rowSummary {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+}
+
+.renameLine {
+  align-items: center;
+  display: flex;
+  gap: var(--space-2);
+}
+
+.renameInput {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.badge {
+  flex: none;
+}
+
+.empty {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+  margin: 0;
+}
+
+// The footer's note ("Stored in this browser. 2 of 50 saved.") takes the
+// room before Close.
+.stored {
+  @include type('label-small');
+
+  color: var(--color-fg-muted);
+  flex: 1 1 auto;
+  margin: 0;
+}

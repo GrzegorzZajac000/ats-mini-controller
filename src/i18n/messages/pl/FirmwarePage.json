@@ -1,0 +1,182 @@
+{
+  "title": "Instalator firmware'u",
+  "metaTitle": "Firmware ATS Mini: najnowsza wersja, pobieranie i aktualizacja",
+  "description": "Pobierz i zainstaluj najnowsze oficjalne firmware ATS Mini przez USB z przeglądarki: wykryj płytkę V3 lub V4, sprawdź wydanie i zrób kopię zapasową.",
+  "latestRelease": "Najnowsze oficjalne firmware w chwili publikacji tej strony: {version} ({date}). Instalator poniżej zawsze pokazuje aktualne wydania.",
+  "ogTitle": "Instalator firmware'u | {siteName}",
+  "backToController": "← Wróć do kontrolera",
+  "intro": "Ta strona zapisuje nowy firmware do ATS Mini przez kabel USB, bez instalowania czegokolwiek. Sprawdza podane archiwum względem wariantu sprzętu zgłoszonego przez układ, bo obie wersje nie są wymienne, a w samych obrazach nie ma nic, co mówiłoby, która jest która.",
+  "attribution": {
+    "heading": "Podziękowania i licencje",
+    "esptool": "Samo wgrywanie wykonuje <link>esptool-js</link>, przeglądarkowy program firmy Espressif Systems, używany tu na licencji Apache-2.0.",
+    "firmware": "Obrazy firmware'u pochodzą z <link>projektu firmware ATS Mini</link> i są publikowane na licencji MIT.",
+    "noEndorsement": "Ani Espressif Systems, ani projekt firmware ATS Mini nie są powiązane z tą stroną i jej nie firmują."
+  },
+  "warranty": {
+    "heading": "Brak gwarancji",
+    "body": "Wgrywanie zapisuje bezpośrednio do pamięci flash radia. Przerwany zapis albo obraz zbudowany dla innego sprzętu może sprawić, że odbiornik przestanie się uruchamiać, a przywrócenie go może wymagać konsoli szeregowej i ręcznego wgrania obrazu ratunkowego. Robisz to całkowicie na własne ryzyko. Ta strona nie daje żadnej gwarancji i nie ponosi odpowiedzialności za uszkodzone lub niedziałające urządzenie.",
+    "gateReminder": "Jeszcze raz, zanim zaczniesz: to może unieruchomić odbiornik i robisz to na własne ryzyko."
+  },
+  "wizard": {
+    "loading": "Wczytywanie instalatora…",
+    "stepsLabel": "Kroki instalacji firmware'u"
+  },
+  "writeLock": {
+    "banner": {
+      "write": "Trwa wgrywanie firmware'u. Nie zamykaj tej karty, nie odłączaj radia i nie opuszczaj tej strony, dopóki się nie skończy — przerwany zapis może sprawić, że odbiornik się nie uruchomi.",
+      "backup": "Trwa odczyt obecnego firmware'u radia. Nie zamykaj tej karty, nie odłączaj radia i nie opuszczaj tej strony, dopóki się nie skończy — przerwany odczyt nie zostawi kopii, a kopię da się zrobić tylko dopóki radio działa."
+    },
+    "blocked": {
+      "write": "Ten odnośnik jest zablokowany na czas wgrywania firmware'u. Opuszczenie strony teraz przerwałoby zapis w połowie i radio mogłoby się już nie uruchomić.",
+      "backup": "Ten odnośnik jest zablokowany na czas odczytu kopii. Opuszczenie strony teraz przerwie odczyt i trzeba będzie zacząć go od początku."
+    }
+  },
+  "variants": {
+    "ospi": "OSPI (8 MB PSRAM)",
+    "qspi": "QSPI (2 MB PSRAM)",
+    "lilygo-t-embed": "LilyGO T-Embed"
+  },
+  "steps": {
+    "connect": {
+      "title": "Połącz przez USB",
+      "intro": "Instalator potrzebuje portu USB radia na wyłączność. Jeśli aplikacja jest już połączona przez USB, to połączenie zostanie zamknięte, a port przekazany; w przeciwnym razie przeglądarka poprosi o jego wskazanie.",
+      "action": "Wskaż port USB radia",
+      "retry": "Wskaż inny port",
+      "busy": "Czekam na port…",
+      "handedOver": "Połączenie USB kontrolera zostało zamknięte, a jego port przekazany instalatorowi.",
+      "picked": "Port USB został wybrany.",
+      "cancelled": "Nie wybrano żadnego portu.",
+      "bleNotice": "Radio jest połączone przez Bluetooth. Przez Bluetooth nie da się wgrać firmware'u — bootloader ESP32-S3 jest dostępny wyłącznie po łączu szeregowym USB. Rozłącz Bluetooth i podłącz radio kablem USB z transmisją danych.",
+      "manualRoutes": "Możesz też wgrać firmware programem na komputerze — <guideLink>Wgrywanie firmware</guideLink> opisuje drogi ręczne."
+    },
+    "detect": {
+      "title": "Rozpoznaj sprzęt",
+      "intro": "Obie wersje ATS Mini różnią się wyłącznie ilością pamięci PSRAM w module, a w obrazach firmware'u nie ma zapisu, dla której są przeznaczone. Pojemność odczytana z eFuse układu to jedyna dostępna wskazówka.",
+      "action": "Odczytaj układ",
+      "busy": "Odczytuję układ…",
+      "chipLabel": "Układ",
+      "psramLabel": "PSRAM",
+      "psramUnknown": "nie wykryto",
+      "psramRaw": "kod pojemności {cap}, producent {vendor}",
+      "vendorUnknown": "niepodany",
+      "featuresLabel": "Cechy układu",
+      "variantLabel": "Wersja firmware'u dla tego sprzętu",
+      "variantUnknown": "Nie udało się ustalić",
+      "notRecognised": "eFuse nie zwrócił pojemności PSRAM, którą ta aplikacja rozpoznaje, więc nie odróżni płytki 8 MB OSPI od 2 MB QSPI. Sprawdź samodzielnie, którą wersję masz, zanim pójdziesz dalej — <guideLink>Wgrywanie firmware</guideLink> wyjaśnia, jak to zrobić.",
+      "locked": "Najpierw wskaż port USB radia w kroku 1."
+    },
+    "download": {
+      "title": "Pobierz pasujące wydanie",
+      "intro": "To najnowsze opublikowane wydania projektu firmware na GitHubie, wczytywane na żywo — nic tutaj nie jest wpisane w tę stronę na stałe.",
+      "loading": "Wczytywanie listy wydań…",
+      "error": "Nie udało się wczytać listy wydań: {message}",
+      "empty": "Nie wróciło żadne opublikowane wydanie. Otwórz stronę wydań projektu bezpośrednio.",
+      "releasesLink": "Otwórz stronę wydań na GitHubie",
+      "publishedAt": "Opublikowano {date}",
+      "recommended": "Pasuje do tego radia",
+      "mismatchWarning": "Zbudowane dla {variant} — nie dla tego radia",
+      "unknownAssetVariant": "Z tej nazwy pliku nie da się odczytać wariantu",
+      "unknownVariantWarning": "Wariant sprzętu jest nieznany, więc nie da się wskazać właściwego pliku. Wszystkie archiwa poniżej są pokazane bez rekomendacji.",
+      "otaNote": "Oferowane są wyłącznie archiwa .zip. Publikowany obok plik -ota.bin to sama partycja aplikacji, która trafia pod inny adres pamięci flash i nie zastępuje kompletnego obrazu.",
+      "deadLinkNote": "Kompilacje publikowane pomiędzy oznaczonymi wydaniami są usuwane, gdy zastąpi je nowsza, więc podany tu odnośnik może przestać działać po kilku minutach. Jeśli pobieranie zwróci błąd 404, odśwież tę stronę.",
+      "locked": "Najpierw rozpoznaj sprzęt w kroku 2.",
+      "customSummary": "Inne firmware’y do tego radia",
+      "customIntro": "Powyższa lista to wyłącznie wydania oficjalnego projektu. Istnieją jeszcze dwa firmware’y i ludzie ich używają; żadnego nie da się pobrać przez tę stronę i oba trzeba wczytać ścieżką surowego obrazu poniżej.",
+      "customMonsterName": "Fork Monster",
+      "customMonsterNote": "— fork oficjalnego firmware’u. Nie publikuje żadnych wydań; obrazy leżą w katalogu w repozytorium, a istnieje tylko wersja na pamięć octal.",
+      "customBerndtName": "Firmware H. J. Berndta",
+      "customBerndtNote": "— osobny projekt, nie fork. Jeden scalony obraz na stronie autora, wspólny dla obu rodzajów pamięci.",
+      "customGuideLink": "Jak go wgrać",
+      "customWarning": "Żaden z nich nie ma nazwy katalogu, z której ta strona odczytuje wariant, więc nic tutaj nie sprawdzi ich zgodności z twoim sprzętem. Dobór jest po twojej stronie — przeczytaj najpierw poradnik.",
+      "fetch": "Pobierz i wczytaj firmware {version}",
+      "fetching": "Pobieram i sprawdzam…",
+      "fetchNote": "Wersja {variant} z projektu firmware na GitHubie, sprawdzona z opublikowaną sumą SHA-256. Nic nie zostanie jeszcze zapisane w radiu.",
+      "fetchOther": "Pobierz i wczytaj {version}",
+      "manualSummary": "Inne wersje albo ręczne pobranie pliku"
+    },
+    "load": {
+      "title": "Wczytaj i sprawdź obraz",
+      "intro": "Podaj archiwum, które właśnie pobrałeś. Nic nie opuszcza twojego komputera — plik jest czytany w przeglądarce.",
+      "fileLabel": "Archiwum firmware'u (.zip)",
+      "rawFileLabel": "Surowy obraz (.bin)",
+      "dropHint": "Możesz też przeciągnąć plik na to pole.",
+      "dropActive": "Puść, aby wczytać ten plik",
+      "rawToggle": "Mam surowy obraz .bin zamiast archiwum wydania",
+      "rawExplain": "Sam plik .bin nie zawiera żadnego oznaczenia wariantu, więc nigdy nie da się go sprawdzić względem sprzętu. Aplikacja czyta nagłówek obrazu, żeby ustalić, gdzie ten obraz należy, zamiast zgadywać adres.",
+      "reading": "Czytam plik…",
+      "archiveHeading": "Zawartość archiwum",
+      "versionLabel": "Wersja",
+      "variantLabel": "Wariant",
+      "changelogHeading": "Lista zmian z archiwum",
+      "bandResetNote": "Radio ma firmware 2.42 lub starsze? Przy pierwszym uruchomieniu wersje 2.43 i nowsze przywracają domyślną zapisaną częstotliwość, tryb, krok, szerokość pasma i kalibrację SSB każdego pasma. Komórki pamięci zostają.",
+      "rawHeading": "Surowy obraz",
+      "rawKindMerged": "To kompletny scalony obraz. Zostanie zapisany pod adresem 0x0 i obejmuje całą pamięć flash, więc wszystko, co radio ma zapisane, zostanie zastąpione.",
+      "rawKindApp": "To sama partycja aplikacji — dokładnie to, co projekt publikuje jako plik -ota.bin. Zostanie zapisana pod adresem 0x10000, a nie 0x0. Zapis pod 0x0 nadpisałby bootloader i radio w ogóle by się nie uruchomiło.",
+      "rawKindUnknown": "Ten plik nie jest rozpoznawalnym obrazem ESP32. Nie da się z niego odczytać adresu pamięci flash, więc nie zostanie nigdzie zapisany.",
+      "rawAddress": "Adres pamięci flash: {address}",
+      "rawNoVariant": "Surowy obraz nie zawiera oznaczenia wariantu, więc w ogóle nie da się go sprawdzić względem tego sprzętu.",
+      "override": "Rozumiem, że nie udało się potwierdzić poprawności obrazu dla tego radia, i mimo to chcę go zapisać",
+      "overrideHint": "Zaznaczenie tego odblokowuje zapis. Nie sprawia, że obraz staje się właściwy dla tej płytki.",
+      "clear": "Usuń ten plik",
+      "locked": "Najpierw rozpoznaj sprzęt w kroku 2.",
+      "fetched": "Plik jest pobrany, sprawdzony i wczytany. Przejdź do kroku 5."
+    },
+    "write": {
+      "title": "Zrób kopię, potem zapisz",
+      "intro": "Kopia zapasowa to obraz wszystkiego, co jest teraz w pamięci flash radia. To jedyna droga powrotu, gdyby nowy firmware okazał się niewłaściwy dla tego sprzętu.",
+      "backupToggle": "Najpierw odczytaj kopię obecnego firmware'u (zalecane)",
+      "backupAction": "Odczytaj obecny firmware",
+      "backupBusy": "Odczytuję…",
+      "backupProgressLabel": "Postęp kopii zapasowej",
+      "backupDone": "Kopia gotowa — {size}. Przeglądarka zapisuje ją jako {name}.",
+      "backupDownload": "Pobierz ponownie",
+      "backupHint": "Odczyt pełnych 8 MB trwa kilka minut. Po zakończeniu przeglądarka sama pobierze plik — zachowaj go tam, gdzie będziesz umiał go odnaleźć.",
+      "modeLabel": "Co zapisać",
+      "modeThreeFile": "Trzy pliki (około 1,7 MB)",
+      "modeThreeFileHint": "Bootloader, tablica partycji, przełącznik rozruchu i aplikacja, zapisywane osobno. Ustawienia i komórki pamięci radia leżą poza tymi obszarami i zwykle przetrwają.",
+      "modeMerged": "Obraz scalony (8 MB)",
+      "modeMergedHint": "Jeden obraz obejmujący całą pamięć flash. Wolniejszy i zawsze kasuje ustawienia oraz komórki pamięci radia.",
+      "modeRawNote": "Surowy obraz jest zapisywany dokładnie taki, jaki jest, pod podanym wyżej adresem. Nie ma tu wyboru trybu.",
+      "risk": "Przyjmuję do wiadomości, że wgrywanie może unieruchomić to radio i że robię to na własne ryzyko.",
+      "riskGuide": "Zanim zaznaczysz to pole, przeczytaj <guideLink>Kopia zapasowa i odzyskiwanie firmware'u</guideLink> — opisuje, co zrobić, gdy radio przestanie się uruchamiać.",
+      "action": "Zapisz firmware",
+      "busy": "Zapisuję…",
+      "progressLabel": "Postęp zapisu",
+      "fileProgress": "Plik {index} z {count}",
+      "percent": "{percent}%",
+      "done": "Zapisane. Nowy firmware jest na radiu.",
+      "logHeading": "Komunikaty programu wgrywającego",
+      "logLabel": "Komunikaty programu wgrywającego na żywo",
+      "failureHeading": "Wgrywanie nie powiodło się",
+      "locked": "Najpierw wczytaj i sprawdź obraz firmware'u w kroku 4.",
+      "afterHeading": "Firmware zainstalowany. Dwa kroki na radiu i połącz",
+      "afterPowerCycle": "<b>Wyłącz i włącz radio.</b> Instalator prosi układ o samodzielny restart, ale to działa tylko na płytkach z podłączoną linią resetu — ciemny ekran nie oznacza więc nieudanego zapisu.",
+      "afterAdHoc": "<b>Włącz z powrotem interfejs zdalny.</b> Na radiu ustaw <b>USB Port → Ad hoc</b> dla połączenia kablem albo <b>Bluetooth → Ad hoc</b> dla Bluetooth. Od firmware’u 2.34 oba są domyślnie wyłączone: zapis scalony zawsze kasuje te ustawienia, a trzyplikowy może je skasować. Dopóki żadnego nie włączysz, ta aplikacja w ogóle nie dogada się z radiem.",
+      "connectApp": "Połącz radio z aplikacją"
+    }
+  },
+  "reasons": {
+    "unsupported": "Ta przeglądarka nie obsługuje Web Serial, więc nic na tej stronie nie zadziała. Użyj Chrome, Edge, Opery albo Firefoxa 151 lub nowszego na komputerze.",
+    "noPort": "Instalator nie dostał jeszcze żadnego portu USB.",
+    "noChip": "Sprzęt nie został jeszcze rozpoznany.",
+    "noImage": "Nie wczytano żadnego obrazu firmware'u.",
+    "imageRefused": "Wczytany plik nie jest używalnym obrazem firmware'u.",
+    "overrideRequired": "Nie udało się potwierdzić, że obraz jest właściwy dla tego radia — zaznacz zgodę w kroku 4, aby kontynuować.",
+    "riskRequired": "Zaznacz powyższe potwierdzenie, aby kontynuować.",
+    "backupRequired": "Najpierw odczytaj kopię zapasową albo wyłącz jej robienie.",
+    "backupAlreadyRead": "Kopia zapasowa została już odczytana w tej sesji.",
+    "alreadyWritten": "Firmware został już zapisany w tej sesji. Odśwież stronę, aby wgrać go ponownie."
+  },
+  "verdict": {
+    "MATCH": "Układ zgłasza sprzęt {detected}, a ten obraz to wersja {archive}. Zgadzają się.",
+    "MISMATCH": "Układ zgłasza sprzęt {detected}, ale ten obraz to wersja {archive}. Zapisanie go niemal na pewno sprawi, że radio przestanie się uruchamiać.",
+    "NOT_DETECTED": "Nie udało się odczytać wariantu sprzętu z układu, więc tego obrazu {archive} nie da się względem niego sprawdzić.",
+    "TEMBED_NEEDS_CONFIRMATION": "To wersja dla LilyGO T-Embed, czyli innej płytki, a nie wariant pamięci PSRAM ATS Mini. Żaden odczyt eFuse nigdy tego nie potwierdzi, więc aplikacja nie jest w stanie stwierdzić, czy ten obraz pasuje do tego urządzenia."
+  },
+  "errors": {
+    "UNKNOWN": "Coś poszło nie tak, a ta strona nie ma na to konkretnej porady: {message}"
+  },
+  "handheld": {
+    "title": "Do tego potrzebujesz komputera"
+  }
+}

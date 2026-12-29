@@ -1,0 +1,734 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "ATS Mini Controller data API",
+    "version": "1.0.0",
+    "description": "Public, unauthenticated HTTP endpoints used by the ATS Mini Controller web app (https://atsminiradio.com). All are read-only except POST /api/heard, which publishes one opt-in reception to the community feed and is the only public publishing endpoint: it is same-origin only, carries no account, session or identifier of any kind, and its entries are deleted automatically after 30 days. The app\u2019s internal same-origin endpoints for cookie consent records, problem reports and error reports (/api/consent, /api/report, /api/client-error) are not part of this API and are not described here. Note: radio control itself is NOT exposed over HTTP — it happens locally in the user's browser between Web Serial/Web Bluetooth and the connected ATS Mini receiver. In browsers with the Web Model Context API, in-page WebMCP tools provide agent access to radio control instead.",
+    "contact": {
+      "name": "Grzegorz Zajac",
+      "url": "https://atsminiradio.com",
+      "email": "contact@atsminiradio.com"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://atsminiradio.com"
+    }
+  ],
+  "paths": {
+    "/api/eibi": {
+      "get": {
+        "operationId": "getEibiSchedule",
+        "summary": "EiBi shortwave broadcast schedule (plain text)",
+        "description": "Proxy for the EiBi shortwave schedule file (eibispace.de), decoded to UTF-8. Supports conditional requests (If-Modified-Since / If-None-Match). Cached for 1 hour. Fixed-width columns: kHz (0-13), UTC time HHMM-HHMM (14-22), days (23-29), ITU country (30-33), station name (34-58), language (59-62), target area (63-74), remarks (75+).",
+        "responses": {
+          "200": {
+            "description": "The full EiBi schedule as fixed-width plain text.",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "304": {
+            "description": "Not modified (conditional request)."
+          },
+          "502": {
+            "description": "Upstream unreachable or returned an error.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "504": {
+            "description": "Upstream timeout (10 s).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/solar": {
+      "get": {
+        "operationId": "getSolarConditions",
+        "summary": "Solar and HF/VHF propagation conditions (JSON)",
+        "description": "Solar-terrestrial data parsed from hamqsl.com (N0NBH): solar flux, A/K index, X-ray, sunspots, MUF, and per-band day/night condition ratings. Revalidated every 15 minutes.",
+        "responses": {
+          "200": {
+            "description": "Current solar and propagation data.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "updated": {
+                      "type": [
+                        "string",
+                        "null"
+                      ],
+                      "description": "Upstream timestamp"
+                    },
+                    "solarFlux": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "aIndex": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "kIndex": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "xray": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "sunspots": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "heliumLine": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "protonFlux": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "electronFlux": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "aurora": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "solarWind": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "magneticField": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "geomagField": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "signalNoise": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "muf": {
+                      "type": [
+                        "string",
+                        "null"
+                      ],
+                      "description": "Maximum usable frequency"
+                    },
+                    "bandConditions": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "name": {
+                            "type": "string",
+                            "description": "Band range, e.g. \"80m-40m\""
+                          },
+                          "time": {
+                            "type": "string",
+                            "enum": [
+                              "day",
+                              "night"
+                            ]
+                          },
+                          "condition": {
+                            "type": "string",
+                            "description": "e.g. Good / Fair / Poor"
+                          }
+                        }
+                      }
+                    },
+                    "vhfConditions": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "name": {
+                            "type": "string"
+                          },
+                          "location": {
+                            "type": "string"
+                          },
+                          "condition": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal error, including an unreachable upstream.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "502": {
+            "description": "Upstream responded with an error status.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "504": {
+            "description": "Upstream timeout (10 s).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/weather": {
+      "get": {
+        "operationId": "getWeather",
+        "summary": "Current weather for a location (JSON)",
+        "description": "Current conditions from MET Norway Locationforecast (CC BY 4.0), fetched server-side. Coordinates are rounded to two decimals before they are forwarded; the visitor's IP address is not. Cached until the upstream Expires time. `feelsLike` is calculated (Australian Bureau of Meteorology apparent temperature), `pressure` is sea-level pressure.",
+        "parameters": [
+          {
+            "name": "lat",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "number",
+              "minimum": -90,
+              "maximum": 90
+            }
+          },
+          {
+            "name": "lon",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "number",
+              "minimum": -180,
+              "maximum": 180
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Current weather.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "time": {
+                      "type": [
+                        "string",
+                        "null"
+                      ],
+                      "description": "Forecast step (ISO 8601, UTC)"
+                    },
+                    "temperature": {
+                      "type": [
+                        "number",
+                        "null"
+                      ],
+                      "description": "°C"
+                    },
+                    "feelsLike": {
+                      "type": [
+                        "number",
+                        "null"
+                      ],
+                      "description": "°C, calculated"
+                    },
+                    "humidity": {
+                      "type": [
+                        "number",
+                        "null"
+                      ],
+                      "description": "%"
+                    },
+                    "pressure": {
+                      "type": [
+                        "number",
+                        "null"
+                      ],
+                      "description": "hPa, sea level"
+                    },
+                    "windSpeed": {
+                      "type": [
+                        "number",
+                        "null"
+                      ],
+                      "description": "km/h"
+                    },
+                    "cloudCover": {
+                      "type": [
+                        "number",
+                        "null"
+                      ],
+                      "description": "%"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "lat or lon missing or out of range."
+          },
+          "403": {
+            "description": "Called from another site's page."
+          },
+          "429": {
+            "description": "Too many new locations this minute and no cached copy; try again after Retry-After seconds."
+          },
+          "502": {
+            "description": "Upstream failure with no cached copy."
+          },
+          "504": {
+            "description": "Upstream timeout with no cached copy."
+          }
+        }
+      }
+    },
+    "/api/sponsors": {
+      "get": {
+        "operationId": "getSupportSummary",
+        "summary": "Anonymous support summary for the last 30 days (JSON)",
+        "description": "Totals, count, and the UTC day and amount of each non-refunded Buy Me a Coffee payment in the last 30 days. Holds no supporter data. May be unavailable from some countries.",
+        "responses": {
+          "200": {
+            "description": "Support summary.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "windowDays": {
+                      "type": "integer"
+                    },
+                    "count": {
+                      "type": "integer"
+                    },
+                    "totals": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "currency": {
+                            "type": "string"
+                          },
+                          "amountCents": {
+                            "type": "integer"
+                          }
+                        }
+                      }
+                    },
+                    "payments": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "date": {
+                            "type": "string",
+                            "format": "date"
+                          },
+                          "amountCents": {
+                            "type": "integer"
+                          },
+                          "currency": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Summary unavailable."
+          }
+        }
+      }
+    },
+    "/api/dxc": {
+      "get": {
+        "operationId": "getDxClusterSpots",
+        "summary": "Recent DX cluster spots (JSON)",
+        "description": "Recent spots relayed from a DX cluster, used by the app's Spots tab. Read-only, cached at the edge.",
+        "responses": {
+          "200": {
+            "description": "Spot list.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "spots": {
+                      "type": "array",
+                      "items": {
+                        "type": "object"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/pota": {
+      "get": {
+        "operationId": "getPotaSpots",
+        "summary": "Parks on the Air activations (JSON)",
+        "description": "Current Parks on the Air (POTA) activations, used by the app's Spots tab. Read-only, cached at the edge.",
+        "responses": {
+          "200": {
+            "description": "Spot list.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "spots": {
+                      "type": "array",
+                      "items": {
+                        "type": "object"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/heard": {
+      "get": {
+        "operationId": "getRecentlyHeard",
+        "summary": "Community \"recently heard\" feed (JSON)",
+        "description": "Receptions published by listeners who opted in, newest first, capped at 200 entries and at 30 days. Takes NO query parameters: distance filtering is done in the browser from the grid4 each entry already carries, deliberately, so that no locator is ever placed in a URL. Responses carry X-Feed-Scanned and X-Feed-Limit so a client can tell a genuinely quiet feed from a truncated window. Cached at the edge for 60 seconds.",
+        "responses": {
+          "200": {
+            "description": "The feed, newest first.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "utc": {
+                        "type": "integer",
+                        "description": "Reception time, epoch milliseconds (UTC)."
+                      },
+                      "freqHz": {
+                        "type": "integer",
+                        "description": "Frequency in Hz."
+                      },
+                      "mode": {
+                        "type": "string",
+                        "enum": [
+                          "AM",
+                          "CW",
+                          "FM",
+                          "LSB",
+                          "USB"
+                        ]
+                      },
+                      "rssi": {
+                        "type": "integer",
+                        "description": "Received signal strength, dBuV."
+                      },
+                      "snr": {
+                        "type": "integer",
+                        "description": "Signal-to-noise ratio, dB."
+                      },
+                      "station": {
+                        "type": "string",
+                        "description": "Station name, kept only when the server can match the frequency against its own copy of the EiBi schedule; empty otherwise."
+                      },
+                      "grid4": {
+                        "type": "string",
+                        "description": "Four-character Maidenhead locator (a ~147 x 111 km cell). No finer locator is ever returned."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "A query string was supplied. This endpoint takes no parameters — distance filtering is done client-side so that no locator is ever placed in a URL."
+          },
+          "503": {
+            "description": "The feed database is unavailable."
+          }
+        }
+      },
+      "post": {
+        "operationId": "publishReception",
+        "summary": "Publish one reception to the community feed",
+        "description": "The only public publishing endpoint on this site. Opt-in: the app sends nothing until a listener turns sharing on. There is no account, session, token or any other identifier — an entry cannot be attributed to a person and cannot be withdrawn, which is why it is deleted automatically after 30 days. Same-origin only (a cross-origin page cannot reach it), and the request body is capped at 4 KiB. Throttling is applied at the edge rather than in the application, so clients should be prepared for 429. The submitted six-character locator is stored but NEVER returned by any GET; only its four-character prefix is published. Entries below the signal threshold, older than the 30-day retention window or more than 60 seconds in the future, or otherwise malformed are rejected with 400.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "utc",
+                  "freqHz",
+                  "mode",
+                  "rssi",
+                  "snr",
+                  "grid6"
+                ],
+                "properties": {
+                  "utc": {
+                    "type": "integer",
+                    "description": "Reception time, epoch milliseconds (UTC)."
+                  },
+                  "freqHz": {
+                    "type": "integer"
+                  },
+                  "mode": {
+                    "type": "string",
+                    "enum": [
+                      "AM",
+                      "CW",
+                      "FM",
+                      "LSB",
+                      "USB"
+                    ]
+                  },
+                  "rssi": {
+                    "type": "integer"
+                  },
+                  "snr": {
+                    "type": "integer"
+                  },
+                  "station": {
+                    "type": "string",
+                    "description": "Optional. Kept only if the server can confirm it against its own EiBi copy on that frequency."
+                  },
+                  "grid6": {
+                    "type": "string",
+                    "description": "Six-character Maidenhead locator. Stored, never published — the feed returns its four-character prefix only."
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Stored."
+          },
+          "400": {
+            "description": "Rejected: below the signal threshold, outside the clock window, or malformed."
+          },
+          "403": {
+            "description": "Cross-origin request."
+          },
+          "413": {
+            "description": "Body larger than 4 KiB."
+          },
+          "415": {
+            "description": "Not application/json."
+          },
+          "429": {
+            "description": "Rate limited. Transient — the same entry may be sent again."
+          },
+          "503": {
+            "description": "The feed database is unavailable."
+          }
+        }
+      }
+    },
+    "/api/aliexpress": {
+      "get": {
+        "operationId": "getGearSnapshot",
+        "summary": "Curated /gear catalogue snapshot (JSON)",
+        "description": "Public, read-only. Returns the cron-built KV snapshot of the hand-picked gear catalogue (price, image and affiliate link per product) rendered by the /gear pages. Only action=gear is public; the endpoint's other actions require an operator token and make live affiliate-API calls.",
+        "parameters": [
+          {
+            "name": "action",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "gear"
+              ]
+            },
+            "description": "Must be \"gear\" for public access."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "The current gear catalogue snapshot.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "updatedAt": {
+                      "type": [
+                        "integer",
+                        "null"
+                      ],
+                      "description": "Epoch ms of the last successful sync"
+                    },
+                    "products": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "productId": {
+                            "type": "string"
+                          },
+                          "slug": {
+                            "type": "string"
+                          },
+                          "label": {
+                            "type": "string"
+                          },
+                          "title": {
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
+                          "price": {
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
+                          "currency": {
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
+                          "image": {
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
+                          "affiliateLink": {
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
+                          "sourceUrl": {
+                            "type": "string"
+                          },
+                          "fetchedAt": {
+                            "type": [
+                              "integer",
+                              "null"
+                            ]
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Snapshot storage (KV) unavailable.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Error": {
+        "type": "object",
+        "properties": {
+          "error": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "error"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "toggled": "Theme editor toggled",
+  "requestingData": "Requesting theme data",
+  "notWrittenFirmwareUnknown": "Theme not written: firmware version unknown yet (waiting for a status frame).",
+  "settingTheme": "Setting theme (cmd ''{cmd}'', firmware {firmware})",
+  "unknownAction": "Unknown theme action: {action}",
+  "sendError": "Error sending theme command: {error}"
+}

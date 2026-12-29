@@ -1,0 +1,48 @@
+{
+  "title": "Ostatnio słyszane",
+  "description": "Społecznościowy strumień odbiorów na falach krótkich i UKF zarejestrowanych na ATS Mini: częstotliwość, tryb, odczyt sygnału i przybliżony lokator, publikowane przez słuchaczy, którzy się na to zgodzili.",
+  "ogTitle": "Ostatnio słyszane | {siteName}",
+  "backToController": "← Powrót do kontrolera",
+  "heading": "Ostatnio słyszane",
+  "intro": "Każdy wpis poniżej został zarejestrowany na czyimś ATS Mini i opublikowany świadomie: udostępnianie jest wyłączone, dopóki słuchacz nie włączy go w dzienniku kontrolera. Nie ma kont ani profili — wpis to czas, częstotliwość, tryb, odczyt sygnału i przybliżona lokalizacja, i nic, co mówiłoby, kto go zarejestrował.",
+  "privacyNote": "Lokalizacje to czteroznakowe kwadraty Maidenhead, każdy obejmujący jeden stopień szerokości geograficznej — około 110 km z północy na południe — więc lokator wskazuje region, a nie miejsce. Nazwa stacji pojawia się tylko wtedy, gdy serwer potrafi dopasować częstotliwość do własnej kopii rozkładu EiBi; wpisy bez nazwy są normalne, a nie błędne. Opublikowane wpisy są automatycznie usuwane po {days} dniach i nie można ich wcześniej wycofać, bo nie ma konta, którym można by to zrobić.",
+  "filter": {
+    "legend": "Odległość od Twojego lokatora",
+    "all": "Wszystkie wpisy",
+    "within": "Do {km} km",
+    "originNote": "Odległości są mierzone od Twojego lokatora, {grid4}, do środka kwadratu każdego wpisu. Filtrowanie odbywa się w Twojej przeglądarce — Twój lokator nigdy nie trafia do żadnego zapytania.",
+    "noLocation": "Ustaw lokalizację w <controller>ustawieniach udostępniania dziennika</controller> w kontrolerze, aby filtrować według odległości."
+  },
+  "status": {
+    "loading": "Wczytywanie strumienia…",
+    "count": "{count, plural, =0 {Brak odbiorów do pokazania} one {Pokazano # odbiór} few {Pokazano # odbiory} many {Pokazano # odbiorów} other {Pokazano # odbioru}}",
+    "error": "Nie udało się wczytać strumienia. Może być niedostępny lub przeciążony.",
+    "retry": "Spróbuj ponownie"
+  },
+  "empty": {
+    "title": "Nie ma tu jeszcze żadnych odbiorów.",
+    "body": "Wpisy pochodzą od słuchaczy, którzy włączyli udostępnianie w dzienniku kontrolera, więc lista zapełnia się w miarę, jak kolejne osoby się na to decydują. Tymczasem <guides>poradniki</guides> opisują, jak złapać sygnał wart zarejestrowania, a <gear>strony ze sprzętem</gear> — anteny, które w tym pomagają.",
+    "noneNearby": "Brak odbiorów w promieniu {km} km od Twojego lokatora. Spróbuj większego promienia albo wróć do wszystkich wpisów.",
+    "windowFull": "Strumień zawiera najwyżej {limit} wpisów, od najnowszych, i ten limit został osiągnięty — starsze odbiory w Twojej okolicy mogą istnieć poza nim."
+  },
+  "relative": {
+    "now": "przed chwilą",
+    "minutes": "{count, plural, one {# minutę temu} few {# minuty temu} many {# minut temu} other {# minuty temu}}",
+    "hours": "{count, plural, one {# godzinę temu} few {# godziny temu} many {# godzin temu} other {# godziny temu}}",
+    "days": "{count, plural, one {# dzień temu} few {# dni temu} many {# dni temu} other {# dnia temu}}"
+  },
+  "row": {
+    "noStation": "niezidentyfikowana",
+    "unknownTime": "czas nieznany",
+    "gridTitle": "Przybliżony lokator (kwadrat Maidenhead)",
+    "distance": "≈ {km} km stąd",
+    "signalValue": "RSSI {rssi} dBμV · SNR {snr} dB",
+    "tune": "Dostrój",
+    "tuneNowAria": "Dostrój — przestrój radio na {freq} {mode}",
+    "tuneNeedsRadio": "Podłącz radio, aby dostroić",
+    "tuneAria": "Dostrój — otwórz kontroler z {freq} {mode} gotowym do zastosowania"
+  },
+  "gear": {
+    "sponsored": "Materiał sponsorowany"
+  }
+}

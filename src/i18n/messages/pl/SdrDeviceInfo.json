@@ -1,0 +1,51 @@
+{
+  "connected": "Połączono",
+  "manufacturer": "Producent",
+  "product": "Produkt",
+  "serial": "Numer seryjny",
+  "usbId": "ID USB",
+  "tuner": "Tuner",
+  "crystal": "Kwarc",
+  "crystalPlain": "28,8 MHz",
+  "crystalTcxo": "28,8 MHz · TCXO",
+  "capsTitle": "Co potrafi ten odbiornik",
+  "caps": {
+    "range": "{min} – {max}",
+    "hfUpconverter": "KF przez upconverter (0,5–28,8 MHz)",
+    "hfDirect": "KF przez próbkowanie bezpośrednie",
+    "biasT": "Bias-T (4,5 V, GPIO0)",
+    "notch": "Automatyczne filtry notch",
+    "gainSteps": "29 kroków wzmocnienia, 0–49,6 dB",
+    "noOffset": "Brak offset tuningu (low-IF)"
+  },
+  "test": {
+    "title": "Test przepustowości USB",
+    "ran": "Testowano {time} UTC · {secs} s na prędkość",
+    "notRun": "{secs} s na prędkość · jeszcze nie testowano",
+    "rate": "Próbkowanie",
+    "received": "Odebrane próbki",
+    "time": "Czas transferu",
+    "result": "Wynik",
+    "excellent": "Doskonały",
+    "good": "Dobry",
+    "marginal": "Marginalny",
+    "notRecommended": "Niepolecany",
+    "selected": "wybrana",
+    "progress": "Testuję {rate} MS/s ({done} z {total})…",
+    "failed": "Test przerwany — odbiornik przestał odpowiadać.",
+    "runAgain": "Uruchom test ponownie",
+    "busy": "Trwa pomiar filtra tunera. Spróbuj ponownie, gdy się skończy."
+  },
+  "eeprom": {
+    "save": "Zapisz zrzut EEPROM",
+    "failed": "Nie można odczytać EEPROM."
+  },
+  "done": "Gotowe",
+  "needsStick": "Odbiornik nie jest podłączony: podłącz go ponownie, żeby zapisać EEPROM albo uruchomić test.",
+  "file": {
+    "capsTitle": "W tym nagraniu",
+    "band": "{from}–{to} MHz",
+    "approx": "Środek odgadnięty z nazwy pliku",
+    "centre": "Środek"
+  }
+}

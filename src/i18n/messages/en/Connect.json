@@ -1,0 +1,62 @@
+{
+  "title": "Connect your ATS Mini",
+  "lead": "Choose how the radio is connected. The connection to the radio runs in your browser and never goes through a server.",
+  "transport": "Connection",
+  "usbTitle": "USB serial",
+  "usbBadge": "Recommended",
+  "usbDescription": "Fast screenshots and theme editing. Needs a data-capable USB-C cable; on firmware 2.34+ also Settings → USB Port → Ad hoc on the radio.",
+  "bleTitle": "Bluetooth LE",
+  "bleBadge": "Firmware 2.34+",
+  "bleDescription": "No cable, so the radio’s audio output stays free of USB noise. Needs Settings → Bluetooth → Ad hoc on the radio.",
+  "unsupportedUsb": "Not available in this browser",
+  "unsupportedBle": "Not available in this browser",
+  "baudRate": "Baud rate",
+  "connect": "Connect",
+  "connecting": "Connecting…",
+  "tryDemo": "Try it without a radio",
+  "demoFailed": "The demo could not load. Check your internet connection and try again.",
+  "cableLink": "Which cable do I need?",
+  "guideLink": "Getting started guide",
+  "browserNote": "Works in Chrome, Edge and Opera, and in Firefox 151 (May 2026) or newer on a computer, over USB only. Safari supports neither USB nor Bluetooth.",
+  "menuLabel": "Connection",
+  "connectedVia": "Connected over {transport}",
+  "offline": "Offline",
+  "baudValue": "{rate} Bd",
+  "intro": {
+    "title": "What is ATS Mini Controller?",
+    "body": "A free web app that remote-controls the ATS Mini, a pocket-sized receiver for FM, longwave, mediumwave and shortwave with SSB, straight from your browser. Nothing to install, no account, and radio traffic never leaves your computer.",
+    "featuresHeading": "What you can do",
+    "features": {
+      "tune": {
+        "title": "Tune remotely",
+        "text": "Type a frequency; band, mode and step follow."
+      },
+      "screen": {
+        "title": "See the radio’s screen",
+        "text": "Screenshots of the display, on demand or after every change."
+      },
+      "memory": {
+        "title": "99 memory slots",
+        "text": "Read, edit and upload them, checked after every upload."
+      },
+      "stations": {
+        "title": "What’s on air",
+        "text": "EiBi schedules, plus POTA, DX Cluster and PSK spots."
+      },
+      "scan": {
+        "title": "Scan and decode",
+        "text": "A spectrum scanner, and CW, RTTY, FT8 and SSTV decoders."
+      },
+      "logbook": {
+        "title": "Logbook",
+        "text": "Log what you hear and export it as CSV or ADIF."
+      }
+    },
+    "moreHeading": "Learn more"
+  },
+  "preview": {
+    "heading": "See it in action",
+    "desktopAlt": "The controller in a desktop browser: the radio’s screen, tuning, controls and the memory list side by side.",
+    "phoneAlt": "The controller on a phone: the radio’s screen, with Tune, Memory, Stations and More at the bottom."
+  }
+}
