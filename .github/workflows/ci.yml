@@ -12,16 +12,17 @@ concurrency:
   group: ci-${{ github.ref }}
   cancel-in-progress: true
 
+env:
+  NEXT_TELEMETRY_DISABLED: 1
+  TZ: UTC
+  # Timing tests need a quiet machine of a known CPU family; see
+  # tests/unit/helpers/decoderBudget.js.
+  CPU_BUDGETS: skip
+
 jobs:
-  check:
+  build:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
-    env:
-      NEXT_TELEMETRY_DISABLED: 1
-      TZ: UTC
-      # Timing tests need a quiet machine of a known CPU family; see
-      # tests/unit/helpers/decoderBudget.js.
-      CPU_BUDGETS: skip
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -35,10 +36,45 @@ jobs:
       - run: node scripts/build-aviation-data.mjs --check
       - run: node scripts/build-map-data.mjs --check
       - run: yarn test:node
-      # The build comes before the unit tests: a few of them read its output.
       - run: yarn build
       - run: node scripts/check-bridge-chunks.mjs
-      - run: yarn test:unit
+      # The one unit test that reads the build's output; the unit jobs have no
+      # build and skip that part of it.
+      - run: yarn test:unit tests/unit/staticRedirects.test.js
       # Runs the OpenNext adapter build, the step `yarn build` leaves out and
       # where adapter failures show, then compares the Worker's size.
       - run: node scripts/check-worker-size.mjs
+
+  # The whole unit suite, split by file over parallel machines.
+  unit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      # One red part must not hide failures in the others.
+      fail-fast: false
+      matrix:
+        shard: [1, 2, 3, 4]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+      - run: npm install --global corepack && corepack enable
+      - run: yarn install --immutable
+      - run: yarn test:unit --shard=${{ matrix.shard }}/4
+
+  # The one check the branch rule asks for: green only when every job above is.
+  # `always()` matters: without it a failure above would leave this job skipped,
+  # and GitHub counts a skipped required check as passed.
+  check:
+    if: always()
+    needs: [build, unit]
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      BUILD: ${{ needs.build.result }}
+      UNIT: ${{ needs.unit.result }}
+    steps:
+      - run: |
+          echo "build: $BUILD, unit: $UNIT"
+          [ "$BUILD" = success ] && [ "$UNIT" = success ]

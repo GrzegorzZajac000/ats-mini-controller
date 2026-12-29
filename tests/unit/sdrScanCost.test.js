@@ -236,10 +236,11 @@ describe('the scanner budget', () => {
       const plan = settledPlan({ source: 'range', fromHz: 144_200_000, toHz: 145_800_000, stepHz: 12_500, group: null, list: [] });
       expect(plan).toMatchObject({ ok: true, hops: false, recentre: false });
       const [vfoMs, scanMs] = interleaved(oneNfmVfo, scanOf(plan));
-      expect(scanMs / vfoMs).toBeLessThanOrEqual(0.25);
+      // CI (CPU_BUDGETS=skip) runs both but compares no times.
+      if (process.env.CPU_BUDGETS !== 'skip') expect(scanMs / vfoMs).toBeLessThanOrEqual(0.25);
       // The tripwire: a change that doubles the scan's cost shows here long
       // before it reaches the budget.
-      expect(scanMs / vfoMs).toBeLessThanOrEqual(0.12);
+      if (process.env.CPU_BUDGETS !== 'skip') expect(scanMs / vfoMs).toBeLessThanOrEqual(0.12);
     });
     // Eight timed runs of each (~1.3 s alone): room for a loaded machine.
   }, 15_000);
@@ -255,7 +256,7 @@ describe('the scanner budget', () => {
       expect(plan).toMatchObject({ ok: true, hops: false, recentre: false });
       expect(scanFftSize(BUDGET_RATE, 1_000)).toBe(8192);
       const [vfoMs, scanMs] = interleaved(oneNfmVfo, scanOf(plan));
-      expect(scanMs / vfoMs).toBeLessThanOrEqual(0.25);
+      if (process.env.CPU_BUDGETS !== 'skip') expect(scanMs / vfoMs).toBeLessThanOrEqual(0.25);
     });
   }, 15_000);
 });

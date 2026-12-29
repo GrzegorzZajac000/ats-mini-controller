@@ -32,7 +32,8 @@ describe('rank', () => {
     expect(rank(list, 'capture').map(i => i.title)).toEqual(['Capture', 'Screenshot gallery']);
   });
 
-  it('ranks 10 000 stations in well under 50 ms', () => {
+  // A speed of this machine, not of the code alone: CI (CPU_BUDGETS=skip) leaves it out.
+  it.skipIf(process.env.CPU_BUDGETS === 'skip')('ranks 10 000 stations in well under 50 ms', () => {
     const stations = Array.from({ length: 10_000 }, (_, i) => prepare({ title: `Station ${i} Radio`, subtitle: `${1000 + i} kHz English` }));
     // One warm-up pass (JIT), then the best of three: a single cold run timed under a
     // parallel full-suite load failed now and then without the ranking being slow.

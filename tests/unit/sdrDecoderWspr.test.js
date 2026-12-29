@@ -181,7 +181,8 @@ describe('WSPR budgets', () => {
     expect(d.snapshot()?.table.rows ?? []).toHaveLength(0);
   }, 120_000);
 
-  it('one 120 s slot (front end + decode) ≤ 10 s, median of 5', () => {
+  // A speed of this machine, not of the code alone: CI (CPU_BUDGETS=skip) leaves it out.
+  it.skipIf(process.env.CPU_BUDGETS === 'skip')('one 120 s slot (front end + decode) ≤ 10 s, median of 5', () => {
     const audio = wsprSlot([
       { call: 'SQ5ABC', grid: 'KO02', dBm: 37, audioHz: 1_440, snrDb: -20 },
       { call: 'G4JNT', grid: 'IO90', dBm: 30, audioHz: 1_520, snrDb: -15 },
