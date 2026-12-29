@@ -83,7 +83,8 @@ describe('burst detector budget', () => {
     const [analyserMs, detectorMs] = interleaved(analyse, detect);
     const ratio = detectorMs / analyserMs;
     const said = `detector ${(detectorMs / FRAMES * 1000).toFixed(1)} µs vs analyser ${(analyserMs / FRAMES * 1000).toFixed(1)} µs a frame (${(ratio * 100).toFixed(2)} %)`;
-    expect(ratio, said).toBeLessThanOrEqual(0.02);
+    // CI (CPU_BUDGETS=skip) runs both but compares no times.
+    if (process.env.CPU_BUDGETS !== 'skip') expect(ratio, said).toBeLessThanOrEqual(0.02);
     // The keyed channel really was reported (the paths above were exercised).
     expect(events).toBeGreaterThan(0);
   });

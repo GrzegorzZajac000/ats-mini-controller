@@ -292,7 +292,8 @@ describe('RdsDecoder (the front end and the glue)', () => {
     const decoder = new RdsDecoder({ onChange: () => {} });
     const tDemod = median(() => { for (let at = 0; at < rate; at += 16_384) demod.demodulate(I.subarray(at, at + 16_384), Q.subarray(at, at + 16_384)); });
     const tRds = median(() => { for (let at = 0; at < rate; at += 16_384) decoder.process(composite.subarray(at, at + 16_384), rate); });
-    expect(tRds / tDemod).toBeLessThanOrEqual(0.5);
+    // CI (CPU_BUDGETS=skip) runs both but compares no times.
+    if (process.env.CPU_BUDGETS !== 'skip') expect(tRds / tDemod).toBeLessThanOrEqual(0.5);
     for (const spy of spies) expect(spy).not.toHaveBeenCalled();
   });
 

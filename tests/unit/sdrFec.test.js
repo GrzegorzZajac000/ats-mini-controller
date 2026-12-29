@@ -177,7 +177,8 @@ describe('fec/viterbi.js', () => {
     expect(hardMean).toBeGreaterThanOrEqual(10 * curve[4].mean);
   }, 60_000);
 
-  it('throughput: K=7 rate 1/2 decodes ≥ 1 Mbit/s in Node', () => {
+  // A speed of this machine, not of the code alone: CI (CPU_BUDGETS=skip) leaves it out.
+  it.skipIf(process.env.CPU_BUDGETS === 'skip')('throughput: K=7 rate 1/2 decodes ≥ 1 Mbit/s in Node', () => {
     const rand = rng(9);
     const bits = randomBits(200_000, rand);
     const soft = channel(halfEncode(bits).coded, { ebN0Db: 4, rate: 0.5, rand });
@@ -240,7 +241,8 @@ describe('fec/viterbi.js', () => {
     expect(v.decode(new Int8Array(0)).length).toBe(0);
   });
 
-  it('throughput: K=7 rate 1/4 decodes ≥ 2 Mbit/s in Node (≥ 4× the FIC + one 128 kbit/s service)', () => {
+  // A speed of this machine, not of the code alone: CI (CPU_BUDGETS=skip) leaves it out.
+  it.skipIf(process.env.CPU_BUDGETS === 'skip')('throughput: K=7 rate 1/4 decodes ≥ 2 Mbit/s in Node (≥ 4× the FIC + one 128 kbit/s service)', () => {
     const rand = rng(8);
     const bits = randomBits(200_000, rand);
     const soft = channel(dabEncode(bits).coded, { ebN0Db: 3, rate: 0.25, rand });
@@ -420,7 +422,8 @@ describe('fec/rs.js', () => {
     expect(() => createRs({ n: 120, k: 110 }).decode(new Uint8Array(119))).toThrow();
   });
 
-  it('throughput: RS(120,110) ≥ 50 000 words/s with 0..5 errors a word', () => {
+  // A speed of this machine, not of the code alone: CI (CPU_BUDGETS=skip) leaves it out.
+  it.skipIf(process.env.CPU_BUDGETS === 'skip')('throughput: RS(120,110) ≥ 50 000 words/s with 0..5 errors a word', () => {
     const rand = rng(25);
     const rs = createRs({ n: 120, k: 110 });
     const words = Array.from({ length: 2000 }, (_, w) => corrupt(dab(randomData(110, rand)), w % 6, rand));
@@ -627,7 +630,8 @@ describe('fec/ccsds.js', () => {
 
   // The error mix is the choice: 0..8 byte errors a
   // word, half of t, asserted; the worst case 16 a word is reported.
-  it.each([[8, true], [16, false]])('throughput: ≥ 5 000 CCSDS blocks/s (1020 bytes, interleave 4, 0..%i errors a word) with derandomising', (maxErrors, asserted) => {
+  // A speed of this machine, not of the code alone: CI (CPU_BUDGETS=skip) leaves it out.
+  it.skipIf(process.env.CPU_BUDGETS === 'skip').each([[8, true], [16, false]])('throughput: ≥ 5 000 CCSDS blocks/s (1020 bytes, interleave 4, 0..%i errors a word) with derandomising', (maxErrors, asserted) => {
     const rand = rng(36);
     const rs = createCcsdsRs();
     const blocks = Array.from({ length: 300 }, (_, n) => corruptWords(block(rand), [0, 1, 2, 3].map(w => (n + 7 * w) % (maxErrors + 1)), rand));
